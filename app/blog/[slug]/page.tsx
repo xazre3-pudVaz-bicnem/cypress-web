@@ -78,8 +78,11 @@ const DEFAULT_RELATED = [
 
 // ─── Static params ────────────────────────────────────────────────────────────
 
+/** 2026-12-07 から毎日の記事は Vercel Blob に入る → ビルドのあとに増えた記事もその場で描く（dynamicParams は既定の true）。1時間ごとに描き直す */
+export const revalidate = 3600;
+
 export async function generateStaticParams() {
-  return getAllSlugs().map((slug) => ({ slug }));
+  return (await getAllSlugs()).map((slug) => ({ slug }));
 }
 
 // ─── Metadata ─────────────────────────────────────────────────────────────────
@@ -90,7 +93,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const post = getPostBySlug(slug);
+  const post = await getPostBySlug(slug);
   if (!post) return { title: "記事が見つかりません" };
 
   return {
@@ -121,15 +124,15 @@ export default async function BlogPostPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const post = getPostBySlug(slug);
+  const post = await getPostBySlug(slug);
 
   if (!post) notFound();
 
   // 本文先頭の「# 記事タイトル」は見出し帯のタイトルと重複するため表示しない
   const body = post.content.replace(/^\s*#[ \t][^\n]*\n+/, "");
 
-  const categories = getCategories();
-  const recentPosts = getRecentPosts(5, slug);
+  const categories = await getCategories();
+  const recentPosts = await getRecentPosts(5, slug);
 
   const relatedPages =
     (RELATED_PAGES[post.category] ?? []).slice(0, 6).length > 0

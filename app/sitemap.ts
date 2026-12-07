@@ -17,7 +17,11 @@ function urls(paths: string[], opts: Partial<MetadataRoute.Sitemap[0]> = {}): Me
   return paths.map((p) => ({ url: `${BASE}${p}`, lastModified: SITE_BASE_DATE, ...opts }));
 }
 
-export default function sitemap(): MetadataRoute.Sitemap {
+/** 2026-12-07 から毎日の記事は Vercel Blob に入る → 1時間ごとに作り直す（公開の直後は Cron が描き直しを指示する） */
+export const revalidate = 3600;
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const posts = await getAllPosts();
   return [
     // トップ
     ...urls([""], { changeFrequency: "weekly", priority: 1.0 }),
@@ -388,7 +392,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ], { changeFrequency: "daily", priority: 0.7 }),
 
     // ブログ個別記事（日次cronで自動追加される記事を含む。実際の公開日を反映）
-    ...getAllPosts().map((p) => ({
+    ...posts.map((p) => ({
       url: `${BASE}/blog/${p.slug}`,
       lastModified: new Date(lastUpdated(p) || SITE_BASE_DATE),
       changeFrequency: "monthly" as const,

@@ -1,16 +1,28 @@
+# 【2026-12-07 から使っていない】毎日のブログ記事は Vercel Cron（vercel.json の crons → app/api/cron/daily-post）に移した。
+#   GitHub のアカウントの制限で Actions と Vercel への push の通知が止まったため（依頼者の方針：Vercel の中で完結させる）。
+#   新しい記事は Vercel Blob に保存し、サイトは content/blog と Blob の記事を合わせて出す（ISR。push も再デプロイも要らない）。
+#   二重投稿を防ぐため、定時の実行（schedule: "0 1 * * *"）は外した。手で動かすと content/blog に書いて push するので、
+#   Vercel Blob の記事と同じ日に2本になりうる → 動かすのは Vercel Cron を止めたときだけ（入力の legacy に yes と入れないと何もしない）。
+#   動かす前に、Blob の記事を content/blog に移しておく（このスクリプトは Blob の記事を見ないため。手順は docs/BLOG_AUTOMATION.md）。
+#
+# 以下はもとの説明：毎日 10:00 JST に1記事を生成して content/blog/ に保存し、main へ push する（Vercel が公開）
 name: Daily Blog Post Generation
 
 on:
-  schedule:
-    # 毎日 10:00 JST (01:00 UTC)
-    - cron: "0 1 * * *"
+  # schedule は 2026-12-07 に外した（もとは "0 1 * * *" = 毎日 10:00 JST）。毎日の投稿は Vercel Cron がする
   workflow_dispatch:
+    inputs:
+      legacy:
+        description: "Vercel Cron を止めたときだけ yes（GitHub の方式で content/blog に書いて push する）"
+        required: true
+        default: "no"
 
 permissions:
   contents: write
 
 jobs:
   generate:
+    if: ${{ inputs.legacy == 'yes' }}
     runs-on: ubuntu-latest
 
     steps:

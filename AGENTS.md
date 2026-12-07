@@ -3,3 +3,11 @@
 
 This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
 <!-- END:nextjs-agent-rules -->
+
+## 自動投稿（毎日のブログ記事。2026-12-07 から Vercel の中で完結：依頼者の方針。GitHub のアカウントの制限で Actions と push の通知が止まったため）
+- **Vercel Cron（vercel.json の crons：毎朝 10:00・予備 15:00 日本時間）→ `app/api/cron/daily-post` → テーマを選ぶ・書く（`lib/daily-post.ts`。モデル claude-sonnet-4-6）→ Vercel Blob（非公開のストア cypress-web-blog）に置く → ISR で描き直す**。GitHub への push も再デプロイも要らない
+- サイトは content/blog（12/5 までの記事）と Blob の記事を合わせて出す（`lib/blog.ts`。同じ slug は content/blog を優先）。記事を一覧・リンクする所は `lib/blog.ts` の関数だけを使う
+- GitHub Actions の方式（`.github/workflows/daily-blog.yml`）は schedule を外した（入力 legacy=yes のときだけ動く）。**2つの方式を同時に動かさない**
+- 手で動かす：`vercel crons run /api/cron/daily-post`。記録：Vercel → Storage → cypress-web-blog → Browse の `blog/runs/`。止める：vercel.json の crons を消して公開し直す
+- 本番への公開は、GitHub → Vercel の自動の公開が止まっているあいだは `vercel deploy --prod`（cypress-web にリンクした、Git のコミットだけを取り出したフォルダから。.env.local などを送らない）
+- 仕組み・設定・試験（`npx tsx scripts/test-daily-post-blob.ts`）は docs/BLOG_AUTOMATION.md

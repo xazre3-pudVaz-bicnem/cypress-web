@@ -21,6 +21,19 @@ function blogArchiveRedirects() {
 }
 
 const nextConfig: NextConfig = {
+  /**
+   * ブログの記事のファイル（content/blog）を、公開のあとにページを描き直す関数にも同梱する。
+   * 2026-12-07 から毎日の記事は Vercel Blob に入り、Cron が revalidate してページを関数の中で描き直す（lib/blog.ts は
+   * content/blog と Blob の記事を合わせる）。同梱が外れると、描き直したページから content/blog の記事が消える。
+   * 自動投稿の関数（/api/cron/daily-post）は、テーマの重複チェックに content/blog-archive も読む。
+   * キーは経路の glob（"/" と "/**" で全部の経路。[slug] などの角かっこは glob の文字の組になるので、個別の経路名は書かない）
+   */
+  outputFileTracingIncludes: {
+    "/": ["./content/blog/**/*"],
+    "/**": ["./content/blog/**/*"],
+    "/llms.txt": ["./content/llms.md"],
+    "/api/cron/daily-post": ["./content/blog/**/*", "./content/blog-archive/**/*"],
+  },
   async redirects() {
     return [
       ...blogArchiveRedirects(),

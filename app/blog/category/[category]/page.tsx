@@ -22,6 +22,9 @@ const CATEGORY_DESCRIPTIONS: Record<string, string> = {
   ai: "AI活用の記事一覧。中小企業がAIで業務を効率化する始め方、n8n・Makeを使った自動化の事例、AIを使ったブログ運用の注意点など、実務に役立つ情報を解説しています。",
 };
 
+/** 2026-12-07 から毎日の記事は Vercel Blob に入る → 1時間ごとに描き直す（公開の直後は Cron が描き直しを指示する） */
+export const revalidate = 3600;
+
 export async function generateStaticParams() {
   return Object.keys(CATEGORY_NAMES).map((category) => ({ category }));
 }
@@ -56,8 +59,8 @@ export default async function BlogCategoryPage({
 
   if (!name) notFound();
 
-  const posts = getPostsByCategory(category);
-  const categories = getCategories();
+  const posts = await getPostsByCategory(category);
+  const categories = await getCategories();
   const description = CATEGORY_DESCRIPTIONS[category] || "";
 
   return (

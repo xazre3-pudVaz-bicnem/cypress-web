@@ -123,7 +123,10 @@ const BLOG_IMAGES: Record<string, string> = {
   ai: "/images/v2/svc-ai.jpg",
 };
 
-export default function Home() {
+/** ブログの新着（2026-12-07 から Vercel Blob の毎日の記事を含む）を出すため、1時間ごとに描き直す。公開の直後は Cron が描き直しを指示する */
+export const revalidate = 3600;
+
+export default async function Home() {
   const caseCards: CaseCard[] = [...CASES]
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
     .map((c) => ({
@@ -147,7 +150,7 @@ export default function Home() {
     date: n.publishedAt,
     label: n.category,
   }));
-  const posts: UpdateItem[] = getRecentPosts(3).map((p) => ({
+  const posts: UpdateItem[] = (await getRecentPosts(3)).map((p) => ({
     href: `/blog/${p.slug}`,
     title: p.title,
     date: lastUpdated(p),
