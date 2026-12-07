@@ -4,19 +4,25 @@
  *   本番（2026-12-07 から）：Vercel Cron → app/api/cron/daily-post/route.ts → runDailyPost（保存先は BlobStore＝Vercel Blob）
  *   予備（GitHub の方式。Vercel Cron を止めたときだけ）：scripts/generate-daily-post.ts → runDailyPost（保存先は FileStore＝content/blog）
  *
- * 手順：その日の記事があれば何もしない → 鍵 → テーマを選ぶ（用意したテーマのうち未使用のもの。使い切ったら Claude に提案させる）
- *       → 本文 → 説明文（meta description）→ 前付けつきの Markdown にして保存（上書きしない）
+ * 手順：その日の記事があれば何もしない → 鍵 → テーマを選ぶ → 本文 → 本文の検査 → 説明文（meta description）
+ *       → 前付けつきの Markdown にして保存（上書きしない）
+ * テーマ：用意したテーマ（TOPICS）のうち未使用のものが先（12/5 までと同じ選び方）。使い切ったら、Claude が考えて検査を通った
+ *       テーマ（Vercel Blob の blog/state/topics-auto.json。lib/daily-post-topics.ts。毎朝の topics の回が 30 件を切ったら補充する）を
+ *       古いものから。それも無ければ、その場で1回だけ補充する（2026-12-07 依頼者「補充しなくても全てのページ完全自動で投稿されるように」）。
+ * 本文の検査に落ちた記事（途中で切れた・断られた・短すぎる など）は公開も下書きもしない。同じ実行の中で別のテーマで書き直す
+ *       （最大 3 テーマ。落ちた記事と理由は実行の記録にだけ残す。落ちたテーマはその日はもう試さない。依頼者「下書きせずにそのまま反映」）。
  * 保存先の違いは lib/daily-post-store.ts。記事の形は Git の content/blog と同じ（Blob の記事はそのまま content/blog に移せる）。
  */
 
 import Anthropic from "@anthropic-ai/sdk";
 import matter from "gray-matter";
+import type { TopicsRunResult } from "./daily-post-topics";
 
 // ─── 設定 ────────────────────────────────────────────────────────────────────
 
 // 記事本文・新しいテーマ・説明文の生成に使うモデル
 export const MODEL = "claude-sonnet-4-6";
-const CATEGORIES = ["seo", "meo", "aio", "web-design", "sns", "ai"];
+export const CATEGORIES = ["seo", "meo", "aio", "web-design", "sns", "ai"];
 
 export const SITE = {
   name: "株式会社サイプレス",
@@ -26,8 +32,32 @@ export const SITE = {
   business: "ホームページ制作・SEO対策・MEO対策・AIO対策",
 };
 
-/** 新しいテーマの提案を出し直させる回数の上限（2026-12-07 依頼者の方針「直す回数を4回に」で 3 → 4） */
-const MAX_TOPIC_ATTEMPTS = 4;
+/**
+ * Claude がテーマを考えるとき（lib/daily-post-topics.ts）に拠り所にしてよいサイトの事実。記事を書くプロンプトがすでに使っている
+ * 内容（上の SITE と、執筆ルールの「読者」）だけで、新しい事実は足さない。テーマ案は factsUsed にここの id を書き、検査で確かめる
+ */
+export const SITE_FACTS: { id: string; text: string }[] = [
+  { id: "company", text: `${SITE.name}は${SITE.business}を提供する会社` },
+  { id: "readers", text: "ブログの読者は中小企業の経営者・担当者" },
+  { id: "area", text: `対応エリアは${SITE.area}` },
+  { id: "categories", text: "ブログのカテゴリは SEO対策・MEO対策・AIO対策・Web制作・SNS運用・AI活用" },
+];
+
+/**
+ * 1回の実行で試すテーマの数の上限。記事が検査に落ちたら、下書きにせず、別のテーマで書き直す
+ * （2026-12-07 依頼者「下書きせずにそのまま反映」。2本目からは、残り時間に収まるときだけ始める）
+ */
+const MAX_TOPIC_ATTEMPTS = 3;
+
+/**
+ * 本文の max_tokens。2,000〜3,500文字の記事に十分な余裕を取る（12/7 まで 4096。いちばん長い記事は 3,912 文字で、上限に近かった）。
+ * SDK は非ストリーミングで 21,333 を超えると「Streaming is required」で止めるので、その下の 16,000
+ */
+export const ARTICLE_MAX_TOKENS = 16_000;
+
+/** 本文の検査の下限（12/7 までの 78 本は 2,429〜3,912 文字・見出し 4〜11 個。これを下回るのは書き損じ） */
+const MIN_ARTICLE_CHARS = 1_500;
+const MIN_ARTICLE_H2 = 2;
 
 /** Vercel の中で動くときの、Claude の1回の呼び出しの上限（関数の上限 800 秒の中に収める。route.ts が締め切りを渡す） */
 const CALL_TIMEOUT_MS = 180_000;
@@ -39,6 +69,22 @@ export interface Topic {
   slug: string;
   category: string;
   tags: string[];
+}
+
+/**
+ * Claude が考えて検査を通ったテーマ（Vercel Blob の blog/state/topics-auto.json。lib/daily-post-topics.ts）。
+ * 記事を書くときは TOPICS と同じ項目（title・slug・category・tags）だけを使う（書き方・検査は同じ）
+ */
+export interface AutoTopic extends Topic {
+  source: "auto";
+  /** 一覧に足した時刻（ISO）。古いものから使う */
+  createdAt: string;
+  /** 狙う検索語（固定ページ・コラムが受け持つ語とは別） */
+  keyword: string;
+  /** 検索する人が知りたいこと */
+  searchIntent: string;
+  /** 拠り所にしたサイトの事実（SITE_FACTS の id） */
+  factsUsed: string[];
 }
 
 export const TOPICS: Topic[] = [
@@ -159,9 +205,9 @@ export interface ExistingPost {
 }
 
 /** Claude の呼び出しの設定（締め切りがあれば、残り時間に収める。締め切りを過ぎていれば呼ばない） */
-type CallOptions = () => { timeout: number; maxRetries: number } | undefined;
+export type CallOptions = () => { timeout: number; maxRetries: number } | undefined;
 
-function callOptionsUntil(deadline?: number): CallOptions {
+export function callOptionsUntil(deadline?: number): CallOptions {
   return () => {
     if (deadline === undefined) return undefined; // GitHub Actions（予備）：SDK の既定のまま
     const left = deadline - Date.now();
@@ -170,25 +216,19 @@ function callOptionsUntil(deadline?: number): CallOptions {
   };
 }
 
-/** タイトルの近さ（文字の 2-gram の Jaccard 係数、0〜1）。言い回しだけ違う同じテーマを見分けるのに使う */
-export function titleSimilarity(a: string, b: string): number {
-  const grams = (s: string) => {
-    const t = s.replace(/[\s「」『』（）()【】：:・、。！？!?]/g, "").toLowerCase();
-    const set = new Set<string>();
-    for (let i = 0; i < t.length - 1; i++) set.add(t.slice(i, i + 2));
-    return set;
-  };
-  const ga = grams(a);
-  const gb = grams(b);
-  if (ga.size === 0 || gb.size === 0) return 0;
-  let common = 0;
-  for (const g of ga) if (gb.has(g)) common++;
-  return common / (ga.size + gb.size - common);
-}
+/** テーマの出どころ（用意したテーマ＝TOPICS／Claude が考えたテーマ＝blog/state/topics-auto.json） */
+export const topicSource = (t: Topic): "curated" | "auto" => ((t as Partial<AutoTopic>).source === "auto" ? "auto" : "curated");
 
-export async function pickTopic(client: Anthropic, existing: ExistingPost[], call: CallOptions = () => undefined): Promise<Topic> {
+/**
+ * 次に書くテーマ。
+ * 1. 用意したテーマ（TOPICS）のうち未使用のものを、記事の少ないカテゴリから（12/5 までと同じ選び方）
+ * 2. 使い切ったら、Claude が考えたテーマ（autoTopics）のうち未使用のものを、一覧に足した順（古いもの）から
+ * exclude：今日すでに記事が検査で落ちたテーマと、この実行で試したテーマ（同じ日に同じテーマで書き直さない）。
+ * 書けるテーマが無ければ null（以前は使い切ると、その場で Claude に1つ提案させていた。いまは lib/daily-post-topics.ts の補充）
+ */
+export function pickTopic(existing: ExistingPost[], autoTopics: AutoTopic[] = [], exclude: ReadonlySet<string> = new Set()): Topic | null {
   const usedSlugs = new Set(existing.map((p) => p.slug));
-  const available = TOPICS.filter((t) => !usedSlugs.has(t.slug));
+  const available = TOPICS.filter((t) => !usedSlugs.has(t.slug) && !exclude.has(t.slug));
 
   if (available.length > 0) {
     // カテゴリをバランス良く選ぶ（記事数が少ないカテゴリを優先）
@@ -198,77 +238,23 @@ export async function pickTopic(client: Anthropic, existing: ExistingPost[], cal
     return available[0];
   }
 
-  // 用意したテーマを使い切ったら、既存記事と重ならない新しいテーマを考えてもらう。
-  // （以前は同じテーマを日付付きの slug で繰り返していたが、同じタイトルの記事が並ぶと
-  //   重複コンテンツとして評価を下げるため廃止した）
-  return proposeNewTopic(client, existing, call);
+  return unusedAutoTopics(existing, autoTopics).find((t) => !exclude.has(t.slug)) ?? null;
 }
 
-const TOPIC_SCHEMA = {
-  type: "object",
-  properties: {
-    title: { type: "string", description: "記事タイトル（日本語・28〜40文字。検索されやすい具体的なキーワードを前半に置く）" },
-    slug: { type: "string", description: "URL 用の slug（英小文字・数字・ハイフンのみ、2〜6語）" },
-    category: { type: "string", enum: CATEGORIES },
-    tags: { type: "array", items: { type: "string" }, description: "関連キーワードを3〜5個" },
-  },
-  required: ["title", "slug", "category", "tags"],
-  additionalProperties: false,
-};
-
-/** 既存記事のどれとも重ならない新しいテーマを提案させる。重なる案は理由を伝えて出し直させる */
-async function proposeNewTopic(client: Anthropic, existing: ExistingPost[], call: CallOptions): Promise<Topic> {
-  const titles = [...new Set(existing.map((p) => p.title).filter(Boolean))];
+/** まだ記事になっていない Claude のテーマ（一覧に足した順。同じ時刻なら一覧の順） */
+export function unusedAutoTopics(existing: ExistingPost[], autoTopics: AutoTopic[]): AutoTopic[] {
   const usedSlugs = new Set(existing.map((p) => p.slug));
-  const rejected: string[] = [];
+  return autoTopics
+    .map((t, i) => ({ t, i }))
+    .filter(({ t }) => !usedSlugs.has(t.slug))
+    .sort((a, b) => a.t.createdAt.localeCompare(b.t.createdAt) || a.i - b.i)
+    .map(({ t }) => t);
+}
 
-  for (let attempt = 1; attempt <= MAX_TOPIC_ATTEMPTS; attempt++) {
-    const message = await client.messages.create({
-      model: MODEL,
-      max_tokens: 1024,
-      system: `あなたは${SITE.name}（${SITE.business}を提供する会社）のWebマーケティング専門ブログの編集者です。読者は地域の中小企業の経営者・担当者です。`,
-      messages: [
-        {
-          role: "user",
-          content: `次の既存記事のどれとも検索意図が重ならない、新しい記事テーマを1つ提案してください。
-- 既存記事の言い換えや、同じテーマの別の切り口は不可
-- 中小企業が実際に検索しそうな、具体的で絞り込まれたテーマにする（業種・地域・具体的な作業や悩みなど）
-- カテゴリは seo / meo / aio / web-design / sns / ai のいずれか
-- サービスの料金・費用相場を主題にしない（サイトに料金は載せない方針のため）
-
-既存記事のタイトル:
-${titles.map((t) => `- ${t}`).join("\n")}${
-            rejected.length > 0 ? `\n\n次の案は既存記事と重なるため使えません:\n${rejected.map((r) => `- ${r}`).join("\n")}` : ""
-          }`,
-        },
-      ],
-      output_config: { format: { type: "json_schema", schema: TOPIC_SCHEMA } },
-    }, call());
-
-    const block = message.content.find((b) => b.type === "text");
-    if (message.stop_reason !== "end_turn" || !block || block.type !== "text") {
-      throw new Error(`テーマの提案を受け取れませんでした（stop_reason: ${message.stop_reason}）`);
-    }
-    const topic = JSON.parse(block.text) as Topic;
-    const slug = topic.slug.trim().toLowerCase();
-
-    const problems: string[] = [];
-    if (!/^[a-z0-9]+(?:-[a-z0-9]+){1,7}$/.test(slug)) problems.push("slug の形式が不正");
-    if (usedSlugs.has(slug)) problems.push("slug が既存記事と同じ");
-    for (const t of titles) {
-      // 既存記事どうしの近さは最大でも 0.33。それを超えるほど近い案は、言い換えた同じテーマとして見送る
-      if (titleSimilarity(topic.title, t) >= 0.35) {
-        problems.push(`既存記事「${t}」と重なる`);
-        break;
-      }
-    }
-    if (problems.length === 0) return { ...topic, slug };
-
-    rejected.push(`${topic.title}（${problems.join("・")}）`);
-    console.log(`テーマ案を見送り (${attempt}/${MAX_TOPIC_ATTEMPTS}): ${topic.title} — ${problems.join("、")}`);
-  }
-
-  throw new Error("既存記事と重ならない新しいテーマを決められませんでした（重複記事を作らないよう、今日は投稿しません）");
+/** まだ記事になっていないテーマの数（用意したテーマ＋Claude のテーマ）。毎朝の補充の判断に使う */
+export function countUnusedTopics(existing: ExistingPost[], autoTopics: AutoTopic[]): number {
+  const usedSlugs = new Set(existing.map((p) => p.slug));
+  return TOPICS.filter((t) => !usedSlugs.has(t.slug)).length + unusedAutoTopics(existing, autoTopics).length;
 }
 
 const DESCRIPTION_SCHEMA = {
@@ -339,7 +325,10 @@ export function todayStr(now = new Date()): string {
 
 // ─── 記事生成 ─────────────────────────────────────────────────────────────────
 
-async function generatePost(client: Anthropic, topic: Topic, call: CallOptions): Promise<string> {
+/** 本文を書いた結果。stopReason が end_turn 以外（max_tokens＝上限で途中で切れた・refusal＝断られた）の本文は公開しない */
+export type Article = { body: string; stopReason: string | null; outputTokens?: number };
+
+async function generatePost(client: Anthropic, topic: Topic, call: CallOptions): Promise<Article> {
   const systemPrompt = `あなたは${SITE.name}のWebマーケティング専門ブログの執筆者です。
 ${SITE.name}は${SITE.business}を提供する会社です。
 
@@ -372,15 +361,39 @@ ${SITE.name}は${SITE.business}を提供する会社です。
 
   const message = await client.messages.create({
     model: MODEL,
-    max_tokens: 4096,
+    max_tokens: ARTICLE_MAX_TOKENS,
     messages: [{ role: "user", content: userPrompt }],
     system: systemPrompt,
   }, call());
 
-  const content = message.content[0];
-  if (content.type !== "text") throw new Error("Unexpected response type");
+  // 断られたときは本文が空のこともある。文字の部分だけを集め、止まった理由と一緒に返す（検査は checkArticle）
+  const body = message.content
+    .map((b) => (b.type === "text" ? b.text : ""))
+    .join("")
+    .trim();
+  return { body, stopReason: message.stop_reason ?? null, outputTokens: message.usage?.output_tokens };
+}
 
-  return content.text.trim();
+/**
+ * 本文の検査。どれかに当たった記事は公開も下書きもしない（同じ実行の中で別のテーマで書き直す）。
+ * - 最後まで書き終えていない：stop_reason が end_turn 以外（max_tokens＝上限で途中で切れた／refusal＝断られた など）
+ * - 空・短すぎる・見出し（## ）が足りない・全体をコードブロックや前付けで囲んだ（12/7 までの 78 本は一度も当たらない、書き損じの下限）
+ */
+export function checkArticle(a: Article): string[] {
+  const problems: string[] = [];
+  if (a.stopReason === "max_tokens") problems.push(`本文が上限（${ARTICLE_MAX_TOKENS} トークン）で途中で切れました（stop_reason: max_tokens）`);
+  else if (a.stopReason === "refusal") problems.push("Claude が執筆を断りました（stop_reason: refusal）");
+  else if (a.stopReason !== "end_turn") problems.push(`本文を最後まで書き終えていません（stop_reason: ${a.stopReason}）`);
+  if (!a.body) {
+    problems.push("本文が空です");
+    return problems;
+  }
+  if (a.body.length < MIN_ARTICLE_CHARS) problems.push(`本文が短すぎます（${a.body.length} 文字。${MIN_ARTICLE_CHARS} 文字以上）`);
+  const h2 = (a.body.match(/^## /gm) ?? []).length;
+  if (h2 < MIN_ARTICLE_H2) problems.push(`見出し（## ）が足りません（${h2} 個。${MIN_ARTICLE_H2} 個以上）`);
+  const first = a.body.split("\n")[0].trim();
+  if (first.startsWith("```") || first === "---") problems.push("本文の全体をコードブロックか前付けで囲んでいます");
+  return problems;
 }
 
 /** 保存する記事のファイル（前付けつき Markdown）。content/blog の記事と Vercel Blob の記事で同じ形 */
@@ -399,6 +412,12 @@ export function buildPostFile(topic: Topic, body: string, description: string, t
 
 export type LockResult = { ok: true; ref: string } | { ok: false; reason: string };
 
+/** Claude が考えたテーマを足した結果（lib/daily-post-store.ts の addAutoTopics） */
+export type AddTopicsResult = { added: AutoTopic[]; dropped: { topic: AutoTopic; reason: string }[]; pool: AutoTopic[] };
+
+/** 最近、記事が検査で落ちたテーマ（テーマを考えるときに避ける） */
+export type FailedTopic = { date: string; slug: string; title: string; problems: string[] };
+
 /** 記事の保存先（Vercel Blob＝BlobStore／content/blog＝FileStore。lib/daily-post-store.ts） */
 export interface PostStore {
   kind: "blob" | "file";
@@ -410,7 +429,34 @@ export interface PostStore {
   save(ref: string, today: string, slug: string, file: string): Promise<{ slug: string; location: string }>;
   /** 鍵を外す（失敗したとき） */
   release(ref: string): Promise<void>;
+  /** 今日すでに記事が検査で落ちたテーマ（slug）。同じ日に同じテーマで書き直さない（予備の回は別のテーマで書く） */
+  failedTopicsToday(today: string): Promise<Set<string>>;
+  /** 最近 days 日に記事が検査で落ちたテーマ */
+  recentFailedTopics(days: number): Promise<FailedTopic[]>;
+  /** Claude が考えたテーマの一覧（無ければ []。形の壊れた一覧は例外＝書き換えない） */
+  readAutoTopics(): Promise<AutoTopic[]>;
+  /**
+   * Claude が考えたテーマを一覧に足す（一覧の鍵を取り、今の一覧を読み直して足す。今ある項目は消さない）。
+   * conflict は読み直した一覧と重なる案の理由（重ならなければ null）
+   */
+  addAutoTopics(topics: AutoTopic[], conflict: (topic: AutoTopic, current: AutoTopic[]) => string | null): Promise<AddTopicsResult>;
+  /** テーマの補充の記録を残す（Blob は blog/runs/<日付>/<時刻>-topics-<結果>.json）。残した場所 */
+  recordTopicsRun(result: TopicsRunResult): Promise<string | undefined>;
 }
+
+/** 検査に落ちた1本（公開も下書きもしない。実行の記録にだけ残す） */
+export type FailedAttempt = {
+  slug: string;
+  title: string;
+  source: "curated" | "auto";
+  /** 落ちた理由 */
+  problems: string[];
+  stopReason: string | null;
+  chars: number;
+  seconds: number;
+  /** 落ちた記事の本文（実行の記録にだけ残す） */
+  article: string;
+};
 
 export type RunResult = {
   status: "published" | "skipped" | "failed";
@@ -420,19 +466,27 @@ export type RunResult = {
   slug?: string;
   title?: string;
   category?: string;
+  /** テーマの出どころ（用意したテーマ／Claude が考えたテーマ） */
+  topicSource?: "curated" | "auto";
   /** 保存した場所（Blob の pathname か、content/blog のファイル） */
   location?: string;
   /** 本文の文字数 */
   chars?: number;
   /** 説明文の文字数 */
   descriptionChars?: number;
+  /** 検査に落ちた試し（この実行で、公開した記事の前に落ちたもの・全部落ちたときはその全部） */
+  failedAttempts?: FailedAttempt[];
+  /** テーマが1つも残っていなかったため、この実行の中で補充したときの結果（記録は blog/runs/…-topics-…json） */
+  replenish?: { status: string; added: number; rejected: number; record?: string; reason?: string };
   model: string;
   durationMs: number;
 };
 
 /**
  * 1日1本の記事を書いて保存する。
- * deadline（Date.now() の値）があれば、Claude の呼び出しをその時刻までに収める（Vercel の関数の上限のため）。client は試験用
+ * deadline（Date.now() の値）があれば、Claude の呼び出しをその時刻までに収める（Vercel の関数の上限のため）。
+ * 記事が検査に落ちたら、別のテーマで書き直す（最大 MAX_TOPIC_ATTEMPTS テーマ。2本目からは
+ * 「経過時間＋いちばん長かった1本×1.3＋60秒」が締め切りまでに収まるときだけ始める）。client は試験用
  */
 export async function runDailyPost(opts: { store: PostStore; client?: Anthropic; deadline?: number; log?: (msg: string) => void }): Promise<RunResult> {
   const started = Date.now();
@@ -445,7 +499,10 @@ export async function runDailyPost(opts: { store: PostStore; client?: Anthropic;
     return { ...base, status: "skipped", reason: lock.reason, durationMs: Date.now() - started };
   }
 
-  let topic: Topic | undefined;
+  let topic: Topic | null = null;
+  let saving = false;
+  const failedAttempts: FailedAttempt[] = [];
+  let replenish: RunResult["replenish"];
   try {
     if (!opts.client && !process.env.ANTHROPIC_API_KEY) {
       throw new Error("ANTHROPIC_API_KEY が設定されていません");
@@ -455,32 +512,110 @@ export async function runDailyPost(opts: { store: PostStore; client?: Anthropic;
 
     const existing = await opts.store.listExisting();
     log(`既存記事: ${existing.length}件（重複としてまとめた記事を含む）`);
+    const failedToday = await opts.store.failedTopicsToday(today);
+    if (failedToday.size > 0) log(`今日すでに検査で落ちたテーマ（今日は使わない）: ${[...failedToday].join(", ")}`);
+    const tried = new Set<string>();
+    let autoTopics: AutoTopic[] | null = null; // 用意したテーマを使い切ったときだけ読む
+    let longestMs = 0;
 
-    topic = await pickTopic(client, existing, call);
-    log(`生成トピック: ${topic.title} (${topic.slug})`);
+    for (let n = 1; n <= MAX_TOPIC_ATTEMPTS; n++) {
+      if (n > 1 && opts.deadline !== undefined) {
+        const elapsed = Date.now() - started;
+        if (elapsed + 1.3 * longestMs + 60_000 >= opts.deadline - started) {
+          log(`残り時間が足りないため、${n} 本目のテーマは試しません`);
+          break;
+        }
+      }
+      const exclude = new Set([...failedToday, ...tried]);
+      topic = pickTopic(existing, [], exclude);
+      if (!topic) {
+        // 一覧を読めなくても止めない（その場の補充に進む。補充は一覧を鍵つきで読み直してから足すので、今ある項目は消えない）
+        autoTopics ??= await opts.store.readAutoTopics().catch((e) => {
+          log(`Claude が考えたテーマの一覧を読めませんでした: ${e instanceof Error ? e.message : String(e)}`);
+          return [] as AutoTopic[];
+        });
+        topic = pickTopic(existing, autoTopics, exclude);
+      }
+      if (!topic && !replenish) {
+        // 用意したテーマも Claude のテーマも残っていない（ふだんは毎朝の topics の回が補充している）→ その場で1回だけ補充する
+        const { replenishTopics } = await import("./daily-post-topics");
+        const r = await replenishTopics({ store: opts.store, client, call, existing, pool: autoTopics ?? [], maxCalls: 1, trigger: "inline", log });
+        replenish = { status: r.result.status, added: r.result.added.length, rejected: r.result.rejected.length, record: r.result.record, reason: r.result.reason };
+        autoTopics = r.pool;
+        topic = pickTopic(existing, autoTopics, exclude);
+      }
+      if (!topic) {
+        if (failedAttempts.length === 0) {
+          throw new Error(`書けるテーマがありません（用意したテーマも Claude が考えたテーマも残っておらず、その場の補充も ${replenish?.status ?? "—"}：${replenish?.reason ?? ""}）`);
+        }
+        log("ほかに試せるテーマがありません");
+        break;
+      }
+      tried.add(topic.slug);
+      const source = topicSource(topic);
+      log(`生成トピック（${n}/${MAX_TOPIC_ATTEMPTS}・${source === "auto" ? "Claude が考えたテーマ" : "用意したテーマ"}）: ${topic.title} (${topic.slug})`);
 
-    log("Claude API で記事を生成中...");
-    const body = await generatePost(client, topic, call);
-    log(`生成完了: ${body.length}文字`);
+      log("Claude API で記事を生成中...");
+      const t0 = Date.now();
+      const article = await generatePost(client, topic, call);
+      const problems = checkArticle(article);
+      if (problems.length > 0) {
+        const ms = Date.now() - t0;
+        longestMs = Math.max(longestMs, ms);
+        failedAttempts.push({
+          slug: topic.slug,
+          title: topic.title,
+          source,
+          problems,
+          stopReason: article.stopReason,
+          chars: article.body.length,
+          seconds: Math.round(ms / 100) / 10,
+          article: article.body,
+        });
+        log(`記事が検査に落ちました（公開も下書きもしません）: ${problems.join("・")}`);
+        continue;
+      }
+      log(`生成完了: ${article.body.length}文字`);
 
-    const description = await generateDescription(client, topic, body, call);
-    log(`説明文: ${description}`);
+      const description = await generateDescription(client, topic, article.body, call);
+      log(`説明文: ${description}`);
 
-    const saved = await opts.store.save(lock.ref, today, topic.slug, buildPostFile(topic, body, description, today));
-    log(`✓ 記事を保存しました: ${saved.location}`);
+      saving = true; // ここから先の失敗では、save が自分で鍵を外す（外したあとの鍵を二重に消さない）
+      const saved = await opts.store.save(lock.ref, today, topic.slug, buildPostFile(topic, article.body, description, today));
+      log(`✓ 記事を保存しました: ${saved.location}`);
+      return {
+        ...base,
+        status: "published",
+        slug: saved.slug,
+        title: topic.title,
+        category: topic.category,
+        topicSource: source,
+        location: saved.location,
+        chars: article.body.length,
+        descriptionChars: description.length,
+        ...(failedAttempts.length > 0 ? { failedAttempts } : {}),
+        ...(replenish ? { replenish } : {}),
+        durationMs: Date.now() - started,
+      };
+    }
+
+    // どのテーマの記事も検査に落ちた：公開も下書きもしない（落ちた記事と理由は実行の記録に残る。予備の回は別のテーマで書く）
+    await opts.store.release(lock.ref);
+    const last = failedAttempts[failedAttempts.length - 1];
     return {
       ...base,
-      status: "published",
-      slug: saved.slug,
-      title: topic.title,
-      category: topic.category,
-      location: saved.location,
-      chars: body.length,
-      descriptionChars: description.length,
+      status: "failed",
+      reason: `記事が検査に落ちました（${failedAttempts.length} 本。公開も下書きもしていません）：${failedAttempts
+        .map((a) => `${a.slug}＝${a.problems.join("・")}`)
+        .join(" ／ ")}`.slice(0, 500),
+      slug: last?.slug,
+      title: last?.title,
+      failedAttempts,
+      ...(replenish ? { replenish } : {}),
       durationMs: Date.now() - started,
     };
   } catch (err) {
-    await opts.store.release(lock.ref);
+    if (!saving) await opts.store.release(lock.ref);
     console.error("エラー:", err);
     return {
       ...base,
@@ -489,6 +624,8 @@ export async function runDailyPost(opts: { store: PostStore; client?: Anthropic;
       slug: topic?.slug,
       title: topic?.title,
       category: topic?.category,
+      ...(failedAttempts.length > 0 ? { failedAttempts } : {}),
+      ...(replenish ? { replenish } : {}),
       durationMs: Date.now() - started,
     };
   }

@@ -12,6 +12,9 @@ import { BlobError, BlobNotFoundError, BlobPreconditionFailedError, del, get, he
  *                                        （content/blog/<YYYY-MM-DD>-<slug>.md にそのまま移せる）。上書きしない
  *   blog/locks/<YYYY-MM-DD>.json        … その日の実行の鍵（同時に2つ動かさない。終われば消す。15分より古い鍵は止まった実行の残り）
  *   blog/runs/<YYYY-MM-DD>/<時刻>-<回>-<結果>[-<slug>].json … 毎回の実行の記録（公開・見送り・失敗と理由）
+ *                                        回は main・backup・topics（テーマの補充。結果は added・skipped・failed）
+ *   blog/state/topics-auto.json         … Claude が考えて検査を通ったテーマ（{ version: 1, topics: [...] }。足すだけで消さない）
+ *   blog/locks/topics.json              … topics-auto.json を書き換えるあいだの鍵（どの結果でも消す。15分より古い鍵は引き継ぐ）
  * 日付・時刻は日本時間。
  *
  * 環境変数：BLOB_READ_WRITE_TOKEN（ストアをプロジェクトにつなぐと Vercel が入れる）
@@ -20,6 +23,11 @@ export const BLOB_TAG = "blob-posts";
 export const POSTS_PREFIX = "blog/posts/";
 export const LOCKS_PREFIX = "blog/locks/";
 export const RUNS_PREFIX = "blog/runs/";
+export const STATE_PREFIX = "blog/state/";
+/** Claude が考えたテーマの置き場所（lib/daily-post-topics.ts） */
+export const TOPICS_AUTO_PATH = `${STATE_PREFIX}topics-auto.json`;
+/** topics-auto.json を書き換えるあいだの鍵 */
+export const TOPICS_LOCK_PATH = `${LOCKS_PREFIX}topics.json`;
 
 export type BlobEntry = { pathname: string; etag: string; uploadedAt: string; size: number };
 
@@ -43,13 +51,16 @@ export const lockPath = (date: string) => `${LOCKS_PREFIX}${date}.json`;
 export const slugFromPath = (p: string) => p.slice(p.lastIndexOf("/") + 1).replace(/\.md$/, "");
 export const dateFromPath = (p: string) => p.slice(POSTS_PREFIX.length, POSTS_PREFIX.length + 10);
 
+/** 日本時間の時刻（HHmmss）。実行の記録の名前に使う */
+export const jstTime = (now = new Date()) => new Date(now.getTime() + 9 * 3600 * 1000).toISOString().slice(11, 19).replaceAll(":", "");
+
 export type RunName = { date: string; time: string; slot: string; status: string; topicId?: string };
 /** 実行の記録の置き場所。topicId は記事の slug（英小文字・数字・ハイフン） */
 export const runPath = (date: string, time: string, slot: string, status: string, topicId?: string) =>
   `${RUNS_PREFIX}${date}/${time}-${slot}-${status}${topicId && /^[a-z0-9-]+$/.test(topicId) ? `-${topicId}` : ""}.json`;
 /** 実行の記録の名前を読む（形が違えば null） */
 export function parseRunPath(p: string): RunName | null {
-  const m = p.slice(RUNS_PREFIX.length).match(/^(\d{4}-\d{2}-\d{2})\/(\d{6})-([a-z]+)-(published|skipped|draft|failed)(?:-([a-z0-9-]+))?\.json$/);
+  const m = p.slice(RUNS_PREFIX.length).match(/^(\d{4}-\d{2}-\d{2})\/(\d{6})-([a-z]+)-(published|skipped|draft|failed|added)(?:-([a-z0-9-]+))?\.json$/);
   return m && p.startsWith(RUNS_PREFIX) ? { date: m[1], time: m[2], slot: m[3], status: m[4], topicId: m[5] } : null;
 }
 
@@ -60,7 +71,7 @@ const toEntry = (b: { pathname: string; etag: string; uploadedAt: Date | string;
   size: b.size ?? 0,
 });
 
-/** 本物の Vercel Blob（非公開）。記事は変えないので、キャッシュの時間は既定（1か月）のまま。鍵だけ 60 秒 */
+/** 本物の Vercel Blob（非公開）。記事は変えないので、キャッシュの時間は既定（1か月）のまま。鍵と blog/state/（書き換えるもの）は 60 秒 */
 export function vercelBlobOps(): BlobOps {
   const access = "private" as const;
   const headOf = async (pathname: string): Promise<BlobEntry | null> => {
@@ -90,7 +101,8 @@ export function vercelBlobOps(): BlobOps {
     head: headOf,
     async create(pathname, body, contentType) {
       try {
-        await put(pathname, body, { access, contentType, allowOverwrite: false, ...(pathname.startsWith(LOCKS_PREFIX) ? { cacheControlMaxAge: 60 } : {}) });
+        const shortCache = pathname.startsWith(LOCKS_PREFIX) || pathname.startsWith(STATE_PREFIX);
+        await put(pathname, body, { access, contentType, allowOverwrite: false, ...(shortCache ? { cacheControlMaxAge: 60 } : {}) });
         return "created";
       } catch (e) {
         // 「This blob already exists」は bad_request の BlobError で返る（白岩Works で 2026-12-07 に本物で確かめた）。

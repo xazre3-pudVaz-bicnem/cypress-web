@@ -13,52 +13,23 @@
  *   7. テーマは content/blog・content/blog-archive・Blob のどれかで使ったものを選ばない
  *   8. content/blog を読めない（関数に同梱されていない）ときは書かない
  *   9. GitHub の方式（FileStore）は content/blog/<日付>-<slug>.md に同じ形の記事を書く
+ * テーマの補充・検査に落ちた記事の書き直しは scripts/test-daily-post-topics.ts。偽の Claude は scripts/daily-post-test-helpers.ts
  */
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import type Anthropic from "@anthropic-ai/sdk";
 import matter from "gray-matter";
 import { LOCKS_PREFIX, POSTS_PREFIX, lockPath, memoryBlobOps, parseRunPath, runPath } from "../lib/blog-blob";
 import { readBlobPosts } from "../lib/blog";
 import { TOPICS, runDailyPost, todayStr } from "../lib/daily-post";
 import { BlobStore, FileStore, LOCK_STALE_MS } from "../lib/daily-post-store";
+import { ARTICLE, fakeClient, makeContentDirs } from "./daily-post-test-helpers";
 
-const ARTICLE = `# 試験の記事\n\n${"中小企業のWeb集客について、具体的な手順を順番に説明します。".repeat(20)}\n\n## 見出し\n\n本文です。\n`;
-
-/** 偽の Claude：説明文（JSON）と本文を返す。fail で例外。calls で呼ばれた回数を数える */
-function fakeClient() {
-  const state = { fail: false, calls: 0 };
-  const client = {
-    messages: {
-      async create(params: { output_config?: { format?: unknown } }) {
-        state.calls++;
-        await new Promise((r) => setTimeout(r, 5));
-        if (state.fail) throw new Error("偽の API の失敗");
-        const text = params.output_config?.format
-          ? JSON.stringify({ description: "試験の説明文です。中小企業のWeb集客で確かめたい手順と、つまずきやすい所を、順番にまとめて説明しています。" })
-          : ARTICLE;
-        return { content: [{ type: "text", text }], stop_reason: "end_turn" };
-      },
-    },
-  };
-  return { state, client: client as unknown as Anthropic };
-}
-
-/** 試験用の content/blog と content/blog-archive（実際の記事に頼らない） */
-function makeContent(): { dir: string; archive: string; root: string } {
-  const root = fs.mkdtempSync(path.join(os.tmpdir(), "cypress-daily-"));
-  const dir = path.join(root, "blog");
-  const archive = path.join(root, "blog-archive");
-  fs.mkdirSync(dir);
-  fs.mkdirSync(archive);
-  const write = (d: string, name: string, slug: string, category: string) =>
-    fs.writeFileSync(path.join(d, name), matter.stringify("本文\n", { title: `既存の記事 ${slug}`, slug, description: "説明", date: "2026-01-01", category, tags: ["a"] }));
-  write(dir, "2026-01-01-content-seo-basics.md", TOPICS[0].slug, TOPICS[0].category);
-  write(dir, "2026-01-02-technical-seo-intro.md", TOPICS[1].slug, TOPICS[1].category);
-  write(archive, "2026-01-03-internal-link-strategy-20260103.md", TOPICS[2].slug, TOPICS[2].category);
-  return { dir, archive, root };
+/** 試験用の content/blog と content/blog-archive（実際の記事に頼らない。題名は「既存の記事 <slug>」） */
+function makeContent() {
+  const post = (i: number) => ({ slug: TOPICS[i].slug, title: `既存の記事 ${TOPICS[i].slug}`, category: TOPICS[i].category });
+  return makeContentDirs([post(0), post(1)], [post(2)]);
 }
 
 async function main() {
