@@ -5,10 +5,15 @@
  * 機械の検査を通ったものだけを Vercel Blob の blog/state/topics-auto.json に足していく（消さない）。毎日の記事は
  * 「用意したテーマ → ここのテーマ（古いものから）」の順に使う（書き方・本文の検査は用意したテーマと同じ）。
  *
- *   毎朝 07:15（日本時間）GET /api/cron/daily-post?slot=topics … 未使用のテーマが 30 件を切っていたら補充する（Claude は最大 2 回）。
+ *   毎朝 07:15（日本時間）GET /api/cron/daily-post?slot=topics … 未使用のテーマが 30 件を切っていたら補充する。
  *                                                                30 件以上なら Claude を呼ばずに skipped
+ *   補充の中身（Claude は 2 回まで）… ① 案を出させる → 機械の検査（下）→ ② 通った案と確認待ちのテーマを、既存のページ
+ *       （ブログの記事・これから書くテーマ・コラム・固定ページ）と照らし合わせ、検索意図が同じものを外す（2026-12-07 の最初の補充で、
+ *       機械の検査を通った 15 件に「AI議事録の導入手順」と「ChatGPTで議事録を要約する手順」のような言い換えが混ざったため）。
+ *       ②で通ったテーマにだけ reviewedAt が付き、記事に使えるのはそれだけ。同じだったものは retired（一覧には残す）
  *   記事の回の中 … 用意したテーマもここのテーマも残っていなければ、その場で1回だけ補充してから書く（lib/daily-post.ts）
- *   記録 … blog/runs/<日付>/<時刻>-topics-<added|skipped|failed>.json（件数・足した題名・外した案と理由・使ったトークンと費用・秒数）
+ *   記録 … blog/runs/<日付>/<時刻>-topics-<added|skipped|failed>.json（件数・足した題名・外した案と理由・重なりで外したテーマ・
+ *       使ったトークンと費用・秒数）
  *
  * 検査（どれかに当たった案は足さない。理由は記録に残す）
  *   - 形：題名 20〜48 文字・slug は英小文字とハイフン（2〜8語）・カテゴリはサイトの6つ・検索語・タグ 3〜5 個・検索意図・factsUsed
@@ -17,6 +22,7 @@
  *   - 重なり：slug が記事（content/blog・content/blog-archive・Blob）・用意したテーマ・ここのテーマと同じ／
  *     題名が、記事・用意したテーマ・ここのテーマ・コラム（/column）・同じ回のほかの案と近い（文字の 2-gram の Dice 係数が TITLE_DICE_REJECT 以上）／
  *     検索語が、固定ページ（lib/data/seoKeywordMap.ts・priorityPages.ts・seoPriorityPages.ts）・コラムの主キーワード・ここのテーマが受け持つ語と同じ
+ *   - 文字が似ていない言い換え（「議事録」の記事に対する「ChatGPTで議事録を要約」など）は機械では拾えないので、②の確認で外す
  */
 
 import Anthropic from "@anthropic-ai/sdk";
@@ -31,6 +37,7 @@ import {
   TOPICS,
   callOptionsUntil,
   countUnusedTopics,
+  pendingAutoTopics,
   todayStr,
   type AutoTopic,
   type CallOptions,
@@ -41,7 +48,7 @@ import {
 
 /** 未使用のテーマ（用意したテーマ＋ここのテーマ）がこれを下回ったら、毎朝の回が補充する */
 export const MIN_UNUSED_TOPICS = 30;
-/** 毎朝の回で Claude を呼ぶ回数の上限（1回目で足りなければ、外した理由を伝えてもう1回） */
+/** 1回の補充で Claude を呼ぶ回数の上限（案を出す1回＋既存のページとの重なりを確かめる1回）。足りなければ次の日の回が足す */
 export const MAX_CALLS_PER_RUN = 2;
 /**
  * 題名の近さ（文字の 2-gram の Dice 係数）がこれ以上の案は、言い換えた同じテーマとして外す。
@@ -203,7 +210,7 @@ export type RejectedCandidate = { title: string; slug: string; reasons: string[]
 
 const SEASONS = ["冬", "冬", "春", "春", "春", "夏", "夏", "夏", "秋", "秋", "秋", "冬"];
 
-export function buildTopicsPrompt(ctx: TopicContext, previousRejects: RejectedCandidate[]): string {
+export function buildTopicsPrompt(ctx: TopicContext): string {
   const usedSlugs = new Set(ctx.existing.map((p) => p.slug));
   const posts = [...new Map(ctx.existing.filter((p) => p.title).map((p) => [p.title, p])).values()];
   const curatedLeft = TOPICS.filter((t) => !usedSlugs.has(t.slug));
@@ -213,7 +220,7 @@ export function buildTopicsPrompt(ctx: TopicContext, previousRejects: RejectedCa
 今日は ${ctx.today}（日本時間・${season}）です。ただし季節や時事に左右されない、何年たっても読めるテーマにしてください。
 
 # 条件
-- 下の「既存のブログ記事」「用意済みのテーマ」「Claude が考えたテーマ」「コラム」のどれとも検索意図が重ならないこと（言い換えや、同じテーマの別の切り口も不可）。案どうしも重ねない
+- 下の「既存のブログ記事」「用意済みのテーマ」「Claude が考えたテーマ」「コラム」のどれとも検索意図が重ならないこと。言い換え、対象や場面を絞っただけ、道具の呼び方を変えただけも不可（例：「AI議事録の導入手順」があれば「ChatGPTで会議の議事録を要約する手順」も不可。「CTAボタンの設計」があれば「スマホのCTAボタンの置き場所」も不可）。案どうしも重ねない
 - 中小企業・店舗の担当者が実際に検索しそうな、具体的で絞り込まれたテーマにする（具体的な作業・設定・確認の手順、つまずいたときの直し方、判断の基準など）
 - 料金・費用相場・価格・月額・見積もり・無料を主題にしない（サイトに料金は載せない方針）
 - タイトル・keyword・tags に数字を使わない（「5つの」「2026年」も不可。製品名も数字の無い呼び方にする：GA4 → Googleアナリティクス）。日付・年・期間限定の話題・キャンペーン・イベント・新機能の速報も不可
@@ -240,36 +247,28 @@ ${list(posts.map((p) => `- ${p.title}／${p.slug}`))}
 ${list(curatedLeft.map((t) => `- ${t.title}`))}
 
 # Claude が考えたテーマ（まだ記事にしていないものを含む。重ねない）
-${list(ctx.pool.map((t) => `- ${t.title}（keyword: ${t.keyword}）`))}
+${list(ctx.pool.filter((t) => !t.retired).map((t) => `- ${t.title}（keyword: ${t.keyword}）`))}
+
+# 既存のページと検索意図が同じだったため外したテーマ（似た案を出さない）
+${list(ctx.pool.filter((t) => t.retired).map((t) => `- ${t.title}：${t.retiredReason ?? ""}`))}
 
 # コラム（/column）のタイトル（重ねない）
 ${list(ctx.columns.map((c) => `- ${c.title}`))}
 
 # 最近、記事が検査に落ちたテーマ（似たテーマを出さない）
-${list(ctx.recentFailed.map((f) => `- ${f.title}：${f.problems.join("・")}`))}${
-    previousRejects.length > 0
-      ? `\n\n# 前回の案のうち、次の理由で使えなかったもの（同じ問題を繰り返さない）\n${previousRejects
-          .map((r) => `- ${r.title}（${r.slug}）：${r.reasons.join("・")}`)
-          .join("\n")}`
-      : ""
-  }`;
+${list(ctx.recentFailed.map((f) => `- ${f.title}：${f.problems.join("・")}`))}`;
 }
 
 type Usage = { input_tokens: number; output_tokens: number };
 
 /** Claude に案を出させる（JSON。最後まで書き終えていなければ例外） */
-async function requestCandidates(
-  client: Anthropic,
-  ctx: TopicContext,
-  previousRejects: RejectedCandidate[],
-  call: CallOptions,
-): Promise<{ topics: unknown[]; usage: Usage }> {
+async function requestCandidates(client: Anthropic, ctx: TopicContext, call: CallOptions): Promise<{ topics: unknown[]; usage: Usage }> {
   const message = await client.messages.create(
     {
       model: MODEL,
       max_tokens: TOPICS_MAX_TOKENS,
       system: `あなたは${SITE.name}（${SITE.business}を提供する会社）のWebマーケティング専門ブログの編集者です。読者は地域の中小企業の経営者・担当者です。`,
-      messages: [{ role: "user", content: buildTopicsPrompt(ctx, previousRejects) }],
+      messages: [{ role: "user", content: buildTopicsPrompt(ctx) }],
       output_config: { format: { type: "json_schema", schema: TOPICS_SCHEMA } },
     },
     call(),
@@ -383,6 +382,130 @@ export function conflictWithPool(t: AutoTopic, current: AutoTopic[]): string | n
   return null;
 }
 
+// ─── 既存のページとの重なりを Claude に確かめさせる ─────────────────────────────
+
+/** 1回の確認に載せるテーマの数の上限（新しい案を先に。確認待ちの古いテーマは残りの枠に古いものから。あふれた分は次の回） */
+const MAX_REVIEW_PER_CALL = 40;
+/** 確認の返事（JSON）の max_tokens。40 件で 5,000 トークン前後。非ストリーミングの上限（21,333）の下 */
+const REVIEW_MAX_TOKENS = 16_000;
+/** テーマごとに添える「文字の近い既存のページ」の数（確かめる手がかり。判断は一覧全体で） */
+const NEAR_TITLES = 5;
+
+const REVIEW_SCHEMA = {
+  type: "object",
+  properties: {
+    verdicts: {
+      type: "array",
+      items: {
+        type: "object",
+        properties: {
+          slug: { type: "string", description: "確かめたテーマの slug（そのまま写す）" },
+          reason: { type: "string", description: "判断の理由（1文）" },
+          sameAs: { type: "string", description: "検索意図が同じ相手のタイトル（固定ページは URL）。一覧からそのまま写す。different なら空の文字列" },
+          verdict: { type: "string", enum: ["same", "different"] },
+        },
+        required: ["slug", "reason", "sameAs", "verdict"],
+        additionalProperties: false,
+      },
+    },
+  },
+  required: ["verdicts"],
+  additionalProperties: false,
+};
+
+export type Verdict = { verdict: "same" | "different"; sameAs: string; reason: string };
+
+/** 重なりを確かめるプロンプト（確かめるテーマと、照らし合わせる既存のページの一覧） */
+export function buildReviewPrompt(ctx: TopicContext, candidates: AutoTopic[]): string {
+  const usedSlugs = new Set(ctx.existing.map((p) => p.slug));
+  const mine = new Set(candidates.map((t) => t.slug));
+  const posts = [...new Map(ctx.existing.filter((p) => p.title).map((p) => [p.title, p])).values()];
+  const curatedLeft = TOPICS.filter((t) => !usedSlugs.has(t.slug));
+  const approved = ctx.pool.filter((t) => t.reviewedAt && !t.retired && !usedSlugs.has(t.slug) && !mine.has(t.slug));
+  const refs = titleRefs({ ...ctx, pool: approved });
+  const near = (t: AutoTopic) => {
+    const g = bigrams(t.title);
+    return refs
+      .filter((r) => r.title !== t.title)
+      .map((r) => ({ title: r.title, d: diceOf(g, r.grams) }))
+      .sort((a, b) => b.d - a.d)
+      .slice(0, NEAR_TITLES)
+      .map((x) => x.title)
+      .join("｜");
+  };
+  const list = (items: string[]) => (items.length > 0 ? items.join("\n") : "（なし）");
+  return `${SITE.name}のブログ（/blog）に、下の「確かめるテーマ」で記事を書く予定です。
+書く前に、それぞれのテーマが、すでにあるページ（ブログの記事・これから書くテーマ・コラム・固定ページ）と検索意図が同じでないかを確かめてください。
+
+# 判断の基準
+- same（同じ）：そのテーマの keyword で検索した人が、既存のページを読めば用が足りる（同じ問いに答えている）。
+  言い換え・語順の入れ替え、対象や場面を少し絞っただけ（「スマホの〜」「初心者向けの〜」「店舗の〜」）、
+  「手順」「コツ」「使い方」「ポイント」「始め方」など切り口の言葉を変えただけ、道具の呼び方を変えただけ（「ChatGPTで〜」と「AIで〜」）も same
+- different（別）：分野が同じでも、答える問いが違う（例：Googleビジネスプロフィールの「カテゴリの選び方」と「写真の載せ方」は別）
+- 固定ページ（サービスの紹介）とは、そのページが狙う検索語と同じ問いに答えるときだけ same（サービスと同じ分野の解説記事は別）
+- 迷ったら same にする（似た記事を増やすより、テーマを捨てる方がよい）
+- 確かめるテーマどうしも比べる。2つが同じなら、後に書いてある方を same にし、sameAs に前の方のタイトルを書く
+- sameAs には、同じと判断した相手のタイトル（固定ページは URL）を一覧からそのまま写す。different なら空の文字列
+- reason は判断の理由を1文で。確かめるテーマのすべてに1つずつ、並んでいる順に答える
+
+# 確かめるテーマ（[slug] タイトル／keyword／検索する人が知りたいこと。「近い」は文字の似ている既存のページ）
+${candidates.map((t) => `- [${t.slug}] ${t.title}／keyword: ${t.keyword}／${t.searchIntent}\n  近い：${near(t) || "（なし）"}`).join("\n")}
+
+# 既存のブログ記事
+${list(posts.map((p) => `- ${p.title}`))}
+
+# これから書くテーマ（用意済み）
+${list(curatedLeft.map((t) => `- ${t.title}`))}
+
+# これから書くテーマ（Claude が考えて確認済み）
+${list(approved.map((t) => `- ${t.title}`))}
+
+# コラム（/column）
+${list(ctx.columns.map((c) => `- ${c.title}`))}
+
+# 固定ページ（狙う検索語 → URL）
+${list(ctx.ownedForPrompt)}`;
+}
+
+/** Claude に重なりを確かめさせる（JSON。最後まで書き終えていなければ例外）。slug → 判断 */
+async function reviewSameIntent(
+  client: Anthropic,
+  ctx: TopicContext,
+  candidates: AutoTopic[],
+  call: CallOptions,
+): Promise<{ verdicts: Map<string, Verdict>; usage: Usage }> {
+  const message = await client.messages.create(
+    {
+      model: MODEL,
+      max_tokens: REVIEW_MAX_TOKENS,
+      system: `あなたは${SITE.name}のWebマーケティング専門ブログの編集者です。同じ検索意図のページがサイトに2つできないように、新しい記事のテーマを既存のページと照らし合わせます。`,
+      messages: [{ role: "user", content: buildReviewPrompt(ctx, candidates) }],
+      output_config: { format: { type: "json_schema", schema: REVIEW_SCHEMA } },
+    },
+    call(),
+  );
+  const usage = { input_tokens: message.usage?.input_tokens ?? 0, output_tokens: message.usage?.output_tokens ?? 0 };
+  const block = message.content.find((b) => b.type === "text");
+  if (message.stop_reason !== "end_turn" || !block || block.type !== "text") {
+    throw Object.assign(new Error(`重なりの確認を受け取れませんでした（stop_reason: ${message.stop_reason}）`), { usage });
+  }
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(block.text);
+  } catch {
+    throw Object.assign(new Error("重なりの確認の JSON を読めませんでした"), { usage });
+  }
+  const raw = (parsed as { verdicts?: unknown }).verdicts;
+  const verdicts = new Map<string, Verdict>();
+  for (const item of Array.isArray(raw) ? raw : []) {
+    const v = (item && typeof item === "object" ? item : {}) as Record<string, unknown>;
+    const slug = str(v.slug);
+    if (!slug || verdicts.has(slug) || (v.verdict !== "same" && v.verdict !== "different")) continue;
+    verdicts.set(slug, { verdict: v.verdict, sameAs: str(v.sameAs), reason: str(v.reason) });
+  }
+  return { verdicts, usage };
+}
+
 // ─── 補充 ─────────────────────────────────────────────────────────────────────
 
 export type TopicsRunResult = {
@@ -395,10 +518,18 @@ export type TopicsRunResult = {
   threshold: number;
   unusedBefore: number;
   unusedAfter: number;
-  /** Claude を呼んだ回数 */
+  /** Claude を呼んだ回数（案を出す1回＋重なりを確かめる1回まで） */
   calls: number;
+  /** 一覧に足し、記事に使えるようになった新しいテーマ（機械の検査と重なりの確認を通ったもの） */
   added: { slug: string; title: string; category: string; keyword: string }[];
+  /** 機械の検査で外した案と理由（一覧には足さない） */
   rejected: RejectedCandidate[];
+  /** 確認待ちだった古いテーマのうち、重なりの確認を通って記事に使えるようになったもの */
+  approved: { slug: string; title: string }[];
+  /** 既存のページと検索意図が同じだったため、記事に使わないことにしたテーマ（新しい案も古いテーマも。一覧には残す） */
+  retired: { slug: string; title: string; reason: string }[];
+  /** 確認待ちのまま残ったテーマの数（記事には使わない。次の補充の回が確かめる） */
+  pendingAfter: number;
   model: string;
   usage: Usage;
   /** 費用の目安（米ドル） */
@@ -410,10 +541,17 @@ export type TopicsRunResult = {
 
 const costOf = (u: Usage) => Math.round(((u.input_tokens * PRICE_PER_MTOK.input + u.output_tokens * PRICE_PER_MTOK.output) / 1e6) * 10_000) / 10_000;
 
+const messageOf = (e: unknown) => (e instanceof Error ? e.message : String(e));
+
 /**
- * テーマを補充する：Claude に案を出させ（最大 maxCalls 回）、検査を通った案を一覧に足す（一覧の鍵を取って読み直し、消さずに足す）。
- * 毎朝の回は、未使用が MIN_UNUSED_TOPICS 件に届いたらそこでやめる。記録を残し、足したあとの一覧を返す。
- * 失敗しても例外にしない（status: failed と理由）。一覧に書けなかったときは、通った案をこの実行の中でだけ使えるように返す
+ * テーマを補充する（Claude は MAX_CALLS_PER_RUN 回まで）。
+ *   1. 案を CANDIDATES_PER_CALL 個出させ、機械の検査を通った案だけ残す
+ *   2. 通った案と、確認待ちの古いテーマ（reviewedAt の無いもの）を、既存のページと照らし合わせる
+ *      → 検索意図が同じものは retired（一覧には残すが記事には使わない）、別のものには reviewedAt を付ける
+ *   3. 一覧の鍵を取って読み直し、新しい案を足し（消さない）、古いテーマには印を付ける
+ * 2 の確認が失敗したら、新しい案は確認待ちのまま足す（記事には使わない。次の補充の回が確かめる）。
+ * 記録を残し、書いたあとの一覧を返す。失敗しても例外にしない（status: failed と理由）。
+ * 一覧に書けなかったときは、確かめて通った案をこの実行の中でだけ使えるように返す
  */
 export async function replenishTopics(opts: {
   store: PostStore;
@@ -421,7 +559,6 @@ export async function replenishTopics(opts: {
   call: CallOptions;
   existing: ExistingPost[];
   pool: AutoTopic[];
-  maxCalls: number;
   trigger: "cron" | "inline";
   log?: (msg: string) => void;
 }): Promise<{ result: TopicsRunResult; pool: AutoTopic[] }> {
@@ -431,57 +568,110 @@ export async function replenishTopics(opts: {
   let pool = opts.pool;
   const unusedBefore = countUnusedTopics(opts.existing, pool);
   const added: AutoTopic[] = [];
+  const approved: AutoTopic[] = [];
+  const retired: TopicsRunResult["retired"] = [];
   const rejected: RejectedCandidate[] = [];
   const usage: Usage = { input_tokens: 0, output_tokens: 0 };
+  const addUsage = (u?: Usage) => {
+    if (!u) return;
+    usage.input_tokens += u.input_tokens;
+    usage.output_tokens += u.output_tokens;
+  };
+  const notes: string[] = [];
+  const note = (msg: string) => {
+    notes.push(msg);
+    log(msg);
+  };
   let calls = 0;
-  let reason: string | undefined;
   try {
     const recentFailed = await opts.store.recentFailedTopics(RECENT_FAILED_DAYS);
-    let previousRejects: RejectedCandidate[] = [];
-    for (let i = 1; i <= opts.maxCalls; i++) {
-      const ctx = await buildTopicContext(opts.existing, pool, recentFailed);
-      calls++;
-      log(`テーマ案を考えてもらっています（${i}/${opts.maxCalls} 回目。未使用 ${countUnusedTopics(opts.existing, pool)} 件）`);
-      let res: { topics: unknown[]; usage: Usage };
-      try {
-        res = await requestCandidates(opts.client, ctx, previousRejects, opts.call);
-      } catch (e) {
-        const u = (e as { usage?: Usage }).usage;
-        if (u) {
-          usage.input_tokens += u.input_tokens;
-          usage.output_tokens += u.output_tokens;
-        }
-        throw e;
-      }
-      usage.input_tokens += res.usage.input_tokens;
-      usage.output_tokens += res.usage.output_tokens;
-      const v = validateCandidates(res.topics, ctx, new Date().toISOString());
-      rejected.push(...v.rejected);
-      log(`テーマ案 ${res.topics.length} 件：検査を通った ${v.accepted.length} 件・外した ${v.rejected.length} 件`);
-      if (v.accepted.length > 0) {
-        try {
-          const saved = await opts.store.addAutoTopics(v.accepted, conflictWithPool);
-          pool = saved.pool;
-          added.push(...saved.added);
-          rejected.push(...saved.dropped.map((d) => ({ title: d.topic.title, slug: d.topic.slug, reasons: [d.reason] })));
-        } catch (e) {
-          // 一覧に書けなかった（鍵が取れない・一覧の形が壊れている など）。一覧は書き換えない。この実行の中でだけ使う
-          reason = `テーマの一覧に書けませんでした：${e instanceof Error ? e.message : String(e)}`;
-          log(reason);
-          pool = [...pool, ...v.accepted.filter((t) => !pool.some((x) => x.slug === t.slug))];
-          break;
-        }
-      }
-      previousRejects = v.rejected;
-      if (countUnusedTopics(opts.existing, pool) >= MIN_UNUSED_TOPICS) break;
+    const ctx = await buildTopicContext(opts.existing, pool, recentFailed);
+
+    // 1. 案を出させる
+    calls++;
+    log(`テーマ案を考えてもらっています（未使用 ${unusedBefore} 件）`);
+    let res: { topics: unknown[]; usage: Usage };
+    try {
+      res = await requestCandidates(opts.client, ctx, opts.call);
+    } catch (e) {
+      addUsage((e as { usage?: Usage }).usage);
+      throw e;
     }
-    if (added.length === 0 && !reason) reason = "検査を通ったテーマがありませんでした（外した案と理由は rejected）";
+    addUsage(res.usage);
+    const v = validateCandidates(res.topics, ctx, new Date().toISOString());
+    rejected.push(...v.rejected);
+    log(`テーマ案 ${res.topics.length} 件：機械の検査を通った ${v.accepted.length} 件・外した ${v.rejected.length} 件`);
+
+    // 2. 既存のページと検索意図が重ならないかを確かめる（新しい案＋確認待ちの古いテーマ）
+    const fresh = v.accepted.slice(0, MAX_REVIEW_PER_CALL);
+    const waiting = pendingAutoTopics(opts.existing, pool).slice(0, MAX_REVIEW_PER_CALL - fresh.length);
+    let verdicts: Map<string, Verdict> | null = null;
+    if (fresh.length + waiting.length > 0) {
+      calls++;
+      log(`既存のページとの重なりを確かめてもらっています（新しい案 ${fresh.length} 件・確認待ち ${waiting.length} 件）`);
+      try {
+        const r = await reviewSameIntent(opts.client, ctx, [...fresh, ...waiting], opts.call);
+        addUsage(r.usage);
+        verdicts = r.verdicts;
+      } catch (e) {
+        addUsage((e as { usage?: Usage }).usage);
+        note(`重なりの確認に失敗しました（新しい案は確認待ちのまま足し、記事には使いません）：${messageOf(e)}`);
+      }
+    }
+    const reviewedAt = new Date().toISOString();
+    /** 判断を印にする（判断が無い＝確認に失敗した・返事に無いテーマは、確認待ちのまま） */
+    const mark = (t: AutoTopic): AutoTopic => {
+      const vd = verdicts?.get(t.slug);
+      if (!vd) return t;
+      if (vd.verdict === "different") return { ...t, reviewedAt };
+      const retiredReason = `${vd.sameAs ? `「${vd.sameAs}」と` : "既存のページと"}検索意図が同じ：${vd.reason}`.slice(0, 300);
+      return { ...t, reviewedAt, retired: true, retiredReason };
+    };
+    const newTopics = fresh.map(mark);
+    const legacy = waiting.map(mark).filter((t) => t.reviewedAt);
+    if (verdicts) {
+      const missing = [...fresh, ...waiting].filter((t) => !verdicts!.has(t.slug)).length;
+      log(`重なりの確認：別 ${[...newTopics, ...legacy].filter((t) => t.reviewedAt && !t.retired).length} 件・同じ ${[...newTopics, ...legacy].filter((t) => t.retired).length} 件・返事に無い ${missing} 件`);
+    }
+
+    // 3. 一覧に書く（新しい案を足す → 古いテーマに印を付ける）
+    if (newTopics.length > 0) {
+      try {
+        const saved = await opts.store.addAutoTopics(newTopics, conflictWithPool);
+        pool = saved.pool;
+        added.push(...saved.added.filter((t) => t.reviewedAt && !t.retired));
+        for (const t of saved.added) if (t.retired) retired.push({ slug: t.slug, title: t.title, reason: t.retiredReason ?? "" });
+        rejected.push(...saved.dropped.map((d) => ({ title: d.topic.title, slug: d.topic.slug, reasons: [d.reason] })));
+      } catch (e) {
+        // 一覧に書けなかった（鍵が取れない・一覧の形が壊れている など）。一覧は書き換えない。この実行の中でだけ使う
+        note(`テーマの一覧に書けませんでした：${messageOf(e)}`);
+        pool = [...pool, ...newTopics.filter((t) => !pool.some((x) => x.slug === t.slug))];
+      }
+    }
+    if (legacy.length > 0) {
+      const updates = legacy.map((t) => ({
+        slug: t.slug,
+        fields: { reviewedAt: t.reviewedAt, ...(t.retired ? { retired: true, retiredReason: t.retiredReason } : {}) },
+      }));
+      try {
+        pool = await opts.store.updateAutoTopics(updates);
+        approved.push(...legacy.filter((t) => !t.retired));
+        for (const t of legacy) if (t.retired) retired.push({ slug: t.slug, title: t.title, reason: t.retiredReason ?? "" });
+      } catch (e) {
+        note(`確認待ちのテーマに印を付けられませんでした（次の回にもう一度確かめます）：${messageOf(e)}`);
+        const bySlug = new Map(legacy.map((t) => [t.slug, t]));
+        pool = pool.map((t) => bySlug.get(t.slug) ?? t);
+      }
+    }
+    if (added.length + approved.length === 0 && notes.length === 0) {
+      notes.push("確かめて通ったテーマがありませんでした（機械の検査で外した案は rejected、既存のページと重なったテーマは retired）");
+    }
   } catch (e) {
-    reason = (e instanceof Error ? e.message : String(e)).slice(0, 500);
-    log(`テーマの補充に失敗しました：${reason}`);
+    note(`テーマの補充に失敗しました：${messageOf(e).slice(0, 500)}`);
   }
+  const reason = notes.join("／").slice(0, 1000);
   const result: TopicsRunResult = {
-    status: added.length > 0 ? "added" : "failed",
+    status: added.length + approved.length > 0 ? "added" : "failed",
     ...(reason ? { reason } : {}),
     trigger: opts.trigger,
     date,
@@ -491,6 +681,9 @@ export async function replenishTopics(opts: {
     calls,
     added: added.map((t) => ({ slug: t.slug, title: t.title, category: t.category, keyword: t.keyword })),
     rejected,
+    approved: approved.map((t) => ({ slug: t.slug, title: t.title })),
+    retired,
+    pendingAfter: pendingAutoTopics(opts.existing, pool).length,
     model: MODEL,
     usage,
     costUsd: costOf(usage),
@@ -501,18 +694,33 @@ export async function replenishTopics(opts: {
 }
 
 /**
- * 毎朝の topics の回（/api/cron/daily-post?slot=topics）。未使用のテーマが MIN_UNUSED_TOPICS 件以上なら Claude を呼ばずに skipped。
- * 下回っていれば補充する（Claude は最大 MAX_CALLS_PER_RUN 回）。どの結果でも記録を残す
+ * 毎朝の topics の回（/api/cron/daily-post?slot=topics）。未使用のテーマ（用意したテーマ＋確認の済んだ Claude のテーマ）が
+ * MIN_UNUSED_TOPICS 件以上なら Claude を呼ばずに skipped（確認待ちのテーマは、次に補充する回がまとめて確かめる）。
+ * 下回っていれば補充する（Claude は MAX_CALLS_PER_RUN 回まで）。どの結果でも記録を残す
  */
 export async function runTopicsSlot(opts: { store: PostStore; client?: Anthropic; deadline?: number; log?: (msg: string) => void }): Promise<TopicsRunResult> {
   const started = Date.now();
   const date = todayStr();
-  const empty = { trigger: "cron" as const, date, threshold: MIN_UNUSED_TOPICS, calls: 0, added: [], rejected: [], model: MODEL, usage: { input_tokens: 0, output_tokens: 0 }, costUsd: 0 };
+  const empty = {
+    trigger: "cron" as const,
+    date,
+    threshold: MIN_UNUSED_TOPICS,
+    calls: 0,
+    added: [],
+    rejected: [],
+    approved: [],
+    retired: [],
+    model: MODEL,
+    usage: { input_tokens: 0, output_tokens: 0 },
+    costUsd: 0,
+  };
   let unused = 0;
+  let pending = 0;
   try {
     const existing = await opts.store.listExisting();
     const pool = await opts.store.readAutoTopics();
     unused = countUnusedTopics(existing, pool);
+    pending = pendingAutoTopics(existing, pool).length;
     if (unused >= MIN_UNUSED_TOPICS) {
       const result: TopicsRunResult = {
         ...empty,
@@ -520,6 +728,7 @@ export async function runTopicsSlot(opts: { store: PostStore; client?: Anthropic
         reason: `未使用のテーマが ${unused} 件あるため（${MIN_UNUSED_TOPICS} 件以上）、補充しません`,
         unusedBefore: unused,
         unusedAfter: unused,
+        pendingAfter: pending,
         seconds: Math.round((Date.now() - started) / 100) / 10,
       };
       result.record = await opts.store.recordTopicsRun(result);
@@ -533,7 +742,6 @@ export async function runTopicsSlot(opts: { store: PostStore; client?: Anthropic
       call: callOptionsUntil(opts.deadline),
       existing,
       pool,
-      maxCalls: MAX_CALLS_PER_RUN,
       trigger: "cron",
       log: opts.log,
     });
@@ -545,6 +753,7 @@ export async function runTopicsSlot(opts: { store: PostStore; client?: Anthropic
       reason: (e instanceof Error ? e.message : String(e)).slice(0, 500),
       unusedBefore: unused,
       unusedAfter: unused,
+      pendingAfter: pending,
       seconds: Math.round((Date.now() - started) / 100) / 10,
     };
     result.record = await opts.store.recordTopicsRun(result);

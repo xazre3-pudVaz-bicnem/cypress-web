@@ -6,7 +6,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 ## 自動投稿（毎日のブログ記事。2026-12-07 から Vercel の中で完結：依頼者の方針。GitHub のアカウントの制限で Actions と push の通知が止まったため）
 - **Vercel Cron（vercel.json の crons：テーマの補充 07:15・毎朝 10:00・予備 15:00 日本時間）→ `app/api/cron/daily-post` → テーマを選ぶ・書く（`lib/daily-post.ts`。モデル claude-sonnet-4-6）→ Vercel Blob（非公開のストア cypress-web-blog）に置く → ISR で描き直す**。GitHub への push も再デプロイも要らない
-- **テーマは尽きない**（2026-12-07 夜から）：用意したテーマ（`lib/daily-post.ts` の TOPICS）が先、使い切ったら Claude が考えて機械の検査を通ったテーマ（Blob の `blog/state/topics-auto.json`。古いものから）。毎朝 07:15 の `?slot=topics` の回が、未使用 30 件未満なら補充する（Claude 最大 2 回。30 件以上なら呼ばない）。記事の回でテーマが1つも無ければ、その場で1回だけ補充。仕組み・検査（重なり・事実・禁止の語・固定ページの検索語）は `lib/daily-post-topics.ts`
+- **テーマは尽きない**（2026-12-07 夜から）：用意したテーマ（`lib/daily-post.ts` の TOPICS）が先、使い切ったら Claude が考えて機械の検査と「既存のページと検索意図が同じでないか」の Claude の確認を通ったテーマ（Blob の `blog/state/topics-auto.json` の reviewedAt があり retired でないもの。古いものから）。毎朝 07:15 の `?slot=topics` の回が、未使用 30 件未満なら補充する（Claude 2 回＝案を出す・重なりを確かめる。30 件以上なら呼ばない）。記事の回でテーマが1つも無ければ、その場で1回だけ補充。仕組み・検査（重なり・事実・禁止の語・固定ページの検索語）は `lib/daily-post-topics.ts`
 - **下書きにしない**：本文の検査（stop_reason が end_turn か＝途中で切れていない・断られていない、1,500 文字以上、見出し 2 個以上）を通った記事はそのまま公開。落ちた記事は公開も下書きもせず、同じ回で別のテーマで書き直す（最大 3 テーマ。落ちた本文と理由は `blog/runs/` の記録にだけ）。検査をゆるめない
 - サイトは content/blog（12/5 までの記事）と Blob の記事を合わせて出す（`lib/blog.ts`。同じ slug は content/blog を優先）。記事を一覧・リンクする所は `lib/blog.ts` の関数だけを使う
 - GitHub Actions の方式（`.github/workflows/daily-blog.yml`）は schedule を外した（入力 legacy=yes のときだけ動く）。**2つの方式を同時に動かさない**

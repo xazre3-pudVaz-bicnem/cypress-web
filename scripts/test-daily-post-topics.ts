@@ -8,7 +8,9 @@
  *   2. テーマ案の検査：通る案だけ足す。重なり（記事・用意したテーマ・同じ回の案）・サイトに無い事実・形の崩れ・禁止の語・
  *      固定ページの検索語は外し、理由を残す
  *   3. 未使用のテーマが 30 件以上なら、Claude を呼ばずに skipped（記録を残す）
- *   4. 少なければ補充して Blob に保存する（最大 2 回）。記録に足した題名・外した案と理由・使ったトークン
+ *   4. 少なければ補充して Blob に保存する（Claude は 2 回：案を出す・既存のページとの重なりを確かめる）。記録に足した題名・
+ *      外した案と理由・重なりで外したテーマ・使ったトークン。重なりの確認を通っていないテーマ（12/7 の最初の補充の 15 件など）は
+ *      記事に使わず、次の補充の回で確かめる。確認が失敗したら、新しい案は確認待ちのまま足す
  *   5. 記事の回は、用意したテーマが先、使い切ったら Claude のテーマ（古いものから）
  *   6. 一覧は消さずに足す（形の分からない項目も残す）。壊れた一覧は書き換えない。鍵はどの結果でも消える・古い鍵は引き継ぐ
  *   7. テーマ生成の失敗 → failed の記録・記事は置かない・鍵は残らない
@@ -31,7 +33,15 @@ import {
   type RunResult,
 } from "../lib/daily-post";
 import { BlobStore, LOCK_STALE_MS } from "../lib/daily-post-store";
-import { MIN_UNUSED_TOPICS, TITLE_DICE_REJECT, buildTopicContext, runTopicsSlot, titleDice, validateCandidates } from "../lib/daily-post-topics";
+import {
+  MIN_UNUSED_TOPICS,
+  TITLE_DICE_REJECT,
+  buildTopicContext,
+  buildTopicsPrompt,
+  runTopicsSlot,
+  titleDice,
+  validateCandidates,
+} from "../lib/daily-post-topics";
 import { ARTICLE, fakeClient, makeContentDirs, type FakeReply } from "./daily-post-test-helpers";
 
 /** 検査を通るはずの案（本物の固定ページ・コラム・用意したテーマと重ならない題名と検索語。2026-12-07 に Dice を測って確かめた） */
@@ -148,6 +158,7 @@ async function main() {
       assert.equal(s.records("topics").length, 1);
       assert.match(s.records("topics")[0], /-topics-skipped\.json$/);
       assert.equal(r.record, s.records("topics")[0]);
+      assert.equal(r.pendingAfter, 0);
       assert.equal(s.pool(), null, "一覧は作らない");
       noLocks(s.ops);
       ok(`未使用のテーマが ${r.unusedBefore} 件（${MIN_UNUSED_TOPICS} 件以上）なら Claude を呼ばずに skipped（記録 ${r.record}）`);
@@ -156,28 +167,44 @@ async function main() {
     // 4〜6. 補充 → 保存 → 記事の回で使う／用意したテーマが先／一覧は消さない・壊れた一覧は書き換えない
     {
       const s = setup(allUsed);
-      s.fake.state.candidates = (n) => (n === 1 ? [...GOOD, ...BAD.map((b) => b.c)] : GOOD);
+      s.fake.state.candidates = () => [...GOOD, ...BAD.map((b) => b.c)];
+      s.fake.state.sameIntent = new Set([GOOD[5].slug]);
       const r = await runTopicsSlot({ store: s.store(), client: s.fake.client, log: quiet });
       assert.equal(r.status, "added", JSON.stringify(r));
       assert.equal(r.unusedBefore, 0);
-      assert.equal(r.added.length, GOOD.length);
-      assert.equal(r.calls, 2, "30 件に届かないので 2 回目も呼ぶ（上限 2 回）");
-      assert.equal(s.fake.state.topicCalls, 2);
-      assert.match(s.fake.state.topicPrompts[1], /前回の案のうち/, "2 回目は外した理由を伝える");
+      assert.equal(r.calls, 2, "案を出す1回＋重なりの確認1回（上限 2 回）");
+      assert.equal(s.fake.state.topicCalls, 1);
+      assert.equal(s.fake.state.reviewCalls, 1);
+      assert.deepEqual(s.fake.state.reviewedSlugs[0], GOOD.map((g) => g.slug), "機械の検査を通った案だけを確かめさせる");
       assert.ok(s.fake.state.topicPrompts[0].includes(TOPICS[0].title), "既存の記事の題名をプロンプトに載せる");
-      assert.ok(r.rejected.length >= BAD.length + GOOD.length, "2 回目の同じ案は、1 回目に足したテーマと重なるので外す");
+      assert.ok(s.fake.state.reviewPrompts[0].includes(TOPICS[0].title), "重なりの確認にも既存の記事の題名を載せる");
+      assert.ok(s.fake.state.reviewPrompts[0].includes("/column"), "コラムと照らし合わせる");
+      assert.deepEqual(r.added.map((t) => t.slug), GOOD.slice(0, 5).map((g) => g.slug), "重なりの確認を通った案だけ使えるようにする");
+      assert.deepEqual(r.retired.map((t) => t.slug), [GOOD[5].slug]);
+      assert.match(r.retired[0].reason, /「試験の既存の記事」と検索意図が同じ/);
+      assert.equal(r.rejected.length, BAD.length);
+      assert.equal(r.unusedAfter, GOOD.length - 1);
+      assert.equal(r.pendingAfter, 0);
       assert.ok(r.usage.input_tokens > 0 && r.costUsd > 0);
       const file = s.pool()!;
       assert.equal(file.version, 1);
-      assert.deepEqual(file.topics.map((t) => t.slug), GOOD.map((g) => g.slug));
-      for (const t of file.topics) assert.ok(t.source === "auto" && t.createdAt && t.keyword && Array.isArray(t.factsUsed) && t.searchIntent);
+      assert.deepEqual(file.topics.map((t) => t.slug), GOOD.map((g) => g.slug), "重なったテーマも一覧には残す（同じ案を二度考えさせない）");
+      for (const t of file.topics) assert.ok(t.source === "auto" && t.createdAt && t.keyword && Array.isArray(t.factsUsed) && t.searchIntent && t.reviewedAt);
+      assert.equal(file.topics[5].retired, true);
+      assert.match(String(file.topics[5].retiredReason), /検索意図が同じ/);
+      assert.ok(file.topics.slice(0, 5).every((t) => !t.retired));
       const rec = s.readJson(r.record!);
       assert.equal(rec.slot, "topics");
-      assert.equal((rec.added as unknown[]).length, GOOD.length);
+      assert.equal((rec.added as unknown[]).length, GOOD.length - 1);
+      assert.equal((rec.retired as unknown[]).length, 1);
       assert.ok((rec.rejected as { reasons: string[] }[]).every((x) => x.reasons.length > 0), "外した案には理由がある");
       assert.match(r.record!, /-topics-added\.json$/);
       noLocks(s.ops);
-      ok(`補充：未使用 0 件 → Claude 2 回で ${r.added.length} 件を Blob の ${TOPICS_AUTO_PATH} に保存（外した ${r.rejected.length} 案は理由つきで記録）`);
+      ok(`補充：未使用 0 件 → Claude 2 回（案・重なりの確認）で ${r.added.length} 件を Blob の ${TOPICS_AUTO_PATH} に保存（機械の検査で外した ${r.rejected.length} 案・既存と重なった ${r.retired.length} 件は理由つきで記録）`);
+
+      // 次の補充の回の案は、重なって外したテーマも「外したテーマ」として避けさせる
+      const ctxAfter = await buildTopicContext(existingAll, await s.store().readAutoTopics(), []);
+      assert.match(buildTopicsPrompt(ctxAfter), new RegExp(`外したテーマ[^#]*${GOOD[5].title.slice(0, 10)}`));
 
       // 記事の回は Claude のテーマ（古いものから）を使う。補充はしない
       const before = s.fake.state.topicCalls;
@@ -198,7 +225,8 @@ async function main() {
       assert.ok(curated && TOPICS.some((t) => t.slug === curated.slug), "用意したテーマが先");
       assert.equal(pickTopic(existingAll, autoPool)?.slug, GOOD[0].slug);
       assert.equal(pickTopic(existingAll, autoPool, new Set([GOOD[0].slug]))?.slug, GOOD[1].slug, "除くテーマは飛ばす");
-      assert.equal(countUnusedTopics(existingAll, autoPool), GOOD.length);
+      assert.equal(countUnusedTopics(existingAll, autoPool), GOOD.length - 1, "重なって外したテーマは数えない");
+      assert.equal(pickTopic(existingAll, autoPool, new Set(GOOD.slice(0, 5).map((g) => g.slug))), null, "重なって外したテーマは使わない");
       const sFew = setup(fewUsed);
       sFew.ops.files.set(TOPICS_AUTO_PATH, s.ops.files.get(TOPICS_AUTO_PATH)!);
       const pc = await sFew.post("main");
@@ -232,6 +260,69 @@ async function main() {
       ok("壊れた一覧は書き換えない（毎朝の回は failed の記録を残す）");
     }
 
+    // 確認待ちの古いテーマ（reviewedAt が無い：12/7 の最初の補充の 15 件と同じ形）は使わず、次の補充の回で確かめる
+    {
+      const s = setup(allUsed);
+      const legacyAt = "2026-12-07T09:31:00.000Z";
+      const legacy = GOOD.slice(0, 4).map((g) => ({ ...g, tags: g.tags, source: "auto", createdAt: legacyAt }));
+      const unknownEntry = { note: "形の分からない項目" };
+      await s.ops.create(TOPICS_AUTO_PATH, JSON.stringify({ version: 1, topics: [...legacy, unknownEntry] }), "application/json");
+      const before = await s.store().readAutoTopics();
+      assert.equal(before.length, 4);
+      assert.equal(countUnusedTopics(existingAll, before), 0, "確認待ちのテーマは数えない");
+      assert.equal(pickTopic(existingAll, before), null, "確認待ちのテーマは記事に使わない");
+
+      s.fake.state.candidates = () => GOOD.slice(4);
+      s.fake.state.sameIntent = new Set([GOOD[1].slug]);
+      s.fake.state.omitVerdict = new Set([GOOD[3].slug]);
+      const r = await runTopicsSlot({ store: s.store(), client: s.fake.client, log: quiet });
+      assert.equal(r.status, "added", JSON.stringify(r));
+      assert.equal(r.calls, 2);
+      assert.deepEqual(s.fake.state.reviewedSlugs[0], [...GOOD.slice(4), ...GOOD.slice(0, 4)].map((g) => g.slug), "新しい案と確認待ちのテーマを1回で確かめる");
+      assert.deepEqual(r.added.map((t) => t.slug), GOOD.slice(4).map((g) => g.slug));
+      assert.deepEqual(r.approved.map((t) => t.slug), [GOOD[0].slug, GOOD[2].slug]);
+      assert.deepEqual(r.retired.map((t) => t.slug), [GOOD[1].slug]);
+      assert.equal(r.pendingAfter, 1, "返事に無かったテーマは確認待ちのまま");
+      assert.equal(r.unusedAfter, 4);
+      const file = s.pool()!;
+      assert.equal(file.topics.length, 7, "項目は消さない（形の分からない項目も残す）");
+      assert.deepEqual(file.topics[4], unknownEntry);
+      assert.deepEqual(file.topics.map((t) => t.slug ?? null), [...GOOD.slice(0, 4).map((g) => g.slug), null, ...GOOD.slice(4).map((g) => g.slug)], "並びも変えない");
+      assert.ok(file.topics[0].reviewedAt && !file.topics[0].retired);
+      assert.equal(file.topics[1].retired, true);
+      assert.ok(!file.topics[3].reviewedAt, "返事に無かったテーマには印を付けない");
+      const after = await s.store().readAutoTopics();
+      assert.equal(pickTopic(existingAll, after)?.slug, GOOD[0].slug, "確かめて通った古いテーマから使う");
+      noLocks(s.ops);
+      ok(`確認待ちの古いテーマは記事に使わず、次の補充の回で新しい案と一緒に確かめる（通った ${r.approved.length} 件・重なった ${r.retired.length} 件・返事に無く確認待ちのまま ${r.pendingAfter} 件）`);
+    }
+
+    // 重なりの確認が失敗 → 新しい案は確認待ちのまま足し（記事には使わない）、次の回で確かめる
+    {
+      const s = setup(allUsed);
+      s.fake.state.candidates = (n) => (n === 1 ? GOOD : []);
+      s.fake.state.reviewFail = true;
+      const r = await runTopicsSlot({ store: s.store(), client: s.fake.client, log: quiet });
+      assert.equal(r.status, "failed", JSON.stringify(r));
+      assert.match(r.reason ?? "", /重なりの確認に失敗しました/);
+      assert.equal(r.calls, 2);
+      assert.equal(r.added.length, 0);
+      assert.equal(r.pendingAfter, GOOD.length);
+      assert.equal(r.unusedAfter, 0, "確かめていないテーマは数えない");
+      assert.equal(s.pool()!.topics.length, GOOD.length, "案は確認待ちとして一覧に残す");
+      assert.ok(s.pool()!.topics.every((t) => !t.reviewedAt));
+      noLocks(s.ops);
+      s.fake.state.reviewFail = false;
+      const r2 = await runTopicsSlot({ store: s.store(), client: s.fake.client, log: quiet });
+      assert.equal(r2.status, "added", JSON.stringify(r2));
+      assert.equal(r2.added.length, 0, "2 回目の案は無い");
+      assert.deepEqual(r2.approved.map((t) => t.slug), GOOD.map((g) => g.slug), "確認待ちのテーマを確かめて使えるようにする");
+      assert.equal(r2.unusedAfter, GOOD.length);
+      assert.equal(r2.pendingAfter, 0);
+      noLocks(s.ops);
+      ok("重なりの確認が失敗した回は、案を確認待ちのまま残し（記事には使わない）、次の補充の回で確かめる");
+    }
+
     // 7. テーマ生成の失敗
     {
       const s = setup(allUsed);
@@ -240,6 +331,7 @@ async function main() {
       assert.equal(r.status, "failed");
       assert.match(r.reason ?? "", /偽のテーマ生成の失敗/);
       assert.match(r.record ?? "", /-topics-failed\.json$/);
+      assert.equal(s.fake.state.reviewCalls, 0, "案が無ければ確認も呼ばない");
       assert.equal(s.pool(), null);
       noLocks(s.ops);
       // 記事の回：テーマが1つも残っておらず、その場の補充も失敗 → 記事は置かない
@@ -264,7 +356,8 @@ async function main() {
       assert.equal(p.topicSource, "auto");
       assert.equal(p.replenish?.status, "added");
       assert.equal(p.replenish?.added, GOOD.length);
-      assert.equal(s.fake.state.topicCalls, 1, "その場の補充は Claude 1 回だけ");
+      assert.equal(s.fake.state.topicCalls, 1, "その場の補充は案を出す1回だけ");
+      assert.equal(s.fake.state.reviewCalls, 1, "＋重なりの確認1回");
       assert.equal(s.pool()!.topics.length, GOOD.length, "補充したテーマは一覧に残る（次の日から使う）");
       const rec = s.readJson(p.replenish!.record!);
       assert.equal(rec.trigger, "inline");

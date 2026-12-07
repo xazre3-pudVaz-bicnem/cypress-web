@@ -7,8 +7,8 @@
  * 手順：その日の記事があれば何もしない → 鍵 → テーマを選ぶ → 本文 → 本文の検査 → 説明文（meta description）
  *       → 前付けつきの Markdown にして保存（上書きしない）
  * テーマ：用意したテーマ（TOPICS）のうち未使用のものが先（12/5 までと同じ選び方）。使い切ったら、Claude が考えて検査を通った
- *       テーマ（Vercel Blob の blog/state/topics-auto.json。lib/daily-post-topics.ts。毎朝の topics の回が 30 件を切ったら補充する）を
- *       古いものから。それも無ければ、その場で1回だけ補充する（2026-12-07 依頼者「補充しなくても全てのページ完全自動で投稿されるように」）。
+ *       テーマ（Vercel Blob の blog/state/topics-auto.json。lib/daily-post-topics.ts。毎朝の topics の回が 30 件を切ったら補充する。
+ *       既存のページと検索意図が重ならないことを Claude が確かめたものだけ）を古いものから。それも無ければ、その場で1回だけ補充する（2026-12-07 依頼者「補充しなくても全てのページ完全自動で投稿されるように」）。
  * 本文の検査に落ちた記事（途中で切れた・断られた・短すぎる など）は公開も下書きもしない。同じ実行の中で別のテーマで書き直す
  *       （最大 3 テーマ。落ちた記事と理由は実行の記録にだけ残す。落ちたテーマはその日はもう試さない。依頼者「下書きせずにそのまま反映」）。
  * 保存先の違いは lib/daily-post-store.ts。記事の形は Git の content/blog と同じ（Blob の記事はそのまま content/blog に移せる）。
@@ -85,6 +85,14 @@ export interface AutoTopic extends Topic {
   searchIntent: string;
   /** 拠り所にしたサイトの事実（SITE_FACTS の id） */
   factsUsed: string[];
+  /**
+   * 既存のページと検索意図が重ならないことを Claude が確かめた時刻（lib/daily-post-topics.ts の reviewSameIntent）。
+   * これが無いテーマは記事に使わない（12/7 の最初の補充の 15 件は、次の topics の回で確かめる）
+   */
+  reviewedAt?: string;
+  /** 確かめた結果、既存のページと検索意図が同じだったテーマ（一覧には残すが、記事には使わない） */
+  retired?: boolean;
+  retiredReason?: string;
 }
 
 export const TOPICS: Topic[] = [
@@ -241,17 +249,23 @@ export function pickTopic(existing: ExistingPost[], autoTopics: AutoTopic[] = []
   return unusedAutoTopics(existing, autoTopics).find((t) => !exclude.has(t.slug)) ?? null;
 }
 
-/** まだ記事になっていない Claude のテーマ（一覧に足した順。同じ時刻なら一覧の順） */
+/** まだ記事になっていない Claude のテーマ（検索意図の確認が済み・外していないものだけ。一覧に足した順。同じ時刻なら一覧の順） */
 export function unusedAutoTopics(existing: ExistingPost[], autoTopics: AutoTopic[]): AutoTopic[] {
   const usedSlugs = new Set(existing.map((p) => p.slug));
   return autoTopics
     .map((t, i) => ({ t, i }))
-    .filter(({ t }) => !usedSlugs.has(t.slug))
+    .filter(({ t }) => !usedSlugs.has(t.slug) && Boolean(t.reviewedAt) && !t.retired)
     .sort((a, b) => a.t.createdAt.localeCompare(b.t.createdAt) || a.i - b.i)
     .map(({ t }) => t);
 }
 
-/** まだ記事になっていないテーマの数（用意したテーマ＋Claude のテーマ）。毎朝の補充の判断に使う */
+/** まだ記事になっていない Claude のテーマのうち、検索意図の確認がまだのもの（毎朝の topics の回が確かめる） */
+export function pendingAutoTopics(existing: ExistingPost[], autoTopics: AutoTopic[]): AutoTopic[] {
+  const usedSlugs = new Set(existing.map((p) => p.slug));
+  return autoTopics.filter((t) => !usedSlugs.has(t.slug) && !t.reviewedAt && !t.retired);
+}
+
+/** まだ記事になっていないテーマの数（用意したテーマ＋確認の済んだ Claude のテーマ）。毎朝の補充の判断に使う */
 export function countUnusedTopics(existing: ExistingPost[], autoTopics: AutoTopic[]): number {
   const usedSlugs = new Set(existing.map((p) => p.slug));
   return TOPICS.filter((t) => !usedSlugs.has(t.slug)).length + unusedAutoTopics(existing, autoTopics).length;
@@ -440,6 +454,8 @@ export interface PostStore {
    * conflict は読み直した一覧と重なる案の理由（重ならなければ null）
    */
   addAutoTopics(topics: AutoTopic[], conflict: (topic: AutoTopic, current: AutoTopic[]) => string | null): Promise<AddTopicsResult>;
+  /** 一覧の項目に印を付ける（slug が同じ項目に fields を重ねる。一覧の鍵を持って読み直す。項目は消さない）。付けたあとの一覧 */
+  updateAutoTopics(updates: { slug: string; fields: Partial<AutoTopic> }[]): Promise<AutoTopic[]>;
   /** テーマの補充の記録を残す（Blob は blog/runs/<日付>/<時刻>-topics-<結果>.json）。残した場所 */
   recordTopicsRun(result: TopicsRunResult): Promise<string | undefined>;
 }
@@ -538,8 +554,9 @@ export async function runDailyPost(opts: { store: PostStore; client?: Anthropic;
       }
       if (!topic && !replenish) {
         // 用意したテーマも Claude のテーマも残っていない（ふだんは毎朝の topics の回が補充している）→ その場で1回だけ補充する
+        // （案を出す1回＋既存のページとの重なりを確かめる1回。確かめて通ったテーマだけ使う）
         const { replenishTopics } = await import("./daily-post-topics");
-        const r = await replenishTopics({ store: opts.store, client, call, existing, pool: autoTopics ?? [], maxCalls: 1, trigger: "inline", log });
+        const r = await replenishTopics({ store: opts.store, client, call, existing, pool: autoTopics ?? [], trigger: "inline", log });
         replenish = { status: r.result.status, added: r.result.added.length, rejected: r.result.rejected.length, record: r.result.record, reason: r.result.reason };
         autoTopics = r.pool;
         topic = pickTopic(existing, autoTopics, exclude);

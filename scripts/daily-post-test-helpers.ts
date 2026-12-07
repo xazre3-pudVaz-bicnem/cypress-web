@@ -22,24 +22,33 @@ type Params = {
 };
 
 /**
- * 偽の Claude。要求の形で答えを分ける：テーマ案（JSON の topics）・説明文（JSON の description）・本文（Markdown）。
- * - fail：どの要求も例外／topicsFail：テーマ案の要求だけ例外
+ * 偽の Claude。要求の形で答えを分ける：テーマ案（JSON の topics）・重なりの確認（JSON の verdicts）・説明文（JSON の description）・
+ * 本文（Markdown）。
+ * - fail：どの要求も例外／topicsFail：テーマ案の要求だけ例外／reviewFail：重なりの確認だけ例外
  * - articles：本文の返事の順番（空なら ARTICLE・end_turn）
  * - candidates(n)：n 回目のテーマ案の要求に返す案
+ * - sameIntent：重なりの確認で same と答える slug（ほかは different）／omitVerdict：確認の返事に入れない slug
  */
 export function fakeClient() {
   const state = {
     fail: false,
     topicsFail: false,
+    reviewFail: false,
     calls: 0,
     articleCalls: 0,
     topicCalls: 0,
+    reviewCalls: 0,
     articles: [] as FakeReply[],
     candidates: (() => []) as (n: number) => unknown[],
+    sameIntent: new Set<string>(),
+    omitVerdict: new Set<string>(),
     /** 本文の要求の max_tokens */
     articleMaxTokens: [] as number[],
     /** テーマ案の要求のプロンプト */
     topicPrompts: [] as string[],
+    /** 重なりの確認のプロンプトと、確かめさせたテーマの slug（プロンプトの「- [slug]」の行） */
+    reviewPrompts: [] as string[],
+    reviewedSlugs: [] as string[][],
   };
   const client = {
     messages: {
@@ -56,6 +65,26 @@ export function fakeClient() {
             content: [{ type: "text", text: JSON.stringify({ topics: state.candidates(state.topicCalls) }) }],
             stop_reason: "end_turn",
             usage: { input_tokens: 1000, output_tokens: 500 },
+          };
+        }
+        if ("verdicts" in props) {
+          state.reviewCalls++;
+          const prompt = params.messages[0].content;
+          state.reviewPrompts.push(prompt);
+          if (state.reviewFail) throw new Error("偽の重なりの確認の失敗");
+          const slugs = [...prompt.matchAll(/^- \[([a-z0-9-]+)\] /gm)].map((m) => m[1]);
+          state.reviewedSlugs.push(slugs);
+          const verdicts = slugs
+            .filter((slug) => !state.omitVerdict.has(slug))
+            .map((slug) =>
+              state.sameIntent.has(slug)
+                ? { slug, reason: "試験：既存の記事と同じ問いに答える", sameAs: "試験の既存の記事", verdict: "same" }
+                : { slug, reason: "試験：答える問いが違う", sameAs: "", verdict: "different" },
+            );
+          return {
+            content: [{ type: "text", text: JSON.stringify({ verdicts }) }],
+            stop_reason: "end_turn",
+            usage: { input_tokens: 2000, output_tokens: 300 },
           };
         }
         if ("description" in props) {

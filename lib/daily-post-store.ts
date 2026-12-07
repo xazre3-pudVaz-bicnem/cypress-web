@@ -66,6 +66,15 @@ function mergeTopics(current: AutoTopic[], topics: AutoTopic[], conflict: (t: Au
   return { added, dropped };
 }
 
+/** 一覧の項目に印を重ねる（slug が同じ項目に fields を足す。形の崩れた項目・知らない項目はそのまま） */
+function applyTopicUpdates<T>(topics: T[], updates: { slug: string; fields: Partial<AutoTopic> }[]): T[] {
+  const bySlug = new Map(updates.map((u) => [u.slug, u.fields]));
+  return topics.map((t) => {
+    const fields = isUsableAutoTopic(t) ? bySlug.get(t.slug) : undefined;
+    return fields ? ({ ...t, ...fields } as T) : t;
+  });
+}
+
 /** 一覧の項目のうち、記事を書くのに使えるもの（形の崩れた項目は選ばない。ただし一覧からは消さない） */
 const isUsableAutoTopic = (t: unknown): t is AutoTopic => {
   const x = (t ?? {}) as Partial<AutoTopic>;
@@ -165,6 +174,11 @@ export class FileStore implements PostStore {
     const { added, dropped } = mergeTopics(this.pool, topics, conflict);
     this.pool.push(...added);
     return { added, dropped, pool: [...this.pool] };
+  }
+
+  async updateAutoTopics(updates: { slug: string; fields: Partial<AutoTopic> }[]): Promise<AutoTopic[]> {
+    this.pool = applyTopicUpdates(this.pool, updates);
+    return [...this.pool];
   }
 
   async recordTopicsRun(result: TopicsRunResult): Promise<string | undefined> {
@@ -379,6 +393,24 @@ export class BlobStore implements PostStore {
         if (r !== "replaced" && r !== "created") throw new Error(`${TOPICS_AUTO_PATH} が書き換えの途中で変わりました（今回は足しません）`);
       }
       return { added, dropped, pool: [...file.usable, ...added] };
+    } finally {
+      await this.release(ref);
+    }
+  }
+
+  async updateAutoTopics(updates: { slug: string; fields: Partial<AutoTopic> }[]): Promise<AutoTopic[]> {
+    const ref = await this.takeTopicsLock();
+    try {
+      // 鍵を持ったまま読み直し、slug が同じ項目に印を重ねる（項目は消さない・並びも変えない・知らない項目はそのまま）
+      const held = await this.ops.head(TOPICS_AUTO_PATH);
+      const raw = held ? await this.ops.read(TOPICS_AUTO_PATH, { fresh: true }) : null;
+      if (!held || raw === null) throw new Error(`${TOPICS_AUTO_PATH} を読めませんでした（書き換えません）`);
+      const file = parseTopicsFile(raw);
+      const topics = applyTopicUpdates(file.topics, updates);
+      const body = JSON.stringify({ version: 1, updatedAt: new Date().toISOString(), topics }, null, 2);
+      const r = await this.ops.replace(TOPICS_AUTO_PATH, body, JSON_TYPE, held.etag);
+      if (r !== "replaced") throw new Error(`${TOPICS_AUTO_PATH} が書き換えの途中で変わりました（今回は印を付けません）`);
+      return topics.filter(isUsableAutoTopic);
     } finally {
       await this.release(ref);
     }
