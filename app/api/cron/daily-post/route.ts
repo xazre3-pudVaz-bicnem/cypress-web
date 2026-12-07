@@ -2,6 +2,7 @@ import { timingSafeEqual } from "node:crypto";
 import { revalidatePath, revalidateTag } from "next/cache";
 import { BLOB_TAG, isBlobConfigured, jstTime, runPath, vercelBlobOps } from "@/lib/blog-blob";
 import { MODEL, SITE, runDailyPost, todayStr, type RunResult } from "@/lib/daily-post";
+import { REVIEW_MODEL, TOPICS_MODEL, emptyUsage } from "@/lib/daily-post-claude";
 import { BlobStore } from "@/lib/daily-post-store";
 import { MIN_UNUSED_TOPICS, runTopicsSlot, type TopicsRunResult } from "@/lib/daily-post-topics";
 import { verifyPublishedPage, type PageCheck } from "@/lib/daily-post-verify";
@@ -86,9 +87,11 @@ async function topicsSlot(started: number) {
       approved: [],
       retired: [],
       pendingAfter: 0,
-      model: MODEL,
-      usage: { input_tokens: 0, output_tokens: 0 },
+      model: TOPICS_MODEL,
+      reviewModel: REVIEW_MODEL,
+      usage: emptyUsage(),
       costUsd: 0,
+      apiCalls: [],
       seconds: 0,
     };
   } else {

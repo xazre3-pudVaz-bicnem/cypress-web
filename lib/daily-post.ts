@@ -12,16 +12,42 @@
  * 本文の検査に落ちた記事（途中で切れた・断られた・短すぎる など）は公開も下書きもしない。同じ実行の中で別のテーマで書き直す
  *       （最大 3 テーマ。落ちた記事と理由は実行の記録にだけ残す。落ちたテーマはその日はもう試さない。依頼者「下書きせずにそのまま反映」）。
  * 保存先の違いは lib/daily-post-store.ts。記事の形は Git の content/blog と同じ（Blob の記事はそのまま content/blog に移せる）。
+ * Claude の呼び出し（役割ごとのモデル・12/7 までのモデルに戻す安全網・費用の記録）は lib/daily-post-claude.ts。
  */
 
 import Anthropic from "@anthropic-ai/sdk";
 import matter from "gray-matter";
+import {
+  PREVIOUS_MODEL,
+  THINKING_OFF,
+  WRITER_MODEL,
+  callClaude,
+  callOptionsUntil,
+  newTrack,
+  stopCategory,
+  stopLabel,
+  textOf,
+  trackSummary,
+  type ApiCall,
+  type CallOptions,
+  type CallUsage,
+  type ClaudeTrack,
+  type ModelFallback,
+  type StepRequest,
+} from "./daily-post-claude";
 import type { TopicsRunResult } from "./daily-post-topics";
+
+export { callOptionsUntil, type CallOptions } from "./daily-post-claude";
 
 // ─── 設定 ────────────────────────────────────────────────────────────────────
 
-// 記事本文・新しいテーマ・説明文の生成に使うモデル
-export const MODEL = "claude-sonnet-4-6";
+/**
+ * 記事本文・説明文を書くモデル（2026-12-07 夜まで claude-sonnet-4-6。テーマ案・重なりの確認のモデルは lib/daily-post-claude.ts）。
+ * 12/7 までと同じく考える段階なし（thinking: between_tools）・effort high
+ */
+export const MODEL = WRITER_MODEL;
+/** 本文・説明文の effort（12/7 までは指定なし＝claude-sonnet-4-6 の既定の high） */
+const WRITER_EFFORT = "high";
 export const CATEGORIES = ["seo", "meo", "aio", "web-design", "sns", "ai"];
 
 export const SITE = {
@@ -50,17 +76,20 @@ export const SITE_FACTS: { id: string; text: string }[] = [
 const MAX_TOPIC_ATTEMPTS = 3;
 
 /**
- * 本文の max_tokens。2,000〜3,500文字の記事に十分な余裕を取る（12/7 まで 4096。いちばん長い記事は 3,912 文字で、上限に近かった）。
- * SDK は非ストリーミングで 21,333 を超えると「Streaming is required」で止めるので、その下の 16,000
+ * 本文の max_tokens。2,000〜3,500文字の記事に十分な余裕を取る（12/7 の昼まで 4096。いちばん長い記事は 3,912 文字で、上限に近かった）。
+ * 12/7 夜まで claude-sonnet-4-6 で 16,000。claude-sonnet-5-5 は同じ文を約 3 割多いトークンで数えるので 1.3 倍の 20,800 以上の 21,000
+ * （16,000 を超えるのでストリーミングで受け取る）
  */
-export const ARTICLE_MAX_TOKENS = 16_000;
+export const ARTICLE_MAX_TOKENS = 21_000;
+/** 12/7 までの本文の max_tokens（claude-sonnet-4-6。安全網で 12/7 の形に戻すときに使う） */
+export const PREVIOUS_ARTICLE_MAX_TOKENS = 16_000;
+/** 説明文の max_tokens（12/7 まで 512。claude-sonnet-5-5 では 1.3 倍以上かつ 16,000 以上。16,000 ちょうどはストリーミングなしで送れる） */
+export const DESCRIPTION_MAX_TOKENS = 16_000;
+const PREVIOUS_DESCRIPTION_MAX_TOKENS = 512;
 
 /** 本文の検査の下限（12/7 までの 78 本は 2,429〜3,912 文字・見出し 4〜11 個。これを下回るのは書き損じ） */
 const MIN_ARTICLE_CHARS = 1_500;
 const MIN_ARTICLE_H2 = 2;
-
-/** Vercel の中で動くときの、Claude の1回の呼び出しの上限（関数の上限 800 秒の中に収める。route.ts が締め切りを渡す） */
-const CALL_TIMEOUT_MS = 180_000;
 
 // ─── トピックプール ────────────────────────────────────────────────────────────
 
@@ -212,18 +241,6 @@ export interface ExistingPost {
   category: string;
 }
 
-/** Claude の呼び出しの設定（締め切りがあれば、残り時間に収める。締め切りを過ぎていれば呼ばない） */
-export type CallOptions = () => { timeout: number; maxRetries: number } | undefined;
-
-export function callOptionsUntil(deadline?: number): CallOptions {
-  return () => {
-    if (deadline === undefined) return undefined; // GitHub Actions（予備）：SDK の既定のまま
-    const left = deadline - Date.now();
-    if (left < 20_000) throw new Error("時間切れ：関数の上限に近いため、Claude の呼び出しを始めませんでした");
-    return { timeout: Math.min(CALL_TIMEOUT_MS, left), maxRetries: 1 };
-  };
-}
-
 /** テーマの出どころ（用意したテーマ＝TOPICS／Claude が考えたテーマ＝blog/state/topics-auto.json） */
 export const topicSource = (t: Topic): "curated" | "auto" => ((t as Partial<AutoTopic>).source === "auto" ? "auto" : "curated");
 
@@ -282,23 +299,21 @@ const DESCRIPTION_SCHEMA = {
  * 検索結果に出る説明文（meta description）。本文の要点を 80〜120 文字で書かせる。
  * 説明文の生成に失敗しても記事の投稿は止めない（最初の段落を文の区切りで切ったものを使う）
  */
-async function generateDescription(client: Anthropic, topic: Topic, body: string, call: CallOptions): Promise<string> {
+async function generateDescription(client: Anthropic, topic: Topic, body: string, call: CallOptions, track: ClaudeTrack, log: (msg: string) => void): Promise<string> {
   try {
-    return await requestDescription(client, topic, body, call);
+    return await requestDescription(client, topic, body, call, track, log);
   } catch (err) {
     console.warn("説明文の生成に失敗したため、本文の最初の段落を使います:", err);
     return fallbackDescription(body);
   }
 }
 
-async function requestDescription(client: Anthropic, topic: Topic, body: string, call: CallOptions): Promise<string> {
-  const message = await client.messages.create({
-    model: MODEL,
-    max_tokens: 512,
-    messages: [
-      {
-        role: "user",
-        content: `次のブログ記事の、検索結果に表示する説明文（meta description）を書いてください。
+/** 説明文の要求（新しい形と 12/7 までの形。プロンプトは 12/7 と同じ） */
+export function descriptionRequest(topic: Topic, body: string): StepRequest {
+  const messages: Anthropic.MessageParam[] = [
+    {
+      role: "user",
+      content: `次のブログ記事の、検索結果に表示する説明文（meta description）を書いてください。
 - 日本語で80〜120文字、1〜2文
 - 記事を読むと分かることを具体的に書く（「この記事では」で始めない）
 - キーワード「${topic.tags.slice(0, 2).join("」「")}」を自然に含める
@@ -308,15 +323,24 @@ async function requestDescription(client: Anthropic, topic: Topic, body: string,
 
 本文:
 ${body}`,
-      },
-    ],
-    output_config: { format: { type: "json_schema", schema: DESCRIPTION_SCHEMA } },
-  }, call());
+    },
+  ];
+  const format = { type: "json_schema" as const, schema: DESCRIPTION_SCHEMA };
+  return {
+    step: "description",
+    next: { model: WRITER_MODEL, max_tokens: DESCRIPTION_MAX_TOKENS, messages, thinking: THINKING_OFF, output_config: { effort: WRITER_EFFORT, format } },
+    stream: false,
+    previous: { model: PREVIOUS_MODEL, max_tokens: PREVIOUS_DESCRIPTION_MAX_TOKENS, messages, output_config: { format } },
+  };
+}
 
-  const block = message.content.find((b) => b.type === "text");
-  if (message.stop_reason === "end_turn" && block && block.type === "text") {
-    const description = (JSON.parse(block.text) as { description: string }).description.trim();
+async function requestDescription(client: Anthropic, topic: Topic, body: string, call: CallOptions, track: ClaudeTrack, log: (msg: string) => void): Promise<string> {
+  const { message } = await callClaude(client, descriptionRequest(topic, body), call, track, log);
+  if (message.stop_reason === "end_turn") {
+    const description = (JSON.parse(textOf(message)) as { description: string }).description.trim();
     if (description.length >= 50 && description.length <= 140) return description;
+  } else {
+    log(`説明文を最後まで受け取れませんでした（stop_reason: ${stopLabel(message)}）。本文の最初の段落を使います`);
   }
   return fallbackDescription(body);
 }
@@ -339,10 +363,14 @@ export function todayStr(now = new Date()): string {
 
 // ─── 記事生成 ─────────────────────────────────────────────────────────────────
 
-/** 本文を書いた結果。stopReason が end_turn 以外（max_tokens＝上限で途中で切れた・refusal＝断られた）の本文は公開しない */
-export type Article = { body: string; stopReason: string | null; outputTokens?: number };
+/**
+ * 本文を書いた結果。stopReason が end_turn 以外（max_tokens＝上限で途中で切れた・refusal＝断られた）の本文は公開しない。
+ * stopCategory は断られたときの区分（stop_details.category）、model は書いたモデル（安全網で 12/7 のモデルに戻したときはそちら）
+ */
+export type Article = { body: string; stopReason: string | null; stopCategory?: string | null; outputTokens?: number; model?: string };
 
-async function generatePost(client: Anthropic, topic: Topic, call: CallOptions): Promise<Article> {
+/** 本文の要求（新しい形と 12/7 までの形。プロンプトは 12/7 と同じ） */
+export function articleRequest(topic: Topic): StepRequest {
   const systemPrompt = `あなたは${SITE.name}のWebマーケティング専門ブログの執筆者です。
 ${SITE.name}は${SITE.business}を提供する会社です。
 
@@ -373,19 +401,20 @@ ${SITE.name}は${SITE.business}を提供する会社です。
 
 本文のみ出力してください（frontmatterは不要）。`;
 
-  const message = await client.messages.create({
-    model: MODEL,
-    max_tokens: ARTICLE_MAX_TOKENS,
-    messages: [{ role: "user", content: userPrompt }],
-    system: systemPrompt,
-  }, call());
+  const messages: Anthropic.MessageParam[] = [{ role: "user", content: userPrompt }];
+  return {
+    step: "article",
+    next: { model: WRITER_MODEL, max_tokens: ARTICLE_MAX_TOKENS, system: systemPrompt, messages, thinking: THINKING_OFF, output_config: { effort: WRITER_EFFORT } },
+    stream: true,
+    previous: { model: PREVIOUS_MODEL, max_tokens: PREVIOUS_ARTICLE_MAX_TOKENS, messages, system: systemPrompt },
+  };
+}
 
-  // 断られたときは本文が空のこともある。文字の部分だけを集め、止まった理由と一緒に返す（検査は checkArticle）
-  const body = message.content
-    .map((b) => (b.type === "text" ? b.text : ""))
-    .join("")
-    .trim();
-  return { body, stopReason: message.stop_reason ?? null, outputTokens: message.usage?.output_tokens };
+async function generatePost(client: Anthropic, topic: Topic, call: CallOptions, track: ClaudeTrack, log: (msg: string) => void): Promise<Article> {
+  const { message, model } = await callClaude(client, articleRequest(topic), call, track, log);
+  // 断られたときは本文が空のこともある。text の塊だけを集め（先頭が thinking の塊のこともある）、止まった理由と一緒に返す（検査は checkArticle）
+  const body = textOf(message).trim();
+  return { body, stopReason: message.stop_reason ?? null, stopCategory: stopCategory(message), outputTokens: message.usage?.output_tokens, model };
 }
 
 /**
@@ -396,7 +425,7 @@ ${SITE.name}は${SITE.business}を提供する会社です。
 export function checkArticle(a: Article): string[] {
   const problems: string[] = [];
   if (a.stopReason === "max_tokens") problems.push(`本文が上限（${ARTICLE_MAX_TOKENS} トークン）で途中で切れました（stop_reason: max_tokens）`);
-  else if (a.stopReason === "refusal") problems.push("Claude が執筆を断りました（stop_reason: refusal）");
+  else if (a.stopReason === "refusal") problems.push(`Claude が執筆を断りました（stop_reason: refusal・category: ${a.stopCategory ?? "なし"}）`);
   else if (a.stopReason !== "end_turn") problems.push(`本文を最後まで書き終えていません（stop_reason: ${a.stopReason}）`);
   if (!a.body) {
     problems.push("本文が空です");
@@ -468,6 +497,10 @@ export type FailedAttempt = {
   /** 落ちた理由 */
   problems: string[];
   stopReason: string | null;
+  /** 断られたときの区分（stop_details.category） */
+  stopCategory?: string | null;
+  /** 書いたモデル */
+  model?: string;
   chars: number;
   seconds: number;
   /** 落ちた記事の本文（実行の記録にだけ残す） */
@@ -492,9 +525,18 @@ export type RunResult = {
   descriptionChars?: number;
   /** 検査に落ちた試し（この実行で、公開した記事の前に落ちたもの・全部落ちたときはその全部） */
   failedAttempts?: FailedAttempt[];
-  /** テーマが1つも残っていなかったため、この実行の中で補充したときの結果（記録は blog/runs/…-topics-…json） */
-  replenish?: { status: string; added: number; rejected: number; record?: string; reason?: string };
+  /** テーマが1つも残っていなかったため、この実行の中で補充したときの結果（記録は blog/runs/…-topics-…json。費用もそちら） */
+  replenish?: { status: string; added: number; rejected: number; record?: string; reason?: string; costUsd?: number };
+  /** 本文・説明文を書くモデル */
   model: string;
+  /** Claude の呼び出しごとのモデル・止まり方・トークン・費用（本文と説明文。その場の補充は replenish の記録） */
+  apiCalls?: ApiCall[];
+  /** apiCalls の合計のトークン */
+  usage?: CallUsage;
+  /** apiCalls の合計の費用の目安（米ドル） */
+  costUsd?: number;
+  /** 安全網で 12/7 までのモデルに戻した段（新しいモデルへの要求が 400／404 で断られたときだけ） */
+  modelFallback?: ModelFallback[];
   durationMs: number;
 };
 
@@ -519,6 +561,7 @@ export async function runDailyPost(opts: { store: PostStore; client?: Anthropic;
   let saving = false;
   const failedAttempts: FailedAttempt[] = [];
   let replenish: RunResult["replenish"];
+  const track = newTrack(); // Claude の呼び出しごとのモデル・トークン・費用と、安全網の記録（実行の記録に残す）
   try {
     if (!opts.client && !process.env.ANTHROPIC_API_KEY) {
       throw new Error("ANTHROPIC_API_KEY が設定されていません");
@@ -557,7 +600,7 @@ export async function runDailyPost(opts: { store: PostStore; client?: Anthropic;
         // （案を出す1回＋既存のページとの重なりを確かめる1回。確かめて通ったテーマだけ使う）
         const { replenishTopics } = await import("./daily-post-topics");
         const r = await replenishTopics({ store: opts.store, client, call, existing, pool: autoTopics ?? [], trigger: "inline", log });
-        replenish = { status: r.result.status, added: r.result.added.length, rejected: r.result.rejected.length, record: r.result.record, reason: r.result.reason };
+        replenish = { status: r.result.status, added: r.result.added.length, rejected: r.result.rejected.length, record: r.result.record, reason: r.result.reason, costUsd: r.result.costUsd };
         autoTopics = r.pool;
         topic = pickTopic(existing, autoTopics, exclude);
       }
@@ -574,7 +617,7 @@ export async function runDailyPost(opts: { store: PostStore; client?: Anthropic;
 
       log("Claude API で記事を生成中...");
       const t0 = Date.now();
-      const article = await generatePost(client, topic, call);
+      const article = await generatePost(client, topic, call, track, log);
       const problems = checkArticle(article);
       if (problems.length > 0) {
         const ms = Date.now() - t0;
@@ -585,6 +628,8 @@ export async function runDailyPost(opts: { store: PostStore; client?: Anthropic;
           source,
           problems,
           stopReason: article.stopReason,
+          ...(article.stopCategory ? { stopCategory: article.stopCategory } : {}),
+          model: article.model,
           chars: article.body.length,
           seconds: Math.round(ms / 100) / 10,
           article: article.body,
@@ -594,7 +639,7 @@ export async function runDailyPost(opts: { store: PostStore; client?: Anthropic;
       }
       log(`生成完了: ${article.body.length}文字`);
 
-      const description = await generateDescription(client, topic, article.body, call);
+      const description = await generateDescription(client, topic, article.body, call, track, log);
       log(`説明文: ${description}`);
 
       saving = true; // ここから先の失敗では、save が自分で鍵を外す（外したあとの鍵を二重に消さない）
@@ -602,6 +647,7 @@ export async function runDailyPost(opts: { store: PostStore; client?: Anthropic;
       log(`✓ 記事を保存しました: ${saved.location}`);
       return {
         ...base,
+        model: article.model ?? MODEL, // 安全網で 12/7 のモデルに戻して書いたときは、そちら
         status: "published",
         slug: saved.slug,
         title: topic.title,
@@ -612,6 +658,7 @@ export async function runDailyPost(opts: { store: PostStore; client?: Anthropic;
         descriptionChars: description.length,
         ...(failedAttempts.length > 0 ? { failedAttempts } : {}),
         ...(replenish ? { replenish } : {}),
+        ...trackSummary(track),
         durationMs: Date.now() - started,
       };
     }
@@ -629,6 +676,7 @@ export async function runDailyPost(opts: { store: PostStore; client?: Anthropic;
       title: last?.title,
       failedAttempts,
       ...(replenish ? { replenish } : {}),
+      ...trackSummary(track),
       durationMs: Date.now() - started,
     };
   } catch (err) {
@@ -643,6 +691,7 @@ export async function runDailyPost(opts: { store: PostStore; client?: Anthropic;
       category: topic?.category,
       ...(failedAttempts.length > 0 ? { failedAttempts } : {}),
       ...(replenish ? { replenish } : {}),
+      ...trackSummary(track),
       durationMs: Date.now() - started,
     };
   }

@@ -23,24 +23,45 @@
  *     題名が、記事・用意したテーマ・ここのテーマ・コラム（/column）・同じ回のほかの案と近い（文字の 2-gram の Dice 係数が TITLE_DICE_REJECT 以上）／
  *     検索語が、固定ページ（lib/data/seoKeywordMap.ts・priorityPages.ts・seoPriorityPages.ts）・コラムの主キーワード・ここのテーマが受け持つ語と同じ
  *   - 文字が似ていない言い換え（「議事録」の記事に対する「ChatGPTで議事録を要約」など）は機械では拾えないので、②の確認で外す
+ *
+ * モデル（2026-12-07 夜から。lib/daily-post-claude.ts）：① 案は claude-haiku-5-5（adaptive thinking・effort high・ストリーミング・
+ *   max_tokens 64,000。上限で切れたら案の数を半分にして1回だけ頼み直す）、② 確認は claude-sonnet-5-5（12/7 までの claude-sonnet-4-6 と
+ *   同じく考える段階なし・effort high）。新しいモデルへの要求が 400／404 で断られたら、その段だけ 12/7 の形でやり直す（安全網）
  */
 
 import Anthropic from "@anthropic-ai/sdk";
+import {
+  PREVIOUS_MODEL,
+  REVIEW_MODEL,
+  THINKING_OFF,
+  TOPICS_MODEL,
+  callClaude,
+  callOptionsUntil,
+  emptyUsage,
+  newTrack,
+  stopLabel,
+  textOf,
+  trackSummary,
+  type ApiCall,
+  type CallLimits,
+  type CallOptions,
+  type CallUsage,
+  type ClaudeTrack,
+  type ModelFallback,
+  type StepRequest,
+} from "./daily-post-claude";
 import { PRIORITY_PAGES } from "./data/priorityPages";
 import { SEO_KEYWORD_MAP } from "./data/seoKeywordMap";
 import { SEARCH_CONSOLE_PRIORITY_PAGES } from "./data/seoPriorityPages";
 import {
   CATEGORIES,
-  MODEL,
   SITE,
   SITE_FACTS,
   TOPICS,
-  callOptionsUntil,
   countUnusedTopics,
   pendingAutoTopics,
   todayStr,
   type AutoTopic,
-  type CallOptions,
   type ExistingPost,
   type FailedTopic,
   type PostStore,
@@ -48,7 +69,11 @@ import {
 
 /** 未使用のテーマ（用意したテーマ＋ここのテーマ）がこれを下回ったら、毎朝の回が補充する */
 export const MIN_UNUSED_TOPICS = 30;
-/** 1回の補充で Claude を呼ぶ回数の上限（案を出す1回＋既存のページとの重なりを確かめる1回）。足りなければ次の日の回が足す */
+/**
+ * 1回の補充で Claude を呼ぶ回数の上限（案を出す1回＋既存のページとの重なりを確かめる1回）。足りなければ次の日の回が足す。
+ * 例外：案が max_tokens（上限）で途中で切れたときだけ、案の数を半分にしてもう1回頼む（2026-12-07 夜から。claude-haiku-5-5 は
+ * 考える分のトークンも上限に数える）
+ */
 export const MAX_CALLS_PER_RUN = 2;
 /**
  * 題名の近さ（文字の 2-gram の Dice 係数）がこれ以上の案は、言い換えた同じテーマとして外す。
@@ -58,13 +83,23 @@ export const MAX_CALLS_PER_RUN = 2;
  */
 export const TITLE_DICE_REJECT = 0.5;
 /** 1回に出させる案の数 */
-const CANDIDATES_PER_CALL = 16;
-/** 案（JSON）の max_tokens。16 案で 4,000 トークン前後。非ストリーミングの上限（21,333）の下 */
-const TOPICS_MAX_TOKENS = 16_000;
+export const CANDIDATES_PER_CALL = 16;
+/**
+ * 案（JSON）の max_tokens（claude-haiku-5-5。考える分も含む。ストリーミングで受け取る）。
+ * 12/7 まで（claude-sonnet-4-6・考える段階なし）は 16,000（16 案で 4,000 トークン前後）
+ */
+export const TOPICS_MAX_TOKENS = 64_000;
+const PREVIOUS_TOPICS_MAX_TOKENS = 16_000;
+/** 案を出す1回の上限（claude-haiku-5-5 の effort high は 1 秒に 225 トークンほど。64,000 トークンで 約 285 秒） */
+const TOPICS_CALL_MS = 300_000;
+/** 案を出す前に、あとの重なりの確認のために残しておく時間 */
+const REVIEW_RESERVE_MS = 120_000;
+/** 記事の回の中の補充（inline）では、補充のあとに本文と説明文を書く時間も残す */
+const INLINE_ARTICLE_RESERVE_MS = 200_000;
+/** 案を出す1回を始めるのに要る時間（これより短ければ始めない） */
+const TOPICS_MIN_MS = 60_000;
 /** 最近落ちたテーマとして避ける日数 */
 const RECENT_FAILED_DAYS = 14;
-/** 費用の目安（claude-sonnet-4-6：100 万トークンあたり 入力 $3・出力 $15） */
-const PRICE_PER_MTOK = { input: 3, output: 15 };
 
 // ─── 文字の比べ方 ───────────────────────────────────────────────────────────
 
@@ -210,13 +245,13 @@ export type RejectedCandidate = { title: string; slug: string; reasons: string[]
 
 const SEASONS = ["冬", "冬", "春", "春", "春", "夏", "夏", "夏", "秋", "秋", "秋", "冬"];
 
-export function buildTopicsPrompt(ctx: TopicContext): string {
+export function buildTopicsPrompt(ctx: TopicContext, count: number = CANDIDATES_PER_CALL): string {
   const usedSlugs = new Set(ctx.existing.map((p) => p.slug));
   const posts = [...new Map(ctx.existing.filter((p) => p.title).map((p) => [p.title, p])).values()];
   const curatedLeft = TOPICS.filter((t) => !usedSlugs.has(t.slug));
   const season = SEASONS[Number(ctx.today.slice(5, 7)) - 1] ?? "";
   const list = (items: string[]) => (items.length > 0 ? items.join("\n") : "（なし）");
-  return `${SITE.name}のブログ（/blog）で、これから書く記事のテーマ案を ${CANDIDATES_PER_CALL} 個出してください。
+  return `${SITE.name}のブログ（/blog）で、これから書く記事のテーマ案を ${count} 個出してください。
 今日は ${ctx.today}（日本時間・${season}）です。ただし季節や時事に左右されない、何年たっても読めるテーマにしてください。
 
 # 条件
@@ -259,33 +294,47 @@ ${list(ctx.columns.map((c) => `- ${c.title}`))}
 ${list(ctx.recentFailed.map((f) => `- ${f.title}：${f.problems.join("・")}`))}`;
 }
 
-type Usage = { input_tokens: number; output_tokens: number };
+/** 時間の決め方（案は重なりの確認の時間を残す。記事の回の中では本文と説明文の時間も残す） */
+function topicsLimits(trigger: "cron" | "inline"): CallLimits {
+  return { maxMs: TOPICS_CALL_MS, reserveMs: REVIEW_RESERVE_MS + (trigger === "inline" ? INLINE_ARTICLE_RESERVE_MS : 0), minMs: TOPICS_MIN_MS };
+}
 
-/** Claude に案を出させる（JSON。最後まで書き終えていなければ例外） */
-async function requestCandidates(client: Anthropic, ctx: TopicContext, call: CallOptions): Promise<{ topics: unknown[]; usage: Usage }> {
-  const message = await client.messages.create(
-    {
-      model: MODEL,
-      max_tokens: TOPICS_MAX_TOKENS,
-      system: `あなたは${SITE.name}（${SITE.business}を提供する会社）のWebマーケティング専門ブログの編集者です。読者は地域の中小企業の経営者・担当者です。`,
-      messages: [{ role: "user", content: buildTopicsPrompt(ctx) }],
-      output_config: { format: { type: "json_schema", schema: TOPICS_SCHEMA } },
-    },
-    call(),
-  );
-  const usage = { input_tokens: message.usage?.input_tokens ?? 0, output_tokens: message.usage?.output_tokens ?? 0 };
-  const block = message.content.find((b) => b.type === "text");
-  if (message.stop_reason !== "end_turn" || !block || block.type !== "text") {
-    throw Object.assign(new Error(`テーマ案を受け取れませんでした（stop_reason: ${message.stop_reason}）`), { usage });
+/** 案の要求（新しい形と 12/7 までの形。プロンプトは 12/7 と同じで、案の数だけ count） */
+export function topicsRequest(ctx: TopicContext, count: number = CANDIDATES_PER_CALL, trigger: "cron" | "inline" = "cron"): StepRequest {
+  const system = `あなたは${SITE.name}（${SITE.business}を提供する会社）のWebマーケティング専門ブログの編集者です。読者は地域の中小企業の経営者・担当者です。`;
+  const messages: Anthropic.MessageParam[] = [{ role: "user", content: buildTopicsPrompt(ctx, count) }];
+  const format = { type: "json_schema" as const, schema: TOPICS_SCHEMA };
+  return {
+    step: "topics",
+    next: { model: TOPICS_MODEL, max_tokens: TOPICS_MAX_TOKENS, system, messages, thinking: { type: "adaptive" }, output_config: { effort: "high", format } },
+    stream: true,
+    previous: { model: PREVIOUS_MODEL, max_tokens: PREVIOUS_TOPICS_MAX_TOKENS, system, messages, output_config: { format } },
+    limits: topicsLimits(trigger),
+  };
+}
+
+/** Claude に案を出させる（JSON。最後まで書き終えていなければ例外。上限で切れたときは stopReason: "max_tokens" を付ける） */
+async function requestCandidates(
+  client: Anthropic,
+  ctx: TopicContext,
+  call: CallOptions,
+  count: number,
+  trigger: "cron" | "inline",
+  track: ClaudeTrack,
+  log: (msg: string) => void,
+): Promise<{ topics: unknown[] }> {
+  const { message } = await callClaude(client, topicsRequest(ctx, count, trigger), call, track, log);
+  if (message.stop_reason !== "end_turn") {
+    throw Object.assign(new Error(`テーマ案を受け取れませんでした（stop_reason: ${stopLabel(message)}）`), { stopReason: message.stop_reason });
   }
   let parsed: unknown;
   try {
-    parsed = JSON.parse(block.text);
+    parsed = JSON.parse(textOf(message));
   } catch {
-    throw Object.assign(new Error("テーマ案の JSON を読めませんでした"), { usage });
+    throw new Error("テーマ案の JSON を読めませんでした");
   }
   const topics = (parsed as { topics?: unknown }).topics;
-  return { topics: Array.isArray(topics) ? topics : [], usage };
+  return { topics: Array.isArray(topics) ? topics : [] };
 }
 
 // ─── 検査 ─────────────────────────────────────────────────────────────────────
@@ -386,8 +435,12 @@ export function conflictWithPool(t: AutoTopic, current: AutoTopic[]): string | n
 
 /** 1回の確認に載せるテーマの数の上限（新しい案を先に。確認待ちの古いテーマは残りの枠に古いものから。あふれた分は次の回） */
 const MAX_REVIEW_PER_CALL = 40;
-/** 確認の返事（JSON）の max_tokens。40 件で 5,000 トークン前後。非ストリーミングの上限（21,333）の下 */
-const REVIEW_MAX_TOKENS = 16_000;
+/**
+ * 確認の返事（JSON）の max_tokens。40 件で 5,000 トークン前後（12/7 まで claude-sonnet-4-6 で 16,000）。
+ * claude-sonnet-5-5 は同じ文を約 3 割多いトークンで数えるので 1.3 倍の 20,800 以上の 21,000（ストリーミングで受け取る）
+ */
+export const REVIEW_MAX_TOKENS = 21_000;
+const PREVIOUS_REVIEW_MAX_TOKENS = 16_000;
 /** テーマごとに添える「文字の近い既存のページ」の数（確かめる手がかり。判断は一覧全体で） */
 const NEAR_TITLES = 5;
 
@@ -467,33 +520,39 @@ ${list(ctx.columns.map((c) => `- ${c.title}`))}
 ${list(ctx.ownedForPrompt)}`;
 }
 
+/** 確認の要求（新しい形と 12/7 までの形。プロンプト・基準は 12/7 と同じ） */
+export function reviewRequest(ctx: TopicContext, candidates: AutoTopic[], trigger: "cron" | "inline" = "cron"): StepRequest {
+  const system = `あなたは${SITE.name}のWebマーケティング専門ブログの編集者です。同じ検索意図のページがサイトに2つできないように、新しい記事のテーマを既存のページと照らし合わせます。`;
+  const messages: Anthropic.MessageParam[] = [{ role: "user", content: buildReviewPrompt(ctx, candidates) }];
+  const format = { type: "json_schema" as const, schema: REVIEW_SCHEMA };
+  return {
+    step: "review",
+    next: { model: REVIEW_MODEL, max_tokens: REVIEW_MAX_TOKENS, system, messages, thinking: THINKING_OFF, output_config: { effort: "high", format } },
+    stream: true,
+    previous: { model: PREVIOUS_MODEL, max_tokens: PREVIOUS_REVIEW_MAX_TOKENS, system, messages, output_config: { format } },
+    limits: { reserveMs: trigger === "inline" ? INLINE_ARTICLE_RESERVE_MS : 0 },
+  };
+}
+
 /** Claude に重なりを確かめさせる（JSON。最後まで書き終えていなければ例外）。slug → 判断 */
 async function reviewSameIntent(
   client: Anthropic,
   ctx: TopicContext,
   candidates: AutoTopic[],
   call: CallOptions,
-): Promise<{ verdicts: Map<string, Verdict>; usage: Usage }> {
-  const message = await client.messages.create(
-    {
-      model: MODEL,
-      max_tokens: REVIEW_MAX_TOKENS,
-      system: `あなたは${SITE.name}のWebマーケティング専門ブログの編集者です。同じ検索意図のページがサイトに2つできないように、新しい記事のテーマを既存のページと照らし合わせます。`,
-      messages: [{ role: "user", content: buildReviewPrompt(ctx, candidates) }],
-      output_config: { format: { type: "json_schema", schema: REVIEW_SCHEMA } },
-    },
-    call(),
-  );
-  const usage = { input_tokens: message.usage?.input_tokens ?? 0, output_tokens: message.usage?.output_tokens ?? 0 };
-  const block = message.content.find((b) => b.type === "text");
-  if (message.stop_reason !== "end_turn" || !block || block.type !== "text") {
-    throw Object.assign(new Error(`重なりの確認を受け取れませんでした（stop_reason: ${message.stop_reason}）`), { usage });
+  trigger: "cron" | "inline",
+  track: ClaudeTrack,
+  log: (msg: string) => void,
+): Promise<{ verdicts: Map<string, Verdict> }> {
+  const { message } = await callClaude(client, reviewRequest(ctx, candidates, trigger), call, track, log);
+  if (message.stop_reason !== "end_turn") {
+    throw new Error(`重なりの確認を受け取れませんでした（stop_reason: ${stopLabel(message)}）`);
   }
   let parsed: unknown;
   try {
-    parsed = JSON.parse(block.text);
+    parsed = JSON.parse(textOf(message));
   } catch {
-    throw Object.assign(new Error("重なりの確認の JSON を読めませんでした"), { usage });
+    throw new Error("重なりの確認の JSON を読めませんでした");
   }
   const raw = (parsed as { verdicts?: unknown }).verdicts;
   const verdicts = new Map<string, Verdict>();
@@ -503,7 +562,7 @@ async function reviewSameIntent(
     if (!slug || verdicts.has(slug) || (v.verdict !== "same" && v.verdict !== "different")) continue;
     verdicts.set(slug, { verdict: v.verdict, sameAs: str(v.sameAs), reason: str(v.reason) });
   }
-  return { verdicts, usage };
+  return { verdicts };
 }
 
 // ─── 補充 ─────────────────────────────────────────────────────────────────────
@@ -518,7 +577,7 @@ export type TopicsRunResult = {
   threshold: number;
   unusedBefore: number;
   unusedAfter: number;
-  /** Claude を呼んだ回数（案を出す1回＋重なりを確かめる1回まで） */
+  /** Claude を呼んだ回数（案を出す1回＋重なりを確かめる1回まで。案が上限で切れて頼み直したときは＋1） */
   calls: number;
   /** 一覧に足し、記事に使えるようになった新しいテーマ（機械の検査と重なりの確認を通ったもの） */
   added: { slug: string; title: string; category: string; keyword: string }[];
@@ -530,16 +589,22 @@ export type TopicsRunResult = {
   retired: { slug: string; title: string; reason: string }[];
   /** 確認待ちのまま残ったテーマの数（記事には使わない。次の補充の回が確かめる） */
   pendingAfter: number;
+  /** 案を出すモデル */
   model: string;
-  usage: Usage;
-  /** 費用の目安（米ドル） */
+  /** 重なりを確かめるモデル */
+  reviewModel: string;
+  /** 合計のトークン（apiCalls の合計） */
+  usage: CallUsage;
+  /** 費用の目安（米ドル。apiCalls の合計。モデルごとの料金で数える） */
   costUsd: number;
+  /** Claude の呼び出しごとのモデル・止まり方・トークン・費用 */
+  apiCalls: ApiCall[];
+  /** 安全網で 12/7 までのモデルに戻した段（新しいモデルへの要求が 400／404 で断られたときだけ） */
+  modelFallback?: ModelFallback[];
   seconds: number;
   /** 記録の場所（blog/runs/<日付>/<時刻>-topics-<結果>.json） */
   record?: string;
 };
-
-const costOf = (u: Usage) => Math.round(((u.input_tokens * PRICE_PER_MTOK.input + u.output_tokens * PRICE_PER_MTOK.output) / 1e6) * 10_000) / 10_000;
 
 const messageOf = (e: unknown) => (e instanceof Error ? e.message : String(e));
 
@@ -571,12 +636,8 @@ export async function replenishTopics(opts: {
   const approved: AutoTopic[] = [];
   const retired: TopicsRunResult["retired"] = [];
   const rejected: RejectedCandidate[] = [];
-  const usage: Usage = { input_tokens: 0, output_tokens: 0 };
-  const addUsage = (u?: Usage) => {
-    if (!u) return;
-    usage.input_tokens += u.input_tokens;
-    usage.output_tokens += u.output_tokens;
-  };
+  const track = newTrack();
+  let retryNote = "";
   const notes: string[] = [];
   const note = (msg: string) => {
     notes.push(msg);
@@ -587,17 +648,20 @@ export async function replenishTopics(opts: {
     const recentFailed = await opts.store.recentFailedTopics(RECENT_FAILED_DAYS);
     const ctx = await buildTopicContext(opts.existing, pool, recentFailed);
 
-    // 1. 案を出させる
+    // 1. 案を出させる（上限で途中で切れたら、案の数を半分にして1回だけ頼み直す）
     calls++;
     log(`テーマ案を考えてもらっています（未使用 ${unusedBefore} 件）`);
-    let res: { topics: unknown[]; usage: Usage };
+    let res: { topics: unknown[] };
     try {
-      res = await requestCandidates(opts.client, ctx, opts.call);
+      res = await requestCandidates(opts.client, ctx, opts.call, CANDIDATES_PER_CALL, opts.trigger, track, log);
     } catch (e) {
-      addUsage((e as { usage?: Usage }).usage);
-      throw e;
+      if ((e as { stopReason?: unknown }).stopReason !== "max_tokens") throw e;
+      const half = Math.floor(CANDIDATES_PER_CALL / 2);
+      retryNote = `テーマ案が上限（${TOPICS_MAX_TOKENS} トークン）で途中で切れたため、案の数を ${half} 個にして頼み直しました`;
+      log(retryNote);
+      calls++;
+      res = await requestCandidates(opts.client, ctx, opts.call, half, opts.trigger, track, log);
     }
-    addUsage(res.usage);
     const v = validateCandidates(res.topics, ctx, new Date().toISOString());
     rejected.push(...v.rejected);
     log(`テーマ案 ${res.topics.length} 件：機械の検査を通った ${v.accepted.length} 件・外した ${v.rejected.length} 件`);
@@ -610,11 +674,9 @@ export async function replenishTopics(opts: {
       calls++;
       log(`既存のページとの重なりを確かめてもらっています（新しい案 ${fresh.length} 件・確認待ち ${waiting.length} 件）`);
       try {
-        const r = await reviewSameIntent(opts.client, ctx, [...fresh, ...waiting], opts.call);
-        addUsage(r.usage);
+        const r = await reviewSameIntent(opts.client, ctx, [...fresh, ...waiting], opts.call, opts.trigger, track, log);
         verdicts = r.verdicts;
       } catch (e) {
-        addUsage((e as { usage?: Usage }).usage);
         note(`重なりの確認に失敗しました（新しい案は確認待ちのまま足し、記事には使いません）：${messageOf(e)}`);
       }
     }
@@ -669,7 +731,7 @@ export async function replenishTopics(opts: {
   } catch (e) {
     note(`テーマの補充に失敗しました：${messageOf(e).slice(0, 500)}`);
   }
-  const reason = notes.join("／").slice(0, 1000);
+  const reason = [...(retryNote ? [retryNote] : []), ...notes].join("／").slice(0, 1000);
   const result: TopicsRunResult = {
     status: added.length + approved.length > 0 ? "added" : "failed",
     ...(reason ? { reason } : {}),
@@ -684,9 +746,9 @@ export async function replenishTopics(opts: {
     approved: approved.map((t) => ({ slug: t.slug, title: t.title })),
     retired,
     pendingAfter: pendingAutoTopics(opts.existing, pool).length,
-    model: MODEL,
-    usage,
-    costUsd: costOf(usage),
+    model: TOPICS_MODEL,
+    reviewModel: REVIEW_MODEL,
+    ...trackSummary(track),
     seconds: Math.round((Date.now() - started) / 100) / 10,
   };
   result.record = await opts.store.recordTopicsRun(result);
@@ -710,9 +772,11 @@ export async function runTopicsSlot(opts: { store: PostStore; client?: Anthropic
     rejected: [],
     approved: [],
     retired: [],
-    model: MODEL,
-    usage: { input_tokens: 0, output_tokens: 0 },
+    model: TOPICS_MODEL,
+    reviewModel: REVIEW_MODEL,
+    usage: emptyUsage(),
     costUsd: 0,
+    apiCalls: [],
   };
   let unused = 0;
   let pending = 0;

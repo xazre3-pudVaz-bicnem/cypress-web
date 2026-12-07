@@ -126,7 +126,7 @@ async function main() {
     assert.match(checkArticle({ body: ARTICLE.slice(0, 900), stopReason: "end_turn" }).join(), /短すぎます/);
     assert.match(checkArticle({ body: ARTICLE.replace(/^## /gm, "### "), stopReason: "end_turn" }).join(), /見出し/);
     assert.match(checkArticle({ body: `\`\`\`markdown\n${ARTICLE}\n\`\`\``, stopReason: "end_turn" }).join(), /コードブロック/);
-    assert.ok(ARTICLE_MAX_TOKENS > 4096 && ARTICLE_MAX_TOKENS <= 21_333, "本文の max_tokens は 4096 より大きく、SDK が非ストリーミングで許す 21,333 以下");
+    assert.ok(ARTICLE_MAX_TOKENS >= 1.3 * 16_000, "本文の max_tokens は 12/7 まで（16,000）の 1.3 倍以上（5.5 の世代は同じ文を約 3 割多く数える。送り方は scripts/test-daily-post-models.ts）");
     ok("本文の検査：途中で切れた（max_tokens）・断られた（refusal）・短い・見出しが足りない・全体をコードで囲んだ記事は通さない");
 
     // 2. テーマ案の検査（本物の固定ページ・コラムのデータと比べる）

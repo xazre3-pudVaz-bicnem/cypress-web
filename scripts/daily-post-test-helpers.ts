@@ -1,10 +1,11 @@
 /**
- * 毎日の自動投稿の試験で使う偽物（scripts/test-daily-post-blob.ts・scripts/test-daily-post-topics.ts）。外部に何も送らない。
+ * 毎日の自動投稿の試験で使う偽物（scripts/test-daily-post-blob.ts・scripts/test-daily-post-topics.ts・
+ * scripts/test-daily-post-models.ts）。外部に何も送らない。
  */
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import type Anthropic from "@anthropic-ai/sdk";
+import Anthropic, { APIError } from "@anthropic-ai/sdk";
 import matter from "gray-matter";
 
 const PARA = "中小企業のWeb集客について、具体的な手順を順番に説明します。".repeat(20);
@@ -12,22 +13,57 @@ const PARA = "中小企業のWeb集客について、具体的な手順を順番
 export const ARTICLE = `# 試験の記事\n\n${PARA}\n\n## 見出し一\n\n${PARA}\n\n## 見出し二\n\n${PARA}\n`;
 export const DESCRIPTION = "試験の説明文です。中小企業のWeb集客で確かめたい手順と、つまずきやすい所を、順番にまとめて説明しています。";
 
-/** 偽の本文の返事（stop_reason で「途中で切れた」「断られた」を作る） */
-export type FakeReply = { text: string; stop_reason: string };
+/** 偽の返事（stop_reason で「途中で切れた」「断られた」を作る。断りの区分は stop_details） */
+export type FakeReply = {
+  text: string;
+  stop_reason: string;
+  stop_details?: { type: "refusal"; category: string | null; explanation: string | null };
+};
+
+/** 要求の種類（output_config.format の形で見分ける） */
+export type FakeKind = "topics" | "review" | "description" | "article";
 
 type Params = {
+  model: string;
   max_tokens: number;
   messages: { role: string; content: string }[];
   output_config?: { format?: { schema?: { properties?: Record<string, unknown> } } };
+  [key: string]: unknown;
+};
+
+/** 届いた要求（送り方・種類・中身・呼び出しの設定） */
+export type FakeRequest = {
+  method: "create" | "stream";
+  kind: FakeKind;
+  params: Params;
+  options?: { timeout?: number; maxRetries?: number; signal?: AbortSignal };
+};
+
+/** 要求ごとの差し替え：例外を投げる（error）か、この返事を返す（reply）。undefined ならふだんの偽の返事 */
+export type FakeOverride = { error: Error } | { reply: FakeReply } | undefined;
+
+/** 本物の SDK と同じ API のエラー（status と、API が返すエラーの本文の形。安全網の試験） */
+export function apiError(status: number, type: string, message = `偽の ${type}`): Error {
+  return APIError.generate(status, { type: "error", error: { type, message } }, undefined, new Headers());
+}
+
+/** 種類ごとの偽のトークン数 */
+const FAKE_USAGE: Record<FakeKind, { input_tokens: number; output_tokens: number }> = {
+  topics: { input_tokens: 1000, output_tokens: 500 },
+  review: { input_tokens: 2000, output_tokens: 300 },
+  description: { input_tokens: 10, output_tokens: 10 },
+  article: { input_tokens: 500, output_tokens: 3000 },
 };
 
 /**
  * 偽の Claude。要求の形で答えを分ける：テーマ案（JSON の topics）・重なりの確認（JSON の verdicts）・説明文（JSON の description）・
- * 本文（Markdown）。
+ * 本文（Markdown）。messages.create と messages.stream(...).finalMessage() の両方に答える。
  * - fail：どの要求も例外／topicsFail：テーマ案の要求だけ例外／reviewFail：重なりの確認だけ例外
  * - articles：本文の返事の順番（空なら ARTICLE・end_turn）
  * - candidates(n)：n 回目のテーマ案の要求に返す案
  * - sameIntent：重なりの確認で same と答える slug（ほかは different）／omitVerdict：確認の返事に入れない slug
+ * - requests：届いた要求の順番（送り方・中身・設定）／override：要求ごとに例外か返事を差し替える
+ * - thinkingFirst：返事の先頭に thinking の塊を付ける（adaptive thinking の答えの形）
  */
 export function fakeClient() {
   const state = {
@@ -49,56 +85,80 @@ export function fakeClient() {
     /** 重なりの確認のプロンプトと、確かめさせたテーマの slug（プロンプトの「- [slug]」の行） */
     reviewPrompts: [] as string[],
     reviewedSlugs: [] as string[][],
+    requests: [] as FakeRequest[],
+    override: undefined as ((req: FakeRequest) => FakeOverride) | undefined,
+    thinkingFirst: false,
   };
+  const kindOf = (params: Params): FakeKind => {
+    const props = params.output_config?.format?.schema?.properties ?? {};
+    if ("topics" in props) return "topics";
+    if ("verdicts" in props) return "review";
+    if ("description" in props) return "description";
+    return "article";
+  };
+  /** 本物の Message と同じ項目の返事 */
+  const message = (req: FakeRequest, reply: FakeReply) => ({
+    id: "msg_fake",
+    type: "message",
+    role: "assistant",
+    model: req.params.model,
+    content: [
+      ...(state.thinkingFirst ? [{ type: "thinking", thinking: "（偽の考える段階）", signature: "fake-signature" }] : []),
+      ...(reply.text ? [{ type: "text", text: reply.text }] : []),
+    ],
+    stop_reason: reply.stop_reason,
+    stop_sequence: null,
+    ...(reply.stop_details ? { stop_details: reply.stop_details } : {}),
+    usage: { ...FAKE_USAGE[req.kind], cache_creation_input_tokens: 0, cache_read_input_tokens: 0 },
+  });
+  async function respond(method: FakeRequest["method"], params: Params, options?: FakeRequest["options"]) {
+    state.calls++;
+    const req: FakeRequest = { method, kind: kindOf(params), params, options };
+    state.requests.push(req);
+    await new Promise((r) => setTimeout(r, 5));
+    if (state.fail) throw new Error("偽の API の失敗");
+    const prompt = params.messages[0].content;
+    if (req.kind === "topics") {
+      state.topicCalls++;
+      state.topicPrompts.push(prompt);
+      if (state.topicsFail) throw new Error("偽のテーマ生成の失敗");
+    } else if (req.kind === "review") {
+      state.reviewCalls++;
+      state.reviewPrompts.push(prompt);
+      if (state.reviewFail) throw new Error("偽の重なりの確認の失敗");
+    } else if (req.kind === "article") {
+      state.articleCalls++;
+      state.articleMaxTokens.push(params.max_tokens);
+    }
+    const o = state.override?.(req);
+    if (o && "error" in o) throw o.error;
+    if (o && "reply" in o) return message(req, o.reply);
+    switch (req.kind) {
+      case "topics":
+        return message(req, { text: JSON.stringify({ topics: state.candidates(state.topicCalls) }), stop_reason: "end_turn" });
+      case "review": {
+        const slugs = [...prompt.matchAll(/^- \[([a-z0-9-]+)\] /gm)].map((m) => m[1]);
+        state.reviewedSlugs.push(slugs);
+        const verdicts = slugs
+          .filter((slug) => !state.omitVerdict.has(slug))
+          .map((slug) =>
+            state.sameIntent.has(slug)
+              ? { slug, reason: "試験：既存の記事と同じ問いに答える", sameAs: "試験の既存の記事", verdict: "same" }
+              : { slug, reason: "試験：答える問いが違う", sameAs: "", verdict: "different" },
+          );
+        return message(req, { text: JSON.stringify({ verdicts }), stop_reason: "end_turn" });
+      }
+      case "description":
+        return message(req, { text: JSON.stringify({ description: DESCRIPTION }), stop_reason: "end_turn" });
+      default:
+        return message(req, state.articles.shift() ?? { text: ARTICLE, stop_reason: "end_turn" });
+    }
+  }
   const client = {
     messages: {
-      async create(params: Params) {
-        state.calls++;
-        await new Promise((r) => setTimeout(r, 5));
-        if (state.fail) throw new Error("偽の API の失敗");
-        const props = params.output_config?.format?.schema?.properties ?? {};
-        if ("topics" in props) {
-          state.topicCalls++;
-          state.topicPrompts.push(params.messages[0].content);
-          if (state.topicsFail) throw new Error("偽のテーマ生成の失敗");
-          return {
-            content: [{ type: "text", text: JSON.stringify({ topics: state.candidates(state.topicCalls) }) }],
-            stop_reason: "end_turn",
-            usage: { input_tokens: 1000, output_tokens: 500 },
-          };
-        }
-        if ("verdicts" in props) {
-          state.reviewCalls++;
-          const prompt = params.messages[0].content;
-          state.reviewPrompts.push(prompt);
-          if (state.reviewFail) throw new Error("偽の重なりの確認の失敗");
-          const slugs = [...prompt.matchAll(/^- \[([a-z0-9-]+)\] /gm)].map((m) => m[1]);
-          state.reviewedSlugs.push(slugs);
-          const verdicts = slugs
-            .filter((slug) => !state.omitVerdict.has(slug))
-            .map((slug) =>
-              state.sameIntent.has(slug)
-                ? { slug, reason: "試験：既存の記事と同じ問いに答える", sameAs: "試験の既存の記事", verdict: "same" }
-                : { slug, reason: "試験：答える問いが違う", sameAs: "", verdict: "different" },
-            );
-          return {
-            content: [{ type: "text", text: JSON.stringify({ verdicts }) }],
-            stop_reason: "end_turn",
-            usage: { input_tokens: 2000, output_tokens: 300 },
-          };
-        }
-        if ("description" in props) {
-          return { content: [{ type: "text", text: JSON.stringify({ description: DESCRIPTION }) }], stop_reason: "end_turn", usage: { input_tokens: 10, output_tokens: 10 } };
-        }
-        state.articleCalls++;
-        state.articleMaxTokens.push(params.max_tokens);
-        const reply = state.articles.shift() ?? { text: ARTICLE, stop_reason: "end_turn" };
-        return {
-          content: reply.text ? [{ type: "text", text: reply.text }] : [],
-          stop_reason: reply.stop_reason,
-          usage: { input_tokens: 500, output_tokens: 3000 },
-        };
-      },
+      create: (params: Params, options?: FakeRequest["options"]) => respond("create", params, options),
+      /** 本物と同じく messages.stream(...).finalMessage() で答えを受け取る（要求は finalMessage を呼んだときに送る） */
+      stream: (params: Params, options?: FakeRequest["options"]) => ({ finalMessage: () => respond("stream", params, options) }),
     },
   };
   return { state, client: client as unknown as Anthropic };
