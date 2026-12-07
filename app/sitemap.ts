@@ -1,8 +1,10 @@
 import type { MetadataRoute } from "next";
+import { unstable_cache } from "next/cache";
 import { ALL_COLUMN_TOPICS } from "@/lib/data/column";
 import { COLUMNS } from "@/lib/data/columns";
 import { getAllServiceSlugs, getAllIndustrySlugs } from "@/lib/data/caseStudies";
 import { getAllPosts, lastUpdated } from "@/lib/blog";
+import { BLOB_TAG } from "@/lib/blog-blob";
 import { NEWS } from "@/lib/data/news";
 
 const BASE = "https://www.cypress-all.co.jp";
@@ -17,10 +19,27 @@ function urls(paths: string[], opts: Partial<MetadataRoute.Sitemap[0]> = {}): Me
   return paths.map((p) => ({ url: `${BASE}${p}`, lastModified: SITE_BASE_DATE, ...opts }));
 }
 
-/** 2026-12-07 から毎日の記事は Vercel Blob に入る → 1時間ごとに作り直す（公開の直後は Cron が描き直しを指示する） */
-export const revalidate = 3600;
+/**
+ * 2026-12-07 から毎日の記事は Vercel Blob に入る（再デプロイなし）→ **要求ごとに関数で返す（force-dynamic）**。
+ * 中身は Next.js のキャッシュに1時間置き（デプロイごとに別の鍵）、Cron が記事を公開したら revalidateTag(BLOB_TAG) で捨てる
+ * → 次の要求から新しい記事が載る。
+ * ISR（revalidate）にしない理由：Next.js 16.2 のビルドアダプター（Vercel のビルドが使う）は、ビルドで作った /sitemap.xml を
+ * 「静的なメタデータのファイル」としてただの静的ファイルにする（next/dist/build/adapter/build-complete.js の
+ * isStaticMetadataFile(route)）。revalidate も revalidateTag も効かず、次のデプロイまで新しい記事が載らない（2026-12-07 にほかのサイトの本番で確認）
+ */
+export const dynamic = "force-dynamic";
+
+const cachedSitemap = unstable_cache(buildSitemap, ["cypress-sitemap-v1", process.env.VERCEL_DEPLOYMENT_ID ?? "local"], {
+  tags: [BLOB_TAG],
+  revalidate: 3600,
+});
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  // キャッシュから戻ると日付は文字列（JSON）になるが、lastModified は文字列でも同じ <lastmod> になる
+  return cachedSitemap();
+}
+
+async function buildSitemap(): Promise<MetadataRoute.Sitemap> {
   const posts = await getAllPosts();
   return [
     // トップ

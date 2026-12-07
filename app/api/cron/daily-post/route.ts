@@ -35,18 +35,16 @@ function authorized(req: Request): boolean {
 
 /**
  * サイトを描き直す（応答を返したあとに効く）。記事の一覧のキャッシュ（BLOB_TAG）と、全ページ。
- * 「/」の layout は全ページに付くので、トップ・ブログの一覧・カテゴリ・記事がまとめて描き直される。
- * sitemap.xml は、ほかのサイト（チセレ・摩天楼）で revalidateTag と「/」の layout だけでは新しい記事が載らなかった（2026-12-07）
- * → 経路でも、その layout でも描き直す（Next.js 16 では片方だけだとタグの「/」の付き方が合わないことがある）。
- * 記事の一覧を出す llms.txt も同じにする。どれも revalidate = 3600 なので、届かなくても1時間で新しくなる
+ * 「/」の layout は全ページに付くので、トップ・ブログの一覧・カテゴリ・記事がまとめて描き直される（どれも revalidate = 3600）。
+ * 記事の一覧を出す llms.txt（route handler・ISR）は、経路でも、その layout でも描き直す（タグの「/」の付き方の食い違いに備える）。
+ * sitemap.xml は revalidatePath では描き直せない（Vercel のビルドでただの静的ファイルになる）→ app/sitemap.ts は要求ごとに作り、
+ * 中身を BLOB_TAG のキャッシュに置く。上の revalidateTag(BLOB_TAG) で新しい記事が載る
  */
 function refreshSite() {
   revalidateTag(BLOB_TAG, { expire: 0 });
   revalidatePath("/", "layout");
-  for (const p of ["/sitemap.xml", "/llms.txt"]) {
-    revalidatePath(p, "layout");
-    revalidatePath(p);
-  }
+  revalidatePath("/llms.txt", "layout");
+  revalidatePath("/llms.txt");
 }
 
 /** 実行の記録を Blob に残す（失敗しても本体は止めない） */

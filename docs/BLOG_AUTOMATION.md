@@ -25,7 +25,7 @@ Vercel Cron（vercel.json の crons。本番のデプロイだけで動く。チ
       6. 前付けつきの Markdown（content/blog と同じ形）にして、blog/posts/<日付>/<slug>.md に置く（上書きしない）。
          保存の直前にもう一度その日の記事を探す。どの結果でも鍵を消す
   → 公開したら：revalidateTag("blob-posts")・revalidatePath("/", "layout")（応答を返したあとに効く）。
-    トップの新着・ブログの一覧・カテゴリ・記事・sitemap.xml・llms.txt が、次に開かれたときに描き直される
+    トップの新着・ブログの一覧・カテゴリ・記事・sitemap.xml・llms.txt が、次に開かれたときに新しい記事を出す
   → 実行の記録：blog/runs/<日付>/<時刻>-<回>-<結果>[-<slug>].json（結果は published・skipped・failed。失敗の理由も）
   → 予備の回：その日の記事があれば、本番の https://www.cypress-all.co.jp/blog/<slug> が 200・転送なし・h1 が題名と同じかを確かめる
     （Cron が呼ぶデプロイの URL はチームの保護でログインの画面になるので、公開のドメインで）。出ていなければ描き直しをもう一度指示する
@@ -33,7 +33,9 @@ Vercel Cron（vercel.json の crons。本番のデプロイだけで動く。チ
 
 サイトの読み出し（`lib/blog.ts` の `getAllPosts` など）は、content/blog（12/5 までの記事）と Blob の記事を合わせる。
 同じ slug は content/blog を優先する（Blob の記事を content/blog に移したときに二重にならない）。Blob の一覧は1時間キャッシュし、公開の合図ですぐ捨てる。
-記事を出すページ（トップ・ブログの一覧・カテゴリ・記事・sitemap.xml・llms.txt）は `revalidate = 3600`（公開の合図が届かなくても1時間で新しい記事が出る）。
+記事を出すページ（トップ・ブログの一覧・カテゴリ・記事・llms.txt）は `revalidate = 3600`（公開の合図が届かなくても1時間で新しい記事が出る）。
+sitemap.xml だけは要求ごとに作る（`app/sitemap.ts` は force-dynamic。中身は BLOB_TAG のキャッシュに1時間・デプロイごとに別の鍵）。
+Vercel のビルド（Next.js 16 のビルドアダプター）は、ビルドで作った /sitemap.xml をただの静的ファイルにするため、revalidate では新しくならない。
 Blob が読めないときは例外にする（ISR は前のページを出しつづけ、ビルドは止まる＝「記事が消えた一覧」を配らない）。
 記事のページ（/blog/[slug]）は、ビルドのあとに増えた slug もその場で描く（dynamicParams の既定のまま）。
 
