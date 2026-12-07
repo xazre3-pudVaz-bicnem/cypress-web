@@ -57,12 +57,16 @@ export function parsePostFile(raw: string, fileSlug: string): BlogPost {
   };
 }
 
-function readGitEntries(dir = POSTS_DIR): Entry[] {
-  if (!fs.existsSync(dir)) return [];
+/**
+ * content/blog の記事。フォルダは定数の POSTS_DIR のまま読む（引数にすると、Next.js 16.4 の Turbopack が
+ * 「Dynamic filesystem access」としてプロジェクト全体を関数に同梱する：2026-12-07 に 8.67 MB → 48.51 MB になった）
+ */
+function readGitEntries(): Entry[] {
+  if (!fs.existsSync(POSTS_DIR)) return [];
   const entries: Entry[] = [];
-  for (const file of fs.readdirSync(dir).filter((f) => f.endsWith(".md"))) {
+  for (const file of fs.readdirSync(POSTS_DIR).filter((f) => f.endsWith(".md"))) {
     try {
-      const raw = fs.readFileSync(path.join(dir, file), "utf-8");
+      const raw = fs.readFileSync(path.join(POSTS_DIR, file), "utf-8");
       const fileSlug = file.replace(/\.md$/, "").replace(/^\d{4}-\d{2}-\d{2}-/, "");
       entries.push({ post: parsePostFile(raw, fileSlug), sortKey: file });
     } catch {
@@ -73,8 +77,8 @@ function readGitEntries(dir = POSTS_DIR): Entry[] {
 }
 
 /** content/blog の記事（12/5 までの記事。毎日の自動投稿の重複チェックでも使う） */
-export function readLocalPosts(dir?: string): BlogPost[] {
-  return readGitEntries(dir).map((e) => e.post);
+export function readLocalPosts(): BlogPost[] {
+  return readGitEntries().map((e) => e.post);
 }
 
 async function readBlobEntries(entries: BlobEntry[], read: (e: BlobEntry) => Promise<string | null>): Promise<Entry[]> {
