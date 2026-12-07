@@ -60,12 +60,14 @@ import {
   TOPICS,
   countUnusedTopics,
   pendingAutoTopics,
+  topicSeasonText,
   todayStr,
   type AutoTopic,
   type ExistingPost,
   type FailedTopic,
   type PostStore,
 } from "./daily-post";
+import { fitsUseWindow, seasonOf, seasonPromptLine, windowMonths } from "./season-guard";
 
 /** 未使用のテーマ（用意したテーマ＋ここのテーマ）がこれを下回ったら、毎朝の回が補充する */
 export const MIN_UNUSED_TOPICS = 30;
@@ -245,6 +247,15 @@ export type RejectedCandidate = { title: string; slug: string; reasons: string[]
 
 const SEASONS = ["冬", "冬", "春", "春", "春", "夏", "夏", "夏", "秋", "秋", "秋", "冬"];
 
+/**
+ * 題材が記事になりそうな期間（今日から数えた日数）。いま選べる未使用の数＝記事になるまでの日数（毎日1本）、その先 45 日。
+ * 季節の見張り：プロンプトの一文と、案の検査（validateCandidates）が同じ期間を見る
+ */
+export function topicUseWindow(ctx: Pick<TopicContext, "today" | "existing" | "pool">): { from: number; to: number } {
+  const from = countUnusedTopics(ctx.existing, ctx.pool, ctx.today);
+  return { from, to: from + 45 };
+}
+
 export function buildTopicsPrompt(ctx: TopicContext, count: number = CANDIDATES_PER_CALL): string {
   const usedSlugs = new Set(ctx.existing.map((p) => p.slug));
   const posts = [...new Map(ctx.existing.filter((p) => p.title).map((p) => [p.title, p])).values()];
@@ -253,6 +264,7 @@ export function buildTopicsPrompt(ctx: TopicContext, count: number = CANDIDATES_
   const list = (items: string[]) => (items.length > 0 ? items.join("\n") : "（なし）");
   return `${SITE.name}のブログ（/blog）で、これから書く記事のテーマ案を ${count} 個出してください。
 今日は ${ctx.today}（日本時間・${season}）です。ただし季節や時事に左右されない、何年たっても読めるテーマにしてください。
+${seasonPromptLine(ctx.today, topicUseWindow(ctx))}
 
 # 条件
 - 下の「既存のブログ記事」「用意済みのテーマ」「Claude が考えたテーマ」「コラム」のどれとも検索意図が重ならないこと。言い換え、対象や場面を絞っただけ、道具の呼び方を変えただけも不可（例：「AI議事録の導入手順」があれば「ChatGPTで会議の議事録を要約する手順」も不可。「CTAボタンの設計」があれば「スマホのCTAボタンの置き場所」も不可）。案どうしも重ねない
@@ -352,6 +364,7 @@ export function validateCandidates(raw: unknown[], ctx: TopicContext, createdAt:
   const refs = titleRefs(ctx);
   const takenSlugs = new Set<string>([...ctx.existing.map((p) => p.slug), ...TOPICS.map((t) => t.slug), ...ctx.pool.map((t) => t.slug)]);
   const owned = new Map(ctx.owned);
+  const useWin = topicUseWindow(ctx);
 
   for (const item of raw) {
     const c = (item && typeof item === "object" ? item : {}) as Record<string, unknown>;
@@ -401,6 +414,12 @@ export function validateCandidates(raw: unknown[], ctx: TopicContext, createdAt:
         if (!best || d > best.d) best = { ref, d };
       }
       if (best && best.d >= TITLE_DICE_REJECT) reasons.push(`題名が${best.ref.where}「${best.ref.title}」と近い（${best.d.toFixed(2)}）`);
+    }
+    // 季節（記事になる頃に合わない題材は外す。季節の語が無い題材はいつでも通る）
+    if (title && !fitsUseWindow(seasonOf(topicSeasonText({ title, tags })).months, ctx.today, useWin)) {
+      const ss = seasonOf(topicSeasonText({ title, tags }));
+      const months = windowMonths(ctx.today, useWin);
+      reasons.push(`季節が合わない（${ss.words.join("・")}：${ss.months.join("・")}月。この題材は${months[0]}月〜${months[months.length - 1]}月ごろに記事になる）`);
     }
     const nk = normalizeKeyword(keyword);
     if (nk && owned.has(nk)) reasons.push(`検索語「${keyword}」は ${owned.get(nk)} が受け持つ`);

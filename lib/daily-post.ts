@@ -36,6 +36,7 @@ import {
   type StepRequest,
 } from "./daily-post-claude";
 import type { TopicsRunResult } from "./daily-post-topics";
+import { inSeason, seasonOf } from "./season-guard";
 
 export { callOptionsUntil, type CallOptions } from "./daily-post-claude";
 
@@ -251,9 +252,20 @@ export const topicSource = (t: Topic): "curated" | "auto" => ((t as Partial<Auto
  * exclude：今日すでに記事が検査で落ちたテーマと、この実行で試したテーマ（同じ日に同じテーマで書き直さない）。
  * 書けるテーマが無ければ null（以前は使い切ると、その場で Claude に1つ提案させていた。いまは lib/daily-post-topics.ts の補充）
  */
-export function pickTopic(existing: ExistingPost[], autoTopics: AutoTopic[] = [], exclude: ReadonlySet<string> = new Set()): Topic | null {
+function seasonRecord(existing: ExistingPost[], autoTopics: AutoTopic[] | null, today: string): Pick<RunResult, "seasonDeferred" | "seasonDeferredTitles"> {
+  const d = seasonDeferredTopics(existing, autoTopics ?? [], today);
+  return { seasonDeferred: d.length, seasonDeferredTitles: d.slice(0, 5).map((x) => x.title) };
+}
+
+export function pickTopic(
+  existing: ExistingPost[],
+  autoTopics: AutoTopic[] = [],
+  exclude: ReadonlySet<string> = new Set(),
+  today: string = todayStr(),
+): Topic | null {
   const usedSlugs = new Set(existing.map((p) => p.slug));
-  const available = TOPICS.filter((t) => !usedSlugs.has(t.slug) && !exclude.has(t.slug));
+  // 季節が合わない題材は飛ばすだけ（外さない・失敗にしない）。季節が来たらまた選ばれ、順番も変わらない
+  const available = TOPICS.filter((t) => !usedSlugs.has(t.slug) && !exclude.has(t.slug) && topicSelectable(t, today));
 
   if (available.length > 0) {
     // カテゴリをバランス良く選ぶ（記事数が少ないカテゴリを優先）
@@ -263,7 +275,23 @@ export function pickTopic(existing: ExistingPost[], autoTopics: AutoTopic[] = []
     return available[0];
   }
 
-  return unusedAutoTopics(existing, autoTopics).find((t) => !exclude.has(t.slug)) ?? null;
+  return unusedAutoTopics(existing, autoTopics).find((t) => !exclude.has(t.slug) && topicSelectable(t, today)) ?? null;
+}
+
+/**
+ * 季節の見張り（2026-12-08 から。lib/season-guard.ts）。題名＋タグの季節の語で判断する。
+ * 季節が合わない（季節の 14 日前より前）題材は、選ばず・数えない。作った日と書く日がずれるので、題材の生成でも同じ語を見る
+ */
+export const topicSeasonText = (t: Pick<Topic, "title" | "tags">) => [t.title, ...t.tags].join(" ");
+export const topicSelectable = (t: Pick<Topic, "title" | "tags">, today: string) => inSeason(seasonOf(topicSeasonText(t)).months, today);
+
+/** いま季節が合わないので飛ばしている題材（未使用のもの。数と題名を実行の記録に残す） */
+export function seasonDeferredTopics(existing: ExistingPost[], autoTopics: AutoTopic[], today: string = todayStr()): { slug: string; title: string; words: string[]; months: number[] }[] {
+  const usedSlugs = new Set(existing.map((p) => p.slug));
+  return [...TOPICS.filter((t) => !usedSlugs.has(t.slug)), ...unusedAutoTopics(existing, autoTopics)]
+    .map((t) => ({ t, s: seasonOf(topicSeasonText(t)) }))
+    .filter(({ s }) => !inSeason(s.months, today))
+    .map(({ t, s }) => ({ slug: t.slug, title: t.title, words: s.words, months: s.months }));
 }
 
 /** まだ記事になっていない Claude のテーマ（検索意図の確認が済み・外していないものだけ。一覧に足した順。同じ時刻なら一覧の順） */
@@ -283,9 +311,10 @@ export function pendingAutoTopics(existing: ExistingPost[], autoTopics: AutoTopi
 }
 
 /** まだ記事になっていないテーマの数（用意したテーマ＋確認の済んだ Claude のテーマ）。毎朝の補充の判断に使う */
-export function countUnusedTopics(existing: ExistingPost[], autoTopics: AutoTopic[]): number {
+export function countUnusedTopics(existing: ExistingPost[], autoTopics: AutoTopic[], today: string = todayStr()): number {
   const usedSlugs = new Set(existing.map((p) => p.slug));
-  return TOPICS.filter((t) => !usedSlugs.has(t.slug)).length + unusedAutoTopics(existing, autoTopics).length;
+  // 今日選べるものだけ数える（季節が合わないものを数えると、補充が止まって投稿が止まる）
+  return TOPICS.filter((t) => !usedSlugs.has(t.slug) && topicSelectable(t, today)).length + unusedAutoTopics(existing, autoTopics).filter((t) => topicSelectable(t, today)).length;
 }
 
 const DESCRIPTION_SCHEMA = {
@@ -527,6 +556,9 @@ export type RunResult = {
   failedAttempts?: FailedAttempt[];
   /** テーマが1つも残っていなかったため、この実行の中で補充したときの結果（記録は blog/runs/…-topics-…json。費用もそちら） */
   replenish?: { status: string; added: number; rejected: number; record?: string; reason?: string; costUsd?: number };
+  /** 季節が合わないため今日は飛ばした未使用の題材の数と題名（最大5）。外していない・季節が来たら選ばれる */
+  seasonDeferred?: number;
+  seasonDeferredTitles?: string[];
   /** 本文・説明文を書くモデル */
   model: string;
   /** Claude の呼び出しごとのモデル・止まり方・トークン・費用（本文と説明文。その場の補充は replenish の記録） */
@@ -586,14 +618,14 @@ export async function runDailyPost(opts: { store: PostStore; client?: Anthropic;
         }
       }
       const exclude = new Set([...failedToday, ...tried]);
-      topic = pickTopic(existing, [], exclude);
+      topic = pickTopic(existing, [], exclude, today);
       if (!topic) {
         // 一覧を読めなくても止めない（その場の補充に進む。補充は一覧を鍵つきで読み直してから足すので、今ある項目は消えない）
         autoTopics ??= await opts.store.readAutoTopics().catch((e) => {
           log(`Claude が考えたテーマの一覧を読めませんでした: ${e instanceof Error ? e.message : String(e)}`);
           return [] as AutoTopic[];
         });
-        topic = pickTopic(existing, autoTopics, exclude);
+        topic = pickTopic(existing, autoTopics, exclude, today);
       }
       if (!topic && !replenish) {
         // 用意したテーマも Claude のテーマも残っていない（ふだんは毎朝の topics の回が補充している）→ その場で1回だけ補充する
@@ -602,7 +634,7 @@ export async function runDailyPost(opts: { store: PostStore; client?: Anthropic;
         const r = await replenishTopics({ store: opts.store, client, call, existing, pool: autoTopics ?? [], trigger: "inline", log });
         replenish = { status: r.result.status, added: r.result.added.length, rejected: r.result.rejected.length, record: r.result.record, reason: r.result.reason, costUsd: r.result.costUsd };
         autoTopics = r.pool;
-        topic = pickTopic(existing, autoTopics, exclude);
+        topic = pickTopic(existing, autoTopics, exclude, today);
       }
       if (!topic) {
         if (failedAttempts.length === 0) {
@@ -658,6 +690,7 @@ export async function runDailyPost(opts: { store: PostStore; client?: Anthropic;
         descriptionChars: description.length,
         ...(failedAttempts.length > 0 ? { failedAttempts } : {}),
         ...(replenish ? { replenish } : {}),
+        ...seasonRecord(existing, autoTopics, today),
         ...trackSummary(track),
         durationMs: Date.now() - started,
       };
@@ -676,6 +709,7 @@ export async function runDailyPost(opts: { store: PostStore; client?: Anthropic;
       title: last?.title,
       failedAttempts,
       ...(replenish ? { replenish } : {}),
+      ...seasonRecord(existing, autoTopics, today),
       ...trackSummary(track),
       durationMs: Date.now() - started,
     };
