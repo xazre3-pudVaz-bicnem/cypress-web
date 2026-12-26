@@ -45,7 +45,7 @@ export const KATSUSHIKA_INDUSTRY4_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/column/katsushika-restaurant-meo", label: "葛飾区の飲食店のMEO対策", desc: "飲食業全般の実践ガイド" },
       { href: "/sns/instagram", label: "Instagram運用支援", desc: "写真主体の発信設計" },
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
@@ -87,7 +87,7 @@ export const KATSUSHIKA_INDUSTRY4_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/column/katsushika-restaurant-meo", label: "葛飾区の飲食店のMEO対策", desc: "飲食業全般の実践ガイド" },
       { href: "/column/tateishi-meo-shukyaku", label: "立石の店舗集客ガイド", desc: "せんべろエリアの戦略" },
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
@@ -211,10 +211,9 @@ export const KATSUSHIKA_INDUSTRY4_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/sns/instagram", label: "Instagram運用支援", desc: "作品発信の設計" },
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-shigyo-shukyaku", label: "葛飾区の士業・相談業の集客", desc: "相談の分野ごとのページ" },
-      { href: "/area/katsushika", label: "葛飾区のWeb集客", desc: "地図・検索・ホームページ" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
   },
@@ -253,7 +252,7 @@ export const KATSUSHIKA_INDUSTRY4_COLUMNS: ColumnTopicPage[] = [
       { q: "法人向け需要はどう獲得すればいいですか？", a: "個人向けページとは別に法人向け案内を用意し、一括購入や保守契約のメリットを明記してください。飲食店の出前用自転車などの継続需要が見込めます。" },
     ],
     related: [
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-local-store-ec", label: "葛飾区の商店・小売店の集客", desc: "店頭・地図・ネット販売" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
@@ -294,8 +293,8 @@ export const KATSUSHIKA_INDUSTRY4_COLUMNS: ColumnTopicPage[] = [
       { q: "在庫情報の更新はどのくらいの頻度が必要ですか？", a: "売約が発生次第、速やかに反映してください。古い在庫情報のまま問い合わせを受けると、信頼を大きく損ないます。" },
     ],
     related: [
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
-      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "在庫連携サイトの制作" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
+      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "3つの大きさと、費用の決まり方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-local-store-ec", label: "葛飾区の商店・小売店の集客", desc: "店頭・地図・ネット販売" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
@@ -379,7 +378,7 @@ export const KATSUSHIKA_INDUSTRY4_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/column/katsushika-komuten-reform", label: "葛飾区の工務店の集客", desc: "改装業者との連携先" },
-      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "施工事例の掲載設計" },
+      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "3つの大きさと、費用の決まり方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/shibamata-inbound-shukyaku", label: "柴又の観光客の集客", desc: "外国語の案内と地図" },
       { href: "/column/katsushika-local-store-ec", label: "商店・小売店のネット販売", desc: "小売業種の集客ノウハウ" },
@@ -422,7 +421,7 @@ export const KATSUSHIKA_INDUSTRY4_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/column/katsushika-komuten-reform", label: "葛飾区の工務店の集客", desc: "リフォーム業との連携" },
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-cleaning-service", label: "ハウスクリーニング・便利屋", desc: "住宅関連業種の集客ノウハウ" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },

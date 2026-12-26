@@ -205,9 +205,9 @@ const RELATED_LINKS = [
   { href: "/cases", label: "事例・実績", desc: "支援事例の紹介" },
   { href: "/faq", label: "よくある質問", desc: "ご利用前の疑問を解決" },
   { href: "/recruit", label: "採用情報", desc: "一緒に働く方を募集" },
-  { href: "/area/tokyo", label: "東京都の対応エリア", desc: "都内全域対応" },
-  { href: "/area/kanagawa", label: "神奈川の対応エリア", desc: "横浜・川崎など" },
-  { href: "/area/saitama", label: "埼玉の対応エリア", desc: "さいたま市ほか" },
+  { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
+  { href: "/area", label: "対応エリア", desc: "訪問できる地域と、オンラインの進め方" },
+  { href: "/area/saitama", label: "三郷・越谷・川口・草加の補助金", desc: "ホームページに使える制度と条件" },
 ];
 
 export default function PhilosophyPage() {

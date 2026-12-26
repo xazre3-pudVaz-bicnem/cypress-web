@@ -173,7 +173,6 @@ export const NEW_INDUSTRY2_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/aio", label: "AIO対策完全ガイド", desc: "AI検索最適化の全体像" },
       { href: "/seo", label: "SEO対策完全ガイド", desc: "SEO対策の基本" },
-      { href: "/area/tokyo/aio", label: "東京都のAI検索対策", desc: "AIに紹介されるために" },
       { href: "/contact", label: "士業のSEO・AIO相談", desc: "無料相談はこちら" },
     ],
   },

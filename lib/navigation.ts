@@ -94,7 +94,7 @@ export const SECONDARY_NAV: NavGroup[] = [
         { href: "/company/philosophy", label: "企業理念", en: "Philosophy" },
         { href: "/company/profile", label: "会社概要", en: "Profile" },
         { href: "/company/history", label: "沿革", en: "History" },
-        { href: "/company/area", label: "対応エリア", en: "Area" },
+        { href: "/area", label: "対応エリア", en: "Area" },
         { href: "/business", label: "事業内容", en: "Business" },
       ],
     },

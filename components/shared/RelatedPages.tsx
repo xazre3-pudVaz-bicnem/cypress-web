@@ -36,7 +36,11 @@ export default function RelatedPages({ links, heading = "関連ページ" }: Pro
                   <span className="block text-[14px] font-bold leading-[1.6] transition-colors group-hover:text-[var(--v2-blue)]">
                     <Phrase>{l.label}</Phrase>
                   </span>
-                  {l.desc && <span className="mt-1 block text-[12px] font-medium leading-[1.7] text-[var(--v2-ink-sub)]">{l.desc}</span>}
+                  {l.desc && (
+                    <span className="mt-1 block text-[12px] font-medium leading-[1.7] text-[var(--v2-ink-sub)]">
+                      <Phrase>{l.desc}</Phrase>
+                    </span>
+                  )}
                 </span>
                 <span aria-hidden className="mt-1 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-[var(--v2-blue)] text-white transition-transform duration-500 group-hover:translate-x-1">
                   <svg width="9" height="9" viewBox="0 0 10 10" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">

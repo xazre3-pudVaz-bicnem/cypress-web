@@ -81,8 +81,8 @@ export const KATSUSHIKA_INDUSTRY5_COLUMNS: ColumnTopicPage[] = [
       { q: "法人契約を増やすにはどうすればいいですか？", a: "月額プランや複数名利用プランを用意し、法人向け案内ページで明示してください。近隣企業への直接営業と組み合わせると効果的です。" },
     ],
     related: [
-      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "予約システム連携サイト" },
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
+      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "3つの大きさと、費用の決まり方" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-shigyo-shukyaku", label: "葛飾区の士業・相談業の集客", desc: "相談の分野ごとのページ" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
@@ -165,7 +165,7 @@ export const KATSUSHIKA_INDUSTRY5_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/column/katsushika-juku-shukyaku", label: "葛飾区の学習塾の生徒募集", desc: "教育サービス業の集客" },
-      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "信頼構築サイトの設計" },
+      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "3つの大きさと、費用の決まり方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-kaigo-shisetsu", label: "介護施設・訪問看護", desc: "子育て・介護サービスの集客" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
@@ -252,7 +252,7 @@ export const KATSUSHIKA_INDUSTRY5_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/column/katsushika-juku-shukyaku", label: "葛飾区の学習塾の生徒募集", desc: "習い事全般の集客設計" },
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
@@ -334,7 +334,7 @@ export const KATSUSHIKA_INDUSTRY5_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/column/katsushika-sougi-butsudan", label: "葛飾区の葬儀社の集客", desc: "配慮ある情報発信の考え方" },
-      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "配慮あるサイト設計" },
+      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "3つの大きさと、費用の決まり方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-clinic-shukyaku", label: "葛飾区のクリニックの集患", desc: "診療科別の情報の出し方" },
       { href: "/column/katsushika-pet-shop-trimming", label: "ペットショップ・トリミング", desc: "ペット関連業種の集客ノウハウ" },

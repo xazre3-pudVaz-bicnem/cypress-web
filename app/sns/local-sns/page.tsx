@@ -71,8 +71,8 @@ const relatedLinks = [
   { href: "/industries/beauty", label: "美容室のSNS集客", desc: "美容業界の事例" },
   { href: "/industries/clinic", label: "歯科のSNS集客", desc: "クリニック事例" },
   { href: "/industries/local-store", label: "小売店のSNS集客", desc: "店舗集客の事例" },
-  { href: "/area/tokyo", label: "東京のSNS集客", desc: "東京エリア対応" },
-  { href: "/area/nationwide", label: "大阪のSNS集客", desc: "大阪エリア対応" },
+  { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
+  { href: "/area", label: "対応エリア", desc: "訪問できる地域と、オンラインの進め方" },
 ];
 
 const contentItems = [

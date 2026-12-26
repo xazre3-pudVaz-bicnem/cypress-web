@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { CONTACT_EMAIL, CONTACT_HOURS, CONTACT_MAILTO } from "@/lib/contact";
 import { Phrase } from "@/components/ui/Phrase";
+import { Tail } from "@/components/ui/Tail";
 
 interface Props {
   heading?: string;
@@ -37,14 +38,18 @@ export default function PageContactCTA({
           </h2>
         </div>
         <div>
-          <p className="text-[14px] font-semibold leading-[2]">{body}</p>
+          <p className="text-[14px] font-semibold leading-[2]">
+            <Tail>{body}</Tail>
+          </p>
           <ul className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-[13px] font-bold">
             {["相談・お見積りは無料", "2営業日以内にお返事", "合わなければ、お断りいただけます"].map((t) => (
               <li key={t} className="flex items-center gap-2">
                 <svg aria-hidden width="14" height="14" viewBox="0 0 22 22" fill="none" className="shrink-0">
                   <path d="M4 11l5 5L18 6" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
-                {t}
+                <span>
+                  <Phrase>{t}</Phrase>
+                </span>
               </li>
             ))}
           </ul>

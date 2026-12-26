@@ -44,9 +44,8 @@ export const KATSUSHIKA_LEISURE_EDU_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/column/katsushika-restaurant-meo", label: "葛飾区の飲食店の集客", desc: "業態別に載せること" },
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
-      { href: "/area/katsushika", label: "葛飾区のWeb集客", desc: "地図・検索・ホームページ" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
   },
@@ -85,10 +84,9 @@ export const KATSUSHIKA_LEISURE_EDU_COLUMNS: ColumnTopicPage[] = [
       { q: "イベント風呂の告知はいつ行うべきですか？", a: "実施期間の開始前から告知し、期間限定であることを明確に伝えることで、来店の動機づけになります。" },
     ],
     related: [
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/sns/instagram", label: "Instagram運用支援", desc: "施設の魅力発信" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
-      { href: "/area/katsushika", label: "葛飾区のWeb集客", desc: "地図・検索・ホームページ" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
   },
@@ -220,7 +218,7 @@ export const KATSUSHIKA_LEISURE_EDU_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/column/katsushika-juku-shukyaku", label: "葛飾区の教室・塾の生徒募集", desc: "体験の申し込みを増やす" },
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
@@ -398,7 +396,7 @@ export const KATSUSHIKA_LEISURE_EDU_COLUMNS: ColumnTopicPage[] = [
       { q: "法人向けIT保守は個人向けと分けるべきですか？", a: "分けることを推奨します。法人は定期契約や優先対応といった異なるニーズを持つため、専用ページで対応範囲と料金プランを明確に示してください。" },
     ],
     related: [
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/ai", label: "AI活用支援", desc: "IT関連サービスとの連携" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-cleaning-service", label: "葛飾区の出張サービスの集客", desc: "清掃・鍵・引越し・修理" },

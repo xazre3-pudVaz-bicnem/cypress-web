@@ -1,0 +1,20 @@
+/** 地域のページ（場所と短い名前）。サイトマップと、サイト内の一覧（/sitemap）で使う。ページを足したら、ここにも足す */
+export const AREA_PAGES: { path: string; label: string }[] = [
+  { path: "/area", label: "対応エリア" },
+  { path: "/area/katsushika", label: "葛飾区の集客の相談先" },
+  { path: "/area/katsushika/web-design", label: "葛飾区のホームページ制作" },
+  { path: "/area/katsushika/web-design-subsidy", label: "葛飾区のホームページ作成費補助" },
+  { path: "/area/katsushika/start-business", label: "葛飾区で創業する人へ" },
+  { path: "/area/katsushika/startup-web-marketing", label: "開業するときの集客の準備" },
+  { path: "/area/tokyo", label: "東京23区のホームページ補助金" },
+  { path: "/area/adachi", label: "足立区のホームページ補助金" },
+  { path: "/area/edogawa", label: "江戸川区のホームページ助成金" },
+  { path: "/area/arakawa", label: "荒川区のホームページ補助金" },
+  { path: "/area/koto", label: "江東区のホームページ補助金" },
+  { path: "/area/sumida", label: "墨田区で使える補助金" },
+  { path: "/area/taito", label: "台東区のホームページ助成金" },
+  { path: "/area/toshima", label: "豊島区のホームページ補助金" },
+  { path: "/area/kita", label: "北区で使える補助金" },
+  { path: "/area/chiba", label: "松戸市・柏市のホームページ補助金" },
+  { path: "/area/saitama", label: "三郷・越谷・川口・草加の補助金" },
+];

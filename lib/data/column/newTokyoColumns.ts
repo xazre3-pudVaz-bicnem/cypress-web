@@ -46,7 +46,7 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
       { href: "/company/about-cypress", label: "株式会社サイプレスについて詳しく見る", desc: "会社の詳細情報" },
       { href: "/company/profile", label: "会社概要を見る", desc: "設立情報・所在地" },
       { href: "/services", label: "全サービスを見る", desc: "サービス一覧" },
-      { href: "/area/tokyo", label: "東京都の対応エリアを見る", desc: "東京都でのサービス" },
+      { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
       { href: "/contact", label: "無料相談・問い合わせ", desc: "お気軽にご相談ください" },
     ],
   },
@@ -93,7 +93,6 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "東京のSEO対策支援" },
-      { href: "/area/tokyo/seo", label: "東京都のSEO対策ページ", desc: "東京特化SEO" },
       { href: "/column/how-to-choose-seo-company-guide", label: "SEO会社の選び方", desc: "比べ方と契約前の確認" },
       { href: "/contact", label: "東京のSEO対策を相談する", desc: "無料相談はこちら" },
     ],
@@ -137,7 +136,6 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/area/tokyo/meo", label: "東京都のMEO対策ページ", desc: "東京特化MEO" },
       { href: "/meo/ranking", label: "MEOの順位が上がらないとき", desc: "順位の決まり方と、見直す順番" },
       { href: "/contact", label: "東京のMEO対策を相談する", desc: "無料相談はこちら" },
     ],
@@ -185,7 +183,7 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/services", label: "サービス一覧を見る", desc: "全6サービスの詳細" },
-      { href: "/area/tokyo", label: "東京都の対応エリアを見る", desc: "東京での支援実績" },
+      { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
       { href: "/meo/store-marketing", label: "店舗集客の方法", desc: "地図・SNS・LINE・チラシの役割" },
       { href: "/contact", label: "東京のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
@@ -228,9 +226,9 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
       { q: "葛飾区で対面でWeb集客の相談ができますか？", a: "はい。株式会社サイプレスは東京都葛飾区に拠点があるため、葛飾区・周辺エリアへの訪問相談が可能です。まずはメールにてご連絡ください。" },
     ],
     related: [
-      { href: "/area/katsushika", label: "葛飾区の集客支援を見る", desc: "葛飾区特化ページ" },
-      { href: "/area/adachi", label: "足立区の集客支援を見る", desc: "足立区特化ページ" },
-      { href: "/area/edogawa", label: "江戸川区の集客支援を見る", desc: "江戸川区特化ページ" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
+      { href: "/area/adachi", label: "足立区のホームページ補助金", desc: "相談・申請・報告の順番" },
+      { href: "/area/edogawa", label: "江戸川区のホームページ助成金", desc: "作って支払ったあとの申請" },
       { href: "/company/about-cypress", label: "株式会社サイプレスについて", desc: "葛飾区の会社概要" },
       { href: "/contact", label: "東京東部エリアのWeb集客を相談する", desc: "無料相談はこちら" },
       { href: "/column/tateishi-meo-shukyaku", label: "立石の店舗集客ガイド", desc: "エリア別の集客戦略" },
@@ -276,7 +274,6 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/aio", label: "AIO対策サービスを見る", desc: "東京のAI検索対策支援" },
-      { href: "/area/tokyo/aio", label: "東京都のAIO対策ページ", desc: "東京特化AIO" },
       { href: "/aio/answer-engine-optimization", label: "AIO・AEO・GEO・LLMOの違い", desc: "言葉の意味と、見積もりの見方" },
       { href: "/contact", label: "東京のAIO対策を相談する", desc: "無料相談はこちら" },
     ],
@@ -316,7 +313,6 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "SEO特化ホームページ制作" },
-      { href: "/area/tokyo/web-design", label: "東京都のホームページ制作ページ", desc: "東京特化Web制作" },
       { href: "/contact", label: "東京のホームページ制作を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -355,7 +351,7 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo/local-seo", label: "ローカルSEOサービスを見る", desc: "東京の地域SEO対策" },
-      { href: "/area/tokyo", label: "東京都の対応エリアを見る", desc: "東京23区対応" },
+      { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
       { href: "/column/area-page-local-seo", label: "エリアページのローカルSEOを読む", desc: "エリアページ設計の実践" },
       { href: "/contact", label: "東京のローカルSEOを相談する", desc: "無料相談はこちら" },
     ],
@@ -475,7 +471,7 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/faq", label: "よくある質問ページを見る", desc: "さらに詳しいFAQ" },
       { href: "/company/about-cypress", label: "株式会社サイプレスについて", desc: "会社詳細" },
-      { href: "/area/tokyo", label: "東京都の対応エリアを見る", desc: "東京での支援内容" },
+      { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
       { href: "/contact", label: "東京のWebマーケティングを相談する", desc: "無料相談はこちら" },
     ],
   },

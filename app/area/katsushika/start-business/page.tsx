@@ -327,7 +327,7 @@ export default function Page() {
           links={[
             { href: "/area/katsushika/startup-web-marketing", label: "開業するときの集客の準備", desc: "いつ・何を・どの順番で" },
             { href: "/area/katsushika/web-design-subsidy", label: "ホームページ作成費補助", desc: "金額・対象・申請の順番" },
-            { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "作る内容と進め方" },
+            { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "3つの大きさと、費用の決まり方" },
             { href: "/partner/katsushika-startup", label: "販売パートナー制度", desc: "開業したばかりの方の、もう1つの収入" },
           ]}
         />

@@ -42,7 +42,7 @@ export const NEW_KATSUSHIKA_WEB_DESIGN_COLUMNS: ColumnTopicPage[] = [
       { q: "葛飾区で対面相談できる制作会社を探しています。", a: "株式会社サイプレス（葛飾区亀有3-16-14-201）は、亀有・金町・新小岩・柴又・立石など葛飾区内全域への訪問相談に無料で対応しています。info@cypress-all.co.jpまたはお問い合わせフォームからご連絡ください。" },
     ],
     related: [
-      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "サイプレスの制作サービス" },
+      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "3つの大きさと、費用の決まり方" },
       { href: "/web-design/maintenance", label: "保守・運用サポートとは", desc: "公開後の管理体制" },
       { href: "/cases", label: "ホームページ制作の事例", desc: "自社とお客様のサイトの事例" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "相見積もりも歓迎" },
@@ -91,9 +91,8 @@ export const NEW_KATSUSHIKA_WEB_DESIGN_COLUMNS: ColumnTopicPage[] = [
       { q: "亀有・金町・新小岩への訪問打ち合わせは可能ですか？", a: "はい。株式会社サイプレスは葛飾区亀有に拠点があり、亀有・金町・新小岩へはいずれも短時間で伺えます。店舗を拝見しながらの打ち合わせが可能で、交通費は基本的にいただいていません。" },
     ],
     related: [
-      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "制作の流れ・無料お見積りのご案内" },
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップで上位表示" },
-      { href: "/area/katsushika/seo", label: "葛飾区のSEO対策", desc: "地域キーワードで上位表示" },
+      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "3つの大きさと、費用の決まり方" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "訪問打ち合わせに対応" },
       { href: "/column/kanamachi-meo-shukyaku", label: "金町の店舗集客ガイド", desc: "エリア別の集客戦略" },
       { href: "/column/shinkoiwa-meo-shukyaku", label: "新小岩の店舗集客ガイド", desc: "エリア別の集客戦略" },
@@ -141,7 +140,7 @@ export const NEW_KATSUSHIKA_WEB_DESIGN_COLUMNS: ColumnTopicPage[] = [
       { q: "リニューアルの相談だけでも大丈夫ですか？", a: "はい、無料です。現サイトのURLをお知らせいただければ、簡易診断のうえで「リニューアルすべきか、部分改修で十分か」を率直にお伝えします。葛飾区内は訪問相談にも対応しています。" },
     ],
     related: [
-      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "リニューアルも対応" },
+      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "3つの大きさと、費用の決まり方" },
       { href: "/web-design/page-speed", label: "表示速度の改善", desc: "高速化の技術解説" },
       { href: "/web-design/mobile-friendly", label: "スマホ対応サイト", desc: "モバイル最適化の基礎" },
       { href: "/column/katsushika-web-design-company-guide", label: "葛飾区の制作会社の選び方", desc: "失敗しない選定基準" },
@@ -191,7 +190,7 @@ export const NEW_KATSUSHIKA_WEB_DESIGN_COLUMNS: ColumnTopicPage[] = [
       { q: "葛飾区で創業予定です。相談だけでも可能ですか？", a: "はい、無料です。開業準備の段階から、Web集客全体の優先順位・予算配分のご相談に対応しています。葛飾区内への訪問相談も可能ですので、お気軽にご連絡ください。" },
     ],
     related: [
-      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "制作の流れ・無料お見積りのご案内" },
+      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "3つの大きさと、費用の決まり方" },
       { href: "/area/katsushika/start-business", label: "葛飾区で起業・創業する方へ", desc: "開業準備の総合ガイド" },
       { href: "/area/katsushika/startup-web-marketing", label: "葛飾区の創業Web集客ガイド", desc: "GBP・SEO・MEOの優先順位" },
       { href: "/area/katsushika/web-design-subsidy", label: "葛飾区のHP制作・補助金活用", desc: "補助金活用の進め方" },

@@ -206,8 +206,8 @@ const relatedLinks = [
   { href: "/checklist/website-redesign", label: "Web制作チェックリスト", desc: "制作前の確認項目一覧" },
   { href: "/seo/technical-seo", label: "テクニカルSEO", desc: "制作段階のSEO設計" },
   { href: "/seo/structured-data", label: "構造化データ実装", desc: "JSON-LD・Schema.org設定" },
-  { href: "/area/tokyo", label: "東京のWeb制作", desc: "東京エリアの制作対応" },
-  { href: "/area/katsushika", label: "葛飾区のWeb制作", desc: "葛飾区エリアの制作対応" },
+  { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
+  { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
   { href: "/company", label: "サイプレスについて", desc: "会社概要・代表者情報" },
   { href: "/cases", label: "制作事例", desc: "自社とお客様のサイトの事例" },
 ];

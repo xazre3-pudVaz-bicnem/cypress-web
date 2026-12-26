@@ -24,6 +24,33 @@ const MERGED: Record<string, string> = {
   "/column/katsushika-startup-web-design": "/area/katsushika/startup-web-marketing",
   "/column/katsushika-startup-google-business-profile": "/area/katsushika/startup-web-marketing",
   "/area/tokyo/katsushika/startup-revenue-streams": "/partner/katsushika-startup",
+  // 対応エリア（2026-12-27）。区の名前だけを替えた短いページ（区×サービスの22枚）と、神奈川・全国・会社案内の中の対応エリアを、
+  // サービスのページと、区や市の公式の案内で書き直した地域のページにまとめた。文章は lib/data/areaGuides/
+  "/area/tokyo/meo": "/meo",
+  "/area/tokyo/seo": "/seo",
+  "/area/tokyo/aio": "/aio",
+  "/area/tokyo/web-design": "/web-design",
+  "/area/katsushika/meo": "/area/katsushika",
+  "/area/katsushika/seo": "/area/katsushika",
+  "/area/adachi/meo": "/area/adachi",
+  "/area/adachi/seo": "/area/adachi",
+  "/area/adachi/web-design": "/area/adachi",
+  "/area/edogawa/meo": "/area/edogawa",
+  "/area/edogawa/seo": "/area/edogawa",
+  "/area/sumida/meo": "/area/sumida",
+  "/area/sumida/seo": "/area/sumida",
+  "/area/chiba/meo": "/area/chiba",
+  "/area/chiba/seo": "/area/chiba",
+  "/area/saitama/meo": "/area/saitama",
+  "/area/saitama/seo": "/area/saitama",
+  "/area/kanagawa": "/area",
+  "/area/kanagawa/meo": "/area",
+  "/area/kanagawa/seo": "/area",
+  "/area/nationwide": "/area",
+  "/area/nationwide/meo": "/area",
+  "/area/nationwide/seo": "/area",
+  "/area/nationwide/web-design": "/area",
+  "/company/area": "/area",
   // 同じ題材を、コラム・ガイド・ナレッジ・サービスのページで何度も書いていた（2026-12-26）。
   // 題材ごとに、いちばん詳しいページを1つ残して、そこへまとめる
   // Googleマップ（MEO）
@@ -343,9 +370,9 @@ const MERGED: Record<string, string> = {
   "/column/tokyo-aio-ai-search-strategy": "/area/tokyo/aio",
   "/column/aio-strategy-tokyo-small-business": "/area/tokyo/aio",
   "/column/tokyo-seo-company-selection-guide": "/column/how-to-choose-seo-company-guide",
-  "/column/tokyo-web-marketing-five-strategies": "/area/tokyo",
-  "/column/tokyo-small-business-web-marketing": "/area/tokyo",
-  "/column/tokyo-web-marketing-qa-guide": "/area/tokyo",
+  "/column/tokyo-web-marketing-five-strategies": "/column/web-marketing-basics-for-sme",
+  "/column/tokyo-small-business-web-marketing": "/column/web-marketing-basics-for-sme",
+  "/column/tokyo-web-marketing-qa-guide": "/column/web-marketing-basics-for-sme",
   // 「MEO対策会社の選び方」が2本あった
   "/column/meo-agency-selection-guide": "/column/how-to-choose-meo-agency-guide",
   // 初期の短いコラム（lib/data/columns.ts）。同じテーマのより詳しいコラムと内容が重なり、評価を食い合っていた

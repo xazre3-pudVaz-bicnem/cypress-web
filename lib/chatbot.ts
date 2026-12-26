@@ -42,7 +42,7 @@ const LINKABLE_PAGES: { path: string; label: string }[] = [
   { path: "/process", label: "ご支援の流れ" },
   { path: "/faq", label: "よくある質問" },
   { path: "/company/profile", label: "会社概要" },
-  { path: "/company/area", label: "対応エリア" },
+  { path: "/area", label: "対応エリア" },
   { path: "/recruit", label: "採用情報" },
   { path: "/agent", label: "代理店募集" },
   { path: "/business", label: "事業内容（Webマーケティング・軽貨物・太陽光・給湯器・畳）" },

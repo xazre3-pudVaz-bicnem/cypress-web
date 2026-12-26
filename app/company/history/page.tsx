@@ -105,7 +105,7 @@ const relatedLinks = [
   { href: "/company/philosophy", label: "経営理念", desc: "サイプレスのミッション・ビジョン" },
   { href: "/company/value", label: "私たちの価値観", desc: "大切にしていること" },
   { href: "/company/support-policy", label: "サポートポリシー", desc: "支援方針・対応体制" },
-  { href: "/company/area", label: "アクセス・所在地", desc: "葛飾区・全国対応" },
+  { href: "/area", label: "対応エリア", desc: "訪問できる地域と、オンラインの進め方" },
   { href: "/services", label: "サービス一覧", desc: "提供サービス全体" },
   { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示の仕組み" },

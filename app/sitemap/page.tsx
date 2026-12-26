@@ -6,6 +6,7 @@ import Footer from "@/components/layout/Footer";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import { Phrase } from "@/components/ui/Phrase";
 import { INDUSTRY_GUIDES, MEO_GUIDES } from "@/lib/data/industryGuides";
+import { AREA_PAGES } from "@/lib/data/areaGuides";
 import { ALL_MEO_GUIDES } from "@/lib/data/meoGuides";
 import { problemPages } from "@/lib/data/problemPages";
 import { goalPages } from "@/lib/data/goalPages";
@@ -45,7 +46,7 @@ const sections: SitemapSection[] = [
       { href: "/business", label: "事業内容" },
       { href: "/company/value", label: "サービスの価値" },
       { href: "/company/support-policy", label: "サポートポリシー" },
-      { href: "/company/area", label: "アクセス" },
+      { href: "/area", label: "対応エリアと事務所の場所" },
     ],
   },
   {
@@ -152,19 +153,10 @@ const sections: SitemapSection[] = [
     ],
   },
   {
-    heading: "対応エリア",
+    heading: "地域ごとの案内",
     headingEn: "Area",
     links: [
-      { href: "/area", label: "対応エリア一覧" },
-      { href: "/area/tokyo", label: "東京都" },
-      { href: "/area/katsushika", label: "葛飾区" },
-      { href: "/area/chiba", label: "千葉県" },
-      { href: "/area/saitama", label: "埼玉県" },
-      { href: "/area/adachi", label: "足立区" },
-      { href: "/area/edogawa", label: "江戸川区" },
-      { href: "/area/sumida", label: "墨田区" },
-      { href: "/area/kanagawa", label: "神奈川県" },
-      { href: "/area/nationwide", label: "全国対応" },
+      ...AREA_PAGES.filter((p) => p.path !== "/area").map((p) => ({ href: p.path, label: p.label })),
     ],
   },
   {

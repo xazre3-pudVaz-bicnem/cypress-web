@@ -53,6 +53,7 @@ import {
 import { currentPath } from "./data/consolidatedPages";
 import { INDUSTRY_GUIDES, MEO_GUIDES } from "./data/industryGuides";
 import { ALL_MEO_GUIDES } from "./data/meoGuides";
+import { areaGuides } from "./data/areaGuides/all";
 import { PRIORITY_PAGES } from "./data/priorityPages";
 import { SEO_KEYWORD_MAP } from "./data/seoKeywordMap";
 import { SEARCH_CONSOLE_PRIORITY_PAGES } from "./data/seoPriorityPages";
@@ -193,7 +194,7 @@ export async function buildTopicContext(existing: ExistingPost[], pool: AutoTopi
     owned.set(k, owner);
     if (show) ownedForPrompt.push(`- ${kw} → ${owner}`);
   };
-  for (const g of [...INDUSTRY_GUIDES.map((x) => x.guide), ...MEO_GUIDES, ...ALL_MEO_GUIDES]) for (const kw of g.keywords) own(kw, g.path, true);
+  for (const g of [...INDUSTRY_GUIDES.map((x) => x.guide), ...MEO_GUIDES, ...ALL_MEO_GUIDES, ...areaGuides(todayStr())]) for (const kw of g.keywords) own(kw, g.path, true);
   for (const p of SEO_KEYWORD_MAP) for (const kw of [p.primaryKeyword, ...p.secondaryKeywords]) own(kw, p.url, true);
   for (const p of PRIORITY_PAGES) for (const kw of [p.primaryKeyword, ...p.secondaryKeywords, ...p.searchConsoleQueries]) own(kw, p.url, true);
   for (const p of SEARCH_CONSOLE_PRIORITY_PAGES) for (const kw of p.targetQueries) own(kw, p.url.replace(SITE.url, "") || "/", true);

@@ -69,8 +69,8 @@ const relatedLinks = [
   { href: "/industries/clinic", label: "歯科医院向け", desc: "歯科のSNS運用" },
   { href: "/industries/construction", label: "建設・リフォーム向け", desc: "施工事例の発信" },
   { href: "/industries/local-store", label: "小売・EC向け", desc: "商品訴求の方法" },
-  { href: "/area/tokyo", label: "東京エリア", desc: "東京の集客支援" },
-  { href: "/area/nationwide", label: "大阪エリア", desc: "大阪の集客支援" },
+  { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
+  { href: "/area", label: "対応エリア", desc: "訪問できる地域と、オンラインの進め方" },
   { href: "/contact", label: "無料相談", desc: "タグ戦略の相談" },
 ];
 

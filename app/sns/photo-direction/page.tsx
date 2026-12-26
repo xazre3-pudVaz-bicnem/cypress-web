@@ -70,8 +70,8 @@ const relatedLinks = [
   { href: "/industries/construction", label: "建設・リフォームのSNS", desc: "施工写真・ドローン" },
   { href: "/industries", label: "フィットネスのSNS", desc: "トレーニング写真" },
   { href: "/services/web-design", label: "ブランディングとは", desc: "ビジュアルブランド設計" },
-  { href: "/area/tokyo", label: "東京のSNS集客", desc: "東京エリア対応" },
-  { href: "/area/nationwide", label: "大阪のSNS集客", desc: "大阪エリア対応" },
+  { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
+  { href: "/area", label: "対応エリア", desc: "訪問できる地域と、オンラインの進め方" },
 ];
 
 const contentItems = [

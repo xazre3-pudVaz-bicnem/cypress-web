@@ -57,8 +57,8 @@ export interface BusinessGuide {
   checkedAt: string;
   /** よくある質問の見出し（省くと label から作る） */
   faqHeading?: string;
-  /** サービスのページだけ：構造化データの Service（名前と種類） */
-  service?: { name: string; serviceType: string };
+  /** サービスのページだけ：構造化データの Service（名前と種類。area は「東京都葛飾区」のように、対応する地域をしぼるときだけ） */
+  service?: { name: string; serviceType: string; area?: string };
   related: { href: string; label: string; desc: string }[];
   cta: { heading: string; body: string; href?: string; label?: string; note?: string };
 }

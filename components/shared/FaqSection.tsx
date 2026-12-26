@@ -1,5 +1,6 @@
 import FaqList from "@/components/shared/FaqList";
 import { Phrase, phrases } from "@/components/ui/Phrase";
+import { splitTail } from "@/components/ui/Tail";
 
 interface FaqItem {
   q: string;
@@ -46,7 +47,7 @@ export default function FaqSection({ items, heading = "よくある質問", bgCo
             <Phrase>{heading}</Phrase>
           </h2>
         </div>
-        <FaqList items={items.map((i) => ({ parts: phrases(i.q), a: i.a }))} />
+        <FaqList items={items.map((i) => ({ parts: phrases(i.q), a: splitTail(i.a) }))} />
       </div>
     </section>
   );

@@ -141,7 +141,7 @@ const relatedLinks = [
   { href: "/industries/clinic", label: "クリニックのWeb制作", desc: "医療機関のWordPress活用" },
   { href: "/industries/construction", label: "建設業のWeb制作", desc: "施工事例の定期追加" },
   { href: "/industries/real-estate", label: "不動産のWeb制作", desc: "物件情報の頻繁な更新" },
-  { href: "/area/tokyo", label: "東京のWeb制作", desc: "東京エリアのWordPress制作" },
+  { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
   { href: "/contact", label: "無料相談", desc: "WordPress制作のご相談" },
 ];
 

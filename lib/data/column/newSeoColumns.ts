@@ -111,7 +111,7 @@ export const NEW_SEO_COLUMNS: ColumnTopicPage[] = [
       { href: "/seo", label: "SEO対策サービスの詳細を見る", desc: "ページ構成からSEO設計まで" },
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "SEOを考慮した制作プロセス" },
       { href: "/column/sme-seo-internal-design", label: "中小企業のSEO内部設計コラムを読む", desc: "内部SEOの基礎" },
-      { href: "/area/katsushika", label: "葛飾区の地域SEO対策を見る", desc: "地域特化ページの実例" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "SEOに強いサイト制作の相談をする", desc: "ページ構成から設計まで" },
     ],
   },
@@ -213,7 +213,7 @@ export const NEW_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "ページ設計から改善まで" },
       { href: "/column/seo-strong-homepage-structure", label: "SEOに強いホームページのページ構成を読む", desc: "サイト全体の設計" },
-      { href: "/area/katsushika", label: "葛飾区の地域SEO対策ページを見る", desc: "地域ページの実例" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "SEO設計の無料相談をする", desc: "下層ページ設計の診断" },
     ],
   },
@@ -260,7 +260,7 @@ export const NEW_SEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/area/katsushika", label: "葛飾区のSEO・MEO対策ページを見る", desc: "地域ページの実例" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "地域SEOの無料相談をする", desc: "ローカルSEO戦略の相談" },
     ],
   },

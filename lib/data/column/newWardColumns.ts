@@ -39,8 +39,8 @@ export const NEW_WARD_COLUMNS: ColumnTopicPage[] = [
       { q: "荒川区のMEO対策・SEO対策の相談はどこにすればいいですか？", a: "株式会社サイプレス（info@cypress-all.co.jp）にご相談ください。荒川区を含む東京東部エリアのMEO・SEO対策を専門に支援しています。初回相談は無料です。" },
     ],
     related: [
-      { href: "/area/katsushika", label: "葛飾区のサービスページ", desc: "拠点エリアのサービス" },
-      { href: "/area/adachi", label: "足立区の集客支援", desc: "SEO・MEO・ホームページ制作" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
+      { href: "/area/adachi", label: "足立区のホームページ補助金", desc: "相談・申請・報告の順番" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
       { href: "/contact", label: "荒川区のMEO・SEO無料相談", desc: "訪問対応でのご相談" },
     ],
@@ -83,8 +83,8 @@ export const NEW_WARD_COLUMNS: ColumnTopicPage[] = [
       { q: "江東区のMEO対策で口コミを増やすには？", a: "サービス提供後に口コミ依頼のQRコードを手渡しする・LINE公式アカウントで定期的にお願いする・店内にGoogleマップ口コミ用QRコードを掲示するなどの施策が効果的です。江東区は口コミの影響力が強いエリアです。" },
     ],
     related: [
-      { href: "/area/edogawa", label: "江戸川区のサービスページ", desc: "隣接エリアのサービス" },
-      { href: "/area/adachi", label: "足立区の集客支援", desc: "SEO・MEO・ホームページ制作" },
+      { href: "/area/edogawa", label: "江戸川区のホームページ助成金", desc: "作って支払ったあとの申請" },
+      { href: "/area/adachi", label: "足立区のホームページ補助金", desc: "相談・申請・報告の順番" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "江東区の無料相談", desc: "訪問対応でのご相談" },
     ],
@@ -127,7 +127,7 @@ export const NEW_WARD_COLUMNS: ColumnTopicPage[] = [
       { q: "台東区の飲食店でGoogleマップの口コミを増やすには？", a: "テーブルにGoogleマップQRコードを設置・会計時に口コミ依頼カードを手渡し・LINE公式アカウントでリピーターへの口コミ依頼が効果的です。観光客が多いエリアは滞在時に口コミを書いてもらいやすい特性があります。" },
     ],
     related: [
-      { href: "/area/adachi", label: "足立区の集客支援", desc: "SEO・MEO・ホームページ制作" },
+      { href: "/area/adachi", label: "足立区のホームページ補助金", desc: "相談・申請・報告の順番" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
       { href: "/contact", label: "台東区の無料相談", desc: "訪問対応でのご相談" },
     ],
@@ -170,8 +170,8 @@ export const NEW_WARD_COLUMNS: ColumnTopicPage[] = [
       { q: "北区の飲食店のGBP口コミを効率よく集めるには？", a: "レシートや名刺にGoogleマップ口コミQRコードを印刷する・テーブルにQRポップを設置する・常連客にLINE公式アカウント経由でお願いする方法が効果的です。赤羽は常連客が多いエリアなので口コミ依頼の成功率が高い傾向があります。" },
     ],
     related: [
-      { href: "/area/adachi", label: "足立区のサービスページ", desc: "隣接エリアのサービス" },
-      { href: "/area/arakawa", label: "荒川区の集客支援", desc: "SEO・MEO・ホームページ制作" },
+      { href: "/area/adachi", label: "足立区のホームページ補助金", desc: "相談・申請・報告の順番" },
+      { href: "/area/arakawa", label: "荒川区のホームページ補助金", desc: "申請の書類と、対象になる費用" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "北区の無料相談", desc: "訪問対応でのご相談" },
     ],
@@ -214,7 +214,7 @@ export const NEW_WARD_COLUMNS: ColumnTopicPage[] = [
       { q: "池袋エリアのMEO対策で最低どのくらいの期間が必要ですか？", a: "池袋は競合が多いため、効果が見え始めるまで3〜6ヶ月が目安です。ただし複合キーワードや口コミ施策次第では2〜3ヶ月で順位変動が見られることもあります。継続的な取り組みが重要です。" },
     ],
     related: [
-      { href: "/area/kita", label: "北区の集客支援", desc: "SEO・MEO・ホームページ制作" },
+      { href: "/area/kita", label: "北区で使える補助金", desc: "制作だけの補助が無いときの進め方" },
       { href: "/meo/ranking", label: "MEOの順位が上がらないとき", desc: "順位の決まり方と、見直す順番" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "豊島区の無料相談", desc: "訪問対応でのご相談" },

@@ -43,7 +43,7 @@ export const KATSUSHIKA_AREA_DEEPDIVE_COLUMNS: ColumnTopicPage[] = [
       { q: "地域行事への参加は集客に効果がありますか？", a: "直接的な集客効果に加え、地域住民からの信頼構築に寄与します。GBPの投稿やSNSでの発信を通じて、地域に根ざした店舗としての印象を強められます。" },
     ],
     related: [
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/column/tateishi-meo-shukyaku", label: "立石の店舗集客ガイド", desc: "隣接エリアの戦略" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "四つ木は訪問対応可" },
       { href: "/column/kameari-meo-shukyaku", label: "亀有の店舗集客ガイド", desc: "エリア別の集客戦略" },
@@ -91,7 +91,7 @@ export const KATSUSHIKA_AREA_DEEPDIVE_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/column/shinkoiwa-meo-shukyaku", label: "新小岩の店舗集客ガイド", desc: "近接エリアの戦略" },
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "新宿・奥戸は訪問対応可" },
       { href: "/column/kanamachi-meo-shukyaku", label: "金町の店舗集客ガイド", desc: "エリア別の集客戦略" },
       { href: "/column/shibamata-inbound-shukyaku", label: "柴又の観光集客・インバウンド", desc: "エリア別の集客戦略" },
@@ -138,7 +138,7 @@ export const KATSUSHIKA_AREA_DEEPDIVE_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/column/kanamachi-meo-shukyaku", label: "金町の店舗集客ガイド", desc: "隣接エリアの戦略" },
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "水元エリアは訪問対応可" },
       { href: "/column/shinkoiwa-meo-shukyaku", label: "新小岩の店舗集客ガイド", desc: "エリア別の集客戦略" },
       { href: "/column/shibamata-inbound-shukyaku", label: "柴又の観光集客・インバウンド", desc: "エリア別の集客戦略" },

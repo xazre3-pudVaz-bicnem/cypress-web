@@ -278,9 +278,9 @@ const relatedLinks = [
   { href: "/process/consultation", label: "ご利用の流れ", desc: "相談〜契約の流れ" },
   { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
   { href: "/faq/seo-basics", label: "SEO基本FAQ", desc: "よくある質問" },
-  { href: "/area/tokyo", label: "東京都対応エリア", desc: "東京23区・全域" },
-  { href: "/area/kanagawa", label: "神奈川県対応エリア", desc: "横浜・川崎など" },
-  { href: "/area/saitama", label: "埼玉県対応エリア", desc: "さいたま市など" },
+  { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
+  { href: "/area", label: "対応エリア", desc: "訪問できる地域と、オンラインの進め方" },
+  { href: "/area/saitama", label: "三郷・越谷・川口・草加の補助金", desc: "ホームページに使える制度と条件" },
 ];
 
 export default function ValuePage() {

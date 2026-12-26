@@ -316,7 +316,8 @@ export default function Page() {
 
         <RelatedPages
           links={[
-            { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "作る内容と進め方" },
+            { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "3つの大きさと、費用の決まり方" },
+            { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "事務所がほかの区にある人は、こちらで" },
             { href: "/area/katsushika/start-business", label: "葛飾区で起業・開業する人の手引き", desc: "創業塾・融資・届出" },
             { href: "/area/katsushika/startup-web-marketing", label: "開業するときの集客の準備", desc: "いつ・何を・どの順番で" },
             { href: "/cases", label: "ホームページ制作の事例", desc: "自社で運営する4つのサイト" },

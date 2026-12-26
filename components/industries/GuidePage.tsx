@@ -11,27 +11,33 @@ import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import { CompareTable, FactRows, GuideHero, GuideSection, LinkRows, MarkList, SourceList, StepList } from "@/components/area/GuideParts";
 import CopyButton from "@/components/ui/CopyButton";
 import { Phrase } from "@/components/ui/Phrase";
+import { Tail } from "@/components/ui/Tail";
 import type { BusinessGuide, GuideBlock } from "@/lib/data/industryGuides/types";
 import { pageMetadata } from "@/lib/pageMetadata";
 
 const SITE_URL = "https://www.cypress-all.co.jp";
 const LINK = /(\[[^\]]+\]\([^)\s]+\))/g;
 
-/** 文章の中の [文字](/リンク先)・[文字](#同じページの場所) だけをリンクにする */
-function Rich({ text }: { text: string }) {
+/** 文章の中の [文字](/リンク先)・[文字](#同じページの場所) だけをリンクにする。表の欄など短い文では short を付けて、語の途中で折り返さないようにする */
+function Rich({ text, short = false }: { text: string; short?: boolean }) {
+  const parts = text.split(LINK);
+  const plain = (s: string, key: number) => (short ? <Phrase key={key}>{s}</Phrase> : key === parts.length - 1 ? <Tail key={key}>{s}</Tail> : s);
   return (
     <>
-      {text.split(LINK).map((part, i) => {
+      {parts.map((part, i) => {
         const m = /^\[([^\]]+)\]\(([^)\s]+)\)$/.exec(part);
-        if (!m) return part;
-        const className = "font-bold text-[var(--v2-blue)] underline underline-offset-4 hover:no-underline";
+        if (!m) return plain(part, i);
+        // 「くわしく」のような短いリンクは、途中で折り返さない。塊（.ib）には、リンクの下線が届かないので、塊にも引く
+        const wrap = m[1].length <= 10 ? " whitespace-nowrap" : short ? " [&_.ib]:underline [&_.ib]:underline-offset-4 hover:[&_.ib]:no-underline" : "";
+        const className = `font-bold text-[var(--v2-blue)] underline underline-offset-4 hover:no-underline${wrap}`;
+        const label = short && m[1].length > 10 ? <Phrase>{m[1]}</Phrase> : m[1];
         return m[2].startsWith("/") || m[2].startsWith("#") ? (
           <Link key={i} href={m[2]} className={className}>
-            {m[1]}
+            {label}
           </Link>
         ) : (
           <a key={i} href={m[2]} target="_blank" rel="noopener noreferrer" className={className}>
-            {m[1]}
+            {label}
           </a>
         );
       })}
@@ -57,7 +63,7 @@ function Block({ block }: { block: GuideBlock }) {
           caption={block.caption}
           head={block.head}
           // リンクの無い欄は、文字のまま渡す（部品の側で、語の途中で折り返さないようにしている）
-          rows={block.rows.map((r) => r.map((c) => (c.includes("](") ? <Rich key={c} text={c} /> : c)))}
+          rows={block.rows.map((r) => r.map((c) => (c.includes("](") ? <Rich key={c} text={c} short /> : c)))}
         />
       );
     case "marks":
@@ -108,6 +114,8 @@ function Block({ block }: { block: GuideBlock }) {
   }
 }
 
+type Crumb = { name: string; href: string };
+
 export function guideMetadata(guide: BusinessGuide): Metadata {
   return pageMetadata({ path: guide.path, title: guide.title, description: guide.description, keywords: guide.keywords, image: guide.image });
 }
@@ -119,14 +127,27 @@ function faqHeading(guide: BusinessGuide): string {
 
 /**
  * 手引きのページ。中身は lib/data/industryGuides/（業種ごと）と lib/data/meoGuides/（Googleマップ）。
- * parent はパンくずの1つ上のページ（いちばん上のページでは省く）。
- * before は要点のすぐ後（道具を置くときに。地はうすい灰色にする）、children はよくある質問の前にはさむ区画。
+ * parent はパンくずの上のページ（2つ以上あるときは、上から順に並べる。いちばん上のページでは省く）。
+ * before は要点のすぐ後にはさむ区画（道具・金額と期限など。1つめの地はうすい灰色にして、2つ以上はさむときは beforeSections に数を渡す）、
+ * children はよくある質問の前にはさむ区画。
  */
-export default function GuidePage({ guide, parent, before, children }: { guide: BusinessGuide; parent?: { name: string; href: string }; before?: ReactNode; children?: ReactNode }) {
+export default function GuidePage({
+  guide,
+  parent,
+  before,
+  beforeSections = 1,
+  children,
+}: {
+  guide: BusinessGuide;
+  parent?: Crumb | Crumb[];
+  before?: ReactNode;
+  beforeSections?: number;
+  children?: ReactNode;
+}) {
   // 区画の地の色は、うすい灰色と白を交互にする（children の区画の色は、はさむ側のページで合わせる）
-  const gray = (i: number) => (i + (before ? 1 : 0)) % 2 === 0;
+  const gray = (i: number) => (i + (before ? beforeSections : 0)) % 2 === 0;
   const faqAt = guide.sections.length + Children.toArray(children).length;
-  const crumbs = [{ name: "ホーム", href: "/" }, ...(parent ? [parent] : []), { name: guide.label }];
+  const crumbs = [{ name: "ホーム", href: "/" }, ...(parent ? [parent].flat() : []), { name: guide.label }];
   const url = `${SITE_URL}${guide.path}`;
   const pageJsonLd = {
     "@context": "https://schema.org",
@@ -149,7 +170,7 @@ export default function GuidePage({ guide, parent, before, children }: { guide: 
               description: guide.description,
               url,
               provider: { "@id": `${SITE_URL}/#organization` },
-              areaServed: { "@type": "Country", name: "Japan" },
+              areaServed: guide.service.area ? { "@type": "AdministrativeArea", name: guide.service.area } : { "@type": "Country", name: "Japan" },
             },
           ]
         : []),

@@ -145,10 +145,10 @@ const RELATED_LINKS = [
   { href: "/blog", label: "ブログ", desc: "SEO・MEO・AIO情報" },
   { href: "/cases", label: "事例・実績", desc: "支援事例の紹介" },
   { href: "/faq", label: "よくある質問", desc: "ご利用前の疑問を解決" },
-  { href: "/area/tokyo", label: "東京都の対応エリア", desc: "都内全域対応" },
-  { href: "/area/kanagawa", label: "神奈川の対応エリア", desc: "横浜・川崎など" },
-  { href: "/area/saitama", label: "埼玉の対応エリア", desc: "さいたま市ほか" },
-  { href: "/area/chiba", label: "千葉の対応エリア", desc: "千葉市ほか" },
+  { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
+  { href: "/area", label: "対応エリア", desc: "訪問できる地域と、オンラインの進め方" },
+  { href: "/area/saitama", label: "三郷・越谷・川口・草加の補助金", desc: "ホームページに使える制度と条件" },
+  { href: "/area/chiba", label: "松戸市・柏市のホームページ補助金", desc: "3分の2・25万円までの松戸市" },
 ];
 
 export default function MessagePage() {

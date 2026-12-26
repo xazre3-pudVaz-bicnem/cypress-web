@@ -69,9 +69,8 @@ const relatedLinks = [
   { href: "/industries/clinic", label: "クリニック向け集客", desc: "医療機関のWeb戦略" },
   { href: "/industries/real-estate", label: "不動産向け集客", desc: "不動産業のSNS活用" },
   { href: "/industries/construction", label: "建設・リフォーム集客", desc: "施工事例の活用法" },
-  { href: "/area/tokyo", label: "東京のSNS運用", desc: "東京エリアの実績" },
-  { href: "/area/nationwide", label: "大阪のSNS運用", desc: "大阪エリアの実績" },
-  { href: "/area/nationwide", label: "名古屋のSNS運用", desc: "名古屋エリアの実績" },
+  { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
+  { href: "/area", label: "対応エリア", desc: "訪問できる地域と、オンラインの進め方" },
 ];
 
 const contentItems = [

@@ -144,14 +144,14 @@ const COL_INDUSTRIES: FooterSection[] = [
   {
     heading: "対応エリア",
     links: [
-      { href: "/area/tokyo", label: "東京都" },
-      { href: "/area/katsushika", label: "葛飾区" },
+      { href: "/area", label: "訪問できる地域と進め方" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先" },
       { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作" },
       { href: "/area/katsushika/web-design-subsidy", label: "葛飾区のホームページ作成費補助" },
       { href: "/area/katsushika/start-business", label: "葛飾区で創業する人へ" },
-      { href: "/area/chiba", label: "千葉県" },
-      { href: "/area/saitama", label: "埼玉県" },
-      { href: "/area/nationwide", label: "全国対応" },
+      { href: "/area/tokyo", label: "東京23区のホームページ補助金" },
+      { href: "/area/chiba", label: "松戸市・柏市の補助金" },
+      { href: "/area/saitama", label: "三郷・越谷・川口・草加の補助金" },
     ],
   },
 ];

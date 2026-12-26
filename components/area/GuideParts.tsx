@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { Phrase } from "@/components/ui/Phrase";
+import { Tail } from "@/components/ui/Tail";
 import { jaDate, type ProgramStatus, type Source } from "@/lib/data/katsushikaPrograms";
 
 /**
@@ -25,7 +26,9 @@ export function GuideHero({ en, title, lead, crumbs }: { en: string; title: stri
         <h1>
           <Phrase>{title}</Phrase>
         </h1>
-        <p className="max-w-[42em] text-[15px] leading-[2]">{lead}</p>
+        <p className="max-w-[42em] text-[15px] leading-[2]">
+          <Tail>{lead}</Tail>
+        </p>
       </div>
     </section>
   );
@@ -231,7 +234,9 @@ export function LinkRows({ links }: { links: { href: string; title: string; body
               <span className="block text-[16px] font-bold leading-[1.6] transition-colors group-hover:text-[var(--v2-blue)]">
                 <Phrase>{l.title}</Phrase>
               </span>
-              <span className="mt-1.5 block text-[14px] leading-[1.9] text-[var(--v2-ink-sub)]">{l.body}</span>
+              <span className="mt-1.5 block text-[14px] leading-[1.9] text-[var(--v2-ink-sub)]">
+                <Phrase>{l.body}</Phrase>
+              </span>
             </span>
             <span
               aria-hidden

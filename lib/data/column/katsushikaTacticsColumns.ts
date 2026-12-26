@@ -51,7 +51,7 @@ export const KATSUSHIKA_TACTICS_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "地域密着のMEO支援" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/meo/review-request", label: "口コミの頼み方", desc: "例文とQRコードの作り方" },
       { href: "/meo/category-setting", label: "Googleマップの業種の選び方", desc: "1つ目に置く業種の決め方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "GBP診断も無料" },
@@ -101,7 +101,7 @@ export const KATSUSHIKA_TACTICS_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo/review-management", label: "口コミの返信の例文", desc: "場面ごとの文面と、消せる口コミの見分け方" },
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "地域密着のMEO支援" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
       { href: "/meo/ranking", label: "MEOの順位が上がらないとき", desc: "順位の決まり方と、見直す順番" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "口コミ運用の相談も可" },
@@ -151,7 +151,7 @@ export const KATSUSHIKA_TACTICS_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo/keyword-research", label: "キーワード調査の詳細", desc: "選定手順の完全解説" },
       { href: "/meo/local-keyword", label: "MEOのキーワードの選び方", desc: "地域の言葉と、書く場所" },
-      { href: "/area/katsushika/seo", label: "葛飾区のSEO対策", desc: "地域密着のSEO支援" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域SEOの基礎知識" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "キーワード調査も対応" },
       { href: "/meo/photo-posting", label: "Googleマップの写真の載せ方", desc: "枚数・サイズ・カバー写真" },
@@ -200,7 +200,7 @@ export const KATSUSHIKA_TACTICS_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/sns/instagram", label: "Instagram運用支援", desc: "サービスの詳細" },
       { href: "/sns/local-sns", label: "地域SNS運用の実践", desc: "地域店舗向けの設計" },
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップとの連携" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/sns/hashtag", label: "ハッシュタグ戦略", desc: "タグ選定の考え方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "SNS運用の相談も可" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
@@ -248,9 +248,9 @@ export const KATSUSHIKA_TACTICS_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/sns", label: "SNS運用支援", desc: "サービス全体の詳細" },
-      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "LINE連携も対応" },
+      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "3つの大きさと、費用の決まり方" },
       { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram", desc: "見つけてもらい、来てもらう" },
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "LINE運用の相談も可" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
       { href: "/column/multi-location-local-seo", label: "複数の店舗の地域SEO", desc: "店舗ごとのページと地図" },
@@ -353,7 +353,7 @@ export const KATSUSHIKA_TACTICS_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/meo/local-keyword", label: "MEOのキーワードの選び方", desc: "地域の言葉と、書く場所" },
       { href: "/meo/meo-audit", label: "MEO診断（無料）", desc: "20の質問で、直す所を見つける" },
-      { href: "/area/katsushika/seo", label: "葛飾区のSEO対策", desc: "競合分析からの戦略設計" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/seo/seo-audit", label: "SEO監査サービス", desc: "サイトの現状分析" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "競合分析もご相談ください" },
       { href: "/meo/review-request", label: "口コミの頼み方", desc: "例文とQRコードの作り方" },
@@ -454,7 +454,7 @@ export const KATSUSHIKA_TACTICS_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo/internal-seo", label: "内部SEO対策の詳細", desc: "サイト内部の最適化" },
       { href: "/seo/technical-seo", label: "テクニカルSEO", desc: "技術面の改善方法" },
-      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "SEO標準搭載の制作" },
+      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "3つの大きさと、費用の決まり方" },
       { href: "/seo/structured-data", label: "構造化データの実装", desc: "Schema.orgの活用法" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "サイト診断も無料" },
       { href: "/meo/local-keyword", label: "MEOのキーワードの選び方", desc: "地域の言葉と、書く場所" },
@@ -504,12 +504,11 @@ export const KATSUSHIKA_TACTICS_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/column/shibamata-inbound-shukyaku", label: "柴又の観光集客ガイド", desc: "観光エリアの実践策" },
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
-      { href: "/area/katsushika", label: "葛飾区の集客支援", desc: "エリア全体のサービス" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/aoto-takasago-ohanajaya-horikiri-meo", label: "葛飾区の小さな駅のお店の集客", desc: "青砥・高砂・堀切・四つ木・水元" },
-      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "できることと進め方" },
+      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "3つの大きさと、費用の決まり方" },
     ],
   },
   {
@@ -554,8 +553,8 @@ export const KATSUSHIKA_TACTICS_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/web-design/recruit-site", label: "採用サイト制作", desc: "サービスの詳細" },
-      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "採用サイトも対応" },
-      { href: "/area/katsushika/seo", label: "葛飾区のSEO対策", desc: "求人検索での上位表示" },
+      { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "3つの大きさと、費用の決まり方" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/seo/structured-data", label: "構造化データの実装", desc: "JobPostingの活用" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/knowledge/line-official", label: "LINE公式アカウントの使い方", desc: "もう一度来てもらう" },

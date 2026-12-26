@@ -597,6 +597,10 @@ html[data-motion="off"] .cy-poster {
   color: rgba(255, 255, 255, 0.86) !important;
 }
 /* 背景色の付いたタグ・ボタン・小さな枠は、濃紺に馴染む半透明の白地＋白文字にそろえる */
+/* 段落の最後の文節の塊（components/ui/Tail.tsx）は、段落と同じ色にする */
+[data-page-hero] :where(p, li) .ib {
+  color: inherit !important;
+}
 [data-page-hero] :is(a, span, button, div, li)[style*="background:" i]:not([style*="background:transparent" i]):not([style*="background:none" i]),
 [data-page-hero] :is(a, span, button, div, li):is(.bg-white, [class*="bg-[#"]) {
   background: rgba(255, 255, 255, 0.12) !important;
@@ -696,6 +700,10 @@ main:not(.v2) :is([style*="color:#9ca3af" i], [style*="color: rgb(156, 163, 175)
 main :where(h1, h2, h3) {
   word-break: auto-phrase;
   text-wrap: balance;
+}
+/* 本文の最後の行に、1〜2字だけが残らないようにする（Safari。Chrome では日本語に効かないので、components/ui/Tail.tsx と合わせて使う） */
+main :where(p, li, dd) {
+  text-wrap: pretty;
 }
 
 /* 冒頭のすぐ後ろの写真の帯は、角丸のパネルにして濃紺の帯に少し重ねる */

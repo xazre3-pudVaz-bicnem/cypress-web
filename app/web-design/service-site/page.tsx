@@ -127,9 +127,8 @@ const relatedLinks = [
   { href: "/industries/clinic", label: "医療・クリニックのWeb制作", desc: "クリニック向けサービスサイト" },
   { href: "/industries/professional-service", label: "士業のWeb制作", desc: "弁護士・税理士向けサービスサイト" },
   { href: "/industries", label: "フィットネスのWeb制作", desc: "ジム向けサービスサイト" },
-  { href: "/area/tokyo", label: "東京のWeb制作", desc: "東京エリアの制作対応" },
-  { href: "/area/nationwide", label: "大阪のWeb制作", desc: "大阪エリアのLP制作" },
-  { href: "/area/nationwide", label: "名古屋のWeb制作", desc: "名古屋エリアのサービスサイト制作" },
+  { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
+  { href: "/area", label: "対応エリア", desc: "訪問できる地域と、オンラインの進め方" },
   { href: "/company", label: "サイプレスについて", desc: "会社概要・代表者情報" },
   { href: "/contact", label: "無料相談", desc: "サービスサイト制作のご相談" },
 ];

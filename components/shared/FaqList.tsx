@@ -4,8 +4,8 @@ import { useState } from "react";
 import { Chunks } from "@/components/ui/Chunks";
 
 interface Props {
-  /** 質問は、文節に区切ったもの（components/shared/FaqSection.tsx が、サーバー側で区切って渡す） */
-  items: { parts: string[]; a: string }[];
+  /** 質問は、文節に区切ったもの。回答は、最後の文節とその前（components/shared/FaqSection.tsx が、サーバー側で区切って渡す） */
+  items: { parts: string[]; a: [string, string] }[];
 }
 
 /**
@@ -50,7 +50,8 @@ export default function FaqList({ items }: Props) {
             >
               <div className="overflow-hidden">
                 <p className="pb-7 pl-8 pr-11 text-[14px] font-medium leading-[2] text-[var(--v2-ink-sub)]" style={{ overflowWrap: "anywhere" }}>
-                  {item.a}
+                  {item.a[0]}
+                  {item.a[1] && <span className="ib">{item.a[1]}</span>}
                 </p>
               </div>
             </div>

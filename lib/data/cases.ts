@@ -104,7 +104,7 @@ export const CASES: CaseStudy[] = [
     ],
     related: [
       { href: "/industries/plumbing", label: "水道・給湯器の集客", desc: "急いでいる人に選ばれる見せ方" },
-      { href: "/area/chiba", label: "千葉県のWeb集客", desc: "千葉県での対応" },
+      { href: "/area/chiba", label: "松戸市・柏市のホームページ補助金", desc: "3分の2・25万円までの松戸市" },
       { href: "/web-design/headless-wordpress", label: "WordPressで更新できるサイト", desc: "事例やお知らせを自社で足す" },
       { href: "/cases/katsushika-kyuto", label: "自社の給湯器サイトの事例", desc: "89機種を型番で比べられる作り" },
     ],
@@ -250,7 +250,7 @@ export const CASES: CaseStudy[] = [
       { href: "/industries/osteopathic", label: "整骨院・鍼灸院・整体の集客", desc: "広告に使える言葉と、口コミのきまり" },
       { href: "/problems/new-store-no-customers", label: "新しいお店で集客できない", desc: "開業の時期に整えること" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
-      { href: "/area/chiba", label: "千葉県のWeb集客", desc: "千葉県での対応" },
+      { href: "/area/chiba", label: "松戸市・柏市のホームページ補助金", desc: "3分の2・25万円までの松戸市" },
     ],
     publishedAt: "2026-05-15",
     updatedAt: "2026-12-26",

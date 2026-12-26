@@ -10,6 +10,8 @@ import { NEWS } from "@/lib/data/news";
 import { CONSOLIDATED_PAGES } from "@/lib/data/consolidatedPages";
 import { INDUSTRY_GUIDES, MEO_GUIDES } from "@/lib/data/industryGuides";
 import { INDUSTRY_CHECKED_AT } from "@/lib/data/industryGuides/common";
+import { AREA_PAGES } from "@/lib/data/areaGuides";
+import { WEBSITE_PROGRAMS_CHECKED_AT } from "@/lib/data/websitePrograms";
 import { ALL_MEO_GUIDES } from "@/lib/data/meoGuides";
 import { MEO_CHECKED_AT } from "@/lib/data/meoGuides/common";
 import { problemPages } from "@/lib/data/problemPages";
@@ -78,7 +80,7 @@ async function allEntries(): Promise<MetadataRoute.Sitemap> {
     ], { changeFrequency: "monthly", priority: 0.85 }),
     ...urls([
       "/company", "/company/message", "/company/philosophy", "/company/profile",
-      "/company/history", "/company/value", "/company/support-policy", "/company/area",
+      "/company/history", "/company/value", "/company/support-policy",
     ], { changeFrequency: "monthly", priority: 0.7 }),
 
     // サービス
@@ -142,30 +144,8 @@ async function allEntries(): Promise<MetadataRoute.Sitemap> {
       "/industries", ...INDUSTRY_GUIDES.map(({ guide }) => guide.path), ...MEO_GUIDES.map((guide) => guide.path),
     ], { changeFrequency: "monthly", priority: 0.8, lastModified: new Date(INDUSTRY_CHECKED_AT) }),
 
-    // 対応エリア
-    ...urls([
-      "/area", "/area/tokyo", "/area/katsushika", "/area/chiba",
-      "/area/saitama", "/area/adachi", "/area/edogawa",
-      "/area/sumida", "/area/kanagawa", "/area/nationwide",
-      "/area/arakawa", "/area/koto", "/area/taito",
-      "/area/kita", "/area/toshima",
-    ], { changeFrequency: "monthly", priority: 0.7 }),
-
-    // エリア × サービス sub-pages
-    ...urls([
-      "/area/tokyo/meo", "/area/tokyo/seo", "/area/tokyo/web-design", "/area/tokyo/aio",
-      "/area/katsushika/meo", "/area/katsushika/seo", "/area/katsushika/web-design",
-      "/area/katsushika/web-design-subsidy",
-      "/area/katsushika/start-business",
-      "/area/katsushika/startup-web-marketing",
-      "/area/adachi/meo", "/area/adachi/seo", "/area/adachi/web-design",
-      "/area/edogawa/meo", "/area/edogawa/seo",
-      "/area/sumida/meo", "/area/sumida/seo",
-      "/area/chiba/meo", "/area/chiba/seo",
-      "/area/saitama/meo", "/area/saitama/seo",
-      "/area/kanagawa/meo", "/area/kanagawa/seo",
-      "/area/nationwide/meo", "/area/nationwide/seo", "/area/nationwide/web-design",
-    ], { changeFrequency: "monthly", priority: 0.7 }),
+    // 対応エリアと、区や市の補助
+    ...urls(AREA_PAGES.map((p) => p.path), { changeFrequency: "weekly", priority: 0.8, lastModified: new Date(WEBSITE_PROGRAMS_CHECKED_AT) }),
 
     // ナレッジ
     ...urls(family("/knowledge", knowledgePages), { changeFrequency: "monthly", priority: 0.8 }),

@@ -126,8 +126,8 @@ const relatedLinks = [
   { href: "/knowledge/instagram-tips", label: "Instagram運用ガイド", desc: "フォロワー増加と集客の方法" },
   { href: "/knowledge/line-official", label: "LINE公式アカウント活用", desc: "既存顧客へのリテンション施策" },
   { href: "/checklist/sns-monthly", label: "SNS運用チェックリスト", desc: "運用改善の確認項目" },
-  { href: "/area/tokyo", label: "東京のSNS運用支援", desc: "東京エリアの対応" },
-  { href: "/area/katsushika", label: "葛飾区のSNS支援", desc: "地元密着の対応" },
+  { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
+  { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
   { href: "/company", label: "サイプレスについて", desc: "会社概要・代表者情報" },
 ];
 

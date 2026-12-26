@@ -39,9 +39,7 @@ export const NEW_COST_LOCAL_COLUMNS: ColumnTopicPage[] = [
       { q: "葛飾区のホームページ制作はどこに依頼すればよいですか？", a: "株式会社サイプレスが葛飾区内への訪問対応でホームページ制作・SEO対策・MEO対策を行っています。初回相談は無料です。" },
     ],
     related: [
-      { href: "/area/katsushika", label: "葛飾区の対応エリアページ", desc: "葛飾区のサービス詳細" },
-      { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "葛飾区MEO対策の詳細" },
-      { href: "/area/katsushika/seo", label: "葛飾区のSEO対策", desc: "葛飾区SEO対策の詳細" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "葛飾区の無料相談", desc: "訪問対応での相談" },
       { href: "/partner/katsushika-startup", label: "葛飾区の販売パートナー制度", desc: "開業したばかりの方の、もう1つの収入" },
     ],
@@ -130,7 +128,6 @@ export const NEW_COST_LOCAL_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services/aio", label: "AIO対策サービスを見る", desc: "AIOサービス詳細" },
       { href: "/aio", label: "AIO対策 完全ガイド", desc: "AIOの基礎から応用まで" },
-      { href: "/area/tokyo/aio", label: "東京都のAI検索対策", desc: "AIに紹介されるために" },
       { href: "/contact", label: "AIO対策の無料相談", desc: "AI検索対策のご相談" },
     ],
   },

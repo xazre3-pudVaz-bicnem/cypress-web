@@ -163,7 +163,7 @@ export default function Page() {
           </div>
           <p className="mt-5 max-w-[52em] text-[14px] leading-[2] text-[var(--v2-ink-sub)]">
             開業するまでは、お客様の側から口コミや写真を投稿することはできません。登録したあとの育て方は、
-            <Link href="/area/katsushika/meo" className={link}>
+            <Link href="/area/katsushika" className={link}>
               葛飾区のMEO対策
             </Link>
             で紹介しています。
@@ -273,8 +273,8 @@ export default function Page() {
           links={[
             { href: "/area/katsushika/start-business", label: "起業・開業する人の手引き", desc: "創業塾・融資・届出" },
             { href: "/area/katsushika/web-design-subsidy", label: "ホームページ作成費補助", desc: "金額・対象・申請の順番" },
-            { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "作る内容と進め方" },
-            { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップの育て方" },
+            { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "3つの大きさと、費用の決まり方" },
+            { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
           ]}
         />
 

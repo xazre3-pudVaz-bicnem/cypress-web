@@ -36,8 +36,8 @@ const ALL_FAQ_PAGES: FaqPage[] = [
       { href: "/contact", label: "無料相談", desc: "お気軽にご相談ください" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEOとMEOの違い" },
       { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
-      { href: "/area/katsushika", label: "葛飾区の集客支援", desc: "地域特化MEO対策" },
-      { href: "/area/tokyo", label: "東京都内の集客支援", desc: "東京全域のMEO対策" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
+      { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
     ],
   },
   {
@@ -271,7 +271,7 @@ const ALL_FAQ_PAGES: FaqPage[] = [
     ],
     related: [
       { href: "/meo/store-marketing", label: "店舗集客の方法", desc: "地図・SNS・LINE・チラシの役割" },
-      { href: "/area/katsushika", label: "葛飾区の集客支援", desc: "地域別対応" },
+      { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/contact", label: "無料相談", desc: "まずはご連絡ください" },
     ],

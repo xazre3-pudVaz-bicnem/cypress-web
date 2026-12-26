@@ -120,41 +120,11 @@ export const SEO_KEYWORD_MAP: SeoPageConfig[] = [
 
   // 業種のページ（/industries/*・/meo/○○-meo）の検索語は、lib/data/industryGuides/ の keywords が持つ
 
-  // === Tier 5: 地域系 ===
-  {
-    url: "/area/katsushika",
-    primaryKeyword: "葛飾区 ホームページ制作",
-    secondaryKeywords: ["葛飾区 SEO対策", "葛飾区 MEO対策", "葛飾区 Web集客"],
-    searchIntent: "commercial",
-    targetUser: "葛飾区内の中小企業・店舗オーナー",
-    conversionGoal: "問い合わせ・相談申込",
-    parentPage: "/area",
-    tier: 5,
-    contentType: "area",
-    priority: 9,
-    canonicalUrl: `${BASE}/area/katsushika`,
-    relatedPages: ["/company/about-cypress", "/meo", "/seo", "/web-design"],
-    notes: "本社所在地のため最高優先度",
-  },
-  {
-    url: "/area/tokyo",
-    primaryKeyword: "東京 MEO対策",
-    secondaryKeywords: ["東京 SEO対策", "東京 ホームページ制作", "東京都 Web集客"],
-    searchIntent: "commercial",
-    targetUser: "東京都内の中小企業・店舗オーナー",
-    conversionGoal: "問い合わせ",
-    parentPage: "/area",
-    tier: 5,
-    contentType: "area",
-    priority: 8,
-    canonicalUrl: `${BASE}/area/tokyo`,
-    relatedPages: ["/area/katsushika", "/meo", "/seo"],
-  },
+  // 地域のページ（/area/*）の検索語は、lib/data/areaGuides/ の keywords が持つ
 ];
 
 export const TIER1_PAGES = SEO_KEYWORD_MAP.filter((p) => p.tier === 1);
 export const TIER3_INDUSTRY_PAGES = SEO_KEYWORD_MAP.filter((p) => p.tier === 3);
-export const AREA_PAGES = SEO_KEYWORD_MAP.filter((p) => p.contentType === "area");
 
 export function getSeoConfigByUrl(url: string): SeoPageConfig | undefined {
   return SEO_KEYWORD_MAP.find((p) => p.url === url);
