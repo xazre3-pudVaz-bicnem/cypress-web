@@ -155,7 +155,7 @@ export const ANALYTICS_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "検索流入の分析と改善を支援" },
-      { href: "/meo", label: "MEO対策を見る", desc: "地域集客の分析と改善" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/services", label: "サービス一覧を見る", desc: "Web集客支援の全体像" },
       { href: "/training", label: "研修サービスを見る", desc: "データ活用の社内スキル育成" },
       { href: "/contact", label: "GA4レポートの読み方を相談する", desc: "現状診断・改善提案" },
@@ -208,7 +208,7 @@ export const ANALYTICS_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "検索流入をKPIから改善" },
       { href: "/services", label: "サービス一覧を見る", desc: "Web集客支援の全体像" },
-      { href: "/meo", label: "MEO対策を見る", desc: "地域集客の指標設計" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/sns", label: "SNS運用支援を見る", desc: "SNS集客のKPI設計" },
       { href: "/contact", label: "KPI設計・集客戦略を相談する", desc: "現状診断・改善提案" },
     ],
@@ -259,7 +259,7 @@ export const ANALYTICS_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "解析にもとづく検索改善" },
-      { href: "/meo", label: "MEO対策を見る", desc: "地域集客の解析と改善" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/services", label: "サービス一覧を見る", desc: "Web集客支援の全体像" },
       { href: "/contact", label: "アクセス解析・改善運用を相談する", desc: "現状診断・改善提案" },
     ],

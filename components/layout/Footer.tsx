@@ -6,6 +6,7 @@ import Logo from "@/components/brand/Logo";
 import MotionToggle from "@/components/motion/MotionToggle";
 import PageTopButton from "@/components/layout/PageTopButton";
 import { Phrase } from "@/components/ui/Phrase";
+import { H } from "@/lib/data/meoGuides/common";
 
 // ─── Types ──────────────────────────────────────────────────────────────────
 
@@ -90,11 +91,12 @@ const COL_SEO_MEO: FooterSection[] = [
     heading: "MEO対策",
     links: [
       { href: "/meo", label: "MEO対策とは" },
-      { href: "/meo/google-business-profile", label: "GBP最適化" },
-      { href: "/meo/review-management", label: "口コミ対策" },
-      { href: "/meo/ranking", label: "順位改善" },
-      { href: "/meo/photo-posting", label: "写真投稿" },
-      { href: "/meo/meo-audit", label: "MEO監査" },
+      { href: "/meo/meo-audit", label: "無料のMEO診断" },
+      { href: "/meo/google-business-profile", label: "登録とオーナー確認" },
+      { href: "/meo/ranking", label: "順位が上がらないとき" },
+      { href: "/meo/review-request", label: "口コミの頼み方" },
+      { href: "/meo/review-management", label: "口コミの返信の例文" },
+      { href: "/meo/choose-agency", label: "会社の選び方" },
     ],
   },
 ];
@@ -170,11 +172,10 @@ const COL_COLUMN_GUIDE: FooterSection[] = [
     heading: "お悩み・目的別",
     links: [
       { href: "/problems/no-inquiries", label: "問い合わせが来ない" },
-      { href: "/problems/map-ranking-low", label: "マップに表示されない" },
+      { href: "/meo/not-showing", label: "地図に表示されない" },
       { href: "/problems/losing-to-competitors", label: "競合に負けている" },
       { href: "/goals/increase-inquiries", label: "問い合わせを増やしたい" },
-      { href: "/goals/meo-top", label: "マップ順位を上げたい" },
-      { href: "/solutions/meo-seo", label: "MEO×SEO統合対策" },
+      { href: "/meo/store-marketing", label: "お店の集客の始め方" },
     ],
   },
 ];
@@ -184,8 +185,8 @@ const COL_KNOWLEDGE: FooterSection[] = [
     heading: "ナレッジ",
     links: [
       { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い" },
-      { href: "/meo/ranking", label: "MEOの順位を上げる方法" },
-      { href: "/column/review-acquisition-guide", label: "口コミを増やす方法" },
+      { href: "/knowledge/line-official", label: "LINE公式アカウントの使い方" },
+      { href: "/knowledge/google-ads-vs-seo", label: "Google広告とSEOの違い" },
       { href: "/knowledge/eeat", label: "E-E-A-T強化ガイド" },
       { href: "/checklist", label: "チェックリスト" },
       { href: "/glossary", label: "用語集" },
@@ -324,6 +325,11 @@ export default function Footer() {
             <Link href="/sitemap" className="transition-colors hover:text-white">
               サイトマップ
             </Link>
+            {/* Googleの代理店向けのきまりで、お客様の目に留まる場所に置くよう求められている案内。外さない（/services/meo にもある） */}
+            <a href={H.thirdTips.href} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-white">
+              <Phrase>Googleマップの管理を会社に頼む前に（Googleの案内）</Phrase>
+              <span className="sr-only">（別サイトが開きます）</span>
+            </a>
             <p>© 2026 {COMPANY.nameEn}</p>
           </div>
         </div>

@@ -66,6 +66,9 @@ export const OTHER_TOPICS = INQUIRY_TYPES.filter((t) => !MAIN_TOPICS.some((m) =>
 /** 直前に見ていたページを覚えておく場所（components/shared/LastPage.tsx が書き、フォームが読む。このタブの中だけ） */
 export const LAST_PAGE_KEY = "cypress:last-page";
 
+/** フォームの「ご相談の内容」に、はじめから入れておく文章を置く場所（/meo/meo-audit の点検の結果など。このタブの中だけ。送ったら消す） */
+export const CONTACT_DRAFT_KEY = "cypress:contact-draft";
+
 /** 直前に見ていたページから、相談の種別を決める（上から順に、最初に当てはまったもの） */
 const PATH_TOPICS: readonly [RegExp, InquiryTypeValue][] = [
   [/^\/recruit/, "recruit"],

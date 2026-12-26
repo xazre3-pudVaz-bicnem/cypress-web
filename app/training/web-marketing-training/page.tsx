@@ -132,7 +132,7 @@ const relatedLinks = [
   { href: "/training/hr-development-subsidy-guide", label: "助成金を検討する前に", desc: "制度の確認ポイント" },
   { href: "/training/reskilling-training-company-referral", label: "研修会社の紹介相談", desc: "研修会社選びの相談" },
   { href: "/seo", label: "SEO対策", desc: "検索流入を増やす施策" },
-  { href: "/meo", label: "MEO対策", desc: "Googleマップ集客" },
+  { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
   { href: "/aio", label: "AIO対策", desc: "AI検索に引用されるサイトへ" },
   { href: "/web-design", label: "ホームページ制作", desc: "集客できるサイト設計" },
   { href: "/contact", label: "お問い合わせ", desc: "Web研修のご相談" },

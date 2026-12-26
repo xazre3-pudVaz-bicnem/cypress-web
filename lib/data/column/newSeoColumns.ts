@@ -259,9 +259,8 @@ export const NEW_SEO_COLUMNS: ColumnTopicPage[] = [
       { q: "地域ページを作ったのに上位表示されない場合はどうすれば？", a: "コンテンツの充実度・内部リンク・モバイル対応・ページ速度・NAP整合性を再確認してください。競合の上位ページと比較してコンテンツが薄い場合は加筆・充実化が必要です。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "Googleマップ集客との連動" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/area/katsushika", label: "葛飾区のSEO・MEO対策ページを見る", desc: "地域ページの実例" },
-      { href: "/column/meo-homepage-integration", label: "MEOとホームページの連携", desc: "両方をつなげて集客する" },
       { href: "/contact", label: "地域SEOの無料相談をする", desc: "ローカルSEO戦略の相談" },
     ],
   },

@@ -327,7 +327,7 @@ const relatedLinks = [
   { href: "/seo/seo-audit", label: "SEO診断", desc: "現状分析と改善優先度の特定" },
   { href: "/seo/page-speed", label: "ページ速度最適化", desc: "Lighthouse 90+への改善" },
   { href: "/seo/structured-data", label: "構造化データ", desc: "Schema.org・JSON-LD実装" },
-  { href: "/meo", label: "MEO対策", desc: "Googleマップでの地域集客" },
+  { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
   { href: "/aio", label: "AIO対策", desc: "ChatGPT・AI検索での引用" },
   { href: "/column/how-to-choose-seo-company-guide", label: "SEO会社の選び方", desc: "比べ方と契約前の確認" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "サイプレスのSEO支援内容" },

@@ -95,12 +95,12 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
         desc: "サイプレスのMEO対策を見る",
       },
       {
-        href: "/checklist/meo-setup",
+        href: "/meo/meo-audit",
         label: "MEO対策チェックリスト",
         desc: "自社MEOの現状を確認する",
       },
       {
-        href: "/glossary/meo",
+        href: "/meo",
         label: "MEOとは？用語解説",
         desc: "MEOの基礎知識を学ぶ",
       },
@@ -286,7 +286,7 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
         desc: "中長期的な検索集客を実現",
       },
       {
-        href: "/column/how-to-choose-meo-agency-guide",
+        href: "/meo/choose-agency",
         label: "MEO会社の選び方",
         desc: "失敗しない依頼先の選定方法",
       },
@@ -477,17 +477,17 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
         desc: "プロによるGBP運用代行",
       },
       {
-        href: "/column/review-acquisition-guide",
+        href: "/meo/review-request",
         label: "口コミを増やす方法",
         desc: "効果的な口コミ獲得戦略",
       },
       {
-        href: "/checklist/meo-setup",
+        href: "/meo/meo-audit",
         label: "GBPチェックリスト",
         desc: "設定漏れをゼロにする",
       },
       {
-        href: "/glossary/gbp",
+        href: "/meo/google-business-profile",
         label: "GBPとは？用語解説",
         desc: "Googleビジネスプロフィールの基礎知識",
       },
@@ -570,7 +570,7 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
     ],
     related: [
       {
-        href: "/checklist/review-management",
+        href: "/meo/meo-audit",
         label: "口コミ獲得チェックリスト",
         desc: "口コミ戦略を体系的に整理",
       },
@@ -1075,7 +1075,7 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
         desc: "SNSと連動したMEO集客戦略",
       },
       {
-        href: "/column/review-acquisition-guide",
+        href: "/meo/review-request",
         label: "口コミを増やす方法",
         desc: "SNSと口コミの連携戦略",
       },

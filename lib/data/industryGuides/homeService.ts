@@ -160,8 +160,8 @@ export const plumbing: BusinessGuide = {
   related: [
     { href: "/cases/katsushika-kyuto", label: "給湯器の交換サイトの事例", desc: "工事費込みの金額の見せ方" },
     { href: "/industries/renovation", label: "リフォーム会社の集客", desc: "交換から、部屋の工事へ" },
-    { href: "/meo/google-business-profile", label: "Googleマップの登録と直し方", desc: "店を持たない会社の登録も" },
-    { href: "/services/meo", label: "MEO対策サービス", desc: "お手伝いできることと料金の考え方" },
+    { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
+    { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
   ],
   cta: {
     heading: "料金のページから、一緒に作り直します",
@@ -315,8 +315,8 @@ export const cleaning: BusinessGuide = {
   related: [
     { href: "/cases/cleaning-meo-sns", label: "清掃会社の事例", desc: "Googleマップと作業の写真" },
     { href: "/industries/renovation", label: "リフォーム会社の集客", desc: "清掃から修繕まで受ける会社に" },
-    { href: "/meo/photo-posting", label: "Googleマップの写真", desc: "何を、どの順で載せるか" },
-    { href: "/services/meo", label: "MEO対策サービス", desc: "お手伝いできることと料金の考え方" },
+    { href: "/meo/photo-posting", label: "Googleマップの写真の載せ方", desc: "枚数・サイズ・カバー写真" },
+    { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
   ],
   cta: {
     heading: "料金表と許可の書き方を、一緒に見直します",

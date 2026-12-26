@@ -150,7 +150,7 @@ export default function FaqPage() {
           links={[
             { href: "/process", label: "ご利用の流れ", desc: "相談から開始までのステップ" },
             { href: "/guide", label: "Web集客ガイド", desc: "実践的なガイド集" },
-            { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ集客の詳細" },
+            { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
             { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示の詳細" },
             { href: "/services/web-design", label: "ホームページ制作", desc: "集客サイトの制作詳細" },
             { href: "/contact", label: "お問い合わせ", desc: "FAQで解決しない場合はこちら" },

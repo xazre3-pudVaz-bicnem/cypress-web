@@ -25,11 +25,11 @@ const RELATED_PAGES: Record<
   { href: string; label: string; desc: string }[]
 > = {
   meo: [
-    { href: "/meo", label: "MEO対策とは", desc: "Googleマップ上位表示の基礎" },
-    { href: "/services/meo", label: "MEO対策サービス", desc: "サイプレスのMEO支援" },
-    { href: "/meo/google-business-profile", label: "GBP最適化", desc: "Googleビジネスプロフィール活用" },
-    { href: "/meo/review-management", label: "口コミ対策", desc: "口コミ増加・返信管理" },
-    { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらから始めるか" },
+    { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
+    { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
+    { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
+    { href: "/meo/review-management", label: "口コミの返信の例文", desc: "場面ごとの文面と、消せる口コミの見分け方" },
+    { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
   ],
   seo: [
     { href: "/seo", label: "SEO対策とは", desc: "検索エンジン最適化の基礎" },
@@ -66,12 +66,12 @@ const RELATED_PAGES: Record<
 };
 
 const DEFAULT_RELATED = [
-  { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ上位表示" },
+  { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "検索エンジン最適化" },
   { href: "/services/aio", label: "AIO対策サービス", desc: "AI検索対応" },
   { href: "/services/web-design", label: "Web制作サービス", desc: "ホームページ制作" },
   { href: "/contact", label: "無料相談", desc: "お気軽にご相談ください" },
-  { href: "/meo", label: "MEO対策", desc: "Googleマップ集客の支援内容" },
+  { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
 ];
 
 // ─── Static params ────────────────────────────────────────────────────────────

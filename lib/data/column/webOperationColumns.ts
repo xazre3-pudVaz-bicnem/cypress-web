@@ -56,7 +56,7 @@ export const WEB_OPERATION_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services", label: "サービス一覧を見る", desc: "Web集客支援の全体像" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "専門技術が必要な領域の支援" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "内製と外注を組み合わせた運用" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/training", label: "研修・人材育成を見る", desc: "社内担当者を育てて内製化を進める" },
       { href: "/contact", label: "体制づくりの無料相談をする", desc: "内製と外注の分担を一緒に設計" },
     ],
@@ -112,7 +112,7 @@ export const WEB_OPERATION_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "根拠のある提案と施策" },
       { href: "/services", label: "サービス一覧を見る", desc: "Web集客支援の全体像" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "地域集客とあわせた施策" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "SEOの無料相談をする", desc: "現状分析から丁寧にご説明" },
     ],
   },
@@ -171,7 +171,7 @@ export const WEB_OPERATION_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services", label: "サービス一覧を見る", desc: "担当者を支える支援メニュー" },
       { href: "/training", label: "研修・人材育成を見る", desc: "Web担当者の育成を支援" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "日常運用と外注の分担" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "専門作業の外注先として" },
       { href: "/contact", label: "体制づくりの無料相談をする", desc: "一人担当でも回る設計を提案" },
     ],
@@ -231,7 +231,7 @@ export const WEB_OPERATION_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services", label: "サービス一覧を見る", desc: "レポート設計を含む支援" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "検索指標の改善支援" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "地域集客の指標を改善" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/aio", label: "AIO対策サービスを見る", desc: "AI検索時代の露出を高める" },
       { href: "/contact", label: "レポートの読み方を相談する", desc: "数字を成果につなげる支援" },
     ],
@@ -291,7 +291,7 @@ export const WEB_OPERATION_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services", label: "サービス一覧を見る", desc: "年間を通じた集客支援" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "土台づくりと継続発信" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "地域集客の基盤づくり" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/sns", label: "SNS運用サービスを見る", desc: "継続発信で認知を積み上げる" },
       { href: "/contact", label: "年間計画づくりを相談する", desc: "現状に合った計画を一緒に設計" },
     ],

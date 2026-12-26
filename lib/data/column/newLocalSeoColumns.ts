@@ -43,8 +43,8 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "地域SEOの専門支援" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "Googleマップの上位表示" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの最適化", desc: "登録・カテゴリ・写真・投稿の整え方" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
       { href: "/contact", label: "地域SEOの無料相談をする", desc: "地域集客の改善" },
     ],
   },
@@ -90,7 +90,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "地域ページのSEO対策" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "地域ビジネスのGBP最適化" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
       { href: "/contact", label: "対応エリアページの相談をする", desc: "エリア別集客の設計" },
     ],
@@ -136,9 +136,9 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
       { q: "口コミ数は何件から効果が出始めますか？", a: "業種・地域によって異なりますが、10件以上の口コミがあることで「信頼できるビジネス」としての認識が高まります。まずは20〜30件を目標にして、月2〜4件の新規口コミが継続的に増える状態を目指します。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "口コミを活用したMEO対策" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
-      { href: "/meo/review-management", label: "口コミの返信と管理", desc: "返信文の書き方と低評価への対応" },
+      { href: "/meo/review-management", label: "口コミの返信の例文", desc: "場面ごとの文面と、消せる口コミの見分け方" },
       { href: "/contact", label: "口コミ対策の無料相談をする", desc: "口コミ増加の支援" },
     ],
   },
@@ -184,7 +184,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "サイテーション戦略の支援" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "GBP・NAP最適化" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
       { href: "/contact", label: "地域SEO・NAP対策の相談をする", desc: "NAP整合性の診断" },
     ],
@@ -231,7 +231,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "地域ランディングページの設計支援" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "Googleビジネスプロフィール最適化" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/column/area-page-local-seo", label: "対応エリアページのSEO効果を読む", desc: "エリアページの設計" },
       { href: "/contact", label: "地域SEO戦略の無料相談をする", desc: "地域ページの設計支援" },
     ],
@@ -278,7 +278,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "競合分析に基づくSEO戦略" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "競合を上回るGBP最適化" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
       { href: "/contact", label: "地域SEO競合分析を相談する", desc: "競合調査・改善提案" },
     ],
@@ -325,7 +325,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "季節コンテンツSEO支援" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "GBP投稿の最適化" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
       { href: "/contact", label: "季節コンテンツSEOの相談をする", desc: "コンテンツ企画の支援" },
     ],
@@ -371,7 +371,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
       { q: "複数拠点で同じ口コミ対策・コンテンツ施策を全拠点に展開するには？", a: "本部主導でガイドライン・テンプレートを作成し、各拠点に展開する仕組みが効果的です。口コミ返信テンプレート・GBP投稿テンプレート・コンテンツ更新スケジュールを本部で作成して共有します。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "複数拠点MEO管理" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "複数拠点サイトのSEO戦略" },
       { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
       { href: "/contact", label: "複数拠点SEO・MEO対策を相談する", desc: "一括管理の提案" },
@@ -419,7 +419,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "構造化データ実装支援" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "GBP最適化との連動" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo/structured-data", label: "構造化データの種類と書き方", desc: "いま検索の表示に使われるもの" },
       { href: "/contact", label: "LocalBusiness構造化データの実装を相談する", desc: "技術的な実装支援" },
     ],
@@ -465,7 +465,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
       { q: "サービスエリアビジネスとして登録したGBPはローカルパックに表示されますか？", a: "サービスエリアビジネスはローカルパックに表示されにくい傾向があります。ただし特定の地域をサービスエリアに設定することで、その地域での検索でGBPが表示される可能性はあります。対応エリアページを持つホームページのオーガニック検索での上位表示も並行して進めることをお勧めします。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "サービスエリアビジネスのGBP対策" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "地域ランディングページの設計" },
       { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
       { href: "/contact", label: "実店舗なしビジネスの地域SEOを相談する", desc: "対応エリア別集客の設計" },

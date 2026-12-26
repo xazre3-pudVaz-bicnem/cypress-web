@@ -72,7 +72,7 @@ export default function Page() {
       related={[
         { href: "/services/aio", label: "AIO対策サービス", desc: "ご依頼いただいたときに、すること" },
         { href: "/seo", label: "SEO対策", desc: "AI検索の土台になる、検索の整え方" },
-        { href: "/meo", label: "MEO対策", desc: "近くの人に見つけてもらうGoogleマップ" },
+        { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
         { href: "/checklist/aio-readiness", label: "AI検索のチェックリスト", desc: "自社サイトを自分で確かめる" },
       ]}
       cta={{

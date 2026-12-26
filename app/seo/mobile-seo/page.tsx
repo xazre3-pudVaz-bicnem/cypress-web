@@ -140,7 +140,7 @@ const relatedLinks = [
   { href: "/web-design", label: "Webデザイン制作", desc: "モバイルファースト設計の制作" },
   { href: "/seo/keyword-research", label: "キーワード調査", desc: "モバイル検索キーワードの選定" },
   { href: "/seo/mobile-seo", label: "モバイルSEO", desc: "（このページ）" },
-  { href: "/meo", label: "MEO対策とは", desc: "Googleマップと地域モバイル集客" },
+  { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
   { href: "/seo/search-console", label: "サーチコンソール活用", desc: "モバイル問題の発見と修正" },
 ];
 

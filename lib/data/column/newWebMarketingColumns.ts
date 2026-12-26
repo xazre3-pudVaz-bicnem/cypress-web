@@ -44,7 +44,7 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services", label: "サービス一覧を見る", desc: "Web集客サービスの全体像" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "SEO対策の詳細" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "MEO対策の詳細" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "Web集客の無料相談をする", desc: "現状診断から始める" },
     ],
   },
@@ -371,7 +371,7 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/services", label: "サービス一覧を見る", desc: "Web集客サービスの全体像" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "低コストで始めるMEO対策" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/column/web-marketing-basics-for-sme", label: "Web集客基礎を読む", desc: "施策の優先順位の考え方" },
       { href: "/contact", label: "低予算でのWeb集客を相談する", desc: "現状に合った施策の提案" },
     ],

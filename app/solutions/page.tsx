@@ -161,7 +161,7 @@ export default function SolutionsPage() {
 
         <RelatedPages
           links={[
-            { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ集客の詳細" },
+            { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
             { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示の詳細" },
             { href: "/services/sns", label: "SNS運用サービス", desc: "SNS集客の詳細" },
             { href: "/services/aio", label: "AIO対策サービス", desc: "AI検索最適化の詳細" },

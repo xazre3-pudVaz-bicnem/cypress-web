@@ -180,10 +180,10 @@ export default function ProblemsPage() {
         <RelatedPages
           links={[
             { href: "/goals", label: "目的別施策プラン", desc: "やりたいことから施策を選ぶ" },
-            { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ集客の改善" },
+            { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
             { href: "/services/seo", label: "SEO対策サービス", desc: "検索順位を改善" },
             { href: "/services/web-design", label: "ホームページ制作", desc: "集客力の高いサイト制作" },
-            { href: "/meo", label: "MEO対策とは", desc: "Googleマップ上位表示の基礎" },
+            { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
             { href: "/seo", label: "SEO対策とは", desc: "検索上位表示の基礎知識" },
             { href: "/guide", label: "Web集客ガイド", desc: "実践的なガイド" },
             { href: "/support", label: "サポート・保守管理", desc: "継続的な運用支援" },

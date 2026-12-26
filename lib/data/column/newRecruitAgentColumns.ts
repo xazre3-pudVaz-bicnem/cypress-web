@@ -218,7 +218,7 @@ export const NEW_RECRUIT_AGENT_COLUMNS: ColumnTopicPage[] = [
       { href: "/agent/meo", label: "MEO対策 代理店募集ページ", desc: "MEO代理店の詳細条件" },
       { href: "/agent", label: "販売代理店募集 トップ", desc: "全代理店プログラム" },
       { href: "/column/web-marketing-agent-business-model", label: "Webマーケティング代理店の仕組み", desc: "代理店ビジネスの全体像" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "MEOサービス詳細" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
     ],
   },
   {

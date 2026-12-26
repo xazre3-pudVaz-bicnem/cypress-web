@@ -344,8 +344,8 @@ export const restaurantMeo: BusinessGuide = {
   related: [
     { href: "/industries/restaurant", label: "飲食店の集客とホームページ", desc: "メニューの表示のきまりとSNS" },
     { href: "/cases/restaurant-gbp", label: "飲食店の事例", desc: "営業時間と写真、口コミの返信" },
-    { href: "/meo/review-management", label: "口コミへの返信と管理", desc: "業種を問わない、基本の考え方" },
-    { href: "/services/meo", label: "MEO対策サービス", desc: "お手伝いできることと料金の考え方" },
+    { href: "/meo/review-management", label: "口コミの返信の例文", desc: "場面ごとの文面と、消せる口コミの見分け方" },
+    { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
   ],
   cta: {
     heading: "お店のGoogleマップを、一緒に見直します",

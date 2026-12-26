@@ -69,8 +69,8 @@ const relatedLinks = [
   { href: "/area/edogawa", label: "江戸川区", desc: "江戸川区の集客支援" },
   { href: "/area/taito", label: "台東区", desc: "台東区の集客支援" },
   { href: "/area/tokyo", label: "東京都", desc: "東京都全域の集客支援" },
-  { href: "/meo", label: "MEO対策とは", desc: "MEO基礎知識" },
-  { href: "/services/meo", label: "MEO対策サービス", desc: "サービス内容・進め方" },
+  { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
+  { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
   { href: "/industries/restaurant", label: "飲食店の集客", desc: "飲食業向け支援" },
   { href: "/contact", label: "無料相談・お問い合わせ", desc: "まずはご相談ください" },
 ];

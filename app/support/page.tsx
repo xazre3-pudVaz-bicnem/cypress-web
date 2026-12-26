@@ -159,7 +159,7 @@ export default function SupportPage() {
 
         <RelatedPages
           links={[
-            { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ集客の運用支援" },
+            { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
             { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示の継続支援" },
             { href: "/services/sns", label: "SNS運用サービス", desc: "SNSの継続的な運用代行" },
             { href: "/process", label: "ご利用の流れ", desc: "相談から運用開始までのステップ" },

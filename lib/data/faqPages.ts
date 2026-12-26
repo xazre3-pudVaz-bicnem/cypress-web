@@ -1,3 +1,5 @@
+import { CONSOLIDATED_PAGES } from "./consolidatedPages";
+
 export interface FaqPage {
   slug: string;
   title: string;
@@ -8,7 +10,7 @@ export interface FaqPage {
   related: { href: string; label: string; desc: string }[];
 }
 
-export const faqPages: FaqPage[] = [
+const ALL_FAQ_PAGES: FaqPage[] = [
   {
     slug: "meo-basics",
     title: "MEO対策の基本的なご質問",
@@ -29,11 +31,11 @@ export const faqPages: FaqPage[] = [
       { q: "競合が強い地域でもMEO対策は意味がありますか？", a: "競合が強い地域でも、GBPの最適化・口コミの充実・写真の品質改善・投稿頻度の向上などの継続施策によって順位を改善できる可能性があります。時間はかかりますが、適切なアプローチで差別化を図ることは十分可能です。" },
     ],
     related: [
-      { href: "/services/meo", label: "MEO対策サービス", desc: "サービス詳細を見る" },
-      { href: "/meo", label: "MEO基礎ガイド", desc: "もっと詳しく学ぶ" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "無料相談", desc: "お気軽にご相談ください" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEOとMEOの違い" },
-      { href: "/solutions/meo-seo", label: "MEO×SEO統合", desc: "両方で上位表示" },
+      { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
       { href: "/area/katsushika", label: "葛飾区の集客支援", desc: "地域特化MEO対策" },
       { href: "/area/tokyo", label: "東京都内の集客支援", desc: "東京全域のMEO対策" },
     ],
@@ -164,7 +166,7 @@ export const faqPages: FaqPage[] = [
       { href: "/services", label: "サービス一覧", desc: "支援メニューを一覧で見る" },
       { href: "/process/contract", label: "契約の流れ", desc: "契約から開始まで" },
       { href: "/seo", label: "SEO対策", desc: "検索からの集客の支援内容" },
-      { href: "/meo", label: "MEO対策", desc: "Googleマップ集客の支援内容" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "見積もりを依頼", desc: "無料で見積もり" },
     ],
   },
@@ -192,7 +194,7 @@ export const faqPages: FaqPage[] = [
       { href: "/process/contract", label: "契約の流れ", desc: "契約書・支払い" },
       { href: "/contact", label: "今すぐ相談する", desc: "無料お問い合わせ" },
       { href: "/services", label: "サービス一覧", desc: "支援メニューを一覧で見る" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "MEOの詳細内容" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEOの詳細内容" },
       { href: "/faq/cost-payment", label: "費用・支払いのFAQ", desc: "料金に関するご質問" },
     ],
@@ -215,11 +217,11 @@ export const faqPages: FaqPage[] = [
     ],
     related: [
       { href: "/company/about-cypress", label: "会社概要", desc: "サイプレスについて" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "具体的な施策内容" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEOの施策内容" },
       { href: "/contact", label: "事例を聞く", desc: "打ち合わせで詳しく" },
       { href: "/faq/contract-flow", label: "契約の流れFAQ", desc: "依頼プロセスを確認" },
-      { href: "/meo", label: "MEO対策", desc: "Googleマップ集客の支援内容" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo", label: "SEO対策", desc: "検索からの集客の支援内容" },
       { href: "/services/aio", label: "AIO対策サービス", desc: "AI検索対策も対応" },
     ],
@@ -242,11 +244,10 @@ export const faqPages: FaqPage[] = [
     ],
     related: [
       { href: "/privacy-policy", label: "プライバシーポリシー", desc: "情報管理の詳細" },
-      { href: "/support/account-management", label: "アカウント管理代行", desc: "権限の付与方法" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/contact", label: "お問い合わせ", desc: "詳細はご相談ください" },
       { href: "/faq/contract-flow", label: "契約の流れFAQ", desc: "契約・手続きの詳細" },
       { href: "/process/contract", label: "契約プロセス", desc: "NDA・契約書の内容" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "安心して任せる" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "安心して任せる" },
     ],
   },
@@ -269,10 +270,9 @@ export const faqPages: FaqPage[] = [
       { q: "季節ごとのキャンペーン情報はGBPに掲載できますか？", a: "はい。GBPの「最新情報投稿」機能でキャンペーン・セール情報を掲載できます。期限付きオファーの設定もでき、来店促進に効果的です。定期的な投稿は検索評価の維持にも貢献します。" },
     ],
     related: [
-      { href: "/solutions/local-complete", label: "地域集客パッケージ", desc: "統合的な地域集客" },
-      { href: "/solutions/new-store-opening", label: "開業集客パッケージ", desc: "新規開業向け" },
+      { href: "/meo/store-marketing", label: "店舗集客の方法", desc: "地図・SNS・LINE・チラシの役割" },
       { href: "/area/katsushika", label: "葛飾区の集客支援", desc: "地域別対応" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "MEOの詳細" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/contact", label: "無料相談", desc: "まずはご連絡ください" },
     ],
   },
@@ -323,10 +323,10 @@ export const faqPages: FaqPage[] = [
       { href: "/contact", label: "無料相談・見積もり", desc: "まずはご連絡ください" },
       { href: "/services", label: "サービス一覧", desc: "支援メニューを一覧で見る" },
       { href: "/process/consultation", label: "相談の流れ", desc: "依頼開始のプロセス" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "他社との比較" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "他社との比較" },
       { href: "/faq/results", label: "成果・実績FAQ", desc: "成果の期待値を知る" },
-      { href: "/meo", label: "MEO対策", desc: "Googleマップ集客の支援内容" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
     ],
   },
   {
@@ -357,3 +357,6 @@ export const faqPages: FaqPage[] = [
     ],
   },
 ];
+
+/** ほかのページへまとめたもの（lib/data/consolidatedPages.ts）を除いた一覧 */
+export const faqPages: FaqPage[] = ALL_FAQ_PAGES.filter((p) => !CONSOLIDATED_PAGES[`/faq/${p.slug}`]);

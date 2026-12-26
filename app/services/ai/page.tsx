@@ -120,7 +120,7 @@ const relatedLinks = [
   { href: "/services/aio", label: "AIO対策サービス", desc: "AI検索最適化" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "AIを活用したコンテンツSEO" },
   { href: "/services/web-design", label: "Web制作サービス", desc: "Next.js高品質Web制作" },
-  { href: "/services/meo", label: "MEO対策サービス", desc: "Googleビジネスプロフィール最適化" },
+  { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
   { href: "/seo/content-seo", label: "コンテンツマーケティング", desc: "SEO記事・ブログ運用" },
   { href: "/knowledge/ai-business", label: "ChatGPTビジネス活用", desc: "具体的な活用事例" },
   { href: "/ai/prompt-design", label: "プロンプト設計ガイド", desc: "効果的なプロンプトの書き方" },

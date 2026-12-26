@@ -117,7 +117,7 @@ export const TECHNICAL_SEO_COLUMNS: ColumnTopicPage[] = [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "技術的SEOの診断と改善支援" },
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "クロール設計を含めた制作" },
       { href: "/services", label: "サービス一覧を見る", desc: "Webマーケティング全体の支援" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "地域集客との連動" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "SEOの無料相談をする", desc: "robots.txtの設定確認" },
     ],
   },

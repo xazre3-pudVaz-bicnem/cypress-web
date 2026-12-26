@@ -43,9 +43,9 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
       { q: "飲食店のホームページはWordPressとNext.jsどちらが良いですか？", a: "更新頻度が高い（メニュー変更・イベント情報）場合はWordPressが管理しやすいです。パフォーマンスとSEOを最重視する場合はNext.jsが有利です。規模と目的に合わせて選択します。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "飲食店のMEO対策" },
-      { href: "/column/meo-not-improving-reasons", label: "MEOが改善しない理由を読む", desc: "MEO対策の改善ポイント" },
-      { href: "/meo/review-management", label: "口コミの返信と管理", desc: "返信文の書き方と低評価への対応" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
+      { href: "/meo/ranking", label: "MEOの順位が上がらないとき", desc: "順位の決まり方と、見直す順番" },
+      { href: "/meo/review-management", label: "口コミの返信の例文", desc: "場面ごとの文面と、消せる口コミの見分け方" },
       { href: "/contact", label: "飲食店のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -87,7 +87,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
       { q: "個人経営の美容室でもMEO対策は効果がありますか？", a: "はい。個人経営・小規模サロンでも地域特化のキーワードで上位表示を狙えます。「〇〇駅から徒歩3分の小さなサロン」のような特化・個性があるほどMEOでの差別化がしやすいです。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "美容室のMEO対策支援" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/meo/beauty-salon-meo", label: "美容室のMEO対策", desc: "写真・口コミ・予約の整え方" },
       { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
       { href: "/contact", label: "美容室のWeb集客を相談する", desc: "無料相談はこちら" },
@@ -131,7 +131,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
       { q: "整骨院のMEOはGBPだけで十分ですか？", a: "GBPは必須の基盤ですが、ホームページのSEO（症状別ページ）・口コミ数・SNS発信も並行して取り組むことでMEOの評価が高まります。GBP単体より複数チャネルの組み合わせが効果的です。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "整骨院のMEO対策" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/industries/osteopathic", label: "整体院・整骨院の集客", desc: "マップ・ホームページ・口コミ" },
       { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
       { href: "/contact", label: "整骨院のWeb集客を相談する", desc: "無料相談はこちら" },
@@ -175,7 +175,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
       { q: "歯科医院のGBPで気をつけることは？", a: "①カテゴリを「歯科医師」「小児歯科医師」など正確に設定する、②診療時間・休診日を常に最新の状態に保つ、③患者の予約プロセスをGBPのボタン（予約・電話）で完結できるよう設定する、④口コミへの返信を2〜3日以内に行うことが重要です。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "歯科医院のMEO対策" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/aio", label: "AIO対策サービスを見る", desc: "医療系のAI検索対策" },
       { href: "/column/schema-localBusiness-implementation", label: "LocalBusiness構造化データを読む", desc: "医院の構造化データ実装" },
       { href: "/contact", label: "歯科医院のWeb集客を相談する", desc: "無料相談はこちら" },
@@ -219,7 +219,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
       { q: "クリニックのSNS活用で気をつけることは？", a: "患者情報・診療情報の守秘義務を最優先に守ります。院内・スタッフ・医師のプロフィール発信・健康情報コンテンツは問題ありませんが、個別患者の情報はSNSに掲載してはなりません。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "クリニックのMEO対策" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/aio", label: "AIO対策サービスを見る", desc: "医療機関のAI検索対策" },
       { href: "/aio/faq-optimization", label: "AIに引用されるFAQ", desc: "質問の選び方と答えの書き方" },
       { href: "/contact", label: "クリニックのWeb集客を相談する", desc: "無料相談はこちら" },
@@ -264,7 +264,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "不動産のコンテンツSEO" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "不動産のMEO対策" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/column/area-page-local-seo", label: "エリアページの地域SEOを読む", desc: "エリアページの設計" },
       { href: "/contact", label: "不動産のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
@@ -308,7 +308,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "工務店のコンテンツSEO" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "工務店のMEO対策" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/column/homepage-renewal-checklist", label: "ホームページ刷新チェックリストを読む", desc: "サイトリニューアルの実践" },
       { href: "/contact", label: "工務店のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
@@ -483,7 +483,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
       { q: "小売店のホームページはECサイトと別に必要ですか？", a: "ECサイトに店舗情報・アクセス・コンセプトページを設けることでホームページとEC機能を統合できます。独立したホームページは必須ではありませんが、ブランドの世界観を伝えるトップページは重要です。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "小売店のMEO対策" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
       { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
       { href: "/contact", label: "小売店のWeb集客を相談する", desc: "無料相談はこちら" },
@@ -571,7 +571,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
       { q: "小規模旅館でもOTAから自社直予約への転換はできますか？", a: "はい。LINE公式アカウントでのリピーター育成・自社サイトの「直予約特典」の設置・宿泊後のフォローメールなど、小規模宿でも実践できる施策から始められます。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "宿泊施設のMEO対策" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/column/local-seo-seasonal-content", label: "地域SEO季節コンテンツを読む", desc: "季節別集客コンテンツの設計" },
       { href: "/column/sns-homepage-integration-inquiry", label: "SNS×HP連携集客を読む", desc: "SNSと自社サイトの連携" },
       { href: "/contact", label: "ホテル・旅館のWeb集客を相談する", desc: "無料相談はこちら" },
@@ -615,7 +615,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
       { q: "保育施設でAI検索対策は必要ですか？", a: "「〇〇区でおすすめの認可外保育園は」などAI検索での問い合わせへの対応が今後重要になります。FAQ・施設情報の充実・GBPの最適化を進めることで対応できます。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "子育て施設のMEO対策" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
       { href: "/column/sns-strategy-for-sme", label: "中小企業SNS戦略を読む", desc: "SNS運用の実践" },
       { href: "/contact", label: "保育施設のWeb集客を相談する", desc: "無料相談はこちら" },
@@ -659,7 +659,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
       { q: "24時間ジムとスタッフ常駐ジムのWeb集客の違いは？", a: "24時間ジムは「いつでも使える」「通いやすさ」をキーワードに訴求します。スタッフ常駐ジムは「指導・サポート・安心感」を訴求します。それぞれの強みに応じたキーワード設計とコンテンツ設計が重要です。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "フィットネスジムのMEO対策" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
       { href: "/column/conversion-homepage-design", label: "CV改善のHP設計を読む", desc: "無料体験申込CVRの改善" },
       { href: "/contact", label: "フィットネスジムのWeb集客を相談する", desc: "無料相談はこちら" },
@@ -703,7 +703,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
       { q: "スクール・教室の口コミはどうやって増やしますか？", a: "体験レッスン後または入会から3ヶ月以上経った生徒・保護者にGoogleマップでの口コミをお願いすることが自然なアプローチです。QRコードを渡すか、LINE公式アカウントで定期的にお願いする方法も有効です。" },
     ],
     related: [
-      { href: "/services/meo", label: "MEO対策サービスを見る", desc: "スクールのMEO対策" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービスを見る", desc: "コンテンツSEO戦略" },
       { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
       { href: "/contact", label: "スクール集客を相談する", desc: "無料相談はこちら" },
@@ -747,7 +747,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
       { q: "ペットサロンでAEO（AIO）対策は必要ですか？", a: "「近くのペットサロンでおすすめはどこ？」「〇〇区でトイプードルのカットが上手なサロンは？」というAI検索への対応はこれから重要になります。FAQページ・E-E-A-T情報の整備が効果的です。" },
     ],
     related: [
-      { href: "/services/meo", label: "MEO対策サービスを見る", desc: "ペットサロンのMEO対策" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/sns", label: "SNS運用サービスを見る", desc: "Instagram運用代行" },
       { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
       { href: "/contact", label: "ペットサロン集客を相談する", desc: "無料相談はこちら" },
@@ -791,7 +791,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
       { q: "くらしのマーケットのようなポータルサイトとSEOはどちらが良いですか？", a: "ポータルサイトは即効性がありますが手数料が発生します。SEO・MEOは時間がかかりますが、一度上位表示されれば低コストで安定した集客が続きます。両方を組み合わせるのが理想的です。" },
     ],
     related: [
-      { href: "/services/meo", label: "MEO対策サービスを見る", desc: "清掃業のMEO対策" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービスを見る", desc: "コンテンツSEO" },
       { href: "/column/conversion-homepage-design", label: "CV改善ホームページを読む", desc: "問い合わせ率の向上" },
       { href: "/contact", label: "ハウスクリーニング集客を相談する", desc: "無料相談はこちら" },
@@ -835,7 +835,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
       { q: "引越し繁忙期に向けたSEO対策はいつから始めるべきですか？", a: "繁忙期の3〜4月に向けては、前年の10〜11月頃からSEOコンテンツの整備・MEO強化を始めることが理想的です。SEOの効果が出るまでに数ヶ月かかるため早めの着手が重要です。" },
     ],
     related: [
-      { href: "/services/meo", label: "MEO対策サービスを見る", desc: "引越し業のMEO対策" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービスを見る", desc: "コンテンツSEO" },
       { href: "/column/conversion-homepage-design", label: "CV改善ホームページを読む", desc: "見積もり申込率の改善" },
       { href: "/contact", label: "引越し業の集客を相談する", desc: "無料相談はこちら" },

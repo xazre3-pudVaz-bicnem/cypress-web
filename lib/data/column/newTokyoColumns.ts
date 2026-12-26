@@ -136,9 +136,9 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
       { q: "東京でMEO対策とSEO対策はどちらを優先すべきですか？", a: "地域店舗・訪問型ビジネスはMEOを優先します。東京全体・全国向けサービスはSEOを優先します。両方を並行して取り組むことで相乗効果があります。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "東京のMEO対策支援" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/area/tokyo/meo", label: "東京都のMEO対策ページ", desc: "東京特化MEO" },
-      { href: "/column/meo-not-improving-reasons", label: "MEOが改善しない理由を読む", desc: "MEO改善のポイント" },
+      { href: "/meo/ranking", label: "MEOの順位が上がらないとき", desc: "順位の決まり方と、見直す順番" },
       { href: "/contact", label: "東京のMEO対策を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -186,7 +186,7 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services", label: "サービス一覧を見る", desc: "全6サービスの詳細" },
       { href: "/area/tokyo", label: "東京都の対応エリアを見る", desc: "東京での支援実績" },
-      { href: "/solutions/local-complete", label: "地域完全攻略ソリューション", desc: "複合施策の組み合わせ" },
+      { href: "/meo/store-marketing", label: "店舗集客の方法", desc: "地図・SNS・LINE・チラシの役割" },
       { href: "/contact", label: "東京のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -395,7 +395,7 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/services", label: "全サービスを見る", desc: "個人事業主向けプランも" },
-      { href: "/column/meo-not-improving-reasons", label: "MEO改善ポイントを読む", desc: "MEO改善の実践" },
+      { href: "/meo/ranking", label: "MEOの順位が上がらないとき", desc: "順位の決まり方と、見直す順番" },
       { href: "/contact", label: "東京の個人事業主のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
   },

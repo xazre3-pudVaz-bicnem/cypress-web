@@ -121,7 +121,7 @@ const faqItems = [
 
 const relatedLinks = [
   { href: "/seo", label: "SEO対策とは", desc: "SEO全体の概要" },
-  { href: "/meo", label: "MEO対策とは", desc: "Googleマップ上位表示の対策" },
+  { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
   { href: "/seo/keyword-research", label: "キーワード調査", desc: "地域名キーワードの選定方法" },
   { href: "/seo/content-seo", label: "コンテンツSEO", desc: "地域特化コンテンツの制作" },
   { href: "/seo/structured-data", label: "構造化データ実装", desc: "LocalBusiness Schema設定" },

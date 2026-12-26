@@ -1,3 +1,5 @@
+import { CONSOLIDATED_PAGES } from "./consolidatedPages";
+
 export interface ProblemPage {
   slug: string;
   title: string;
@@ -12,7 +14,7 @@ export interface ProblemPage {
   related: { href: string; label: string; desc: string }[];
 }
 
-export const problemPages: ProblemPage[] = [
+const ALL_PROBLEM_PAGES: ProblemPage[] = [
   {
     slug: "no-inquiries",
     title: "問い合わせがゼロ・少ない",
@@ -57,7 +59,7 @@ export const problemPages: ProblemPage[] = [
       { href: "/problems/poor-seo-ranking", label: "検索順位が低い", desc: "順位改善の具体的な施策" },
       { href: "/problems/content-not-converting", label: "コンテンツが問い合わせにならない", desc: "CVR改善のアプローチ" },
       { href: "/goals/increase-inquiries", label: "問い合わせを増やしたい", desc: "目的別の施策ラン" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "地域の見込み客を集める" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "オーガニック流入を増やす" },
       { href: "/services/web-design", label: "ホームページ制作サービス", desc: "CV設計されたサイトを作る" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "まずはご相談ください" },
@@ -108,7 +110,7 @@ export const problemPages: ProblemPage[] = [
       { href: "/problems/website-not-found-local", label: "近隣名称検索でヒットしない", desc: "ローカルSEOの対策法" },
       { href: "/goals/google-top", label: "Google上位表示させたい", desc: "上位表示の実践プラン" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "検索表示の改善を依頼する" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "地図検索からの流入を確保" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/seo", label: "SEO対策とは", desc: "SEOの基礎から理解する" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "まずは現状診断を受ける" },
     ],
@@ -154,7 +156,7 @@ export const problemPages: ProblemPage[] = [
       { href: "/problems/competitor-google-top", label: "競合だけがGoogle上位にいる", desc: "競合上位の乗り越え方" },
       { href: "/problems/poor-seo-ranking", label: "検索順位が低い", desc: "順位改善の具体的な施策" },
       { href: "/goals/brand-awareness", label: "ブランド認知を高めたい", desc: "認知拡大上位の施策ラン" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "地域での競合を追い抜く" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "競合分析から始めるSEO" },
       { href: "/services/aio", label: "AIO対策サービス", desc: "AI検索で先行者優位を取る" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "競合分析を依頼する" },
@@ -250,7 +252,7 @@ export const problemPages: ProblemPage[] = [
       { href: "/services/sns", label: "SNS運用サービス", desc: "サービス詳細を見る" },
       { href: "/problems/no-inquiries", label: "問い合わせがゼロ・少ない", desc: "CVにつながらない原因と改善" },
       { href: "/goals/sns-followers", label: "SNSフォロワーを増やしたい", desc: "SNS成長の施策ラン" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "地域集客との相乗効果を作る" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/goals/increase-inquiries", label: "問い合わせを増やしたい", desc: "SNSからCVへの流れを作る" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "SNS戦略の相談はこちら" },
     ],
@@ -294,10 +296,10 @@ export const problemPages: ProblemPage[] = [
       { heading: "ネガティブ口コミへの正しい返信方法と信頼回復策", body: "低評価の口コミへの対応は、対象となったお客様への対応であると同時に、閲覧している他の見込み客への信頼形成の機会でもあります。返信の基本は「感謝→謝罪または状況説明→改善策の提示」の流れで、感情的な反論や言い訳は逆効果です。誠実で素早い返信（24時間以内）は他の閲覧者に「この店は真摯に対応する」という良い印象を与えます。Googleポリシーに違反する口コミ（虚偽・スパム等）は削除申請が可能ですが、事実に基づく口コミは削除できないため、新しいポジティブな口コミで相対的な評価を高める戦略が現実的です。" },
     ],
     related: [
-      { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ集客の支援" },
-      { href: "/problems/map-ranking-low", label: "Googleマップ順位が低い", desc: "マップ順位改善の施策" },
-      { href: "/goals/increase-reviews", label: "口コミ・星評価を増やしたい", desc: "口コミ増加の実践計画" },
-      { href: "/meo", label: "MEO対策とは", desc: "MEOの基礎を理解する" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
+      { href: "/meo/ranking", label: "MEOの順位が上がらないとき", desc: "順位の決まり方と、見直す順番" },
+      { href: "/meo/review-request", label: "口コミの頼み方", desc: "例文とQRコードの作り方" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "口コミ獲得の仕組み化を依頼する" },
     ],
   },
@@ -388,7 +390,7 @@ export const problemPages: ProblemPage[] = [
     related: [
       { href: "/services/sns", label: "SNS運用サービス", desc: "LINE・Instagram運用支援" },
       { href: "/problems/no-inquiries", label: "問い合わせがゼロ・少ない", desc: "新規顧客獲得の改善" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "口コミを増やして信頼を高める" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/goals/increase-inquiries", label: "問い合わせを増やしたい", desc: "新規流入の改善プラン" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "リテンション施策を相談する" },
     ],
@@ -433,7 +435,7 @@ export const problemPages: ProblemPage[] = [
     ],
     related: [
       { href: "/services/web-design", label: "ホームページ制作サービス", desc: "Web集客の拠点を作る" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "地図検索での集客強化" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "検索流入を増やす施策" },
       { href: "/services/aio", label: "AIO対策サービス", desc: "AI検索での存在感を作る" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "Web集客の現状診断を受ける" },
@@ -479,7 +481,7 @@ export const problemPages: ProblemPage[] = [
     ],
     related: [
       { href: "/services/seo", label: "SEO対策サービス", desc: "オーガニック集客を構築する" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "無料の地域集客チャネル" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/problems/no-inquiries", label: "問い合わせがゼロ・少ない", desc: "CVにつながらない原因と改善" },
       { href: "/goals/reduce-ad-cost", label: "広告費を削減したい", desc: "広告依存からの脱却プラン" },
       { href: "/services/web-design", label: "ホームページ制作サービス", desc: "LP・CVR改善を依頼する" },
@@ -571,9 +573,9 @@ export const problemPages: ProblemPage[] = [
       { heading: "MEOとローカルSEOを連携させて地域集客を最大化する", body: "MEOの効果をさらに高めるには、ホームページのローカルSEO対策との連携が重要です。LocalBusiness構造化データ（Schema.org）の実装・NAP情報（名前・住所・電話番号）のサイト全体での統一・エリアページの制作がMEO順位への間接的なシグナルになります。また地域の商工会・ポータルサイト・業界団体サイトへの掲載を通じた被リンク獲得も地域での権威性向上に寄与します。MEO単独よりMEO＋ローカルSEOを統合した施策の方が地域集客の効果が大きく、相乗効果が期待できます。" },
     ],
     related: [
-      { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ集客の支援" },
-      { href: "/meo", label: "MEO対策とは", desc: "MEOの基礎から実践まで" },
-      { href: "/problems/no-reviews", label: "口コミが集まらない", desc: "口コミ獲得の仕組み化" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
+      { href: "/meo/review-request", label: "口コミの頼み方", desc: "例文とQRコードの作り方" },
       { href: "/area/katsushika", label: "葛飾区のMEO対策", desc: "地域密着のMEO支援" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "MEO対策の相談はこちら" },
     ],
@@ -617,7 +619,7 @@ export const problemPages: ProblemPage[] = [
       { heading: "新規開業特有の悪循環を断ち切るための初期戦略", body: "「お客様がいないから口コミがない→口コミがないから来客がない」という新規開業特有の悪循環に陥らないための初期戦略が重要です。オープン特典（初回割引・体験サービス）で初期顧客を集め、サービス品質への満足度が高い状態で口コミを依頼することが悪循環を断ち切る最初のステップです。また地域の商店街・近隣ビジネスとの相互紹介・紹介カード配布も初期の口コミと顧客獲得を加速させます。SNSではオープンの裏側・準備の様子を投稿することで共感・応援の輪を作り、開業当日への期待感を高めることができます。" },
     ],
     related: [
-      { href: "/services/meo", label: "MEO対策サービス", desc: "地域の見込み客に届く" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/web-design", label: "ホームページ制作サービス", desc: "集客できるサイトを作る" },
       { href: "/services/sns", label: "SNS運用サービス", desc: "認知と集客をSNSで作る" },
       { href: "/goals/new-customer-acquisition", label: "新規顧客を獲得したい", desc: "ローカル集客の施策ラン" },
@@ -711,7 +713,7 @@ export const problemPages: ProblemPage[] = [
     ],
     related: [
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEO対策の外注先として" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "MEO対策の外注先として" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/goals/total-digital-marketing", label: "デジタルマーケティングを一括依頼したい", desc: "一括外注の全体プラン" },
       { href: "/seo", label: "SEO対策", desc: "検索からの集客の支援内容" },
       { href: "/contact", label: "無料相談", desc: "外注の相談はこちらから" },
@@ -757,7 +759,7 @@ export const problemPages: ProblemPage[] = [
     ],
     related: [
       { href: "/services/seo", label: "SEO対策サービス", desc: "外注でSEOを任せる" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "外注でMEOを任せる" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/problems/outsource-marketing", label: "マーケティングを外注したい", desc: "外注の選び方と注意点" },
       { href: "/goals/automation", label: "Web集客を自動化したい", desc: "集客自動化の実践プラン" },
       { href: "/contact", label: "無料相談", desc: "外注・AI活用のご相談" },
@@ -803,7 +805,7 @@ export const problemPages: ProblemPage[] = [
     ],
     related: [
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEOの特徴と効果を知る" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "MEOの特徴と効果を知る" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/aio", label: "AIO対策サービス", desc: "AIOの特徴と効果を知る" },
       { href: "/services/web-design", label: "ホームページ制作サービス", desc: "Web制作の特徴と効果を知る" },
       { href: "/area/tokyo", label: "東京のデジタルマーケティング", desc: "東京の集客対策を相談する" },
@@ -849,9 +851,9 @@ export const problemPages: ProblemPage[] = [
       { heading: "MEOとローカルSEOを統合した地域集客の最強体制を作る", body: "地域検索で最大の露出を得るには、Googleマップのローカルパック（MEO）と通常検索結果のオーガニック部分（ローカルSEO）の両方に表示される状態を目指します。MEOはGBPの情報完全性・口コミ数・投稿頻度で順位が決まり、ローカルSEOはエリアページの品質・被リンク・LocalBusinessスキーマが影響します。両者を統合して対策することで、地域名で検索したユーザーに地図と通常検索の両方でブランドが表示され、クリック率と認知が相乗効果で向上します。" },
     ],
     related: [
-      { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ集客の強化" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "地域キーワードでの上位表示" },
-      { href: "/problems/map-ranking-low", label: "Googleマップ順位が低い", desc: "マップ順位改善の施策" },
+      { href: "/meo/ranking", label: "MEOの順位が上がらないとき", desc: "順位の決まり方と、見直す順番" },
       { href: "/area/katsushika", label: "葛飾区のSEO・MEO対策", desc: "葛飾区特化の集客支援" },
       { href: "/area/tokyo", label: "東京のローカルSEO対策", desc: "東京エリアの地域集客" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "地域SEO対策の相談はこちら" },
@@ -952,3 +954,6 @@ export const problemPages: ProblemPage[] = [
     ],
   },
 ];
+
+/** ほかのページへまとめたもの（lib/data/consolidatedPages.ts）を除いた一覧 */
+export const problemPages: ProblemPage[] = ALL_PROBLEM_PAGES.filter((p) => !CONSOLIDATED_PAGES[`/problems/${p.slug}`]);

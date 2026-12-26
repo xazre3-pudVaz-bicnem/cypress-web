@@ -74,7 +74,24 @@ function splitPhrases(text: string): string[] {
       out.splice(i, 1);
     }
   }
-  return out;
+  return out.flatMap(splitLong);
+}
+
+/** 文字の幅の目安（全角＝1、半角＝0.55） */
+const widthOf = (text: string) => [...text].reduce((n, ch) => n + (/[ -~]/.test(ch) ? 0.55 : 1), 0);
+
+/**
+ * スマホのカードや表の幅に、1つでは収まらない長い文節は、カタカナと漢字の境目で分ける
+ * （「Googleビジネスプロフィール運用支援」→「Googleビジネスプロフィール」「運用支援」）。
+ */
+function splitLong(chunk: string): string[] {
+  if (widthOf(chunk) <= 14) return [chunk];
+  const middle = widthOf(chunk) / 2;
+  const at = [...chunk.matchAll(/(?<=[ァ-ヶー])(?=[一-龠])/g)]
+    .map((m) => m.index)
+    .filter((i) => widthOf(chunk.slice(0, i)) >= 4 && widthOf(chunk.slice(i)) >= 3)
+    .sort((a, b) => Math.abs(widthOf(chunk.slice(0, a)) - middle) - Math.abs(widthOf(chunk.slice(0, b)) - middle))[0];
+  return at === undefined ? [chunk] : [...splitLong(chunk.slice(0, at)), ...splitLong(chunk.slice(at))];
 }
 
 /**
@@ -105,6 +122,7 @@ const KEEP = [
   "取り扱い",
   "切り替え",
   "作り方",
+  "決まり方",
   "選び方",
   "進め方",
   "増やし方",
@@ -126,6 +144,12 @@ const KEEP = [
   "はい・いいえ",
   "〜円",
   "子ども用",
+  "か月",
+  "か所",
+  "はがき",
+  "急がなく",
+  "急がせ",
+  "うその",
 ];
 
 export function Phrase({ children }: { children: ReactNode }) {

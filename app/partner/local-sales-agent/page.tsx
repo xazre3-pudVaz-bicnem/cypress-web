@@ -323,7 +323,7 @@ export default function Page() {
                 { href: "/services", label: "サービス一覧", desc: "支援メニューを一覧で見る" },
                 { href: "/web-design", label: "ホームページ制作", desc: "制作サービス詳細・実績" },
                 { href: "/seo", label: "SEO対策", desc: "地域名キーワードの上位表示支援" },
-                { href: "/meo", label: "MEO対策", desc: "Googleマップでの集客支援" },
+                { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
                 { href: "/column/local-sales-agent-checklist", label: "代理店・取次店を始める前のチェックリスト", desc: "活動前に確認すべき項目まとめ" },
                 { href: "/column/web-production-sales-agent", label: "ホームページ制作を商材にする代理店モデル", desc: "仕組み・メリット・注意点を解説" },
                 { href: "/column/sales-agent-ng-expression", label: "代理店で避けるべき誇大表現", desc: "正しい説明方法ガイド" },

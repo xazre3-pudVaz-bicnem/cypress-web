@@ -46,7 +46,7 @@ export const KATSUSHIKA_MEDICAL_SPECIAL_COLUMNS: ColumnTopicPage[] = [
       { href: "/column/katsushika-clinic-shukyaku", label: "葛飾区のクリニックの集患", desc: "医療広告規制の基礎" },
       { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
   },
   {
@@ -91,7 +91,7 @@ export const KATSUSHIKA_MEDICAL_SPECIAL_COLUMNS: ColumnTopicPage[] = [
       { href: "/column/katsushika-clinic-shukyaku", label: "葛飾区のクリニックの集患", desc: "診療科別の情報の出し方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-seikotsuin-shukyaku", label: "整骨院・接骨院の集客", desc: "医療・専門診療の集患ノウハウ" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
   },
   {
@@ -137,7 +137,7 @@ export const KATSUSHIKA_MEDICAL_SPECIAL_COLUMNS: ColumnTopicPage[] = [
       { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "配慮あるサイト設計" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-seikotsuin-shukyaku", label: "整骨院・接骨院の集客", desc: "医療・専門診療の集患ノウハウ" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
   },
   {
@@ -183,7 +183,7 @@ export const KATSUSHIKA_MEDICAL_SPECIAL_COLUMNS: ColumnTopicPage[] = [
       { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-sougi-butsudan", label: "葛飾区の葬儀・供養の仕事の集客", desc: "急ぎの人と、先に調べる人" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
   },
   {
@@ -229,7 +229,7 @@ export const KATSUSHIKA_MEDICAL_SPECIAL_COLUMNS: ColumnTopicPage[] = [
       { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-clinic-shukyaku", label: "葛飾区のクリニックの集患", desc: "診療科別の情報の出し方" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
   },
   {
@@ -276,7 +276,7 @@ export const KATSUSHIKA_MEDICAL_SPECIAL_COLUMNS: ColumnTopicPage[] = [
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/web-marketing-for-b2b", label: "BtoBの会社のWeb集客", desc: "問い合わせまでの道のり" },
       { href: "/column/katsushika-cleaning-service", label: "葛飾区の出張サービスの集客", desc: "清掃・鍵・引越し・修理" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
   },
   {
@@ -321,7 +321,7 @@ export const KATSUSHIKA_MEDICAL_SPECIAL_COLUMNS: ColumnTopicPage[] = [
       { href: "/column/katsushika-seikotsuin-shukyaku", label: "葛飾区の整骨院の集客", desc: "保険診療との違い" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-clinic-shukyaku", label: "葛飾区のクリニックの集患", desc: "診療科別の情報の出し方" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
   },
   {
@@ -366,7 +366,7 @@ export const KATSUSHIKA_MEDICAL_SPECIAL_COLUMNS: ColumnTopicPage[] = [
       { href: "/column/katsushika-hair-salon-shukyaku", label: "葛飾区の美容室・サロンの集客", desc: "予約につながる見せ方" },
       { href: "/sns/instagram", label: "Instagram運用支援", desc: "サロン発信の設計" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
   },
   {
@@ -411,7 +411,7 @@ export const KATSUSHIKA_MEDICAL_SPECIAL_COLUMNS: ColumnTopicPage[] = [
       { href: "/column/katsushika-hair-salon-shukyaku", label: "葛飾区の美容室の集客", desc: "美容室全般の集客設計" },
       { href: "/column/katsushika-yoyaku-system", label: "予約システム導入ガイド", desc: "オンライン予約の導入方法" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
   },
   {
@@ -454,10 +454,10 @@ export const KATSUSHIKA_MEDICAL_SPECIAL_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
-      { href: "/column/meo-not-improving-reasons", label: "地図の順位が伸びない理由", desc: "よくある原因と直し方" },
+      { href: "/meo/ranking", label: "MEOの順位が上がらないとき", desc: "順位の決まり方と、見直す順番" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-komuten-reform", label: "葛飾区の工務店・工事店の集客", desc: "工事別に載せること" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
   },
 ];

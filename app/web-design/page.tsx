@@ -197,7 +197,7 @@ const relatedLinks = [
   { href: "/services", label: "サービス一覧", desc: "支援メニューを一覧で見る" },
   { href: "/services/web-design", label: "Web制作サービス詳細", desc: "サービス内容と進め方" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "制作後の検索集客強化" },
-  { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ集客" },
+  { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
   { href: "/web-design/corporate-site", label: "コーポレートサイト制作", desc: "企業の信頼を伝えるサイト" },
   { href: "/web-design/recruit-site", label: "採用サイト制作", desc: "求職者の応募を増やすサイト" },
   { href: "/web-design/seo-site", label: "SEO特化サイト制作", desc: "検索流入最大化の設計" },

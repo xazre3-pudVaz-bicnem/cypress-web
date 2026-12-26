@@ -162,10 +162,10 @@ export default function GuidePage() {
             { href: "/goals", label: "目的別施策プラン", desc: "達成目標から施策を選ぶ" },
             { href: "/problems", label: "お悩み別ページ", desc: "症状から解決策を見つける" },
             { href: "/checklist", label: "チェックリスト", desc: "集客状況のセルフチェック" },
-            { href: "/meo", label: "MEO対策とは", desc: "Googleマップ集客の基礎" },
+            { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
             { href: "/seo", label: "SEO対策とは", desc: "検索上位表示の基礎知識" },
             { href: "/aio", label: "AIO対策とは", desc: "AI検索最適化の基礎" },
-            { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ集客支援" },
+            { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
             { href: "/contact", label: "無料相談", desc: "ガイドを読んで疑問があればご相談" },
           ]}
         />

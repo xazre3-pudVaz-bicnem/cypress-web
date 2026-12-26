@@ -56,7 +56,7 @@ export const CONVERSION_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/web-design", label: "ホームページ制作", desc: "CV導線を組み込んだサイト設計" },
       { href: "/seo", label: "SEO対策", desc: "検索からの流入を増やす施策" },
-      { href: "/meo", label: "MEO対策", desc: "地図検索から来店・電話を増やす" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/services", label: "サービス一覧", desc: "支援メニューの全体像" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "CTA・導線設計のご相談" },
     ],
@@ -175,7 +175,7 @@ export const CONVERSION_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/web-design", label: "ホームページ制作", desc: "問い合わせ導線を組み込んだサイト設計" },
-      { href: "/meo", label: "MEO対策", desc: "地図検索から相談・来店を増やす" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo", label: "SEO対策", desc: "検索からの流入を増やす施策" },
       { href: "/services", label: "サービス一覧", desc: "支援メニューの全体像" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "問い合わせ導線のご相談" },
@@ -291,7 +291,7 @@ export const CONVERSION_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/web-design", label: "ホームページ制作", desc: "電話・LINE導線を組み込んだ設計" },
-      { href: "/meo", label: "MEO対策", desc: "地図検索から電話・来店を増やす" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/sns", label: "SNS運用", desc: "LINEなどのメッセージ活用" },
       { href: "/services", label: "サービス一覧", desc: "支援メニューの全体像" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "問い合わせ導線設計のご相談" },

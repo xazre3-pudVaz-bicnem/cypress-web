@@ -41,7 +41,7 @@ export const NEW_WARD_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/area/katsushika", label: "葛飾区のサービスページ", desc: "拠点エリアのサービス" },
       { href: "/area/adachi", label: "足立区の集客支援", desc: "SEO・MEO・ホームページ制作" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの最適化", desc: "登録・カテゴリ・写真・投稿の整え方" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
       { href: "/contact", label: "荒川区のMEO・SEO無料相談", desc: "訪問対応でのご相談" },
     ],
   },
@@ -85,7 +85,7 @@ export const NEW_WARD_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/area/edogawa", label: "江戸川区のサービスページ", desc: "隣接エリアのサービス" },
       { href: "/area/adachi", label: "足立区の集客支援", desc: "SEO・MEO・ホームページ制作" },
-      { href: "/meo", label: "MEO対策完全ガイド", desc: "MEO対策の全体像" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "江東区の無料相談", desc: "訪問対応でのご相談" },
     ],
   },
@@ -128,7 +128,7 @@ export const NEW_WARD_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/area/adachi", label: "足立区の集客支援", desc: "SEO・MEO・ホームページ制作" },
-      { href: "/meo/google-business-profile", label: "GBP多言語対応", desc: "外国語対応のMEO" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
       { href: "/contact", label: "台東区の無料相談", desc: "訪問対応でのご相談" },
     ],
   },
@@ -172,7 +172,7 @@ export const NEW_WARD_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/area/adachi", label: "足立区のサービスページ", desc: "隣接エリアのサービス" },
       { href: "/area/arakawa", label: "荒川区の集客支援", desc: "SEO・MEO・ホームページ制作" },
-      { href: "/meo", label: "MEO対策完全ガイド", desc: "MEO対策の基本" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "北区の無料相談", desc: "訪問対応でのご相談" },
     ],
   },
@@ -215,8 +215,8 @@ export const NEW_WARD_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/area/kita", label: "北区の集客支援", desc: "SEO・MEO・ホームページ制作" },
-      { href: "/meo/map-ranking", label: "Googleマップ順位を上げる方法", desc: "MEO上位表示の詳細" },
-      { href: "/meo", label: "MEO対策", desc: "Googleマップ集客の支援内容" },
+      { href: "/meo/ranking", label: "MEOの順位が上がらないとき", desc: "順位の決まり方と、見直す順番" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "豊島区の無料相談", desc: "訪問対応でのご相談" },
     ],
   },

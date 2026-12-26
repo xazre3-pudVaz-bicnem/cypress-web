@@ -6,6 +6,17 @@ import Footer from "@/components/layout/Footer";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import { Phrase } from "@/components/ui/Phrase";
 import { INDUSTRY_GUIDES, MEO_GUIDES } from "@/lib/data/industryGuides";
+import { ALL_MEO_GUIDES } from "@/lib/data/meoGuides";
+import { problemPages } from "@/lib/data/problemPages";
+import { goalPages } from "@/lib/data/goalPages";
+import { solutionPages } from "@/lib/data/solutionPages";
+import { guidePages } from "@/lib/data/guidePages";
+import { knowledgePages } from "@/lib/data/knowledgePages";
+import { glossaryPages } from "@/lib/data/glossaryPages";
+import { checklistPages } from "@/lib/data/checklistPages";
+import { processPages } from "@/lib/data/processPages";
+import { supportPages } from "@/lib/data/supportPages";
+import { faqPages } from "@/lib/data/faqPages";
 export const metadata: Metadata = {
   title: "サイトマップ｜株式会社サイプレス",
   alternates: { canonical: "https://www.cypress-all.co.jp/sitemap" },
@@ -17,6 +28,9 @@ interface SitemapSection {
   headingEn: string;
   links: { href: string; label: string }[];
 }
+
+/** 1つの入口（/problems など）の中のページを、題名で並べる（まとめたページは、データの側で外れている） */
+const family = (hub: string, pages: { slug: string; title: string }[]) => pages.map((p) => ({ href: `${hub}/${p.slug}`, label: p.title }));
 
 const sections: SitemapSection[] = [
   {
@@ -68,21 +82,9 @@ const sections: SitemapSection[] = [
     ],
   },
   {
-    heading: "MEO対策",
+    heading: "Googleマップ（MEO）",
     headingEn: "MEO",
-    links: [
-      { href: "/meo", label: "MEO対策とは" },
-      { href: "/meo/google-business-profile", label: "GBP最適化" },
-      { href: "/meo/review-management", label: "口コミ対策" },
-      { href: "/meo/ranking", label: "順位改善" },
-      { href: "/meo/photo-posting", label: "写真投稿" },
-      { href: "/meo/meo-audit", label: "MEO監査" },
-      { href: "/glossary/local-pack", label: "ローカルパック対策" },
-      { href: "/meo/map-ranking", label: "マップSEO" },
-      { href: "/meo/meo-audit", label: "競合MEO分析" },
-      { href: "/meo/store-marketing", label: "多店舗MEO管理" },
-      { href: "/meo/google-post", label: "GBP投稿運用" },
-    ],
+    links: ALL_MEO_GUIDES.map((g) => ({ href: g.path, label: g.label })),
   },
   {
     heading: "AIO対策",
@@ -124,7 +126,6 @@ const sections: SitemapSection[] = [
       { href: "/sns/post-planning", label: "投稿企画" },
       { href: "/sns/hashtag", label: "ハッシュタグ戦略" },
       { href: "/sns/local-sns", label: "地域SNS活用" },
-      { href: "/sns/google-business-profile", label: "GBP投稿" },
       { href: "/sns/content-calendar", label: "コンテンツカレンダー" },
       { href: "/sns/photo-direction", label: "写真ディレクション" },
     ],
@@ -169,107 +170,52 @@ const sections: SitemapSection[] = [
   {
     heading: "お悩み別",
     headingEn: "Problems",
-    links: [
-      { href: "/problems", label: "お悩み一覧" },
-      { href: "/problems/no-inquiries", label: "問い合わせがゼロ" },
-      { href: "/problems/google-not-showing", label: "Googleに表示されない" },
-      { href: "/problems/losing-to-competitors", label: "競合に負けている" },
-      { href: "/problems/website-old", label: "ホームページが古い" },
-      { href: "/problems/map-ranking-low", label: "マップ順位が低い" },
-      { href: "/problems/chatgpt-not-mentioned", label: "AIに名前が出ない" },
-    ],
+    links: [{ href: "/problems", label: "お悩み一覧" }, ...family("/problems", problemPages)],
   },
   {
     heading: "目的別",
     headingEn: "Goals",
-    links: [
-      { href: "/goals", label: "目的別一覧" },
-      { href: "/goals/increase-inquiries", label: "問い合わせを増やしたい" },
-      { href: "/goals/google-top", label: "Google上位表示" },
-      { href: "/goals/meo-top", label: "マップ上位を取りたい" },
-      { href: "/goals/increase-reviews", label: "口コミを増やしたい" },
-      { href: "/goals/ai-search-exposure", label: "AI検索に表示されたい" },
-    ],
+    links: [{ href: "/goals", label: "目的別一覧" }, ...family("/goals", goalPages)],
   },
   {
     heading: "組み合わせプラン",
     headingEn: "Solutions",
-    links: [
-      { href: "/solutions", label: "ソリューション一覧" },
-      { href: "/solutions/meo-seo", label: "MEO×SEO統合対策" },
-      { href: "/solutions/local-complete", label: "地域集客完全パッケージ" },
-      { href: "/solutions/new-store-opening", label: "新規開店集客" },
-    ],
+    links: [{ href: "/solutions", label: "組み合わせの一覧" }, ...family("/solutions", solutionPages)],
   },
   {
-    heading: "ガイド",
+    heading: "ガイド・ナレッジ",
     headingEn: "Guide",
     links: [
       { href: "/guide", label: "ガイド一覧" },
-      { href: "/column/how-to-choose-meo-agency-guide", label: "MEO対策会社の選び方" },
-      { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの最適化" },
-      { href: "/column/review-acquisition-guide", label: "口コミを増やす方法" },
-      { href: "/aio", label: "AIO対策とは" },
+      ...family("/guide", guidePages),
+      { href: "/knowledge", label: "ナレッジ一覧" },
+      ...family("/knowledge", knowledgePages),
     ],
   },
   {
     heading: "用語集",
     headingEn: "Glossary",
-    links: [
-      { href: "/glossary", label: "用語集一覧" },
-      { href: "/glossary/meo", label: "MEO" },
-      { href: "/glossary/seo", label: "SEO" },
-      { href: "/glossary/aio", label: "AIO" },
-      { href: "/glossary/gbp", label: "Googleビジネスプロフィール" },
-      { href: "/glossary/e-e-a-t", label: "E-E-A-T" },
-      { href: "/glossary/core-web-vitals", label: "Core Web Vitals" },
-      { href: "/glossary/llms-txt", label: "llms.txt" },
-    ],
+    links: [{ href: "/glossary", label: "用語集一覧" }, ...glossaryPages.map((p) => ({ href: `/glossary/${p.slug}`, label: p.term }))],
   },
   {
     heading: "チェックリスト",
     headingEn: "Checklist",
-    links: [
-      { href: "/checklist", label: "チェックリスト一覧" },
-      { href: "/checklist/meo-setup", label: "MEOチェックリスト" },
-      { href: "/checklist/seo-basics", label: "SEOチェックリスト" },
-      { href: "/checklist/meo-setup", label: "GBPチェックリスト" },
-      { href: "/checklist/website-launch", label: "HPチェックリスト" },
-    ],
+    links: [{ href: "/checklist", label: "チェックリスト一覧" }, ...family("/checklist", checklistPages)],
   },
   {
     heading: "ご利用の流れ",
     headingEn: "Process",
-    links: [
-      { href: "/process", label: "サービスの流れ" },
-      { href: "/process/consultation", label: "無料相談" },
-      { href: "/process/proposal", label: "ご提案" },
-      { href: "/process/meo-launch", label: "MEO開始の流れ" },
-      { href: "/process/reporting", label: "レポート報告" },
-    ],
+    links: [{ href: "/process", label: "ご利用の流れ" }, ...family("/process", processPages)],
   },
   {
     heading: "サポート",
     headingEn: "Support",
-    links: [
-      { href: "/support", label: "サポート一覧" },
-      { href: "/support/operation", label: "運用サポート" },
-      { href: "/support/reporting", label: "月次レポート" },
-      { href: "/support/consulting", label: "コンサルティング" },
-    ],
+    links: [{ href: "/support", label: "サポート一覧" }, ...family("/support", supportPages)],
   },
   {
     heading: "よくある質問",
     headingEn: "FAQ",
-    links: [
-      { href: "/faq", label: "FAQ一覧" },
-      { href: "/faq/meo-basics", label: "MEO FAQ" },
-      { href: "/faq/seo-basics", label: "SEO FAQ" },
-      { href: "/faq/cost-payment", label: "費用・お支払い FAQ" },
-      { href: "/faq/results", label: "成果・効果 FAQ" },
-      { href: "/faq/contract-flow", label: "契約の流れ FAQ" },
-    ],
+    links: [{ href: "/faq", label: "よくある質問の一覧" }, ...family("/faq", faqPages)],
   },
   {
     heading: "コラム",

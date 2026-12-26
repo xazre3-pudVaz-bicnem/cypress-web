@@ -71,7 +71,7 @@ export default function ServicesAioPage() {
       related={[
         { href: "/aio", label: "AI検索対策（AIO）とは", desc: "しくみと、やること・やらなくてよいこと" },
         { href: "/services/seo", label: "SEO対策サービス", desc: "土台になる、検索の整え方" },
-        { href: "/services/meo", label: "MEO対策サービス", desc: "近くの人にGoogleマップで見つけてもらう" },
+        { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
         { href: "/checklist/aio-readiness", label: "AI検索のチェックリスト", desc: "頼む前に、自分で確かめる" },
       ]}
       cta={{

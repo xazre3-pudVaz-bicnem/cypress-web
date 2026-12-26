@@ -137,7 +137,7 @@ export default function GlossaryPage() {
             { href: "/knowledge", label: "ナレッジベース", desc: "Web集客の専門知識" },
             { href: "/guide", label: "Web集客ガイド", desc: "実践的なガイド集" },
             { href: "/checklist", label: "チェックリスト", desc: "施策の抜け漏れ防止" },
-            { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ集客の詳細" },
+            { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
             { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示の詳細" },
             { href: "/services/aio", label: "AIO対策サービス", desc: "AI検索最適化の詳細" },
             { href: "/faq", label: "よくある質問", desc: "疑問をすぐに解決" },

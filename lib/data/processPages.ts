@@ -1,4 +1,6 @@
-﻿export interface ProcessPage {
+import { CONSOLIDATED_PAGES } from "./consolidatedPages";
+
+export interface ProcessPage {
   slug: string;
   title: string;
   titleEn: string;
@@ -9,7 +11,7 @@
   related: { href: string; label: string; desc: string }[];
 }
 
-export const processPages: ProcessPage[] = [
+const ALL_PROCESS_PAGES: ProcessPage[] = [
   {
     slug: "consultation",
     title: "無料相談の流れ（オンライン・対面）",
@@ -100,9 +102,9 @@ export const processPages: ProcessPage[] = [
       { href: "/process/proposal", label: "ご提案・見積もりの流れ", desc: "相談後のステップ" },
       { href: "/process/contract", label: "ご契約手続きの流れ", desc: "契約の進め方" },
       { href: "/contact", label: "お問い合わせ", desc: "今すぐ相談する" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "MEOについて知る" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEOについて知る" },
-      { href: "/faq/meo-basics", label: "MEO対策FAQ", desc: "MEOの基礎知識" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/faq/seo-basics", label: "SEO対策FAQ", desc: "SEOの基礎知識" },
     ],
   },
@@ -193,7 +195,7 @@ export const processPages: ProcessPage[] = [
       { href: "/process/contract", label: "ご契約手続きの流れ", desc: "提案後のステップ" },
       { href: "/services", label: "サービス一覧", desc: "支援メニューを一覧で見る" },
       { href: "/contact", label: "お問い合わせ", desc: "提案を依頼する" },
-      { href: "/meo", label: "MEO対策", desc: "Googleマップ集客の支援内容" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo", label: "SEO対策", desc: "検索からの集客の支援内容" },
       { href: "/web-design", label: "ホームページ制作", desc: "成果につながるサイト制作" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "サービス詳細" },
@@ -286,7 +288,7 @@ export const processPages: ProcessPage[] = [
       { href: "/process/onboarding", label: "業務開始・オンボーディング", desc: "契約後のステップ" },
       { href: "/faq/contract-flow", label: "契約に関するFAQ", desc: "よくある質問" },
       { href: "/contact", label: "お問い合わせ", desc: "まず相談する" },
-      { href: "/meo", label: "MEO対策", desc: "Googleマップ集客の支援内容" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo", label: "SEO対策", desc: "検索からの集客の支援内容" },
       { href: "/process/consultation", label: "無料相談の流れ", desc: "最初のステップ" },
       { href: "/support/operation", label: "運用サポートサービス", desc: "契約後の支援内容" },
@@ -376,10 +378,9 @@ export const processPages: ProcessPage[] = [
     ],
     related: [
       { href: "/process/contract", label: "ご契約手続きの流れ", desc: "オンボーディング前のステップ" },
-      { href: "/process/meo-launch", label: "MEO対策開始の流れ", desc: "MEOの場合" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/process/seo-launch", label: "SEO対策開始の流れ", desc: "SEOの場合" },
       { href: "/process/reporting", label: "月次レポートの内容", desc: "報告の仕組み" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "MEOサービス詳細" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEOサービス詳細" },
       { href: "/support/operation", label: "運用サポートサービス", desc: "継続支援の内容" },
       { href: "/contact", label: "お問い合わせ", desc: "まず相談する" },
@@ -476,10 +477,9 @@ export const processPages: ProcessPage[] = [
     related: [
       { href: "/process/seo-launch", label: "SEO対策開始の流れ", desc: "SEOの場合" },
       { href: "/process/reporting", label: "月次レポートの内容", desc: "報告の仕組み" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "MEO対策の基礎知識" },
-      { href: "/faq/meo-basics", label: "MEO対策FAQ", desc: "よくある疑問" },
-      { href: "/meo", label: "MEO対策ガイド", desc: "MEO対策を学ぶ" },
-      { href: "/goals/meo-top", label: "Googleマップ上位を取りたい", desc: "MEO上位の戦略" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
+      { href: "/meo/ranking", label: "MEOの順位が上がらないとき", desc: "順位の決まり方と、見直す順番" },
       { href: "/contact", label: "お問い合わせ", desc: "MEO対策を相談する" },
     ],
   },
@@ -566,7 +566,7 @@ export const processPages: ProcessPage[] = [
       },
     ],
     related: [
-      { href: "/process/meo-launch", label: "MEO対策開始の流れ", desc: "MEOの場合" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/process/reporting", label: "月次レポートの内容", desc: "報告の仕組み" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEO対策の基礎知識" },
       { href: "/faq/seo-basics", label: "SEO対策FAQ", desc: "よくある疑問" },
@@ -761,7 +761,7 @@ export const processPages: ProcessPage[] = [
       { href: "/support/reporting", label: "月次レポートサービス", desc: "報告サービスの詳細" },
       { href: "/process/improvement", label: "施策改善・最適化のプロセス", desc: "改善の進め方" },
       { href: "/support/analytics-setup", label: "データ分析・改善提案", desc: "分析サービス" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "MEOサービス詳細" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEOサービス詳細" },
       { href: "/process/onboarding", label: "業務開始の流れ", desc: "スタートのステップ" },
       { href: "/contact", label: "お問い合わせ", desc: "まず相談する" },
@@ -851,7 +851,7 @@ export const processPages: ProcessPage[] = [
       { href: "/support/analytics-setup", label: "データ分析・改善提案", desc: "分析サービス" },
       { href: "/support/consulting", label: "マーケティングコンサルティング", desc: "戦略的な相談" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEOの改善サイクル" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "MEOの改善サイクル" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/process/onboarding", label: "業務開始の流れ", desc: "PDCAスタートの準備" },
       { href: "/contact", label: "お問い合わせ", desc: "まず相談する" },
     ],
@@ -940,7 +940,7 @@ export const processPages: ProcessPage[] = [
       { href: "/support/analytics-setup", label: "データ分析・改善提案", desc: "分析サービス" },
       { href: "/process/expansion", label: "施策拡大の流れ", desc: "次のステップ" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEO改善の詳細" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "MEO改善の詳細" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/seo", label: "SEO戦略ガイド", desc: "改善戦略を学ぶ" },
       { href: "/contact", label: "お問い合わせ", desc: "改善施策を相談する" },
     ],
@@ -1122,9 +1122,12 @@ export const processPages: ProcessPage[] = [
       { href: "/ai", label: "AI活用支援", desc: "AIで業務を効率化する" },
       { href: "/process/expansion", label: "施策拡大の流れ", desc: "拡大から内製化へ" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "内製化する施策" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "内製化する施策" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/support/operation", label: "運用サポートサービス", desc: "段階的な支援" },
       { href: "/contact", label: "お問い合わせ", desc: "内製化を相談する" },
     ],
   },
 ];
+
+/** ほかのページへまとめたもの（lib/data/consolidatedPages.ts）を除いた一覧 */
+export const processPages: ProcessPage[] = ALL_PROCESS_PAGES.filter((p) => !CONSOLIDATED_PAGES[`/process/${p.slug}`]);

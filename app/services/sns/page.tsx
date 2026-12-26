@@ -111,7 +111,7 @@ const faqItems = [
 const relatedLinks = [
   { href: "/sns", label: "SNSマーケティングとは", desc: "SNS活用の基礎知識" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "検索からの集客強化" },
-  { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップからの集客" },
+  { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
   { href: "/services/aio", label: "AIO対策サービス", desc: "AI検索での引用獲得" },
   { href: "/services/web-design", label: "Web制作サービス", desc: "SNSからの流入先ページ設計" },
   { href: "/seo/content-seo", label: "コンテンツ制作サービス", desc: "SNS投稿・記事制作" },

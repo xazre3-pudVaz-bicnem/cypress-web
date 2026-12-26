@@ -323,7 +323,7 @@ export const NEW_WEB_DESIGN_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "飲食店向け制作支援" },
       { href: "/industries/restaurant", label: "飲食店向けWeb集客支援を見る", desc: "飲食店の集客支援" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "Googleマップでの集客" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "飲食店HP制作の無料相談をする", desc: "予約増加のための設計" },
     ],
   },
@@ -370,7 +370,7 @@ export const NEW_WEB_DESIGN_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "美容室向けHP制作" },
       { href: "/industries/beauty", label: "美容室のWeb集客支援を見る", desc: "美容室特化の集客支援" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "Googleマップ集客" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "美容室HP制作の無料相談をする", desc: "新規客獲得の設計" },
     ],
   },
@@ -417,7 +417,7 @@ export const NEW_WEB_DESIGN_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "クリニック向けHP制作" },
       { href: "/industries/clinic", label: "医院・クリニックのWeb集客支援を見る", desc: "クリニック特化の集患支援" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "Googleマップでの集患" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "クリニックHP制作の無料相談をする", desc: "集患設計の相談" },
     ],
   },

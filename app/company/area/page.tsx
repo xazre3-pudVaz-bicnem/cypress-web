@@ -194,7 +194,7 @@ const relatedLinks = [
   { href: "/area/saitama", label: "埼玉の集客支援", desc: "埼玉エリア" },
   { href: "/area/chiba", label: "千葉の集客支援", desc: "千葉エリア" },
   { href: "/area/nationwide", label: "全国対応", desc: "リモートで全国サポート" },
-  { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ上位表示" },
+  { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "検索順位向上の施策" },
   { href: "/services/aio", label: "AIO対策サービス", desc: "AI検索対策" },
   { href: "/services/web-design", label: "Web制作サービス", desc: "高品質Webサイト制作" },

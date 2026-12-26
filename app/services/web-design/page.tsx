@@ -119,7 +119,7 @@ const relatedLinks = [
   { href: "/web-design", label: "ECサイト制作", desc: "オンラインショップ構築" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "制作後のSEO対策" },
   { href: "/services/aio", label: "AIO対策サービス", desc: "AI検索最適化" },
-  { href: "/services/meo", label: "MEO対策サービス", desc: "Googleビジネスプロフィール最適化" },
+  { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
   { href: "/seo/content-seo", label: "コンテンツマーケティング", desc: "SEO記事・ブログ運用" },
   { href: "/area/tokyo", label: "東京のWeb制作", desc: "東京エリアの制作実績" },
   { href: "/area/katsushika", label: "葛飾区のWeb制作", desc: "葛飾区・東部エリア対応" },

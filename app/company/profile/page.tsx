@@ -234,7 +234,7 @@ const relatedLinks = [
   { href: "/company/philosophy", label: "経営方針", desc: "事業への姿勢と方針" },
   { href: "/company/support-policy", label: "サポート方針", desc: "支援スタンスの詳細" },
   { href: "/contact", label: "お問い合わせ", desc: "ご相談・お見積もり" },
-  { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ集客支援" },
+  { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示支援" },
   { href: "/services/aio", label: "AIO対策サービス", desc: "AI検索最適化支援" },
   { href: "/services/web-design", label: "Web制作サービス", desc: "成果につながるサイト制作" },
@@ -245,7 +245,7 @@ const relatedLinks = [
   { href: "/area/saitama", label: "埼玉県対応エリア", desc: "さいたま市など" },
   { href: "/area/chiba", label: "千葉県対応エリア", desc: "千葉市・船橋など" },
   { href: "/process/consultation", label: "ご利用の流れ", desc: "相談〜契約の流れ" },
-  { href: "/faq/meo-basics", label: "MEO基本FAQ", desc: "よくある質問" },
+  { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
   { href: "/faq/seo-basics", label: "SEO基本FAQ", desc: "よくある質問" },
   { href: "/recruit", label: "採用情報", desc: "仲間を募集しています" },
 ];

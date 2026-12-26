@@ -223,7 +223,7 @@ export const CONTENT_QUALITY_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "サイト構造とコンテンツ整理の支援" },
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "重複を防ぐサイト設計" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "地域ページ設計との連動" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/services", label: "サービス一覧を見る", desc: "支援メニューの全体像" },
       { href: "/contact", label: "無料相談をする", desc: "コンテンツ整理の診断" },
     ],

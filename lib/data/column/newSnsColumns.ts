@@ -43,7 +43,7 @@ export const NEW_SNS_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/sns", label: "SNS運用サービスを見る", desc: "Instagram運用支援" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "Googleマップとの連動集客" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/meo/beauty-salon-meo", label: "美容室のMEO対策", desc: "写真・口コミ・予約の整え方" },
       { href: "/contact", label: "Instagram運用の無料相談をする", desc: "SNS集客の始め方" },
     ],
@@ -90,7 +90,7 @@ export const NEW_SNS_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/sns", label: "SNS運用サービスを見る", desc: "LINE公式アカウント運用支援" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "Googleマップからの集客" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
       { href: "/contact", label: "LINE公式アカウント運用の相談をする", desc: "SNS集客の始め方" },
     ],
@@ -136,9 +136,9 @@ export const NEW_SNS_COLUMNS: ColumnTopicPage[] = [
       { q: "GBP投稿の文字数に制限はありますか？", a: "「最新情報」の投稿テキストは1,500文字まで入力できます。ただし検索結果・マップに表示されるのは最初の100文字程度のため、最重要情報を冒頭に入れることをお勧めします。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "GBP最適化の専門支援" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/sns", label: "SNS運用サービスを見る", desc: "GBP運用含むSNS支援" },
-      { href: "/meo/google-post", label: "Googleビジネスプロフィールの投稿", desc: "種類・頻度・文章の書き方" },
+      { href: "/meo/google-post", label: "Googleマップの投稿の書き方", desc: "そのまま直して使える例文" },
       { href: "/contact", label: "GBP運用の無料相談をする", desc: "MEO対策の始め方" },
     ],
   },

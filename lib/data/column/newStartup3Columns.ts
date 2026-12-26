@@ -70,7 +70,7 @@ export const NEW_STARTUP3_COLUMNS: ColumnTopicPage[] = [
       { href: "/area/katsushika/start-business", label: "葛飾区で起業・開業する人の手引き", desc: "創業塾・融資・届出の順番" },
       { href: "/partner/katsushika-startup", label: "葛飾区起業者向け販売パートナー制度", desc: "収益柱の一つとして検討できる制度" },
       { href: "/area/katsushika/startup-web-marketing", label: "葛飾区で開業するときの集客の準備", desc: "いつ・何を・どの順番で" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
   },
 
@@ -272,7 +272,7 @@ export const NEW_STARTUP3_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/partner/local-sales-agent", label: "Web集客サービスの販売代理店・取次店募集", desc: "代理店・取次店制度の詳細" },
       { href: "/partner/katsushika-startup", label: "葛飾区起業者向け販売パートナー制度", desc: "葛飾区特化の制度" },
-      { href: "/meo", label: "MEO対策サービス", desc: "紹介できるMEO商材の詳細" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/column/seo-agency-partner-model", label: "SEO対策を紹介商材にする販売パートナー制度", desc: "SEO商材との比較" },
     ],
   },
@@ -402,7 +402,7 @@ export const NEW_STARTUP3_COLUMNS: ColumnTopicPage[] = [
       { href: "/area/katsushika/start-business", label: "葛飾区で起業・開業する人の手引き", desc: "創業塾・融資・届出の順番" },
       { href: "/partner/katsushika-startup", label: "葛飾区起業者向け販売パートナー制度", desc: "地域事業者への紹介活動" },
       { href: "/area/katsushika", label: "葛飾区のWeb集客支援", desc: "葛飾区の対応エリアページ" },
-      { href: "/meo", label: "MEO対策サービス", desc: "Googleマップ集客支援" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo", label: "SEO対策サービス", desc: "検索上位表示支援" },
     ],
   },
@@ -734,11 +734,11 @@ export const NEW_STARTUP3_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/area/katsushika/startup-web-marketing", label: "葛飾区で開業するときの集客の準備", desc: "いつ・何を・どの順番で" },
-      { href: "/meo", label: "MEO対策サービス", desc: "GBP最適化・Googleマップ集客支援" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/area/katsushika/start-business", label: "葛飾区で起業・開業する人の手引き", desc: "創業塾・融資・届出の順番" },
       { href: "/partner/katsushika-startup", label: "葛飾区の販売パートナー制度", desc: "開業したばかりの方の、もう1つの収入" },
       { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "葛飾区特化のMEO支援" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
   },
 
@@ -816,7 +816,7 @@ export const NEW_STARTUP3_COLUMNS: ColumnTopicPage[] = [
       { href: "/area/katsushika/web-design-subsidy", label: "葛飾区のホームページ作成費補助", desc: "金額・対象・申請の順番" },
       { href: "/web-design", label: "ホームページ制作サービス", desc: "SEO設計込み制作の詳細" },
       { href: "/area/katsushika/start-business", label: "葛飾区で起業・開業する人の手引き", desc: "創業塾・融資・届出の順番" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
   },
 ];

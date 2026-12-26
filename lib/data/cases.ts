@@ -249,7 +249,7 @@ export const CASES: CaseStudy[] = [
     related: [
       { href: "/industries/osteopathic", label: "整骨院・鍼灸院・整体の集客", desc: "広告に使える言葉と、口コミのきまり" },
       { href: "/problems/new-store-no-customers", label: "新しいお店で集客できない", desc: "開業の時期に整えること" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィール", desc: "登録と整え方" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
       { href: "/area/chiba", label: "千葉県のWeb集客", desc: "千葉県での対応" },
     ],
     publishedAt: "2026-05-15",
@@ -451,9 +451,9 @@ export const CASES: CaseStudy[] = [
     ],
     related: [
       { href: "/meo/restaurant-meo", label: "飲食店のMEO対策", desc: "写真・メニュー・口コミの整え方" },
-      { href: "/meo/review-management", label: "口コミの管理", desc: "お願いの仕方と返信" },
+      { href: "/meo/review-management", label: "口コミの返信の例文", desc: "場面ごとの文面と、消せる口コミの見分け方" },
       { href: "/industries/restaurant", label: "飲食店の集客", desc: "お店の見つけ方に合わせる" },
-      { href: "/checklist/meo-setup", label: "MEOの初期設定チェックリスト", desc: "登録の漏れを確かめる" },
+      { href: "/meo/meo-audit", label: "MEO診断（無料）", desc: "20の質問で、直す所を見つける" },
     ],
     publishedAt: "2026-06-01",
     updatedAt: "2026-12-26",
@@ -519,9 +519,9 @@ export const CASES: CaseStudy[] = [
     ],
     related: [
       { href: "/industries/cleaning", label: "清掃・ハウスクリーニングの集客", desc: "家に入る仕事の見せ方" },
-      { href: "/meo/photo-posting", label: "写真の投稿", desc: "Googleマップに載せる写真" },
+      { href: "/meo/photo-posting", label: "Googleマップの写真の載せ方", desc: "枚数・サイズ・カバー写真" },
       { href: "/sns/instagram", label: "Instagramの運用", desc: "続けられる型の作り方" },
-      { href: "/meo/category-setting", label: "カテゴリの設定", desc: "合う業種の選び方" },
+      { href: "/meo/category-setting", label: "Googleマップの業種の選び方", desc: "1つ目に置く業種の決め方" },
     ],
     publishedAt: "2026-06-10",
     updatedAt: "2026-12-26",

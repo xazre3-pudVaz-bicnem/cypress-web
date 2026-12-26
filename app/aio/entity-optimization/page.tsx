@@ -48,8 +48,8 @@ export default function Page() {
       faq={FAQ}
       sources={[AI_SOURCES.sdOrganization, AI_SOURCES.sdLocalBusiness, AI_SOURCES.knowledgePanel, AI_SOURCES.guide, AI_SOURCES.attribution]}
       related={[
-        { href: "/meo/nap", label: "店名・住所・電話のそろえ方", desc: "Googleマップの表記の統一" },
-        { href: "/meo/google-business-profile", label: "Googleビジネスプロフィール", desc: "登録と設定の手順" },
+        { href: "/meo/nap", label: "Googleマップの店名・住所の書き方", desc: "名前に入れてよいものと、そろえる場所" },
+        { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
         { href: "/seo/structured-data", label: "構造化データ", desc: "種類と書き方" },
         { href: "/aio/chatgpt", label: "ChatGPTに表示させるには", desc: "間違って紹介されているときの直し方" },
       ]}

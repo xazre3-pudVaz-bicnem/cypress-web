@@ -237,7 +237,7 @@ export default function ServicesIndexPage() {
           heading="関連ページ"
           links={[
             { href: "/seo", label: "SEO対策", desc: "検索流入を増やす施策" },
-            { href: "/meo", label: "MEO対策", desc: "Googleマップ集客" },
+            { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
             { href: "/aio", label: "AIO対策", desc: "AI検索での引用獲得" },
             { href: "/ai", label: "AI活用支援", desc: "業務自動化・AI導入支援" },
             { href: "/web-design", label: "ホームページ制作", desc: "集客できるサイト設計" },

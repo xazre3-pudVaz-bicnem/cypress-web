@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import {
+  CONTACT_DRAFT_KEY,
   CONTACT_EMAIL,
   CONTACT_MAILTO,
   LAST_PAGE_KEY,
@@ -27,13 +28,15 @@ const EXAMPLES: Partial<Record<InquiryTypeValue, string>> = {
 };
 
 const noopSubscribe = () => () => {};
-const readLastPage = () => {
+const readStored = (key: string) => {
   try {
-    return sessionStorage.getItem(LAST_PAGE_KEY) ?? "";
+    return sessionStorage.getItem(key) ?? "";
   } catch {
     return "";
   }
 };
+const readLastPage = () => readStored(LAST_PAGE_KEY);
+const readDraft = () => readStored(CONTACT_DRAFT_KEY);
 
 const inputClass =
   "w-full rounded-[10px] border border-[#c6cbd1] bg-white px-4 py-3 text-[16px] leading-[1.7] text-[var(--v2-ink)] placeholder-[#7a828c] outline-none transition-[border-color,box-shadow] duration-200 focus:border-[var(--v2-blue)] focus:shadow-[0_0_0_3px_rgba(9,111,200,0.16)]";
@@ -57,7 +60,9 @@ export default function ContactForm({ initialType }: { initialType?: string }) {
   const [errorMessage, setErrorMessage] = useState("");
   /** 自分で選び直した用件。選ぶまでは、開いたときの用件（?type= → 直前に見ていたページ → まだ決まっていない） */
   const [picked, setPicked] = useState<InquiryTypeValue | null>(null);
-  const [form, setForm] = useState({ name: "", company: "", email: "", phone: "", url: "", message: "" });
+  const [form, setForm] = useState({ name: "", company: "", email: "", phone: "", url: "" });
+  /** 自分で書いた内容。書くまでは、点検の結果など、はじめから入れておく文章（無ければ空） */
+  const [written, setWritten] = useState<string | null>(null);
   const [shareConsent, setShareConsent] = useState(false);
   // ハニーポット。CSSで隠し、人間は入力しない前提のbot判定用フィールド。
   // 名前は、ブラウザの自動入力が埋めない語にする（website だと、人の送信まで bot とみなすおそれがある）。
@@ -65,6 +70,8 @@ export default function ContactForm({ initialType }: { initialType?: string }) {
   const resultRef = useRef<HTMLDivElement>(null);
 
   const lastPage = useSyncExternalStore(noopSubscribe, readLastPage, () => "");
+  const draft = useSyncExternalStore(noopSubscribe, readDraft, () => "");
+  const message = written ?? draft;
   const fromUrl = initialType && isInquiryType(initialType) ? initialType : undefined;
   const type: InquiryTypeValue = picked ?? fromUrl ?? topicFromPath(lastPage) ?? "general";
   const isOther = OTHER_TOPICS.some((t) => t.value === type);
@@ -75,7 +82,7 @@ export default function ContactForm({ initialType }: { initialType?: string }) {
     if (state === "success" || state === "error") resultRef.current?.focus();
   }, [state]);
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
   };
 
@@ -90,6 +97,7 @@ export default function ContactForm({ initialType }: { initialType?: string }) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           ...form,
+          message,
           type,
           page: lastPage,
           // 研修関連の種別を選んだ場合のみ、提携研修会社への情報共有の同意を送る。
@@ -106,6 +114,11 @@ export default function ContactForm({ initialType }: { initialType?: string }) {
         return;
       }
 
+      try {
+        sessionStorage.removeItem(CONTACT_DRAFT_KEY);
+      } catch {
+        // 保存を止めているブラウザーでは、消すものも無い
+      }
       setState("success");
     } catch {
       setErrorMessage(`通信エラーが発生しました。電波状況をご確認のうえ再度お試しいただくか、${CONTACT_EMAIL} まで直接ご連絡ください。`);
@@ -200,14 +213,16 @@ export default function ContactForm({ initialType }: { initialType?: string }) {
         <textarea
           id="contact-message"
           name="message"
-          rows={5}
+          rows={draft ? 12 : 5}
           maxLength={5000}
           placeholder={EXAMPLES[type] ?? "ひとことで大丈夫です。書かずに送っていただくこともできます。"}
-          value={form.message}
-          onChange={handleChange}
+          value={message}
+          onChange={(e) => setWritten(e.target.value)}
           className={`${inputClass} resize-y`}
         />
-        <p className="mt-1.5 text-[13px] leading-[1.8] text-[var(--v2-ink-sub)]">ひとことで大丈夫です。まとまっていなくても、こちらからお聞きします。</p>
+        <p className="mt-1.5 text-[13px] leading-[1.8] text-[var(--v2-ink-sub)]">
+          {draft ? "点検の結果を入れてあります。書き足しても、消しても大丈夫です。" : "ひとことで大丈夫です。まとまっていなくても、こちらからお聞きします。"}
+        </p>
       </div>
 
       <div>

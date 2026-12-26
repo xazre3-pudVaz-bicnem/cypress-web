@@ -39,8 +39,8 @@ export const NEW_HIGH_VALUE_COLUMNS: ColumnTopicPage[] = [
       { q: "Googleビジネスプロフィールの設定でよくある失敗は？", a: "メインカテゴリの設定ミス・営業時間の未更新・電話番号の誤記・写真が0〜2枚しかない・NAP情報が自社サイトと異なる、などがよくある失敗です。これらはMEO順位に直接影響します。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策の完全ガイド", desc: "MEO対策の全体像" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィール最適化", desc: "GBP最適化の詳細" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
       { href: "/contact", label: "MEO対策の無料相談", desc: "GBP設定のご相談" },
     ],
   },
@@ -173,7 +173,7 @@ export const NEW_HIGH_VALUE_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services", label: "全サービス一覧", desc: "サービス体系の全体像" },
       { href: "/column/how-to-choose-web-marketing-company-tokyo", label: "東京のWebマーケティング会社の選び方", desc: "業者選定ガイド" },
-      { href: "/meo", label: "MEO対策", desc: "Googleマップ集客の支援内容" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "無料相談・現状診断", desc: "Webマーケティング全体のご相談" },
     ],
   },

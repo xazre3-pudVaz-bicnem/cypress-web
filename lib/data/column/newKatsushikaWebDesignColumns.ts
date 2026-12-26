@@ -196,7 +196,7 @@ export const NEW_KATSUSHIKA_WEB_DESIGN_COLUMNS: ColumnTopicPage[] = [
       { href: "/area/katsushika/startup-web-marketing", label: "葛飾区の創業Web集客ガイド", desc: "GBP・SEO・MEOの優先順位" },
       { href: "/area/katsushika/web-design-subsidy", label: "葛飾区のHP制作・補助金活用", desc: "補助金活用の進め方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "創業前の相談も歓迎" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
   },
 ];

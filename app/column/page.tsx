@@ -17,6 +17,16 @@ import { COLUMN_CATEGORIES, columnCategory } from "@/lib/data/columnCategories";
 /** 一覧に、はじめから出しておく本数（残りは「ほかの◯本」を開くと出る。HTML にははじめから入っている） */
 const FIRST = 10;
 
+/** 題材ごとの、くわしい解説のページ（コラムより先に読んでほしいもの） */
+const GUIDES = [
+  { href: "/meo", label: "Googleマップ（MEO）" },
+  { href: "/seo", label: "検索（SEO）" },
+  { href: "/aio", label: "AI検索（AIO）" },
+  { href: "/web-design", label: "ホームページ制作" },
+  { href: "/sns", label: "SNSの運用" },
+  { href: "/industries", label: "業種ごとの進め方" },
+];
+
 const OTHER_WAYS = [
   { href: "/problems", label: "お悩みから探す" },
   { href: "/goals", label: "目的から探す" },
@@ -92,16 +102,23 @@ export default function ColumnPage() {
                 ))}
               </ul>
             </nav>
-            <p className="mt-8 text-[13px] font-bold text-[var(--v2-ink-sub)]">ほかの探し方</p>
-            <ul className="mt-2 flex flex-wrap gap-x-6 gap-y-2">
-              {OTHER_WAYS.map((o) => (
-                <li key={o.href}>
-                  <Link href={o.href} className="inline-block py-1.5 text-[14px] font-bold text-[var(--v2-blue)] underline underline-offset-4">
-                    {o.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
+            {[
+              { name: "題材ごとの解説のページ", links: GUIDES },
+              { name: "ほかの探し方", links: OTHER_WAYS },
+            ].map((row) => (
+              <div key={row.name} className="mt-8">
+                <p className="text-[13px] font-bold text-[var(--v2-ink-sub)]">{row.name}</p>
+                <ul className="mt-2 flex flex-wrap gap-x-6 gap-y-2">
+                  {row.links.map((o) => (
+                    <li key={o.href}>
+                      <Link href={o.href} className="inline-block py-1.5 text-[14px] font-bold text-[var(--v2-blue)] underline underline-offset-4">
+                        {o.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </div>
         </section>
 

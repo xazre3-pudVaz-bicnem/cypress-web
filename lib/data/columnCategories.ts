@@ -3,6 +3,7 @@ import type { InquiryTypeValue } from "@/lib/contact";
 /**
  * コラムの分類。一覧（/column）・カテゴリ（/column/category/…）・記事（/column/…）の3種類のページは、すべてここから組み立てる。
  * コラムのデータ側の category の名前（表記の違いを含む）は match に並べる。どこにも入らない名前は「集客の進め方と選び方」に入れる。
+ * Googleマップ（MEO）の解説は、コラムではなく /meo のページにまとめてある（lib/data/meoGuides）。
  */
 export interface ColumnCategoryDef {
   slug: string;
@@ -14,8 +15,8 @@ export interface ColumnCategoryDef {
   title: string;
   description: string;
   lead: string;
-  /** はじめに読むとよいコラム（slug と、すすめる理由） */
-  start: readonly { slug: string; why: string }[];
+  /** はじめに読むとよいもの（すすめる理由つき）。コラムは slug、ほかのページは href と題名で挙げる */
+  start: readonly ({ slug: string; why: string } | { href: string; title: string; why: string })[];
   /** くわしい説明・サービスのページ */
   service: { href: string; label: string };
   /** お問い合わせの種別（フォームで、はじめから選んでおく） */
@@ -23,22 +24,6 @@ export interface ColumnCategoryDef {
 }
 
 export const COLUMN_CATEGORIES: readonly ColumnCategoryDef[] = [
-  {
-    slug: "meo",
-    en: "Google Maps",
-    name: "Googleマップ（MEO）",
-    match: ["MEO", "MEO対策"],
-    title: "MEO対策のコラム｜Googleマップの始め方・口コミ・見直し",
-    description: "GoogleマップとGoogleビジネスプロフィールで、近くのお客様に見つけてもらうためのコラムです。始め方、口コミの返信、順位が伸びないときの見直し、広告との使い分けをまとめています。",
-    lead: "Googleマップで近くのお客様に見つけてもらうための、始め方・口コミ・見直しのコラムです。まずGoogleビジネスプロフィールの登録と、営業時間・カテゴリ・写真の整理から始めてください。",
-    start: [
-      { slug: "meo-first-steps", why: "登録から、はじめの1か月にすることまで" },
-      { slug: "review-acquisition-guide", why: "決まりを守った、口コミのお願いのしかた" },
-      { slug: "meo-not-improving-reasons", why: "続けているのに表示が伸びないとき" },
-    ],
-    service: { href: "/meo", label: "MEO対策のくわしい説明" },
-    contact: "meo",
-  },
   {
     slug: "seo",
     en: "SEO",
@@ -113,7 +98,7 @@ export const COLUMN_CATEGORIES: readonly ColumnCategoryDef[] = [
     lead: "地域名で探す人に、見つけてもらうためのコラムです。対応エリアのページは、地名だけを入れ替えて増やさず、その地域のお客様に伝えることがある分だけ作ります。",
     start: [
       { slug: "area-page-local-seo", why: "対応エリアのページの作り方" },
-      { slug: "citation-nap-local-seo", why: "店名・住所・電話のそろえ方" },
+      { href: "/meo/nap", title: "店名・住所・電話番号の書き方と、そろえ方", why: "地図とホームページの内容を合わせる" },
       { slug: "kameari-meo-shukyaku", why: "駅ごとの集客の考え方（亀有の例）" },
     ],
     service: { href: "/area", label: "対応エリアのページ" },
@@ -145,7 +130,7 @@ export const COLUMN_CATEGORIES: readonly ColumnCategoryDef[] = [
     lead: "仕事での生成AIの使い方と、社員向けの研修を選ぶときのコラムです。サイプレスは研修会社をご紹介する窓口です。研修の実施と、助成金の申請の代行は行っていません。",
     start: [
       { slug: "chatgpt", why: "ChatGPTを仕事で使い始めるときに" },
-      { slug: "ai-gbp-posts-guide", why: "お店の投稿づくりにAIを使う" },
+      { slug: "ai-training-cost-guide", why: "研修の見積もりを比べるときに" },
       { slug: "chatgpt-training-company", why: "研修会社を比べるときに聞くこと" },
     ],
     service: { href: "/training", label: "研修のご紹介のくわしい説明" },

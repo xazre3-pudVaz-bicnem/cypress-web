@@ -308,7 +308,7 @@ export const beautyMeo: BusinessGuide = {
     { href: "/industries/beauty", label: "美容室・理容室の集客", desc: "料金の書き方とスタイリスト紹介" },
     { href: "/industries/nail-salon", label: "ネイル・まつげ・エステの集客", desc: "資格と契約のきまり" },
     { href: "/cases/relaxation-salon-meo", label: "リラクゼーションサロンの事例", desc: "地図・検索・SNSの整え方" },
-    { href: "/services/meo", label: "MEO対策サービス", desc: "お手伝いできることと料金の考え方" },
+    { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
   ],
   cta: {
     heading: "サロンのGoogleマップを、一緒に見直します",

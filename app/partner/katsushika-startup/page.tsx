@@ -488,7 +488,7 @@ export default function Page() {
                 { href: "/services", label: "サービス一覧", desc: "支援メニューを一覧で見る" },
                 { href: "/web-design", label: "ホームページ制作", desc: "制作サービス詳細" },
                 { href: "/seo", label: "SEO対策", desc: "検索上位表示支援" },
-                { href: "/meo", label: "MEO対策", desc: "Googleマップ最適化" },
+                { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
                 { href: "/contact", label: "お問い合わせ", desc: "まずはご相談ください" },
               ].map((item) => (
                 <Link key={item.href} href={item.href} style={{ background: "#f0f1f2", border: "1px solid #dde0e4", borderRadius: "8px", padding: "16px 14px", textDecoration: "none", display: "block" }}>

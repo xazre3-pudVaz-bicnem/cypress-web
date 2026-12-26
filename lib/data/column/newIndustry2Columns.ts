@@ -40,8 +40,8 @@ export const NEW_INDUSTRY2_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/industries/clinic", label: "クリニック向けWeb集客", desc: "医療業種の集客戦略" },
-      { href: "/meo", label: "MEO対策完全ガイド", desc: "MEO全体像" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの最適化", desc: "登録・カテゴリ・写真・投稿の整え方" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
       { href: "/contact", label: "歯科医院のMEO相談", desc: "無料相談はこちら" },
     ],
   },
@@ -85,7 +85,7 @@ export const NEW_INDUSTRY2_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/industries/osteopathic", label: "整体・整骨院向けWeb集客", desc: "業種別サービス詳細" },
       { href: "/column/sns-management-outsource-guide", label: "SNS運用外注ガイド", desc: "Instagram運用の外注" },
-      { href: "/meo", label: "MEO対策完全ガイド", desc: "MEO全体像" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "整骨院MEO対策の無料相談", desc: "現状診断・ご相談" },
     ],
   },
@@ -129,7 +129,7 @@ export const NEW_INDUSTRY2_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/industries/renovation", label: "リフォーム業のWeb集客", desc: "業種別サービス詳細" },
       { href: "/web-design", label: "ホームページ制作", desc: "成果につながるサイト制作" },
-      { href: "/meo", label: "MEO対策", desc: "Googleマップ集客の支援内容" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "リフォーム会社のWeb相談", desc: "無料相談はこちら" },
     ],
   },
@@ -217,7 +217,7 @@ export const NEW_INDUSTRY2_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/industries/real-estate", label: "不動産会社のWeb集客", desc: "業種別サービス詳細" },
       { href: "/seo/local-seo", label: "ローカルSEO対策", desc: "地域SEOの詳細" },
-      { href: "/meo", label: "MEO対策", desc: "Googleマップ集客の支援内容" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "不動産会社のWeb相談", desc: "無料相談はこちら" },
     ],
   },

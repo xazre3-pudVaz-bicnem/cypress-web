@@ -201,7 +201,7 @@ const relatedLinks = [
   { href: "/seo/site-structure", label: "サイト構造設計", desc: "情報設計とURL設計" },
   { href: "/seo/seo-audit", label: "SEO診断", desc: "内部SEOの現状評価" },
   { href: "/seo/search-console", label: "サーチコンソール活用", desc: "内部SEO改善のデータ活用" },
-  { href: "/meo", label: "MEO対策", desc: "Googleマップ上位表示" },
+  { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
   { href: "/knowledge/meta-tags", label: "メタタグの設定方法", desc: "titleとdescriptionの書き方" },
   { href: "/knowledge/internal-linking", label: "内部リンク最適化", desc: "リンク設計とアンカーテキストの基本" },
   { href: "/column/how-to-choose-seo-company-guide", label: "SEO会社の選び方", desc: "比べ方と契約前の確認" },

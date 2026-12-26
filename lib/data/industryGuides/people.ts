@@ -102,6 +102,11 @@ export const school: BusinessGuide = {
             { label: "受付時間", value: "授業の時間ではなく、電話や見学に答えられる時間を入れます。日によって大きく変わる教室は、時間を入れず、説明文で案内します。" },
             { label: "写真", value: "入口、教室の中、自転車を置く場所、夜の外の明るさ。通う道の安心が伝わります。子どもの顔は、保護者の了承なしに写しません。" },
             { label: "口コミ", value: "図書カードや月謝の割引と引き換えにすることは、Googleが禁止しています。" },
+            {
+              label: "口コミが全部消えたとき",
+              value: "6〜18歳に、学校のような一般の教育をする所に分類されていると、口コミが削除され、新しい口コミも受け付けられません。塾や習い事の教室なのに「学校」になっているときは、[業種](/meo/category-setting)を実際のものに直します。",
+              note: "大学、託児所、水泳教室などは、この対象ではないと説明されています。",
+            },
             { label: "自宅の教室", value: "住所を載せるには、教室の名前の看板や表札を、いつも出しておくことが条件です。出せないときは、ホームページとSNSを入口にします。" },
           ],
         },
@@ -152,11 +157,12 @@ export const school: BusinessGuide = {
     law("351CO0000000295", "特定商取引に関する法律施行令（第24条・別表第四）"),
     G.info,
     G.prohibited,
+    { label: "クチコミが表示されない場合、表示が遅れる場合について｜Google ビジネス プロフィール ヘルプ", href: "https://support.google.com/business/answer/10313341?hl=ja" },
   ],
   checkedAt: INDUSTRY_CHECKED_AT,
   related: [
     { href: "/industries/local-store", label: "小売店・地域の店の集客", desc: "近くの人に知ってもらう方法" },
-    { href: "/meo/google-business-profile", label: "Googleマップの登録と直し方", desc: "項目ごとの入れ方" },
+    { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     { href: "/services/web-design", label: "ホームページ制作", desc: "制作の内容と進め方" },
     { href: "/services/sns", label: "SNS運用のお手伝い", desc: "教室の様子の伝え方" },
   ],
@@ -302,7 +308,7 @@ export const petShop: BusinessGuide = {
     { href: "/industries/local-store", label: "小売店・地域の店の集客", desc: "物販もある店に" },
     { href: "/industries/beauty", label: "美容室・理容室の集客", desc: "指名と再来の増やし方" },
     { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィールと投稿の役割" },
-    { href: "/services/meo", label: "MEO対策サービス", desc: "お手伝いできることと料金の考え方" },
+    { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
   ],
   cta: {
     heading: "表示の抜けがないか、一緒に確かめます",
@@ -627,10 +633,10 @@ export const localStore: BusinessGuide = {
   ],
   checkedAt: INDUSTRY_CHECKED_AT,
   related: [
-    { href: "/meo/store-marketing", label: "Googleマップで来店を増やす", desc: "見た人が来るまでの直し方" },
+    { href: "/meo/store-marketing", label: "店舗集客の方法", desc: "地図・SNS・LINE・チラシの役割" },
     { href: "/industries/restaurant", label: "飲食店の集客", desc: "メニューの表示のきまりとSNS" },
     { href: "/area/katsushika/startup-web-marketing", label: "葛飾区で店を始める方へ", desc: "開業の前後にすること" },
-    { href: "/services/meo", label: "MEO対策サービス", desc: "お手伝いできることと料金の考え方" },
+    { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
   ],
   cta: {
     heading: "お店のGoogleマップを、一緒に見直します",

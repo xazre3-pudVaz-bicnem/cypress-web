@@ -138,7 +138,7 @@ export default function ChecklistPage() {
             { href: "/knowledge", label: "ナレッジベース", desc: "専門知識の解説" },
             { href: "/goals", label: "目的別施策プラン", desc: "達成目標から施策を選ぶ" },
             { href: "/problems", label: "お悩み別ページ", desc: "症状から解決策を見つける" },
-            { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ集客" },
+            { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
             { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示" },
             { href: "/contact", label: "無料相談", desc: "専門家に相談する" },
           ]}

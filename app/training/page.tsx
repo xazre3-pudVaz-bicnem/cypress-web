@@ -137,7 +137,7 @@ const relatedLinks = [
   { href: "/column/category/training", label: "研修・人材育成コラム", desc: "専門コラム一覧" },
   { href: "/ai", label: "AI活用支援", desc: "業務自動化・AI導入支援" },
   { href: "/seo", label: "SEO対策", desc: "検索流入を増やす施策" },
-  { href: "/meo", label: "MEO対策", desc: "Googleマップ集客" },
+  { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
   { href: "/services", label: "サービス一覧", desc: "Web集客支援の全体像" },
   { href: "/contact", label: "お問い合わせ", desc: "研修導入のご相談" },
 ];

@@ -1,3 +1,5 @@
+import { CONSOLIDATED_PAGES } from "./consolidatedPages";
+
 export interface ChecklistPage {
   slug: string;
   title: string;
@@ -12,7 +14,7 @@ export interface ChecklistPage {
   related: { href: string; label: string; desc: string }[];
 }
 
-export const checklistPages: ChecklistPage[] = [
+const ALL_CHECKLIST_PAGES: ChecklistPage[] = [
   {
     slug: "meo-setup",
     title: "MEO対策の初期設定チェックリスト",
@@ -83,12 +85,10 @@ export const checklistPages: ChecklistPage[] = [
       { q: "GBP初期設定の作業を外部に依頼することはできますか？", a: "はい。MEO対策の専門業者にGBP初期設定の代行を依頼することが可能です。設定ミスが後々のMEO評価に影響するため、専門家に依頼することで正確・迅速に完了できます。初期設定後の月次運用もセットで依頼するとより効率的です。" },
     ],
     related: [
-      { href: "/services/meo", label: "MEO対策サービス", desc: "プロによるMEO設定" },
-      { href: "/glossary/gbp", label: "GBPとは", desc: "Googleビジネスプロフィール解説" },
-      { href: "/checklist/meo-monthly", label: "MEO月次チェックリスト", desc: "毎月の確認項目" },
-      { href: "/checklist/gbp-photo", label: "GBP写真最適化チェック", desc: "写真充実度の確認" },
-      { href: "/checklist/review-management", label: "口コミ管理チェック", desc: "口コミ獲得・返信の確認" },
-      { href: "/meo", label: "MEO対策", desc: "Googleマップ集客の支援内容" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
+      { href: "/meo/meo-audit", label: "MEO診断（無料）", desc: "20の質問で、直す所を見つける" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/area/katsushika", label: "葛飾区MEO対策", desc: "葛飾区でのMEO事例" },
       { href: "/area/tokyo", label: "東京MEO対策", desc: "東京でのMEO対策" },
       { href: "/contact", label: "無料相談", desc: "MEO設定のご相談" },
@@ -150,12 +150,9 @@ export const checklistPages: ChecklistPage[] = [
       { q: "GBPの月次更新をサボると順位にどのくらい影響しますか？", a: "Googleは更新頻度を活動的なビジネスの指標として評価するため、数ヶ月間更新が止まると競合に比べて相対的な評価が低下する可能性があります。週1回の投稿・口コミへの返信を最低限のルーティンとして維持することで、順位の維持が期待できます。" },
     ],
     related: [
-      { href: "/checklist/meo-setup", label: "MEO初期設定チェック", desc: "設定の確認" },
-      { href: "/support/account-management", label: "GBP管理代行", desc: "月次作業の代行" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "総合MEO支援" },
-      { href: "/checklist/gbp-photo", label: "GBP写真最適化チェック", desc: "写真の月次更新確認" },
-      { href: "/checklist/review-management", label: "口コミ管理チェック", desc: "口コミ返信・獲得の確認" },
-      { href: "/meo", label: "MEO対策", desc: "Googleマップ集客の支援内容" },
+      { href: "/meo/meo-audit", label: "MEO診断（無料）", desc: "20の質問で、直す所を見つける" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/area/katsushika", label: "葛飾区MEO対策", desc: "地域密着MEO運用事例" },
       { href: "/contact", label: "無料相談", desc: "MEO月次運用のご相談" },
     ],
@@ -462,7 +459,7 @@ export const checklistPages: ChecklistPage[] = [
       { href: "/checklist/sns-monthly", label: "SNS月次チェックリスト", desc: "開設後の継続運用確認" },
       { href: "/services/web-design", label: "ホームページ制作", desc: "SNSと連動したサイト制作" },
       { href: "/sns", label: "SNS運用", desc: "SNS集客の支援内容" },
-      { href: "/solutions/meo-sns", label: "MEO×SNS連携", desc: "集客効果を最大化する方法" },
+      { href: "/meo/store-marketing", label: "店舗集客の方法", desc: "地図・SNS・LINE・チラシの役割" },
       { href: "/contact", label: "無料相談", desc: "SNS戦略のご相談" },
     ],
   },
@@ -534,12 +531,10 @@ export const checklistPages: ChecklistPage[] = [
       { q: "口コミを自分でも書いてもいいですか？自作自演のリスクはありますか？", a: "自作自演（自社スタッフや関係者が虚偽の口コミを書くこと）はGoogleのガイドライン違反であり、ペナルティを受けるリスクがあります。実際に利用した方にのみ依頼し、内容に関する誘導は行わないことが原則です。長期的な信頼性のために適正な口コミ獲得を継続してください。" },
     ],
     related: [
-      { href: "/meo/review-management", label: "口コミ管理サービス", desc: "口コミ獲得・返信の代行" },
-      { href: "/checklist/meo-monthly", label: "MEO月次チェック", desc: "MEO全体の確認" },
-      { href: "/solutions/reputation-management", label: "評判管理", desc: "ネット評判の総合対策" },
-      { href: "/checklist/meo-setup", label: "MEO初期設定チェック", desc: "GBP設定の基本確認" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "総合的なMEO支援" },
-      { href: "/glossary/gbp", label: "GBPとは", desc: "Googleビジネスプロフィール解説" },
+      { href: "/meo/review-management", label: "口コミの返信の例文", desc: "場面ごとの文面と、消せる口コミの見分け方" },
+      { href: "/meo/meo-audit", label: "MEO診断（無料）", desc: "20の質問で、直す所を見つける" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
       { href: "/area/katsushika", label: "葛飾区MEO対策", desc: "葛飾区の口コミ管理事例" },
       { href: "/contact", label: "無料相談", desc: "口コミ管理のご相談" },
     ],
@@ -613,11 +608,9 @@ export const checklistPages: ChecklistPage[] = [
       { q: "GBP写真の閲覧数が少ない場合に考えられる原因は何ですか？", a: "GBPの総合的な充実度（口コミ数・評価・投稿頻度）が低い場合、そもそもGBPの表示機会が少ないため写真閲覧数も伸びにくくなります。まずMEO対策全体（口コミ獲得・情報充実）に取り組みつつ、写真のカテゴリバランスと品質を改善することを推奨します。" },
     ],
     related: [
-      { href: "/checklist/meo-setup", label: "MEO初期設定チェック", desc: "GBP全体の設定確認" },
-      { href: "/meo/google-business-profile", label: "GBP最適化", desc: "GBP改善の詳細" },
-      { href: "/checklist/meo-monthly", label: "MEO月次チェックリスト", desc: "月次の写真更新管理" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "総合MEO支援" },
-      { href: "/glossary/gbp", label: "GBPとは", desc: "Googleビジネスプロフィール解説" },
+      { href: "/meo/meo-audit", label: "MEO診断（無料）", desc: "20の質問で、直す所を見つける" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/area/tokyo", label: "東京MEO対策", desc: "東京の店舗向けGBP活用" },
       { href: "/contact", label: "無料相談", desc: "GBP写真改善のご相談" },
     ],
@@ -750,13 +743,13 @@ export const checklistPages: ChecklistPage[] = [
       { q: "開業後の最初の1ヶ月で最も優先すべきWebマーケティング施策は何ですか？", a: "口コミ獲得（GBPへの実際の利用者からの口コミを5件以上確保）が最優先です。口コミがゼロの状態では検索ユーザーへの信頼性が低く、競合に遅れを取ります。来店した実際のお客様に丁寧に依頼し、初月で口コミの基盤を作ることが中長期的なMEO評価向上に繋がります。" },
     ],
     related: [
-      { href: "/solutions/new-store-opening", label: "開業集客パッケージ", desc: "開業支援の詳細" },
-      { href: "/checklist/meo-setup", label: "MEO初期設定チェック", desc: "GBP設定の詳細" },
+      { href: "/meo/store-marketing", label: "店舗集客の方法", desc: "地図・SNS・LINE・チラシの役割" },
+      { href: "/meo/meo-audit", label: "MEO診断（無料）", desc: "20の質問で、直す所を見つける" },
       { href: "/contact", label: "無料相談", desc: "開業前からご相談ください" },
       { href: "/checklist/sns-account-setup", label: "SNS開設チェック", desc: "開業前SNSアカウント設定" },
       { href: "/checklist/website-launch", label: "公開前チェックリスト", desc: "サイト公開時の最終確認" },
       { href: "/services/web-design", label: "ホームページ制作", desc: "開業に合わせたサイト制作" },
-      { href: "/meo", label: "MEO対策", desc: "Googleマップ集客の支援内容" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/area/katsushika", label: "葛飾区開業支援", desc: "葛飾区での新規開業事例" },
     ],
   },
@@ -966,7 +959,7 @@ export const checklistPages: ChecklistPage[] = [
     related: [
       { href: "/services/sns", label: "SNS運用代行", desc: "月次運用の代行" },
       { href: "/checklist/sns-account-setup", label: "SNS開設チェック", desc: "アカウント設定の確認" },
-      { href: "/solutions/meo-sns", label: "MEO×SNS", desc: "MEOとの連携" },
+      { href: "/meo/store-marketing", label: "店舗集客の方法", desc: "地図・SNS・LINE・チラシの役割" },
       { href: "/sns/instagram", label: "Instagram運用ガイド", desc: "Instagram月次改善のポイント" },
       { href: "/knowledge/line-official", label: "LINE公式アカウント活用", desc: "LINE月次運用のコツ" },
       { href: "/sns", label: "SNS運用", desc: "SNS集客の支援内容" },
@@ -1094,10 +1087,10 @@ export const checklistPages: ChecklistPage[] = [
       { q: "ローカルSEO対策に取り組む前にまず確認すべきことは何ですか？", a: "まずGBPのオーナー確認完了・NAP情報のGBPとウェブサイトでの一致を確認することが前提条件です。ウェブサイトがない場合は先にサイトを作成し、LocalBusinessスキーマを実装した上でローカルSEOのコンテンツ整備を進める順序が効率的です。" },
     ],
     related: [
-      { href: "/solutions/meo-seo", label: "MEO×SEO統合", desc: "地域集客の統合対策" },
-      { href: "/glossary/local-pack", label: "ローカルパック", desc: "MEOの表示枠解説" },
-      { href: "/solutions/local-complete", label: "地域集客パッケージ", desc: "総合的な地域集客" },
-      { href: "/checklist/meo-setup", label: "MEO初期設定チェック", desc: "GBPとの情報整合確認" },
+      { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
+      { href: "/meo/store-marketing", label: "店舗集客の方法", desc: "地図・SNS・LINE・チラシの役割" },
+      { href: "/meo/meo-audit", label: "MEO診断（無料）", desc: "20の質問で、直す所を見つける" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "ローカルSEO専門支援" },
       { href: "/area/katsushika", label: "葛飾区ローカルSEO", desc: "葛飾区の地域SEO事例" },
       { href: "/area/tokyo", label: "東京ローカルSEO", desc: "東京全域の地域集客対策" },
@@ -1170,11 +1163,9 @@ export const checklistPages: ChecklistPage[] = [
       { q: "評判管理を自社で行う場合と外部委託する場合の違いは何ですか？", a: "自社対応は即時性と低コストが強みですが、担当者のスキルや時間に依存します。外部委託はモニタリング体制・対応ノウハウ・危機管理プランが整っており、重篤な案件にも対応できます。月次モニタリングは自社・危機対応と改善提案は専門家という役割分担が現実的です。" },
     ],
     related: [
-      { href: "/solutions/reputation-management", label: "評判管理サービス", desc: "プロによる評判管理" },
-      { href: "/checklist/review-management", label: "口コミ管理チェック", desc: "Googleマップ口コミの詳細" },
-      { href: "/meo/review-management", label: "口コミ対策", desc: "口コミ獲得・返信" },
-      { href: "/checklist/meo-monthly", label: "MEO月次チェックリスト", desc: "MEO全体の月次確認" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "総合MEO支援" },
+      { href: "/meo/review-management", label: "口コミの返信の例文", desc: "場面ごとの文面と、消せる口コミの見分け方" },
+      { href: "/meo/meo-audit", label: "MEO診断（無料）", desc: "20の質問で、直す所を見つける" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "評判と連動したSEO戦略" },
       { href: "/area/tokyo", label: "東京の評判管理事例", desc: "地域ビジネスの評判管理" },
       { href: "/contact", label: "無料相談", desc: "評判管理のご相談" },
@@ -1331,3 +1322,6 @@ export const checklistPages: ChecklistPage[] = [
     ],
   },
 ];
+
+/** ほかのページへまとめたもの（lib/data/consolidatedPages.ts）を除いた一覧 */
+export const checklistPages: ChecklistPage[] = ALL_CHECKLIST_PAGES.filter((p) => !CONSOLIDATED_PAGES[`/checklist/${p.slug}`]);

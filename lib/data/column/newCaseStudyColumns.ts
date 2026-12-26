@@ -42,9 +42,9 @@ export const NEW_CASE_STUDY_COLUMNS: ColumnTopicPage[] = [
       { q: "飲食店のMEO対策はどのくらいの期間で効果が出ますか？", a: "GBPの最適化は1〜3ヶ月で表示回数・電話タップ数に変化が出ることがあります。口コミが積み上がり順位が安定するまでは3〜6ヶ月を目安にしてください。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "飲食店のMEO対策支援" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/industries/restaurant", label: "飲食店の集客支援を見る", desc: "飲食店向け集客サービス" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの最適化", desc: "登録・カテゴリ・写真・投稿の整え方" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
       { href: "/contact", label: "飲食店のMEO対策を相談する", desc: "無料相談・診断" },
     ],
   },
@@ -183,7 +183,7 @@ export const NEW_CASE_STUDY_COLUMNS: ColumnTopicPage[] = [
       { q: "美容室のMEO対策で最も早く効果が出る施策は何ですか？", a: "GBPのカテゴリ設定・説明文・写真の整備は比較的早期に表示回数の改善に影響します。口コミ増加は時間がかかりますが、既存顧客へのお願いで徐々に積み上げることが可能です。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "美容室のMEO対策支援" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/industries/beauty", label: "美容室・サロンの集客支援を見る", desc: "美容室特化の集客支援" },
       { href: "/meo/beauty-salon-meo", label: "美容室のMEO対策", desc: "写真・口コミ・予約の整え方" },
       { href: "/contact", label: "美容室のMEO・SEO対策を相談する", desc: "集客改善の相談" },
@@ -230,7 +230,7 @@ export const NEW_CASE_STUDY_COLUMNS: ColumnTopicPage[] = [
       { q: "院長・スタッフの顔写真・資格をGBPに載せることはできますか？", a: "GBPの「スタッフの写真」に院長・スタッフの写真を追加できます。ホームページ上に院長・スタッフの資格・経歴を掲載し、GBPのホームページリンクから確認できる設計にすることが信頼性向上につながります。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "整骨院・整体院のMEO支援" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/industries/osteopathic", label: "整骨院・整体院の集客支援を見る", desc: "整骨院特化の集客支援" },
       { href: "/contact", label: "整骨院のMEO対策を相談する", desc: "集客改善の相談" },
     ],
@@ -277,7 +277,7 @@ export const NEW_CASE_STUDY_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "エリアページSEO戦略の支援" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "GBPサービスエリア最適化" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/column/area-page-local-seo", label: "対応エリアページのSEO効果を読む", desc: "エリアページ設計の詳細" },
       { href: "/contact", label: "対応エリア拡大のSEO戦略を相談する", desc: "地域SEOスケールアップ" },
     ],
@@ -323,9 +323,9 @@ export const NEW_CASE_STUDY_COLUMNS: ColumnTopicPage[] = [
       { q: "GBPのインサイトで電話タップ数が多いのに実際の問い合わせが少ない場合は？", a: "電話が繋がりにくい（繁忙時間帯・回線の問題）・電話番号が間違っている（NAP情報の不整合）・ユーザーが電話番号を確認するためだけにタップしている、などの原因が考えられます。電話の受付体制・番号の正確性を確認してください。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "GBP最適化の専門支援" },
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの最適化", desc: "登録・カテゴリ・写真・投稿の整え方" },
-      { href: "/column/meo-not-improving-reasons", label: "MEO改善しない理由を読む", desc: "MEO問題の解決" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
+      { href: "/meo/ranking", label: "MEOの順位が上がらないとき", desc: "順位の決まり方と、見直す順番" },
       { href: "/contact", label: "GBP最適化の無料相談をする", desc: "MEO対策の診断・改善" },
     ],
   },
@@ -418,7 +418,7 @@ export const NEW_CASE_STUDY_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "SEO対策の詳細" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "MEO対策の詳細" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/aio", label: "AIO対策サービスを見る", desc: "AIO対策の詳細" },
       { href: "/contact", label: "SEO・MEO・AIO統合支援を相談する", desc: "統合集客の無料診断" },
     ],

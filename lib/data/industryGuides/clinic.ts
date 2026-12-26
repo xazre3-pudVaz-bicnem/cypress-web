@@ -398,9 +398,9 @@ export const clinicMeo: BusinessGuide = {
   checkedAt: INDUSTRY_CHECKED_AT,
   related: [
     { href: "/industries/clinic", label: "クリニック・歯科医院の集患とホームページ", desc: "医療広告のきまりと、ページの作り方" },
-    { href: "/meo/review-management", label: "口コミへの返信と管理", desc: "業種を問わない、基本の考え方" },
-    { href: "/meo/google-business-profile", label: "Googleマップの登録と直し方", desc: "項目ごとの入れ方" },
-    { href: "/services/meo", label: "MEO対策サービス", desc: "お手伝いできることと料金の考え方" },
+    { href: "/meo/review-management", label: "口コミの返信の例文", desc: "場面ごとの文面と、消せる口コミの見分け方" },
+    { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
+    { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
   ],
   cta: {
     heading: "院のGoogleマップを、一緒に見直します",

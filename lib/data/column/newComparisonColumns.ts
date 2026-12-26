@@ -39,8 +39,8 @@ export const NEW_COMPARISON_COLUMNS: ColumnTopicPage[] = [
       { q: "MEO対策とGoogle広告の両方を依頼できますか？", a: "はい、株式会社サイプレスではMEO対策とGoogle広告運用を一体的に提供しています。予算・目標・状況に合わせた最適な組み合わせをご提案します。初回相談は無料です。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策完全ガイド", desc: "Googleマップ集客の詳細" },
-      { href: "/column/how-to-choose-meo-agency-guide", label: "MEO対策会社の選び方", desc: "比べ方と契約前の確認" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
+      { href: "/meo/choose-agency", label: "MEO対策の会社の選び方", desc: "契約の前に聞くこと" },
       { href: "/contact", label: "MEO・広告の無料相談", desc: "最適な施策をご提案" },
     ],
   },
@@ -125,7 +125,7 @@ export const NEW_COMPARISON_COLUMNS: ColumnTopicPage[] = [
       { q: "株式会社サイプレスのMEO対策はどんな内容ですか？", a: "株式会社サイプレスはGBP最適化・NAP統一・定期投稿（月4〜8回）・口コミ獲得支援・競合分析・月次レポートを提供しています。上位表示保証・架空口コミなどは一切行いません。初回相談は無料です。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策完全ガイド", desc: "MEO対策の全体像" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/column/meo-vs-google-ads-comparison", label: "MEOとGoogle広告の比較", desc: "施策の使い分け" },
       { href: "/contact", label: "MEO対策の無料相談", desc: "信頼できる業者を探す" },
     ],
@@ -211,8 +211,8 @@ export const NEW_COMPARISON_COLUMNS: ColumnTopicPage[] = [
       { q: "株式会社サイプレスのMEO対策サービスの内容を教えてください", a: "GBP最適化・NAP統一・定期投稿（月4〜8回）・口コミ獲得支援・競合分析・月次レポートを提供しています。自社運用のサポートも承ります。初回相談は無料です。" },
     ],
     related: [
-      { href: "/meo", label: "MEO対策完全ガイド", desc: "Googleマップ集客の全体像" },
-      { href: "/column/how-to-choose-meo-agency-guide", label: "MEO対策会社の選び方", desc: "比べ方と契約前の確認" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
+      { href: "/meo/choose-agency", label: "MEO対策の会社の選び方", desc: "契約の前に聞くこと" },
       { href: "/contact", label: "MEO対策の無料相談", desc: "自社に最適な方法を確認" },
     ],
   },

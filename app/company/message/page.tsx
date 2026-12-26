@@ -135,7 +135,7 @@ const RELATED_LINKS = [
   { href: "/company/value", label: "私たちの価値観", desc: "大切にしていること" },
   { href: "/company", label: "会社情報トップ", desc: "サイプレスについて" },
   { href: "/services/seo", label: "SEO対策", desc: "検索順位の改善" },
-  { href: "/services/meo", label: "MEO対策", desc: "Googleマップ集客" },
+  { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
   { href: "/services/aio", label: "AIO対策", desc: "AI検索への最適化" },
   { href: "/services/web-design", label: "ホームページ制作", desc: "Next.js × 高速サイト" },
   { href: "/services/sns", label: "SNS運用", desc: "Instagram・Google投稿" },

@@ -1,3 +1,5 @@
+import { CONSOLIDATED_PAGES } from "./consolidatedPages";
+
 export interface GoalPage {
   slug: string;
   title: string;
@@ -11,7 +13,7 @@ export interface GoalPage {
   related: { href: string; label: string; desc: string }[];
 }
 
-export const goalPages: GoalPage[] = [
+const ALL_GOAL_PAGES: GoalPage[] = [
   {
     slug: "increase-inquiries",
     title: "問い合わせを増やしたい",
@@ -49,7 +51,7 @@ export const goalPages: GoalPage[] = [
     related: [
       { href: "/problems/no-inquiries", label: "問い合わせがゼロ・少ない", desc: "問い合わせゼロの原因と対策" },
       { href: "/goals/website-conversion", label: "サイトのCV率を上げたい", desc: "CVR改善の総合戦略" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "地域の見込み客から問い合わせを獲得" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "検索から問い合わせを増やす" },
       { href: "/services/web-design", label: "ホームページ制作サービス", desc: "CV設計されたサイトで問い合わせを最大化" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "まずはご相談ください" },
@@ -132,10 +134,10 @@ export const goalPages: GoalPage[] = [
       { heading: "口コミ獲得から返信まで一気通貫の仕組みを構築する", body: "MEO上位維持のために最も継続的な努力が必要なのが口コミ管理です。口コミ獲得は①来店直後のQRコード提示と口頭依頼②LINE公式アカウントでのサービス翌日の自動メッセージ送信③スタッフへの依頼トークの標準化という3つの仕組みで継続的に増やします。全口コミには24時間以内に返信する体制を作り、ポジティブ口コミへの感謝・ネガティブ口コミへの誠実な改善提示を通じてGBPの活動性スコアを高めます。月5〜10件の口コミ獲得を目標に設定し、KPIとして管理することで継続的な改善が可能です。" },
     ],
     related: [
-      { href: "/problems/map-ranking-low", label: "Googleマップ順位が低い", desc: "MEO改善の原因と対策" },
-      { href: "/problems/no-reviews", label: "口コミが少ない・悪い", desc: "口コミ改善の方法" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "サービス詳細を見る" },
-      { href: "/meo", label: "MEO対策とは", desc: "MEOの基礎から学ぶ" },
+      { href: "/meo/ranking", label: "MEOの順位が上がらないとき", desc: "順位の決まり方と、見直す順番" },
+      { href: "/meo/review-request", label: "口コミの頼み方", desc: "例文とQRコードの作り方" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "MEO対策を依頼する" },
     ],
   },
@@ -174,10 +176,10 @@ export const goalPages: GoalPage[] = [
       { heading: "口コミ・評価の蓄積がもたらす中長期の集客効果", body: "口コミ数が増えるにつれてMEO順位が向上し、GBPの月間インプレッション数とクリック数が増加します。口コミが50件を超えると競合との差別化が明確になり、口コミが100件を超えると検索ユーザーに「地域で信頼されている店舗」として認識されます。SNSへの口コミ転載・公式サイトへの引用も信頼性を高める活用法です。長期的に見れば口コミの蓄積はSEO評価（被リンク・ブランド検索数）にも間接的に貢献するため、MEO対策としてだけでなく総合的なマーケティング資産として積み上げることが重要です。" },
     ],
     related: [
-      { href: "/problems/no-reviews", label: "口コミが少ない・悪い", desc: "口コミ問題の原因と対策" },
-      { href: "/goals/meo-top", label: "Googleマップ上位を取りたい", desc: "MEO上位を目指す" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "サービス詳細を見る" },
-      { href: "/meo", label: "MEO対策とは", desc: "MEOと口コミの関係を理解する" },
+      { href: "/meo/review-request", label: "口コミの頼み方", desc: "例文とQRコードの作り方" },
+      { href: "/meo/ranking", label: "MEOの順位が上がらないとき", desc: "順位の決まり方と、見直す順番" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "口コミ獲得の相談はこちら" },
     ],
   },
@@ -218,7 +220,7 @@ export const goalPages: GoalPage[] = [
     related: [
       { href: "/problems/new-store-no-customers", label: "新規開店で集客できない", desc: "開業時の集客対策" },
       { href: "/problems/no-online-presence", label: "ネット上に情報がない", desc: "オンライン存在の確立" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "地域の新規顧客を獲得する" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "検索から新規流入を増やす" },
       { href: "/area/katsushika", label: "葛飾区の新規顧客獲得支援", desc: "地域密着の集客支援" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "新規集客の相談はこちら" },
@@ -305,7 +307,7 @@ export const goalPages: GoalPage[] = [
       { href: "/problems/sns-no-results", label: "SNS運用しているが成果なし", desc: "SNSを成果につなげる" },
       { href: "/goals/brand-awareness", label: "ブランド認知を高めたい", desc: "ブランド認知の構築" },
       { href: "/services/sns", label: "SNS運用サービス", desc: "サービス詳細を見る" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "SNSとMEOで地域集客を強化する" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "SNS戦略の相談はこちら" },
     ],
   },
@@ -432,7 +434,7 @@ export const goalPages: GoalPage[] = [
       { href: "/problems/expensive-ads", label: "広告費が高い・効果なし", desc: "広告依存の危険性と脱却法" },
       { href: "/goals/google-top", label: "Google上位表示させたい", desc: "SEOで広告不要の流入を作る" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "オーガニック集客の基盤を構築する" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "無料の地域集客チャネルを確立する" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "広告費削減の相談はこちら" },
     ],
   },
@@ -475,7 +477,7 @@ export const goalPages: GoalPage[] = [
       { href: "/problems/no-inquiries", label: "問い合わせがゼロ・少ない", desc: "問い合わせが来ない原因" },
       { href: "/goals/homepage-redesign", label: "ホームページをリニューアルしたい", desc: "リニューアルでCV改善" },
       { href: "/services/web-design", label: "ホームページ制作サービス", desc: "CV設計されたサイト制作" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "GBPからの問い合わせも増やす" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "CV率改善の相談はこちら" },
     ],
   },
@@ -515,8 +517,8 @@ export const goalPages: GoalPage[] = [
     ],
     related: [
       { href: "/problems/website-not-found-local", label: "地域名検索でヒットしない", desc: "ローカル検索の問題" },
-      { href: "/goals/meo-top", label: "Googleマップ上位を取りたい", desc: "MEOで地域1位を目指す" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "サービス詳細を見る" },
+      { href: "/meo/ranking", label: "MEOの順位が上がらないとき", desc: "順位の決まり方と、見直す順番" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "地域キーワードでの上位表示" },
       { href: "/area/katsushika", label: "葛飾区の地域SEO対策", desc: "葛飾区特化の集客支援" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "地域SEOの相談はこちら" },
@@ -603,7 +605,7 @@ export const goalPages: GoalPage[] = [
       { href: "/problems/no-time-for-marketing", label: "集客に時間が取れない", desc: "時間がない中での集客法" },
       { href: "/problems/outsource-marketing", label: "集客を外注したい", desc: "外注化の進め方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "自動流入の基盤を構築する" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "最小の工数で地域集客を自動化" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "集客自動化の相談はこちら" },
     ],
   },
@@ -643,8 +645,8 @@ export const goalPages: GoalPage[] = [
     ],
     related: [
       { href: "/goals/local-seo", label: "地域名検索で上位表示されたい", desc: "地域SEOの戦略" },
-      { href: "/goals/meo-top", label: "Googleマップ上位を取りたい", desc: "MEOで各エリアを制す" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "多店舗MEO管理を依頼する" },
+      { href: "/meo/ranking", label: "MEOの順位が上がらないとき", desc: "順位の決まり方と、見直す順番" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "多エリアSEO展開を依頼する" },
       { href: "/area/tokyo", label: "東京の多店舗集客対策", desc: "東京エリアの多店舗展開支援" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "多エリア展開の相談はこちら" },
@@ -685,9 +687,8 @@ export const goalPages: GoalPage[] = [
       { heading: "口コミ・評判を継続的に積み上げる日常的な運用体制", body: "評判を日常的に積み上げるには、以下の習慣を組み込んだ運用体制が必要です。①月5〜10件のGoogleマップ口コミ獲得を継続②全口コミへの24時間以内の返信③月2〜4回のGBP投稿で最新情報を発信④SNS公式アカウントで透明性の高い情報発信を継続⑤Googleアラートで社名のメンションを監視し早期対処するという5つのルーティンです。これらを習慣化することで「評判が悪化する前に常に高い水準のポジティブ評判が積み上がっている」状態を維持できます。" },
     ],
     related: [
-      { href: "/problems/no-reviews", label: "口コミが少ない・悪い", desc: "口コミ問題の原因と対策" },
-      { href: "/goals/increase-reviews", label: "口コミ・星評価を増やしたい", desc: "ポジティブ口コミを増やす" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "口コミ管理・MEO対策を依頼する" },
+      { href: "/meo/review-request", label: "口コミの頼み方", desc: "例文とQRコードの作り方" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEO ORMで評判を改善する" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "評判改善の相談はこちら" },
     ],
@@ -730,9 +731,12 @@ export const goalPages: GoalPage[] = [
       { href: "/problems/outsource-marketing", label: "集客を外注したい", desc: "外注化のメリットと選び方" },
       { href: "/problems/no-time-for-marketing", label: "集客に時間が取れない", desc: "時間なしでも集客する方法" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "統合検索戦略のSEO施策" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ対策を依頼する" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/sns", label: "SNS運用サービス", desc: "SNS運用の統合管理" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "まずはご相談ください" },
     ],
   },
 ];
+
+/** ほかのページへまとめたもの（lib/data/consolidatedPages.ts）を除いた一覧 */
+export const goalPages: GoalPage[] = ALL_GOAL_PAGES.filter((p) => !CONSOLIDATED_PAGES[`/goals/${p.slug}`]);

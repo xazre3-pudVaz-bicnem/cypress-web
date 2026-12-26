@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { Children, type ReactNode } from "react";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import FaqSection from "@/components/shared/FaqSection";
@@ -8,6 +9,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import RelatedPages from "@/components/shared/RelatedPages";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import { CompareTable, FactRows, GuideHero, GuideSection, LinkRows, MarkList, SourceList, StepList } from "@/components/area/GuideParts";
+import CopyButton from "@/components/ui/CopyButton";
 import { Phrase } from "@/components/ui/Phrase";
 import type { BusinessGuide, GuideBlock } from "@/lib/data/industryGuides/types";
 import { pageMetadata } from "@/lib/pageMetadata";
@@ -15,7 +17,7 @@ import { pageMetadata } from "@/lib/pageMetadata";
 const SITE_URL = "https://www.cypress-all.co.jp";
 const LINK = /(\[[^\]]+\]\([^)\s]+\))/g;
 
-/** 文章の中の [文字](/リンク先) だけをリンクにする */
+/** 文章の中の [文字](/リンク先)・[文字](#同じページの場所) だけをリンクにする */
 function Rich({ text }: { text: string }) {
   return (
     <>
@@ -23,7 +25,7 @@ function Rich({ text }: { text: string }) {
         const m = /^\[([^\]]+)\]\(([^)\s]+)\)$/.exec(part);
         if (!m) return part;
         const className = "font-bold text-[var(--v2-blue)] underline underline-offset-4 hover:no-underline";
-        return m[2].startsWith("/") ? (
+        return m[2].startsWith("/") || m[2].startsWith("#") ? (
           <Link key={i} href={m[2]} className={className}>
             {m[1]}
           </Link>
@@ -71,9 +73,30 @@ function Block({ block }: { block: GuideBlock }) {
       return <StepList steps={block.steps.map((s) => ({ title: s.title, when: s.when, body: <Rich text={s.body} /> }))} />;
     case "links":
       return <LinkRows links={block.links} />;
+    case "samples":
+      return (
+        <ul className="space-y-4">
+          {block.items.map((s) => (
+            <li key={s.title} className="rounded-[14px] border border-[var(--v2-line)] bg-white p-5 md:p-6">
+              <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+                <h3 className="text-[15px] font-bold leading-[1.7]">
+                  <Phrase>{s.title}</Phrase>
+                </h3>
+                <CopyButton text={s.text} label={`「${s.title}」の例文をコピー`} />
+              </div>
+              <p className="mt-3 whitespace-pre-line rounded-[10px] bg-[var(--v2-bg)] px-4 py-4 text-[14px] leading-[2] md:px-5">{s.text}</p>
+              {s.note && (
+                <p className="mt-3 text-[13px] leading-[1.9] text-[var(--v2-ink-sub)]">
+                  <Rich text={s.note} />
+                </p>
+              )}
+            </li>
+          ))}
+        </ul>
+      );
     case "box":
       return (
-        <div className="rounded-[14px] bg-[var(--v2-blue-pale)] p-6 md:p-8">
+        <div className="rounded-[14px] bg-[var(--v2-blue-pale)] p-6 md:p-8 [&_a]:text-[var(--v2-blue-deep)]">
           <p className="text-[16px] font-bold leading-[1.7]">
             <Phrase>{block.title}</Phrase>
           </p>
@@ -89,18 +112,48 @@ export function guideMetadata(guide: BusinessGuide): Metadata {
   return pageMetadata({ path: guide.path, title: guide.title, description: guide.description, keywords: guide.keywords, image: guide.image });
 }
 
-/** 業種ごとの手引きのページ。中身は lib/data/industryGuides/ */
-export default function GuidePage({ guide, parent }: { guide: BusinessGuide; parent: { name: string; href: string } }) {
-  const crumbs = [{ name: "ホーム", href: "/" }, parent, { name: guide.label }];
+function faqHeading(guide: BusinessGuide): string {
+  if (guide.faqHeading) return guide.faqHeading;
+  return guide.path.startsWith("/meo") ? `${guide.label}の、よくある質問` : `${guide.label}の集客の、よくある質問`;
+}
+
+/**
+ * 手引きのページ。中身は lib/data/industryGuides/（業種ごと）と lib/data/meoGuides/（Googleマップ）。
+ * parent はパンくずの1つ上のページ（いちばん上のページでは省く）。
+ * before は要点のすぐ後（道具を置くときに。地はうすい灰色にする）、children はよくある質問の前にはさむ区画。
+ */
+export default function GuidePage({ guide, parent, before, children }: { guide: BusinessGuide; parent?: { name: string; href: string }; before?: ReactNode; children?: ReactNode }) {
+  // 区画の地の色は、うすい灰色と白を交互にする（children の区画の色は、はさむ側のページで合わせる）
+  const gray = (i: number) => (i + (before ? 1 : 0)) % 2 === 0;
+  const faqAt = guide.sections.length + Children.toArray(children).length;
+  const crumbs = [{ name: "ホーム", href: "/" }, ...(parent ? [parent] : []), { name: guide.label }];
+  const url = `${SITE_URL}${guide.path}`;
   const pageJsonLd = {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    name: guide.h1,
-    description: guide.description,
-    url: `${SITE_URL}${guide.path}`,
-    inLanguage: "ja",
-    dateModified: guide.checkedAt,
-    publisher: { "@id": `${SITE_URL}/#organization` },
+    "@graph": [
+      {
+        "@type": "WebPage",
+        name: guide.h1,
+        description: guide.description,
+        url,
+        inLanguage: "ja",
+        dateModified: guide.checkedAt,
+        publisher: { "@id": `${SITE_URL}/#organization` },
+      },
+      ...(guide.service
+        ? [
+            {
+              "@type": "Service",
+              name: guide.service.name,
+              serviceType: guide.service.serviceType,
+              description: guide.description,
+              url,
+              provider: { "@id": `${SITE_URL}/#organization` },
+              areaServed: { "@type": "Country", name: "Japan" },
+            },
+          ]
+        : []),
+    ],
   };
 
   return (
@@ -139,6 +192,8 @@ export default function GuidePage({ guide, parent }: { guide: BusinessGuide; par
           </div>
         </section>
 
+        {before}
+
         {guide.sections.map((s, i) => (
           <GuideSection
             key={s.id}
@@ -146,7 +201,7 @@ export default function GuidePage({ guide, parent }: { guide: BusinessGuide; par
             en={s.en}
             title={s.title}
             wide={s.wide}
-            tone={i % 2 === 0 ? "gray" : "white"}
+            tone={gray(i) ? "gray" : "white"}
             intro={
               s.intro && (
                 <>
@@ -167,15 +222,17 @@ export default function GuidePage({ guide, parent }: { guide: BusinessGuide; par
           </GuideSection>
         ))}
 
-        <FaqSection structuredData items={guide.faq} heading={guide.path.startsWith("/meo/") ? `${guide.label}の、よくある質問` : `${guide.label}の集客の、よくある質問`} bgColor={guide.sections.length % 2 === 0 ? "var(--v2-bg)" : "#FFFFFF"} />
+        {children}
+
+        <FaqSection structuredData items={guide.faq} heading={faqHeading(guide)} bgColor={gray(faqAt) ? "var(--v2-bg)" : "#FFFFFF"} />
 
         <SourceList
           sources={guide.sources}
           checkedAt={guide.checkedAt}
-          note="法律や業界のきまりは変わることがあります。看板や広告に出す前に、最新の案内と、保健所などの窓口で確かめてください。"
+          note={guide.sourceNote ?? "法律や業界のきまりは変わることがあります。看板や広告に出す前に、最新の案内と、保健所などの窓口で確かめてください。"}
         />
 
-        <PageContactCTA heading={guide.cta.heading} body={guide.cta.body} />
+        <PageContactCTA heading={guide.cta.heading} body={guide.cta.body} href={guide.cta.href} ctaLabel={guide.cta.label} note={guide.cta.note} />
 
         <RelatedPages links={guide.related} />
       </main>

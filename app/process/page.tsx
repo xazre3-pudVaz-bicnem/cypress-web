@@ -162,7 +162,7 @@ export default function ProcessPage() {
 
         <RelatedPages
           links={[
-            { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ集客のサービス詳細" },
+            { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
             { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示のサービス詳細" },
             { href: "/services/web-design", label: "ホームページ制作", desc: "サイト制作サービスの詳細" },
             { href: "/support", label: "サポート・運用支援", desc: "継続的なサポートの詳細" },

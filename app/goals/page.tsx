@@ -164,12 +164,12 @@ export default function GoalsPage() {
         <RelatedPages
           links={[
             { href: "/problems", label: "お悩み別ページ", desc: "症状別の解決策を見つける" },
-            { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ上位表示" },
+            { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
             { href: "/services/seo", label: "SEO対策サービス", desc: "検索順位改善で集客" },
             { href: "/services/aio", label: "AIO対策サービス", desc: "AI検索での引用・推薦" },
             { href: "/services/sns", label: "SNS運用サービス", desc: "SNSで集客・ファン獲得" },
             { href: "/services/web-design", label: "ホームページ制作", desc: "集客できるサイト制作" },
-            { href: "/meo", label: "MEO対策とは", desc: "Googleマップ集客の基礎" },
+            { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
             { href: "/seo", label: "SEO対策とは", desc: "検索上位表示の基礎" },
             { href: "/guide", label: "Web集客ガイド", desc: "実践的なガイド集" },
             { href: "/knowledge", label: "ナレッジベース", desc: "専門知識の解説記事" },

@@ -288,7 +288,7 @@ export const osteopathic: BusinessGuide = {
   related: [
     { href: "/industries/clinic", label: "クリニック・歯科医院の集客", desc: "医療広告のきまりと、ホームページの作り方" },
     { href: "/cases/relaxation-salon-meo", label: "リラクゼーションサロンの事例", desc: "地図・検索・SNSの整え方" },
-    { href: "/meo/google-business-profile", label: "Googleマップの登録と直し方", desc: "項目ごとの入れ方" },
+    { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     { href: "/services/web-design", label: "ホームページ制作", desc: "制作の内容と進め方" },
   ],
   cta: {

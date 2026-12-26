@@ -50,7 +50,7 @@ export default function Page() {
       related={[
         { href: "/aio/google-ai-optimization-guide", label: "AI最適化ガイドの要点", desc: "Googleが不要と書いた5つのこと" },
         { href: "/seo", label: "SEO対策", desc: "どの呼び名でも、土台になるもの" },
-        { href: "/meo", label: "MEO対策", desc: "近くのお客様に見つけてもらう" },
+        { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
         { href: "/column/how-to-choose-seo-company-guide", label: "SEO会社の選び方", desc: "契約の前に聞いておくこと" },
       ]}
       cta={{

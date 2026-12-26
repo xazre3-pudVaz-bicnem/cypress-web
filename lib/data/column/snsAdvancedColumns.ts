@@ -50,7 +50,7 @@ export const SNS_ADVANCED_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/sns", label: "SNS運用サービスを見る", desc: "リール運用の設計支援" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "Googleマップとの連動集客" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/web-design", label: "Web制作サービスを見る", desc: "予約導線の受け皿づくり" },
       { href: "/training", label: "研修サービスを見る", desc: "自社で運用する力を育てる" },
       { href: "/contact", label: "SNS運用の無料相談をする", desc: "リール集客の始め方" },
@@ -105,7 +105,7 @@ export const SNS_ADVANCED_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/sns", label: "SNS運用サービスを見る", desc: "TikTok活用の判断と設計" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "地域の来店を後押し" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/services", label: "サービス一覧を見る", desc: "集客施策の全体像" },
       { href: "/training", label: "研修サービスを見る", desc: "動画運用の内製化支援" },
       { href: "/contact", label: "SNS運用の無料相談をする", desc: "自店に合うか相談する" },
@@ -215,7 +215,7 @@ export const SNS_ADVANCED_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/sns", label: "SNS運用サービスを見る", desc: "ショート動画運用の設計" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "地域の来店を後押し" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/web-design", label: "Web制作サービスを見る", desc: "予約導線の受け皿づくり" },
       { href: "/training", label: "研修サービスを見る", desc: "動画運用の内製化支援" },
       { href: "/contact", label: "SNS運用の無料相談をする", desc: "ショート活用の始め方" },

@@ -204,7 +204,7 @@ export default function AreaPage() {
             { href: "/area/saitama", label: "埼玉県", desc: "埼玉県のWeb集客支援" },
             { href: "/area/kanagawa", label: "神奈川県", desc: "神奈川県のWeb集客支援" },
             { href: "/area/nationwide", label: "全国対応", desc: "SEO・AIO・Web制作は全国対応" },
-            { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ集客の詳細" },
+            { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
             { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示の詳細" },
             { href: "/contact", label: "無料相談", desc: "お気軽にご相談ください" },
           ]}

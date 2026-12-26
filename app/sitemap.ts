@@ -10,6 +10,18 @@ import { NEWS } from "@/lib/data/news";
 import { CONSOLIDATED_PAGES } from "@/lib/data/consolidatedPages";
 import { INDUSTRY_GUIDES, MEO_GUIDES } from "@/lib/data/industryGuides";
 import { INDUSTRY_CHECKED_AT } from "@/lib/data/industryGuides/common";
+import { ALL_MEO_GUIDES } from "@/lib/data/meoGuides";
+import { MEO_CHECKED_AT } from "@/lib/data/meoGuides/common";
+import { problemPages } from "@/lib/data/problemPages";
+import { goalPages } from "@/lib/data/goalPages";
+import { solutionPages } from "@/lib/data/solutionPages";
+import { guidePages } from "@/lib/data/guidePages";
+import { knowledgePages } from "@/lib/data/knowledgePages";
+import { glossaryPages } from "@/lib/data/glossaryPages";
+import { checklistPages } from "@/lib/data/checklistPages";
+import { processPages } from "@/lib/data/processPages";
+import { supportPages } from "@/lib/data/supportPages";
+import { faqPages } from "@/lib/data/faqPages";
 
 const BASE = "https://www.cypress-all.co.jp";
 
@@ -18,6 +30,9 @@ const BASE = "https://www.cypress-all.co.jp";
 // サイト全体の基準日（このファイルを最後に手動更新した日）のみ固定値で使う。
 // 2026-12-26: 重なっていたページをまとめ、全ページの内部リンク・見出し・本文の見やすさを直したため基準日を更新。
 const SITE_BASE_DATE = new Date("2026-12-26");
+
+/** 1つの入口（/problems など）と、その中のページ。まとめたページは、データの側で外れている */
+const family = (hub: string, pages: { slug: string }[]) => [hub, ...pages.map((p) => `${hub}/${p.slug}`)];
 
 function urls(paths: string[], opts: Partial<MetadataRoute.Sitemap[0]> = {}): MetadataRoute.Sitemap {
   return paths.map((p) => ({ url: `${BASE}${p}`, lastModified: SITE_BASE_DATE, ...opts }));
@@ -71,13 +86,13 @@ async function allEntries(): Promise<MetadataRoute.Sitemap> {
       "/services",
     ], { changeFrequency: "monthly", priority: 0.9 }),
     ...urls([
-      "/services/meo", "/services/seo", "/services/aio",
+      "/services/seo", "/services/aio",
       "/services/web-design", "/services/sns", "/services/ai",
     ], { changeFrequency: "monthly", priority: 0.8 }),
 
-    // SEO・MEO・AIO ハブページ（優先度高）
+    // SEO・AIO・制作のいちばん上のページ（優先度高）
     ...urls([
-      "/seo", "/meo", "/aio", "/web-design",
+      "/seo", "/aio", "/web-design",
     ], { changeFrequency: "weekly", priority: 0.9 }),
 
     // SEO専門
@@ -89,13 +104,8 @@ async function allEntries(): Promise<MetadataRoute.Sitemap> {
       "/seo/site-structure", "/seo/external-seo",
     ], { changeFrequency: "monthly", priority: 0.8 }),
 
-    // MEO専門
-    ...urls([
-      "/meo/google-business-profile", "/meo/review-management",
-      "/meo/ranking", "/meo/photo-posting", "/meo/meo-audit",
-      "/meo/category-setting", "/meo/google-post", "/meo/local-keyword",
-      "/meo/map-ranking", "/meo/nap", "/meo/store-marketing",
-    ], { changeFrequency: "monthly", priority: 0.8 }),
+    // Googleマップ（MEO）。更新日は、公式のヘルプで確かめ直した日
+    ...urls(ALL_MEO_GUIDES.map((g) => g.path), { changeFrequency: "monthly", priority: 0.9, lastModified: new Date(MEO_CHECKED_AT) }),
 
     // AIO専門
     ...urls([
@@ -123,7 +133,7 @@ async function allEntries(): Promise<MetadataRoute.Sitemap> {
     // SNS
     ...urls([
       "/sns", "/sns/instagram", "/sns/post-planning", "/sns/hashtag",
-      "/sns/local-sns", "/sns/google-business-profile",
+      "/sns/local-sns",
       "/sns/content-calendar", "/sns/photo-direction",
     ], { changeFrequency: "monthly", priority: 0.7 }),
 
@@ -158,148 +168,22 @@ async function allEntries(): Promise<MetadataRoute.Sitemap> {
     ], { changeFrequency: "monthly", priority: 0.7 }),
 
     // ナレッジ
-    ...urls([
-      "/knowledge",
-      "/knowledge/eeat",
-      "/knowledge/internal-linking",
-      "/knowledge/instagram-tips",
-      "/knowledge/line-official",
-      "/knowledge/ai-business",
-      "/knowledge/meta-tags",
-      "/knowledge/chatgpt-seo",
-      "/knowledge/google-ads-vs-seo",
-    ], { changeFrequency: "monthly", priority: 0.8 }),
+    ...urls(family("/knowledge", knowledgePages), { changeFrequency: "monthly", priority: 0.8 }),
 
-    // お悩み別
-    ...urls([
-      "/problems",
-      "/problems/no-inquiries",
-      "/problems/google-not-showing",
-      "/problems/losing-to-competitors",
-      "/problems/website-old",
-      "/problems/sns-no-results",
-      "/problems/no-reviews",
-      "/problems/poor-seo-ranking",
-      "/problems/no-repeat-customers",
-      "/problems/no-online-presence",
-      "/problems/expensive-ads",
-      "/problems/chatgpt-not-mentioned",
-      "/problems/map-ranking-low",
-      "/problems/new-store-no-customers",
-      "/problems/rebrand-needed",
-      "/problems/outsource-marketing",
-      "/problems/no-time-for-marketing",
-      "/problems/dont-know-which-service",
-      "/problems/website-not-found-local",
-      "/problems/competitor-google-top",
-      "/problems/content-not-converting",
-    ], { changeFrequency: "monthly", priority: 0.7 }),
+    // お悩み別・目的別・組み合わせ・ガイド
+    ...urls(
+      [...family("/problems", problemPages), ...family("/goals", goalPages), ...family("/solutions", solutionPages), ...family("/guide", guidePages)],
+      { changeFrequency: "monthly", priority: 0.7 },
+    ),
 
-    // 目的別
-    ...urls([
-      "/goals",
-      "/goals/increase-inquiries",
-      "/goals/google-top",
-      "/goals/meo-top",
-      "/goals/increase-reviews",
-      "/goals/new-customer-acquisition",
-      "/goals/brand-awareness",
-      "/goals/sns-followers",
-      "/goals/ai-search-exposure",
-      "/goals/homepage-redesign",
-      "/goals/reduce-ad-cost",
-      "/goals/website-conversion",
-      "/goals/local-seo",
-      "/goals/content-marketing",
-      "/goals/automation",
-      "/goals/regional-expansion",
-      "/goals/improve-reputation",
-      "/goals/total-digital-marketing",
-    ], { changeFrequency: "monthly", priority: 0.7 }),
-
-    // ソリューション
-    ...urls([
-      "/solutions",
-      "/solutions/meo-seo",
-      "/solutions/meo-sns",
-      "/solutions/seo-content",
-      "/solutions/web-design-seo",
-      "/solutions/aio-seo",
-      "/solutions/meo-web",
-      "/solutions/local-complete",
-      "/solutions/corporate-seo",
-      "/solutions/startup-web",
-      "/solutions/e-commerce-seo",
-      "/solutions/ai-content",
-      "/solutions/reputation-management",
-      "/solutions/new-store-opening",
-      "/solutions/full-outsource",
-    ], { changeFrequency: "monthly", priority: 0.7 }),
-
-    // ガイド
-    ...urls([
-      "/guide",
-      "/guide/competitor-analysis-method",
-    ], { changeFrequency: "monthly", priority: 0.7 }),
-
-    // 用語集
-    ...urls([
-      "/glossary",
-      "/glossary/meo", "/glossary/gbp", "/glossary/local-pack",
-      "/glossary/seo", "/glossary/e-e-a-t", "/glossary/core-web-vitals",
-      "/glossary/aio", "/glossary/llms-txt", "/glossary/schema-org",
-      "/glossary/cv-rate", "/glossary/cta", "/glossary/og-image",
-      "/glossary/kpi", "/glossary/pdca", "/glossary/content-marketing",
-      "/glossary/sns-marketing", "/glossary/google-ads",
-      "/glossary/responsive-design", "/glossary/cms", "/glossary/lp",
-      "/glossary/domain-authority", "/glossary/isr",
-      "/glossary/meta-description", "/glossary/sitemap-xml",
-      "/glossary/bounce-rate",
-    ], { changeFrequency: "monthly", priority: 0.6 }),
-
-    // チェックリスト
-    ...urls([
-      "/checklist",
-      "/checklist/meo-setup", "/checklist/meo-monthly",
-      "/checklist/seo-basics", "/checklist/content-seo",
-      "/checklist/website-launch", "/checklist/sns-account-setup",
-      "/checklist/review-management", "/checklist/gbp-photo",
-      "/checklist/website-speed", "/checklist/new-store",
-      "/checklist/annual-seo", "/checklist/aio-readiness",
-      "/checklist/sns-monthly", "/checklist/contact-form",
-      "/checklist/local-seo", "/checklist/reputation",
-      "/checklist/website-redesign", "/checklist/analytics-confirmation",
-    ], { changeFrequency: "monthly", priority: 0.6 }),
-
-    // ご利用の流れ
-    ...urls([
-      "/process",
-      "/process/consultation", "/process/proposal", "/process/contract",
-      "/process/onboarding", "/process/meo-launch", "/process/seo-launch",
-      "/process/website-production", "/process/reporting",
-      "/process/review-cycle", "/process/improvement",
-      "/process/expansion", "/process/handover",
-    ], { changeFrequency: "monthly", priority: 0.6 }),
-
-    // サポート
-    ...urls([
-      "/support",
-      "/support/operation", "/support/reporting",
-      "/support/consulting", "/support/troubleshooting",
-      "/support/training", "/support/handover",
-      "/support/audit", "/support/account-management",
-      "/support/content-creation", "/support/analytics-setup",
-    ], { changeFrequency: "monthly", priority: 0.6 }),
+    // 用語集・チェックリスト・ご利用の流れ・サポート
+    ...urls(
+      [...family("/glossary", glossaryPages), ...family("/checklist", checklistPages), ...family("/process", processPages), ...family("/support", supportPages)],
+      { changeFrequency: "monthly", priority: 0.6 },
+    ),
 
     // FAQ
-    ...urls([
-      "/faq",
-      "/faq/meo-basics", "/faq/seo-basics", "/faq/web-design-basics",
-      "/faq/sns-marketing", "/faq/aio-chatgpt", "/faq/cost-payment",
-      "/faq/contract-flow", "/faq/results", "/faq/security-privacy",
-      "/faq/local-business", "/faq/industry-specific",
-      "/faq/comparison", "/faq/ai-tools",
-    ], { changeFrequency: "monthly", priority: 0.7 }),
+    ...urls(family("/faq", faqPages), { changeFrequency: "monthly", priority: 0.7 }),
 
     // 支援事例（自社で運営しているサイト・お客様のサイト）
     ...urls(["/cases"], { changeFrequency: "monthly", priority: 0.9 }),

@@ -62,8 +62,9 @@ export default async function ColumnCategoryPage({ params }: { params: Promise<{
     (b.updatedAt || b.publishedAt || "").localeCompare(a.updatedAt || a.publishedAt || ""),
   );
   const start = cat.start.flatMap((s) => {
+    if ("href" in s) return [s];
     const topic = getColumnTopicBySlugAll(s.slug);
-    return topic ? [{ topic, why: s.why }] : [];
+    return topic ? [{ href: `/column/${topic.slug}`, title: topic.title, why: s.why }] : [];
   });
 
   return (
@@ -99,14 +100,14 @@ export default async function ColumnCategoryPage({ params }: { params: Promise<{
             <Phrase>{`はじめに読む${start.length}本`}</Phrase>
           </h2>
           <ul className="mt-6 grid gap-4 md:grid-cols-3">
-            {start.map(({ topic, why }) => (
-              <li key={topic.slug}>
-                <Link href={`/column/${topic.slug}`} className="group flex h-full flex-col rounded-[14px] bg-[var(--v2-blue-pale)] px-6 py-6">
+            {start.map(({ href, title, why }) => (
+              <li key={href}>
+                <Link href={href} className="group flex h-full flex-col rounded-[14px] bg-[var(--v2-blue-pale)] px-6 py-6">
                   <span className="text-[13px] font-bold leading-[1.7] text-[var(--v2-blue-deep)]">
                     <Phrase>{why}</Phrase>
                   </span>
                   <span className="mt-2 text-[17px] font-bold leading-[1.7] transition-colors group-hover:text-[var(--v2-blue)]">
-                    <Phrase>{topic.title}</Phrase>
+                    <Phrase>{title}</Phrase>
                   </span>
                 </Link>
               </li>

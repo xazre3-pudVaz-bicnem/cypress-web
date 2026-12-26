@@ -117,7 +117,7 @@ const relatedLinks = [
   { href: "/seo/external-seo", label: "外部SEO", desc: "被リンク獲得との連携戦略" },
   { href: "/seo/technical-seo", label: "テクニカルSEO", desc: "インデックス最適化の基礎" },
   { href: "/seo/seo-audit", label: "SEO診断", desc: "キーワード設計の現状確認" },
-  { href: "/meo", label: "MEO対策", desc: "Googleマップでのキーワード最適化" },
+  { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
   { href: "/aio", label: "AIO対策", desc: "AI検索でのキーワード対策" },
   { href: "/checklist/seo-basics", label: "SEOチェックリスト", desc: "キーワード設計の確認項目" },
   { href: "/faq/seo-basics", label: "SEO FAQ", desc: "キーワード調査のよくある質問集" },

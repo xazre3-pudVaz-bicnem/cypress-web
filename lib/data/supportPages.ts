@@ -1,3 +1,5 @@
+import { CONSOLIDATED_PAGES } from "./consolidatedPages";
+
 export interface SupportPage {
   slug: string;
   title: string;
@@ -9,7 +11,7 @@ export interface SupportPage {
   related: { href: string; label: string; desc: string }[];
 }
 
-export const supportPages: SupportPage[] = [
+const ALL_SUPPORT_PAGES: SupportPage[] = [
   {
     slug: "operation",
     title: "継続運用サポート",
@@ -39,7 +41,7 @@ export const supportPages: SupportPage[] = [
       { href: "/support/troubleshooting", label: "トラブル対応", desc: "問題発生時の対処" },
       { href: "/support/consulting", label: "コンサルティング", desc: "戦略的な改善提案" },
       { href: "/process/review-cycle", label: "改善サイクル", desc: "PDCAの進め方" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "MEOの運用詳細" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEOの運用詳細" },
       { href: "/seo", label: "SEO戦略ガイド", desc: "運用の考え方" },
       { href: "/contact", label: "運用相談", desc: "まずはご相談ください" },
@@ -74,7 +76,7 @@ export const supportPages: SupportPage[] = [
       { href: "/support/consulting", label: "コンサルティング", desc: "戦略的改善提案" },
       { href: "/support/analytics-setup", label: "アナリティクス設定", desc: "計測環境の整備" },
       { href: "/process/reporting", label: "レポートの流れ", desc: "ご利用プロセス" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "MEOの詳細" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEOの詳細" },
       { href: "/seo", label: "SEO戦略ガイド", desc: "施策の考え方" },
       { href: "/contact", label: "レポート相談", desc: "まずはご相談ください" },
@@ -110,7 +112,7 @@ export const supportPages: SupportPage[] = [
       { href: "/solutions/full-outsource", label: "完全外注プラン", desc: "実施まで一括対応" },
       { href: "/process/proposal", label: "ご提案の流れ", desc: "コンサルの進め方" },
       { href: "/seo", label: "SEO戦略ガイド", desc: "戦略の参考資料" },
-      { href: "/meo", label: "MEO基礎ガイド", desc: "MEOの基本知識" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "コンサル相談", desc: "まずはご相談ください" },
     ],
   },
@@ -142,9 +144,8 @@ export const supportPages: SupportPage[] = [
       { href: "/support/operation", label: "継続運用サポート", desc: "定期的な問題予防" },
       { href: "/support/audit", label: "サイト診断", desc: "問題の事前発見" },
       { href: "/web-design/maintenance", label: "WordPress保守", desc: "定期メンテナンス" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "GBP管理の詳細" },
-      { href: "/support/account-management", label: "アカウント管理", desc: "GBP管理代行" },
-      { href: "/meo", label: "MEO基礎ガイド", desc: "GBPの基本知識" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/privacy-policy", label: "プライバシーポリシー", desc: "情報管理の方針" },
       { href: "/contact", label: "緊急相談", desc: "今すぐご連絡ください" },
     ],
@@ -177,9 +178,9 @@ export const supportPages: SupportPage[] = [
       { href: "/support/consulting", label: "コンサルティング", desc: "戦略レベルの支援" },
       { href: "/support/operation", label: "継続運用サポート", desc: "研修後も伴走" },
       { href: "/support/reporting", label: "月次レポーティング", desc: "成果の可視化" },
-      { href: "/meo", label: "MEO基礎ガイド", desc: "自習用の参考資料" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo", label: "SEO戦略ガイド", desc: "SEOの参考資料" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "MEOの全体像" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEOの全体像" },
       { href: "/contact", label: "研修のご相談", desc: "まずはご相談ください" },
     ],
@@ -213,8 +214,8 @@ export const supportPages: SupportPage[] = [
       { href: "/support/training", label: "社内研修", desc: "内製化の支援" },
       { href: "/support/audit", label: "サイト診断", desc: "現状の把握" },
       { href: "/process/handover", label: "引き継ぎの流れ", desc: "プロセスの詳細" },
-      { href: "/support/account-management", label: "アカウント管理", desc: "権限管理の詳細" },
-      { href: "/meo", label: "MEO基礎ガイド", desc: "MEOの基本知識" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo", label: "SEO戦略ガイド", desc: "SEOの基本知識" },
       { href: "/contact", label: "移管相談", desc: "お気軽にご相談ください" },
     ],
@@ -278,11 +279,11 @@ export const supportPages: SupportPage[] = [
       { q: "情報の更新（営業時間・臨時休業）は随時対応してもらえますか？", a: "はい。営業時間の変更・臨時休業のお知らせ・住所変更等の緊急更新もメール・LINEでご連絡いただければ当日〜翌営業日中に対応します。" },
     ],
     related: [
-      { href: "/services/meo", label: "MEO対策サービス", desc: "GBP最適化全般" },
-      { href: "/meo/review-management", label: "口コミ管理", desc: "口コミ対策の詳細" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
+      { href: "/meo/review-management", label: "口コミの返信の例文", desc: "場面ごとの文面と、消せる口コミの見分け方" },
       { href: "/support/operation", label: "継続運用サポート", desc: "総合的な運用支援" },
       { href: "/support/reporting", label: "月次レポーティング", desc: "成果の見える化" },
-      { href: "/meo", label: "MEO基礎ガイド", desc: "MEOの基本知識" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/meo/beauty-salon-meo", label: "美容室のMEO対策", desc: "業種別MEO事例" },
       { href: "/contact", label: "GBP管理相談", desc: "まずはご相談ください" },
     ],
@@ -356,3 +357,6 @@ export const supportPages: SupportPage[] = [
     ],
   },
 ];
+
+/** ほかのページへまとめたもの（lib/data/consolidatedPages.ts）を除いた一覧 */
+export const supportPages: SupportPage[] = ALL_SUPPORT_PAGES.filter((p) => !CONSOLIDATED_PAGES[`/support/${p.slug}`]);

@@ -305,8 +305,8 @@ export const KATSUSHIKA_COMPARE_PROBLEM_COLUMNS: ColumnTopicPage[] = [
       { q: "更新が続かないのはどうすればいいですか？", a: "頻度を落としてでも継続できる仕組みを作ることが重要です。月1回でも、曜日を固定して無理なく続けられるペースを見つけてください。" },
     ],
     related: [
-      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
-      { href: "/column/meo-not-improving-reasons", label: "地図の順位が伸びない理由", desc: "よくある原因と直し方" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
+      { href: "/meo/ranking", label: "MEOの順位が上がらないとき", desc: "順位の決まり方と、見直す順番" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "現状診断も無料" },
       { href: "/area/katsushika/startup-web-marketing", label: "葛飾区で開業するときの集客の準備", desc: "いつ・何を・どの順番で" },
       { href: "/problems/no-repeat-customers", label: "リピーターが増えない", desc: "原因と、次に来てもらう工夫" },
@@ -353,7 +353,7 @@ export const KATSUSHIKA_COMPARE_PROBLEM_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/area/katsushika/startup-web-marketing", label: "葛飾区で開業するときの集客の準備", desc: "いつ・何を・どの順番で" },
-      { href: "/column/review-acquisition-guide", label: "口コミの増やし方", desc: "決まりを守ったお願いの仕方" },
+      { href: "/meo/review-request", label: "口コミの頼み方", desc: "例文とQRコードの作り方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "立て直しのご相談も可" },
     ],
   },

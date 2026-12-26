@@ -106,7 +106,7 @@ export const PERFORMANCE_COLUMNS: ColumnTopicPage[] = [
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "安定した表示設計" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "体験改善とSEO" },
       { href: "/services", label: "サービス一覧を見る", desc: "対応領域の全体像" },
-      { href: "/meo", label: "MEO対策サービスを見る", desc: "地域集客の支援" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "レイアウト改善の相談をする", desc: "現状診断・改善提案" },
     ],
   },

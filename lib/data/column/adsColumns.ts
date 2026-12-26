@@ -53,7 +53,7 @@ export const ADS_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services", label: "サービス一覧", desc: "Web集客支援の全体像" },
       { href: "/seo", label: "SEO対策", desc: "広告に頼らない検索集客" },
-      { href: "/meo", label: "MEO対策", desc: "地域集客の基本施策" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/web-design", label: "ホームページ制作", desc: "着地ページの設計" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "広告設計の相談はこちら" },
     ],
@@ -109,7 +109,7 @@ export const ADS_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/sns", label: "SNS運用・SNS集客", desc: "InstagramやFacebookの活用" },
-      { href: "/meo", label: "MEO対策", desc: "地域集客の基盤づくり" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/services", label: "サービス一覧", desc: "Web集客支援の全体像" },
       { href: "/web-design", label: "ホームページ制作", desc: "着地ページの整備" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "配信設計の相談はこちら" },
@@ -216,7 +216,7 @@ export const ADS_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services", label: "サービス一覧", desc: "Web集客支援の全体像" },
       { href: "/seo", label: "SEO対策", desc: "広告に頼らない集客資産" },
-      { href: "/meo", label: "MEO対策", desc: "地域集客の基盤づくり" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/sns", label: "SNS運用・SNS集客", desc: "SNS媒体の役割" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "予算配分の相談はこちら" },
     ],

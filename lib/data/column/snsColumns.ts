@@ -29,7 +29,7 @@ export const SNS_COLUMNS: ColumnTopicPage[] = [
       { href: "/sns", label: "SNS運用とは", desc: "SNSマーケティングの全体像" },
       { href: "/sns/local-sns", label: "地域SNS戦略", desc: "地域特化SNS活用法" },
       { href: "/sns/hashtag", label: "ハッシュタグ戦略", desc: "効果的なハッシュタグの選び方" },
-      { href: "/meo", label: "MEO対策", desc: "Googleマップ集客と連携" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/column/instagram-profile-optimization", label: "Instagramプロフィール最適化", desc: "プロフィール設計" },
       { href: "/industries/beauty", label: "美容室のWeb集客", desc: "美容系Instagram活用" },
       { href: "/industries/restaurant", label: "飲食店のWeb集客", desc: "飲食店Instagram活用" },

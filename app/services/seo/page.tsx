@@ -110,7 +110,7 @@ const faqItems = [
 
 const relatedLinks = [
   { href: "/seo", label: "SEO対策とは", desc: "SEOの基礎知識" },
-  { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ上位表示" },
+  { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
   { href: "/services/aio", label: "AIO対策サービス", desc: "AI検索最適化" },
   { href: "/services/web-design", label: "Web制作サービス", desc: "SEOに強いサイト制作" },
   { href: "/seo/content-seo", label: "コンテンツSEO", desc: "記事制作と検索流入" },

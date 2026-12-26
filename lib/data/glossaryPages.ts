@@ -1,3 +1,5 @@
+import { CONSOLIDATED_PAGES } from "./consolidatedPages";
+
 export interface GlossaryPage {
   slug: string;
   term: string;
@@ -11,7 +13,7 @@ export interface GlossaryPage {
   related: { href: string; label: string; desc: string }[];
 }
 
-export const glossaryPages: GlossaryPage[] = [
+const ALL_GLOSSARY_PAGES: GlossaryPage[] = [
   {
     slug: "meo",
     term: "MEO（マップエンジン最適化）",
@@ -39,10 +41,9 @@ export const glossaryPages: GlossaryPage[] = [
       { q: "複数店舗を運営しています。MEO対策は店舗ごとに必要ですか？", a: "はい、GBPは店舗ごとに別々のプロフィールを作成・最適化する必要があります。各店舗のNAP情報・写真・口コミを個別に管理することで、それぞれの地域での上位表示を目指します。" },
     ],
     related: [
-      { href: "/services/meo", label: "MEO対策サービス", desc: "プロによる対策" },
-      { href: "/glossary/gbp", label: "GBP（Googleビジネスプロフィール）", desc: "MEOの核となるツール" },
-      { href: "/glossary/local-pack", label: "ローカルパック", desc: "MEOの表示枠" },
-      { href: "/meo", label: "MEO基礎ガイド", desc: "始め方を学ぶ" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "MEO対策を相談する" },
       { href: "/area/katsushika", label: "葛飾区のMEO対策", desc: "地域密着の対策事例" },
       { href: "/area/tokyo", label: "東京のMEO対策", desc: "東京都内の集客支援" },
@@ -77,12 +78,10 @@ export const glossaryPages: GlossaryPage[] = [
       { q: "GBPのカテゴリはいくつ設定できますか？", a: "メインカテゴリ1つと追加カテゴリを最大9つ（合計10種類）設定できます。メインカテゴリが最もランキングに影響するため、主要業種を正確に選ぶことが最重要です。追加カテゴリは提供サービスに合わせて補足的に設定します。" },
     ],
     related: [
-      { href: "/glossary/meo", label: "MEO", desc: "Googleマップ最適化" },
-      { href: "/meo/google-business-profile", label: "GBP最適化", desc: "詳細な設定ガイド" },
-      { href: "/meo/review-management", label: "口コミ管理", desc: "GBPの口コミ対策" },
-      { href: "/glossary/local-pack", label: "ローカルパック", desc: "GBP活用で上位表示" },
-      { href: "/meo", label: "MEO対策", desc: "Googleマップ集客の支援内容" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "GBP最適化を依頼する" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
+      { href: "/meo/review-management", label: "口コミの返信の例文", desc: "場面ごとの文面と、消せる口コミの見分け方" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/area/tokyo", label: "東京のMEO対策", desc: "地域別のGBP活用事例" },
       { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "GBP設定を相談する" },
@@ -114,12 +113,10 @@ export const glossaryPages: GlossaryPage[] = [
       { q: "ローカルパックの順位が急に下がった場合の原因は何ですか？", a: "Googleのアルゴリズム更新・GBPのポリシー違反・口コミへの未対応・競合の強化・NAP情報の不一致が主な原因です。GBP管理画面でペナルティ通知がないかを確認し、情報の正確さと口コミ対応を見直すことから始めてください。" },
     ],
     related: [
-      { href: "/glossary/meo", label: "MEO", desc: "マップ最適化" },
-      { href: "/glossary/gbp", label: "GBP", desc: "ビジネスプロフィール" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "ローカルパック上位を目指す" },
-      { href: "/meo", label: "MEO対策", desc: "Googleマップ集客の支援内容" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "ローカルパック対策を相談" },
-      { href: "/faq/meo-basics", label: "MEOよくある質問", desc: "詳しく学ぶ" },
       { href: "/area/katsushika", label: "葛飾区のMEO対策", desc: "ローカルパック対策事例" },
       { href: "/area/tokyo", label: "東京のMEO対策", desc: "都内ローカルパック支援" },
       { href: "/glossary/seo", label: "SEO", desc: "ローカルパックと組み合わせる施策" },
@@ -345,7 +342,7 @@ export const glossaryPages: GlossaryPage[] = [
       { href: "/services/seo", label: "SEO対策サービス", desc: "構造化データ実装も対応" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "実装を依頼する" },
       { href: "/glossary/llms-txt", label: "llms.txt", desc: "AIクローラーへの情報提供" },
-      { href: "/glossary/meo", label: "MEO", desc: "LocalBusinessスキーマとの連携" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo", label: "SEO対策", desc: "検索からの集客の支援内容" },
     ],
   },
@@ -491,7 +488,7 @@ export const glossaryPages: GlossaryPage[] = [
       { href: "/glossary/cv-rate", label: "CV率", desc: "重要なKPI指標" },
       { href: "/glossary/pdca", label: "PDCA", desc: "KPIを活かすPDCA" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "KPI設計を相談する" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "MEO KPI管理の実践" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/glossary/bounce-rate", label: "直帰率", desc: "サイト品質を示すKPI" },
       { href: "/glossary/google-ads", label: "Google広告", desc: "広告施策のKPI設定" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEO KPIを達成するための支援" },
@@ -525,7 +522,7 @@ export const glossaryPages: GlossaryPage[] = [
       { href: "/support/operation", label: "継続運用サポート", desc: "月次PDCAの実施" },
       { href: "/support/reporting", label: "月次レポーティング", desc: "Checkのデータ提供" },
       { href: "/glossary/kpi", label: "KPI", desc: "PDCAで活用するKPI" },
-      { href: "/services/meo", label: "MEO対策サービス", desc: "月次PDCAで成果を出す" },
+      { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "PDCA運用を相談する" },
       { href: "/services", label: "サービス一覧", desc: "支援メニューを一覧で見る" },
       { href: "/glossary/content-marketing", label: "コンテンツマーケティング", desc: "コンテンツ施策のPDCA" },
@@ -597,7 +594,7 @@ export const glossaryPages: GlossaryPage[] = [
     related: [
       { href: "/services/sns", label: "SNS運用代行", desc: "プロによるSNS運用" },
       { href: "/sns/instagram", label: "Instagram運用", desc: "ビジュアル系SNS" },
-      { href: "/solutions/meo-sns", label: "MEO×SNS", desc: "マップとSNSの連携" },
+      { href: "/meo/store-marketing", label: "店舗集客の方法", desc: "地図・SNS・LINE・チラシの役割" },
       { href: "/sns", label: "SNS運用", desc: "SNS集客の支援内容" },
       { href: "/glossary/cv-rate", label: "CV率", desc: "SNS集客の効果測定" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "SNS戦略を相談する" },
@@ -638,7 +635,7 @@ export const glossaryPages: GlossaryPage[] = [
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "広告戦略を相談する" },
       { href: "/glossary/lp", label: "LP（ランディングページ）", desc: "広告クリック後のLP最適化" },
       { href: "/glossary/pdca", label: "PDCA", desc: "広告施策のPDCAサイクル" },
-      { href: "/glossary/meo", label: "MEO", desc: "広告×MEOの地域集客戦略" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
     ],
   },
   {
@@ -924,3 +921,6 @@ export const glossaryPages: GlossaryPage[] = [
     ],
   },
 ];
+
+/** ほかのページへまとめたもの（lib/data/consolidatedPages.ts）を除いた一覧 */
+export const glossaryPages: GlossaryPage[] = ALL_GLOSSARY_PAGES.filter((p) => !CONSOLIDATED_PAGES[`/glossary/${p.slug}`]);

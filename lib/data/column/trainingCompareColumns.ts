@@ -322,7 +322,7 @@ export const TRAINING_COMPARE_COLUMNS: ColumnTopicPage[] = [
       { href: "/training/reskilling-training-company-referral", label: "研修会社の紹介について", desc: "提携研修会社の紹介窓口" },
       { href: "/partner/training-company-referral", label: "研修会社紹介パートナー", desc: "紹介の仕組みのご案内" },
       { href: "/ai", label: "AI活用支援サービス", desc: "業務へのAI導入支援" },
-      { href: "/meo", label: "MEO対策サービス", desc: "Googleマップ集客支援" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/web-design", label: "ホームページ制作サービス", desc: "Web集客の基盤づくり" },
       { href: "/services", label: "サービス一覧", desc: "サイプレスの支援メニュー" },
     ],

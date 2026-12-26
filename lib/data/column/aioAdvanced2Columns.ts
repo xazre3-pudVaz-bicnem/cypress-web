@@ -216,7 +216,7 @@ export const AIO_ADVANCED2_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/aio", label: "AIO対策", desc: "AI検索最適化の全体像" },
       { href: "/seo", label: "SEO対策", desc: "検索エンジン最適化の基盤づくり" },
-      { href: "/meo", label: "MEO対策", desc: "地域ビジネスの情報整備" },
+      { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/services", label: "サービス一覧", desc: "提供メニューの全体像" },
       { href: "/contact", label: "無料相談", desc: "エンティティ最適化のご相談はこちら" },
     ],
