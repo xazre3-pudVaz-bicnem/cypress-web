@@ -14,6 +14,8 @@ import { AREA_PAGES } from "@/lib/data/areaGuides";
 import { WEBSITE_PROGRAMS_CHECKED_AT } from "@/lib/data/websitePrograms";
 import { ALL_MEO_GUIDES } from "@/lib/data/meoGuides";
 import { MEO_CHECKED_AT } from "@/lib/data/meoGuides/common";
+import { SERVICE_GUIDES, SERVICE_HUBS } from "@/lib/data/serviceGuides";
+import { SERVICE_CHECKED_AT } from "@/lib/data/serviceGuides/common";
 import { problemPages } from "@/lib/data/problemPages";
 import { goalPages } from "@/lib/data/goalPages";
 import { solutionPages } from "@/lib/data/solutionPages";
@@ -83,19 +85,9 @@ async function allEntries(): Promise<MetadataRoute.Sitemap> {
       "/company/history", "/company/value", "/company/support-policy",
     ], { changeFrequency: "monthly", priority: 0.7 }),
 
-    // サービス
-    ...urls([
-      "/services",
-    ], { changeFrequency: "monthly", priority: 0.9 }),
-    ...urls([
-      "/services/seo", "/services/aio",
-      "/services/web-design", "/services/sns", "/services/ai",
-    ], { changeFrequency: "monthly", priority: 0.8 }),
-
-    // SEO・AIO・制作のいちばん上のページ（優先度高）
-    ...urls([
-      "/seo", "/aio", "/web-design",
-    ], { changeFrequency: "weekly", priority: 0.9 }),
+    // サービス（頼む話のページと、自分で進める人のための案内）。更新日は、公的な資料と公式のヘルプで確かめ直した日
+    ...urls([...SERVICE_GUIDES, ...SERVICE_HUBS].map((g) => g.path), { changeFrequency: "monthly", priority: 0.9, lastModified: new Date(SERVICE_CHECKED_AT) }),
+    ...urls(["/services/aio", "/aio"], { changeFrequency: "monthly", priority: 0.9 }),
 
     // SEO専門
     ...urls([
@@ -118,7 +110,7 @@ async function allEntries(): Promise<MetadataRoute.Sitemap> {
 
     // AI活用
     ...urls([
-      "/ai", "/ai/automation", "/ai/chatbot", "/ai/content", "/ai/workflow",
+      "/ai/automation", "/ai/chatbot", "/ai/content", "/ai/workflow",
       "/ai/blog-automation", "/ai/customer-support", "/ai/internal-tools",
       "/ai/prompt-design", "/ai/sns-automation",
     ], { changeFrequency: "monthly", priority: 0.7 }),
@@ -134,7 +126,7 @@ async function allEntries(): Promise<MetadataRoute.Sitemap> {
 
     // SNS
     ...urls([
-      "/sns", "/sns/instagram", "/sns/post-planning", "/sns/hashtag",
+      "/sns/instagram", "/sns/post-planning", "/sns/hashtag",
       "/sns/local-sns",
       "/sns/content-calendar", "/sns/photo-direction",
     ], { changeFrequency: "monthly", priority: 0.7 }),

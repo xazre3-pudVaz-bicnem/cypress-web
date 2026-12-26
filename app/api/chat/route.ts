@@ -5,9 +5,9 @@ import {
   CHAT_MAX_ASSISTANT_CHARS,
   CHAT_MAX_HISTORY,
   CHAT_MAX_USER_CHARS,
-  CHAT_SYSTEM_PROMPT,
   type ChatMessage,
 } from "@/lib/chatbot";
+import { CHAT_SYSTEM_PROMPT } from "@/lib/chatPrompt";
 import { isUuid, logExchange } from "@/lib/chat-db";
 
 // Claude APIへのストリーミング中継のため、静的最適化やキャッシュを一切効かせない。

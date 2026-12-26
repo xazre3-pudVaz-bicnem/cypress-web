@@ -21,7 +21,7 @@
  *   - 禁止の語（題名・検索語・タグ）：数字・料金や費用・時期や催し・根拠のない表現（記事を書くルールと同じ「必ず」「絶対」など）・社名・地域名
  *   - 重なり：slug が記事（content/blog・content/blog-archive・Blob）・用意したテーマ・ここのテーマと同じ／
  *     題名が、記事・用意したテーマ・ここのテーマ・コラム（/column）・同じ回のほかの案と近い（文字の 2-gram の Dice 係数が TITLE_DICE_REJECT 以上）／
- *     検索語が、固定ページ（lib/data/industryGuides・lib/data/meoGuides・seoKeywordMap.ts・priorityPages.ts・seoPriorityPages.ts）・コラムの主キーワード・ここのテーマが受け持つ語と同じ
+ *     検索語が、固定ページ（lib/data/industryGuides・meoGuides・areaGuides・serviceGuides・seoKeywordMap.ts・priorityPages.ts・seoPriorityPages.ts）・コラムの主キーワード・ここのテーマが受け持つ語と同じ
  *   - 文字が似ていない言い換え（「議事録」の記事に対する「ChatGPTで議事録を要約」など）は機械では拾えないので、②の確認で外す
  *
  * モデル（2026-12-07 夜から。lib/daily-post-claude.ts）：① 案は claude-haiku-5-5（adaptive thinking・effort high・ストリーミング・
@@ -54,6 +54,7 @@ import { currentPath } from "./data/consolidatedPages";
 import { INDUSTRY_GUIDES, MEO_GUIDES } from "./data/industryGuides";
 import { ALL_MEO_GUIDES } from "./data/meoGuides";
 import { areaGuides } from "./data/areaGuides/all";
+import { ALL_SERVICE_GUIDES } from "./data/serviceGuides";
 import { PRIORITY_PAGES } from "./data/priorityPages";
 import { SEO_KEYWORD_MAP } from "./data/seoKeywordMap";
 import { SEARCH_CONSOLE_PRIORITY_PAGES } from "./data/seoPriorityPages";
@@ -194,7 +195,7 @@ export async function buildTopicContext(existing: ExistingPost[], pool: AutoTopi
     owned.set(k, owner);
     if (show) ownedForPrompt.push(`- ${kw} → ${owner}`);
   };
-  for (const g of [...INDUSTRY_GUIDES.map((x) => x.guide), ...MEO_GUIDES, ...ALL_MEO_GUIDES, ...areaGuides(todayStr())]) for (const kw of g.keywords) own(kw, g.path, true);
+  for (const g of [...INDUSTRY_GUIDES.map((x) => x.guide), ...MEO_GUIDES, ...ALL_MEO_GUIDES, ...ALL_SERVICE_GUIDES, ...areaGuides(todayStr())]) for (const kw of g.keywords) own(kw, g.path, true);
   for (const p of SEO_KEYWORD_MAP) for (const kw of [p.primaryKeyword, ...p.secondaryKeywords]) own(kw, p.url, true);
   for (const p of PRIORITY_PAGES) for (const kw of [p.primaryKeyword, ...p.secondaryKeywords, ...p.searchConsoleQueries]) own(kw, p.url, true);
   for (const p of SEARCH_CONSOLE_PRIORITY_PAGES) for (const kw of p.targetQueries) own(kw, p.url.replace(SITE.url, "") || "/", true);

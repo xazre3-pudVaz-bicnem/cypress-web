@@ -11,10 +11,7 @@ const BASE = "https://www.cypress-all.co.jp";
 
 export const SEARCH_CONSOLE_PRIORITY_PAGES: SearchConsolePriorityPage[] = [
   { url: `${BASE}/`, targetQueries: ["株式会社サイプレス", "サイプレス Webマーケティング"], currentStatus: "index", priority: "high", action: "インデックス確認・クリック率改善" },
-  { url: `${BASE}/meo`, targetQueries: ["MEO対策", "MEO対策 東京", "Googleビジネスプロフィール 運用代行"], currentStatus: "index", priority: "high", action: "表示回数・CTR確認" },
-  { url: `${BASE}/seo`, targetQueries: ["SEO対策 中小企業", "SEO対策 店舗", "SEO対策 東京"], currentStatus: "index", priority: "high", action: "表示回数・CTR確認" },
   { url: `${BASE}/aio`, targetQueries: ["AIO対策", "AI検索対策", "ChatGPT検索対策"], currentStatus: "index", priority: "high", action: "表示回数確認" },
-  { url: `${BASE}/web-design`, targetQueries: ["ホームページ制作 中小企業", "ホームページ制作 個人事業主"], currentStatus: "index", priority: "high", action: "表示回数・CTR確認" },
   { url: `${BASE}/cases`, targetQueries: ["ホームページ制作 事例", "MEO対策 事例"], currentStatus: "index", priority: "high", action: "インデックス確認" },
   { url: `${BASE}/area/katsushika`, targetQueries: ["葛飾区 MEO対策", "葛飾区 SEO対策", "葛飾区 集客"], currentStatus: "index", priority: "high", action: "表示回数・クリック確認" },
   { url: `${BASE}/area/katsushika/web-design`, targetQueries: ["葛飾区 ホームページ制作", "葛飾区 ホームページ作成"], currentStatus: "index", priority: "high", action: "表示回数・クリック確認" },

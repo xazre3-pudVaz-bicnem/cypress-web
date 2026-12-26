@@ -360,7 +360,7 @@ export default async function BlogPostPage({
                     </Link>
                   </p>
                   <p style={{ fontSize: "12px", color: "#6B7280", marginTop: "4px", lineHeight: 1.7 }}>
-                    東京都葛飾区のWebマーケティング会社。MEO・SEO・AIO・ホームページ制作の支援をもとに、中小企業のWeb集客に役立つ情報を発信しています。
+                    東京都葛飾区で、中小企業とお店の集客を手伝っている会社です。自社でも、給湯器の交換・畳・太陽光発電のサイトを作って運用しています。
                   </p>
                 </div>
               </div>
@@ -440,59 +440,6 @@ export default async function BlogPostPage({
                       </span>
                     </Link>
                   ))}
-                </div>
-              </div>
-
-              {/* Author */}
-              <div
-                style={{
-                  marginTop: "40px",
-                  padding: "24px",
-                  background: "#f0f1f2",
-                  border: "1px solid #dde0e4",
-                  display: "flex",
-                  gap: "16px",
-                  alignItems: "flex-start",
-                }}
-              >
-                <div data-tone="dark"
-                  style={{
-                    width: "40px",
-                    height: "40px",
-                    background: "#293540",
-                    color: "#ffffff",
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    fontSize: "14px",
-                    fontWeight: 700,
-                    fontFamily: "var(--font-display)",
-                    flexShrink: 0,
-                  }}
-                >
-                  C
-                </div>
-                <div>
-                  <p
-                    style={{
-                      fontFamily: "var(--font-serif)",
-                      fontSize: "14px",
-                      color: "#333333",
-                      fontWeight: 600,
-                      marginBottom: "4px",
-                    }}
-                  >
-                    株式会社サイプレス 編集部
-                  </p>
-                  <p
-                    style={{
-                      fontSize: "13px",
-                      color: "#374151",
-                      lineHeight: "1.8",
-                    }}
-                  >
-                    MEO・SEO・AIO・Web集客支援の専門家チームが、実践に基づいた情報を発信しています。東京都葛飾区を拠点に全国のビジネスを支援。
-                  </p>
                 </div>
               </div>
 

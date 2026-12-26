@@ -34,34 +34,6 @@ export const SEO_KEYWORD_MAP: SeoPageConfig[] = [
     notes: "ブランド検索の正規化・会社識別のハブ",
   },
   {
-    url: "/seo",
-    primaryKeyword: "SEO対策 中小企業",
-    secondaryKeywords: ["SEO対策 店舗", "SEO対策 東京", "コンテンツSEO", "内部SEO", "SEOコンサル"],
-    searchIntent: "commercial",
-    targetUser: "SEO対策を検討している中小企業・店舗オーナー",
-    conversionGoal: "問い合わせ・無料診断申込",
-    parentPage: "/services",
-    tier: 1,
-    contentType: "hub",
-    priority: 9,
-    canonicalUrl: `${BASE}/seo`,
-    relatedPages: ["/seo/content-seo", "/seo/technical-seo", "/seo/local-seo"],
-  },
-  {
-    url: "/meo",
-    primaryKeyword: "MEO対策",
-    secondaryKeywords: ["Googleビジネスプロフィール 運用代行", "Googleマップ 集客", "店舗集客 MEO", "MEO対策 東京", "口コミ対策", "GBP最適化"],
-    searchIntent: "commercial",
-    targetUser: "地域ビジネス・店舗の集客を改善したいオーナー",
-    conversionGoal: "問い合わせ・無料診断申込",
-    parentPage: "/services",
-    tier: 1,
-    contentType: "hub",
-    priority: 10,
-    canonicalUrl: `${BASE}/meo`,
-    relatedPages: ["/meo/google-business-profile", "/meo/review-management"],
-  },
-  {
     url: "/aio",
     primaryKeyword: "AIO対策",
     secondaryKeywords: ["AI検索対策", "ChatGPT検索対策", "生成AI SEO", "AI Overview 対策", "LLMO", "AIに引用されるサイト"],
@@ -74,34 +46,6 @@ export const SEO_KEYWORD_MAP: SeoPageConfig[] = [
     priority: 8,
     canonicalUrl: `${BASE}/aio`,
     relatedPages: ["/aio/chatgpt", "/aio/ai-overview", "/seo/structured-data"],
-  },
-  {
-    url: "/web-design",
-    primaryKeyword: "ホームページ制作",
-    secondaryKeywords: ["SEOに強いホームページ制作", "中小企業 ホームページ制作", "葛飾区 ホームページ制作", "東京 ホームページ制作", "店舗 ホームページ制作"],
-    searchIntent: "commercial",
-    targetUser: "ホームページ制作・リニューアルを検討している事業者",
-    conversionGoal: "問い合わせ・見積依頼",
-    parentPage: "/services",
-    tier: 1,
-    contentType: "hub",
-    priority: 9,
-    canonicalUrl: `${BASE}/web-design`,
-    relatedPages: ["/web-design/corporate-site", "/web-design/seo-site"],
-  },
-  {
-    url: "/sns",
-    primaryKeyword: "SNS運用代行",
-    secondaryKeywords: ["Instagram運用代行", "Google投稿 運用", "店舗 SNS運用", "MEO SNS 連携"],
-    searchIntent: "commercial",
-    targetUser: "SNS運用の内製化が難しい店舗・中小企業",
-    conversionGoal: "問い合わせ・相談申込",
-    parentPage: "/services",
-    tier: 1,
-    contentType: "hub",
-    priority: 7,
-    canonicalUrl: `${BASE}/sns`,
-    relatedPages: ["/sns/instagram", "/sns/local-sns"],
   },
   {
     url: "/cases",
@@ -118,6 +62,8 @@ export const SEO_KEYWORD_MAP: SeoPageConfig[] = [
     relatedPages: ["/web-design", "/meo", "/seo"],
   },
 
+  // サービスのページ（/services・/services/*・/web-design・/seo・/sns・/ai）の検索語は、lib/data/serviceGuides/ の keywords が持つ
+  // Googleマップのページ（/meo・/services/meo・/meo/*）の検索語は、lib/data/meoGuides/ の keywords が持つ
   // 業種のページ（/industries/*・/meo/○○-meo）の検索語は、lib/data/industryGuides/ の keywords が持つ
 
   // 地域のページ（/area/*）の検索語は、lib/data/areaGuides/ の keywords が持つ

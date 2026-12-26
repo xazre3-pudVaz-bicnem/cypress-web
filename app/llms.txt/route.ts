@@ -7,6 +7,7 @@ import { COLUMN_CATEGORIES } from "@/lib/data/columnCategories";
 import { INDUSTRY_GUIDES, MEO_GUIDES } from "@/lib/data/industryGuides";
 import { ALL_MEO_GUIDES } from "@/lib/data/meoGuides";
 import { OWN_CASES } from "@/lib/data/ownCases";
+import { SERVICE_HUBS } from "@/lib/data/serviceGuides";
 
 const SITE_URL = "https://www.cypress-all.co.jp";
 
@@ -25,6 +26,7 @@ export async function GET() {
   const body = [
     base,
     "",
+    list("自分で進めるときの手引き（制作・検索・SNS・AIの活用）", SERVICE_HUBS.filter((g) => g.path !== "/services")),
     list("地域ごとの案内（区や市の補助金と、葛飾区の集客）", AREA_PAGES),
     list("Googleマップ（MEO）の手引き", ALL_MEO_GUIDES),
     list("業種ごとの集客と、広告のきまり", [...INDUSTRY_GUIDES.map(({ guide }) => guide), ...MEO_GUIDES]),

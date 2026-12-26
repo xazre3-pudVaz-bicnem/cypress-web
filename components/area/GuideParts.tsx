@@ -171,8 +171,12 @@ export function StatusBox({ status, title }: { status: ProgramStatus; title: str
   );
 }
 
-/** 表（列の多いもの）。スマホでは、1行を1枚の箱にして縦に並べる。文字だけの欄は、語の途中で折り返さない */
+/**
+ * 表（列の多いもの）。スマホでは、1行を1枚の箱にして縦に並べる。文字だけの欄は、語の途中で折り返さない。
+ * 数字のように短い欄ばかりの表は、スマホで1行の中を3列に並べる（縦に長くなりすぎないように）
+ */
 export function CompareTable({ head, rows, caption }: { head: string[]; rows: ReactNode[][]; caption: string }) {
+  const dense = head.length >= 4 && rows.every((r) => r.slice(1).every((c) => typeof c === "string" && c.length <= 8));
   return (
     <div className="overflow-hidden rounded-[14px] border border-[var(--v2-line)] bg-white">
       <table className="w-full text-left text-[14px] leading-[1.8]">
@@ -188,10 +192,10 @@ export function CompareTable({ head, rows, caption }: { head: string[]; rows: Re
         </thead>
         <tbody>
           {rows.map((r, i) => (
-            <tr key={i} className="block border-t border-[var(--v2-line)] px-5 py-4 first:border-t-0 md:table-row md:p-0 md:first:border-t">
+            <tr key={i} className={`${dense ? "grid grid-cols-3 gap-x-3" : "block"} border-t border-[var(--v2-line)] px-5 py-4 first:border-t-0 md:table-row md:p-0 md:first:border-t`}>
               {r.map((c, j) =>
                 j === 0 ? (
-                  <th key={j} scope="row" className="block pb-1 text-[15px] font-bold md:table-cell md:w-[24%] md:px-5 md:py-4 md:align-top md:text-[14px]">
+                  <th key={j} scope="row" className="col-span-3 block pb-1 text-[15px] font-bold md:table-cell md:w-[24%] md:px-5 md:py-4 md:align-top md:text-[14px]">
                     {typeof c === "string" ? <Phrase>{c}</Phrase> : c}
                   </th>
                 ) : (

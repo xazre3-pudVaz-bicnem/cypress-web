@@ -7,13 +7,15 @@
 
 | ファイル | 役割 |
 | --- | --- |
-| [lib/chatbot.ts](../lib/chatbot.ts) | システムプロンプト、最初の選択肢、文字数上限。回答内容を変えるときはここを編集する |
+| [lib/chatPrompt.ts](../lib/chatPrompt.ts) | AIへの指示と、答えの材料（サーバーだけで読む）。答え方や守ることを変えるときはここを編集する |
+| [lib/chatbot.ts](../lib/chatbot.ts) | 画面で使う設定（あいさつ、最初の選択肢、文字数の上限）。ここに書いたものは、訪問者のブラウザに送られる |
 | [app/api/chat/route.ts](../app/api/chat/route.ts) | `POST /api/chat`。入力検証・レート制限を行い、Claude の回答をストリーミングで返す |
 | [components/chatbot/ChatWidget.tsx](../components/chatbot/ChatWidget.tsx) | 画面右下のボタン・吹き出し・チャット画面 |
 | [app/layout.tsx](../app/layout.tsx) | `CHATBOT_ENABLED=true` のときだけウィジェットを表示 |
 
-サービスの説明とFAQは [lib/data/services.ts](../lib/data/services.ts) から自動でプロンプトに取り込むため、
-サービスページを更新すればチャットの知識も揃う。
+サービスの説明とよくある質問は、サービスのページのデータ（[lib/data/serviceGuides/](../lib/data/serviceGuides/)）から自動で取り込む。
+サービスのページを直せば、チャットの答えもそろう。画面側の部品（ChatWidget）から `lib/chatPrompt.ts` や `lib/data/` を読み込まない
+（全ページで、訪問者のブラウザに中身が送られてしまう）。
 
 ## 必要な環境変数
 

@@ -74,7 +74,7 @@ content/blog は、公開のあとに描き直す関数と自動投稿の関数�
   鍵を持ったまま一覧を読み直し、ほかの実行が先に足したテーマと重なる案は足さない。形の壊れた一覧は書き換えない（その回は failed）
 - **案の材料**：サイトの事実（`lib/daily-post.ts` の `SITE_FACTS`。記事を書くプロンプトがすでに使っている会社・読者・エリア・カテゴリだけ）、
   既存の記事（content/blog・content/blog-archive・Blob）の題名と slug、用意したテーマ、Claude のテーマ、コラム（/column）の題名、
-  固定ページが受け持つ検索語（`lib/data/seoKeywordMap.ts`・`priorityPages.ts`・`seoPriorityPages.ts`）、最近 14 日に記事が検査で落ちたテーマ、今日の日付
+  固定ページが受け持つ検索語（`lib/data/industryGuides`・`meoGuides`・`areaGuides`・`serviceGuides` の `keywords` と、`seoKeywordMap.ts`・`priorityPages.ts`・`seoPriorityPages.ts`）、最近 14 日に記事が検査で落ちたテーマ、今日の日付
 - **検査**（1つでも当たった案は足さない。理由は記録の rejected に残す）
   - 形：題名 20〜48 文字・slug は英小文字とハイフン・カテゴリはサイトの6つ・検索語・タグ 3〜5 個（先頭は検索語）・検索意図
   - factsUsed が `SITE_FACTS` の id であること
