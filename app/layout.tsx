@@ -1,20 +1,18 @@
 ﻿import type { Metadata } from "next";
-import { Noto_Sans_JP, Google_Sans_Flex } from "next/font/google";
+import { Google_Sans_Flex } from "next/font/google";
 import "./globals.css";
 import ChatWidget from "@/components/chatbot/ChatWidget";
 import LastPage from "@/components/shared/LastPage";
 import SmoothScroll from "@/components/motion/SmoothScroll";
 import { BUSINESSES, COMPANY } from "@/lib/company";
 
-// 日本語の書体は PC（幅 768px 以上）だけで使う。1ページで約1MBあり、スマホの回線では表示が落ち着くまで20秒以上かかるため、
-// スマホは端末に入っている書体で出す（app/globals.css の --font-sans）。先読み（preload）もしない。
-const notoSansJP = Noto_Sans_JP({
-  variable: "--font-sans",
-  subsets: ["latin"],
-  weight: ["400", "500", "700"],
-  display: "swap",
-  preload: false,
-});
+/**
+ * 日本語の書体（Noto Sans JP）は PC（幅 768px 以上）だけで使う。1ページで約1MBあり、スマホの回線では表示が落ち着くまで
+ * 20秒以上かかるため、スマホは端末に入っている書体で出す（app/globals.css の --font-sans）。
+ * next/font で読むと、書体の一覧（約100KB）がサイト共通の CSS に入り、使わないスマホでも読み終わるまで何も表示されない。
+ * そのため public/fonts/ に置き、<link media> で PC だけが待つようにしている（スマホは表示のあとに、後回しで取りに行く）。
+ */
+const JP_FONT_CSS = "/fonts/noto-sans-jp/noto-sans-jp.css";
 
 // 英字の見出し・ナビに使う可変フォント。幅・光学サイズの軸まで読むと 315KB になるため、太さの軸だけ（約51KB）を使う。
 const googleSansFlex = Google_Sans_Flex({
@@ -251,9 +249,11 @@ export default function RootLayout({
       lang="ja"
       // トップのイントロ判定スクリプトが描画前に class / data-motion を付けるため
       suppressHydrationWarning
-      className={`${notoSansJP.variable} ${googleSansFlex.variable} h-full`}
+      className={`${googleSansFlex.variable} h-full`}
     >
       <head>
+        {/* PC だけに読ませるため、共通の CSS に入れない（上の JP_FONT_CSS の説明） */}
+        <link rel="stylesheet" href={JP_FONT_CSS} media="(min-width: 768px)" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}

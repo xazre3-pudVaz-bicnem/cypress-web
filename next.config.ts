@@ -70,6 +70,11 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       {
+        // 書体は中身を変えないので、長く持たせる。書体を新しくするときは、フォルダの名前を変えて置く（app/layout.tsx の JP_FONT_CSS も直す）
+        source: "/fonts/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+      },
+      {
         // public/ 配下の静的ファイルは既定で max-age=0 になり、
         // 2.8MBのヒーロー動画を再訪のたびに再検証してしまうためキャッシュを効かせる。
         // ファイル名にハッシュが付かないため immutable は使わず、

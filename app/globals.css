@@ -16,14 +16,14 @@
  * （各ページのインライン指定 var(--font-serif) もこれで新しい書体になる）
  */
 :root {
+  --font-sans: "Noto Sans JP"; /* PC だけ。書体の一覧は app/layout.tsx の <link>（JP_FONT_CSS）で読む */
   --font-stack: var(--font-gsf), var(--font-sans), "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
   --font-serif: var(--font-stack);
   --font-display: var(--font-gsf), var(--font-sans), sans-serif;
 }
 
 /* スマホでは、日本語は端末に入っている書体で出す（iPhone はヒラギノ、Android は Noto Sans CJK）。
-   Noto Sans JP の配信は1ページ約1MBあり、表示を大きく遅らせるため。layout.tsx の説明も参照。
-   next/font のクラスより強くするため html:root と書く */
+   Noto Sans JP の配信は1ページ約1MBあり、表示を大きく遅らせるため。layout.tsx の説明も参照 */
 @media (max-width: 767px) {
   html:root {
     --font-sans: "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;

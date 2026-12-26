@@ -64,7 +64,7 @@ export default function SubsidyEstimator() {
       </div>
       <div className="flex flex-col justify-center bg-[var(--v2-blue-pale)] p-5 sm:p-7" aria-live="polite">
         <p className="text-[13px] font-bold">補助の目安</p>
-        <p className="mt-1 text-[clamp(30px,4.4vw,46px)] font-bold leading-[1.2] text-[var(--v2-blue)]">{yen(total)}</p>
+        <p className="mt-1 text-[clamp(30px,4.4vw,46px)] font-bold leading-[1.2] text-[var(--v2-blue-deep)]">{yen(total)}</p>
         {siteCost > 0 ? (
           <dl className="mt-4 space-y-2 border-t border-[var(--v2-line)] pt-4 text-[13px] leading-[1.8]">
             {parts

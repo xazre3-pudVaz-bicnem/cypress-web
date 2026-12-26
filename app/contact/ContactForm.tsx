@@ -130,7 +130,7 @@ export default function ContactForm({ initialType }: { initialType?: string }) {
             ["進めるかどうかを決めていただきます", "ご提案の内容と金額を見て、合わなければお断りいただいて大丈夫です。"],
           ].map(([t, b], i) => (
             <li key={t} className="flex gap-4">
-              <span aria-hidden className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-[var(--v2-blue-pale)] text-[13px] font-bold text-[var(--v2-blue)]">
+              <span aria-hidden className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-[var(--v2-blue-pale)] text-[13px] font-bold text-[var(--v2-blue-deep)]">
                 {i + 1}
               </span>
               <span>
@@ -168,7 +168,7 @@ export default function ContactForm({ initialType }: { initialType?: string }) {
           {MAIN_TOPICS.map((t) => (
             <label
               key={t.value}
-              className="flex min-h-[48px] cursor-pointer items-center gap-2.5 rounded-[10px] border border-[#c6cbd1] bg-white px-3.5 py-2.5 text-[14px] font-bold leading-[1.5] text-[var(--v2-ink)] transition-colors duration-200 hover:border-[var(--v2-blue)] has-[:checked]:border-[var(--v2-blue)] has-[:checked]:bg-[var(--v2-blue-pale)] has-[:checked]:text-[var(--v2-blue)] has-[:focus-visible]:shadow-[0_0_0_3px_rgba(9,111,200,0.3)]"
+              className="flex min-h-[48px] cursor-pointer items-center gap-2.5 rounded-[10px] border border-[#c6cbd1] bg-white px-3.5 py-2.5 text-[14px] font-bold leading-[1.5] text-[var(--v2-ink)] transition-colors duration-200 hover:border-[var(--v2-blue)] has-[:checked]:border-[var(--v2-blue)] has-[:checked]:bg-[var(--v2-blue-pale)] has-[:checked]:text-[var(--v2-blue-deep)] has-[:focus-visible]:shadow-[0_0_0_3px_rgba(9,111,200,0.3)]"
             >
               <input type="radio" name="topic" value={t.value} checked={type === t.value} onChange={() => setPicked(t.value)} className="h-4 w-4 shrink-0 accent-[var(--v2-blue)]" />
               {t.label}
