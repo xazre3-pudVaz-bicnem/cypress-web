@@ -31,7 +31,8 @@ export default function ContactForm({ initialType }: { initialType?: string }) {
   });
   const [shareConsent, setShareConsent] = useState(false);
   // ハニーポット。CSSで隠し、人間は入力しない前提のbot判定用フィールド。
-  const [website, setWebsite] = useState("");
+  // 名前は、ブラウザの自動入力が埋めない語にする（website だと、人の送信まで bot とみなすおそれがある）。
+  const [confirmNote, setConfirmNote] = useState("");
 
   const isTrainingInquiry = TRAINING_TYPES.has(form.type);
 
@@ -56,7 +57,7 @@ export default function ContactForm({ initialType }: { initialType?: string }) {
           ...form,
           // 研修関連の種別を選んだ場合のみ、提携研修会社への情報共有の同意を送る。
           shareConsent: isTrainingInquiry && shareConsent,
-          website,
+          confirm_note: confirmNote,
         }),
       });
 
@@ -134,15 +135,15 @@ export default function ContactForm({ initialType }: { initialType?: string }) {
     <form onSubmit={handleSubmit} className="space-y-5">
       {/* ハニーポット。スクリーンリーダーからも外し、botのみが埋める想定。 */}
       <div aria-hidden="true" style={{ position: "absolute", left: "-9999px", opacity: 0 }}>
-        <label htmlFor="website">ウェブサイト（入力しないでください）</label>
+        <label htmlFor="confirm-note">確認用（入力しないでください）</label>
         <input
-          id="website"
-          name="website"
+          id="confirm-note"
+          name="confirm_note"
           type="text"
           tabIndex={-1}
           autoComplete="off"
-          value={website}
-          onChange={(e) => setWebsite(e.target.value)}
+          value={confirmNote}
+          onChange={(e) => setConfirmNote(e.target.value)}
         />
       </div>
 
@@ -236,7 +237,7 @@ export default function ContactForm({ initialType }: { initialType?: string }) {
           name="message"
           required
           rows={6}
-          placeholder="ご相談内容をご入力ください"
+          placeholder={"例）葛飾区で美容室をしています。Googleマップからの来店を増やしたいです。\nホームページ：https://…"}
           value={form.message}
           onChange={handleChange}
           className={`${inputClass} resize-none`}
@@ -297,18 +298,14 @@ export default function ContactForm({ initialType }: { initialType?: string }) {
         className="w-full flex items-center justify-center gap-2 py-4 font-medium text-sm transition-all disabled:opacity-50 disabled:cursor-not-allowed group"
         style={{
           border: "1px solid #333333",
-          color: "#333333",
-          background: "transparent",
+          color: "#FFFFFF",
+          background: "#333333",
         }}
         onMouseEnter={(e) => {
-          if (state !== "sending") {
-            e.currentTarget.style.background = "#333333";
-            e.currentTarget.style.color = "#FFFFFF";
-          }
+          if (state !== "sending") e.currentTarget.style.background = "#000000";
         }}
         onMouseLeave={(e) => {
-          e.currentTarget.style.background = "transparent";
-          e.currentTarget.style.color = "#333333";
+          e.currentTarget.style.background = "#333333";
         }}
       >
         {state === "sending" ? (
@@ -333,9 +330,9 @@ export default function ContactForm({ initialType }: { initialType?: string }) {
             送信中...
           </>
         ) : state === "error" ? (
-          "再送信する"
+          "もう一度送信する"
         ) : (
-          "送信する"
+          ["recruit", "partner", "agent", "other"].includes(form.type) ? "送信する" : "無料で相談する"
         )}
       </button>
     </form>

@@ -62,7 +62,7 @@ function parse(body: unknown): { data: Payload } | { error: string } {
   const raw = body as Record<string, unknown>;
 
   // ハニーポット。人間には見えない項目が埋まっていればbotとみなす。
-  if (typeof raw.website === "string" && raw.website.trim() !== "") {
+  if (typeof raw.confirm_note === "string" && raw.confirm_note.trim() !== "") {
     return { error: "spam" };
   }
 

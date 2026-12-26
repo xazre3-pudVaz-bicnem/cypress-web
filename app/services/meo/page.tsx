@@ -179,7 +179,7 @@ export default function ServicesMeoPage() {
               「近くの〇〇」「〇〇区 〇〇」という検索で来店・予約・電話問い合わせを増やしたい地域ビジネスを、データに基づいた施策で継続的にサポートします。
             </p>
             <div className="flex flex-wrap gap-4">
-              <Link href="/contact" className="inline-block px-6 py-3 text-[13px] font-semibold transition-colors" style={{ background: "#293540", color: "#FFFFFF" }}>
+              <Link href="/contact?type=meo" className="inline-block px-6 py-3 text-[13px] font-semibold transition-colors" style={{ background: "#293540", color: "#FFFFFF" }}>
                 無料相談・お問い合わせ
               </Link>
               <Link href="/process" className="inline-block px-6 py-3 text-[13px] font-semibold transition-colors" style={{ border: "1.5px solid #D1D5DB", color: "#374151" }}>

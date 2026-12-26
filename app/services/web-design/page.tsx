@@ -187,7 +187,7 @@ export default function ServicesWebDesignPage() {
               単なるデザイン制作ではなく、ビジネス目標から逆算したコンテンツ設計・集客設計・SEO設計を含む「成果を出すWebサイト」を制作します。
             </p>
             <div className="flex flex-wrap gap-4">
-              <Link href="/contact" className="inline-block px-6 py-3 text-[13px] font-semibold" style={{ background: "#293540", color: "#FFFFFF" }}>
+              <Link href="/contact?type=homepage" className="inline-block px-6 py-3 text-[13px] font-semibold" style={{ background: "#293540", color: "#FFFFFF" }}>
                 無料相談・お問い合わせ
               </Link>
               <Link href="/process" className="inline-block px-6 py-3 text-[13px] font-semibold" style={{ border: "1.5px solid #dde0e4", color: "#374151" }}>

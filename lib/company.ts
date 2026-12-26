@@ -26,7 +26,7 @@ export const COMPANY_ADDRESS_WITH_POSTAL = `〒${COMPANY.postalCode} ${COMPANY.a
 export const COMPANY_MAP_QUERY = encodeURIComponent(COMPANY.address);
 
 export type Business = {
-  key: "web" | "cargo" | "solar" | "kyuto";
+  key: "web" | "cargo" | "solar" | "kyuto" | "tatami";
   name: string;
   nameEn: string;
   /** カードの見出し。事業ごとに「何を届けるか」で揃えている。 */
@@ -42,8 +42,8 @@ export type Business = {
 };
 
 /**
- * 4つの事業。Webマーケティングが本業で、軽貨物・太陽光・給湯器交換はそれぞれ専用サイトで運営している。
- * 内容は各サイト（軽貨物・太陽光は2026年10月時点、給湯器交換は2026年11月時点）の記載に合わせている。条件や数値はここに書かず、各サイトに任せる。
+ * 5つの事業。Webマーケティングが本業で、軽貨物・太陽光・給湯器交換・畳と和室はそれぞれ専用サイトで運営している。
+ * 内容は各サイト（軽貨物・太陽光は2026年10月時点、給湯器交換は2026年11月時点、畳と和室は2026年12月時点）の記載に合わせている。条件や数値はここに書かず、各サイトに任せる。
  */
 export const BUSINESSES: Business[] = [
   {
@@ -100,5 +100,19 @@ export const BUSINESSES: Business[] = [
     image: "/images/brand/biz-kyuto.jpg",
     imageAlt: "湯気の立つ浴槽のある、明るい浴室",
     tags: ["給湯器交換", "エコキュート", "補助金の確認"],
+  },
+  {
+    key: "tatami",
+    name: "畳・和室事業",
+    nameEn: "Tatami — 葛飾畳店",
+    catch: "和室を、心地よく整える。",
+    description:
+      "葛飾区を中心に、畳の表替え・新調を行う「葛飾畳店」。襖・障子の張替えや内装工事、賃貸の原状回復までまとめてご相談いただけます。現地の確認とお見積もりは無料です。",
+    href: "https://www.tatami-partners.jp/",
+    external: true,
+    siteLabel: "tatami-partners.jp",
+    image: "/images/brand/biz-tatami.jpg",
+    imageAlt: "庭に面した、明るい畳の和室",
+    tags: ["畳の表替え・新調", "襖・障子", "原状回復"],
   },
 ];

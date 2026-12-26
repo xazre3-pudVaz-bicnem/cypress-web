@@ -8,7 +8,7 @@ const OTHER_BUSINESSES = BUSINESSES.filter((b) => b.external);
 
 /**
  * そのほかの事業の案内（参考サイトの「15周年特設サイト」の青いカードにあたる）。
- * 軽貨物事業・太陽光事業はそれぞれ専用サイトで運営しているので、外部リンクで案内する。
+ * 軽貨物・太陽光・給湯器・畳の事業はそれぞれ専用サイトで運営しているので、外部リンクで案内する。
  */
 export default function HomeGroupBanner() {
   return (
@@ -25,7 +25,7 @@ export default function HomeGroupBanner() {
               そのほかの事業
             </h2>
             <p className="mt-5 max-w-[30em] text-[13px] font-semibold leading-[2]">
-              サイプレスは、Webマーケティングに加えて、軽貨物の配送事業と、住宅向けの太陽光・蓄電池の事業を運営しています。それぞれ専用のサイトでご案内しています。
+              サイプレスは、Webマーケティングに加えて、軽貨物の配送と、葛飾区での太陽光・蓄電池、給湯器の交換、畳と和室の工事の事業を運営しています。それぞれ専用のサイトでご案内しています。
             </p>
             <ul className="mt-7 flex flex-wrap gap-x-7 gap-y-3">
               {OTHER_BUSINESSES.map((b) => (

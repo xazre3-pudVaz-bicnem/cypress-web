@@ -135,8 +135,9 @@ const organizationSchema = {
     "住宅用太陽光発電",
     "家庭用蓄電池",
     "給湯器の交換",
+    "畳の表替え・新調",
   ],
-  // 軽貨物・太陽光・給湯器交換は、それぞれ専用サイトで運営している事業部門
+  // 軽貨物・太陽光・給湯器交換・畳は、それぞれ専用サイトで運営している事業部門
   department: BUSINESSES.filter((b) => b.external).map((b) => ({
     "@type": "Organization",
     name:
@@ -144,7 +145,9 @@ const organizationSchema = {
         ? `${COMPANY.name} 軽貨物事業部`
         : b.key === "solar"
           ? "SOLAR SHIFT（株式会社サイプレス 太陽光事業）"
-          : "葛飾給湯サービス（株式会社サイプレス 給湯器交換事業）",
+          : b.key === "kyuto"
+            ? "葛飾給湯サービス（株式会社サイプレス 給湯器交換事業）"
+            : "葛飾畳店（株式会社サイプレス 畳・和室事業）",
     url: b.href,
     description: b.description,
     parentOrganization: { "@id": `${SITE_URL}/#organization` },
