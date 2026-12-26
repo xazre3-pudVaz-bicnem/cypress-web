@@ -44,7 +44,7 @@ export const KATSUSHIKA_INDUSTRY4_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/column/katsushika-restaurant-meo", label: "葛飾区の飲食店のMEO対策", desc: "飲食業全般の実践ガイド" },
-      { href: "/sns/instagram", label: "Instagram運用支援", desc: "写真主体の発信設計" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
@@ -210,7 +210,7 @@ export const KATSUSHIKA_INDUSTRY4_COLUMNS: ColumnTopicPage[] = [
       { q: "Instagramの投稿はどんな構図が効果的ですか？", a: "作品としての完成度が伝わる構図です。花屋なら空間全体の中でのアレンジメント、写真館なら実際の仕上がりに近い加工での作品掲載が、依頼の決め手になります。" },
     ],
     related: [
-      { href: "/sns/instagram", label: "Instagram運用支援", desc: "作品発信の設計" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-shigyo-shukyaku", label: "葛飾区の士業・相談業の集客", desc: "相談の分野ごとのページ" },

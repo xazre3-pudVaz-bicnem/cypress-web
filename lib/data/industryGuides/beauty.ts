@@ -170,7 +170,7 @@ export const beauty: BusinessGuide = {
   related: [
     { href: "/meo/beauty-salon-meo", label: "美容室・サロンのMEO対策", desc: "Googleマップの直し方" },
     { href: "/industries/nail-salon", label: "ネイル・まつげ・エステの集客", desc: "資格と契約のきまり" },
-    { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィールと投稿の役割" },
+    { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
     { href: "/services/web-design", label: "ホームページ制作", desc: "制作の内容と進め方" },
   ],
   cta: {

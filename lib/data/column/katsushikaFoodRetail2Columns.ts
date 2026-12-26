@@ -225,7 +225,7 @@ export const KATSUSHIKA_FOOD_RETAIL2_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/column/katsushika-local-store-ec", label: "葛飾区の商店・小売店の集客", desc: "店頭・地図・ネット販売" },
-      { href: "/sns/instagram", label: "Instagram運用支援", desc: "作品発信の設計" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-restaurant-meo", label: "葛飾区の飲食店の集客", desc: "業態別に載せること" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },

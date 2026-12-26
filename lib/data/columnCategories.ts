@@ -65,9 +65,9 @@ export const COLUMN_CATEGORIES: readonly ColumnCategoryDef[] = [
     description: "お店や会社がSNSを続けるためのコラムです。Instagram・TikTok・X・YouTubeショートの使い分け、投稿の題材、効果の見方、運用を外に頼むときの確認をまとめています。",
     lead: "お店や会社がSNSを無理なく続けるためのコラムです。すべてのSNSを始めるより、お客様が見ているものを1つ選び、ホームページや地図につなげるほうが続きます。",
     start: [
-      { slug: "sns-strategy-for-sme", why: "どのSNSを、何のために使うかを決める" },
-      { slug: "instagram-local-strategy", why: "近くのお客様に来てもらう使い方" },
-      { slug: "sns-failure-reasons-guide", why: "続かない・成果が出ないときの見直し" },
+      { href: "/sns", title: "SNS集客の始め方", why: "どのSNSを、何のために使うかを決める" },
+      { href: "/sns/instagram", title: "Instagramの使い方", why: "プロフィール・写真・リールの整え方" },
+      { href: "/sns/post-planning", title: "投稿の計画表と、題材の一覧", why: "何を出すか決まらない、続かないとき" },
     ],
     service: { href: "/sns", label: "SNS運用のくわしい説明" },
     contact: "sns",
@@ -129,7 +129,7 @@ export const COLUMN_CATEGORIES: readonly ColumnCategoryDef[] = [
     description: "仕事での生成AIの使い方と、社員向けのAI・DX・Web集客の研修を選ぶときのコラムです。サイプレスは研修会社をご紹介する窓口で、研修の実施と助成金の申請の代行は行っていません。",
     lead: "仕事での生成AIの使い方と、社員向けの研修を選ぶときのコラムです。サイプレスは研修会社をご紹介する窓口です。研修の実施と、助成金の申請の代行は行っていません。",
     start: [
-      { slug: "chatgpt", why: "ChatGPTを仕事で使い始めるときに" },
+      { href: "/ai", title: "AI活用の始め方", why: "どの仕事から任せて、何を入れないかを決める" },
       { slug: "ai-training-cost-guide", why: "研修の見積もりを比べるときに" },
       { slug: "chatgpt-training-company", why: "研修会社を比べるときに聞くこと" },
     ],

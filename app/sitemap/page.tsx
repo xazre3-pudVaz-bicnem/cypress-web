@@ -9,7 +9,7 @@ import { INDUSTRY_GUIDES, MEO_GUIDES } from "@/lib/data/industryGuides";
 import { AREA_PAGES } from "@/lib/data/areaGuides";
 import { ALL_MEO_GUIDES } from "@/lib/data/meoGuides";
 import { COLUMN_CATEGORIES } from "@/lib/data/columnCategories";
-import { HELP_GUIDES, PROBLEM_GUIDES, SEO_GUIDES, SERVICE_GUIDES, SNS_GUIDES, WEB_GUIDES } from "@/lib/data/serviceGuides";
+import { AI_GUIDES, HELP_GUIDES, PROBLEM_GUIDES, SEO_GUIDES, SERVICE_GUIDES, SNS_GUIDES, WEB_GUIDES } from "@/lib/data/serviceGuides";
 export const metadata: Metadata = {
   title: "サイトマップ｜株式会社サイプレス",
   alternates: { canonical: "https://www.cypress-all.co.jp/sitemap" },
@@ -84,32 +84,12 @@ const sections: SitemapSection[] = [
   {
     heading: "SNS",
     headingEn: "SNS",
-    links: [
-      { href: "/sns", label: "SNS集客の始め方" },
-      ...guideLinks(SNS_GUIDES),
-      { href: "/sns/instagram", label: "Instagram" },
-      { href: "/sns/post-planning", label: "投稿の企画" },
-      { href: "/sns/hashtag", label: "ハッシュタグ" },
-      { href: "/sns/local-sns", label: "地域での使い方" },
-      { href: "/sns/content-calendar", label: "投稿の予定表" },
-      { href: "/sns/photo-direction", label: "写真の撮り方" },
-    ],
+    links: [{ href: "/sns", label: "SNS集客の始め方" }, ...guideLinks(SNS_GUIDES)],
   },
   {
     heading: "AI活用",
     headingEn: "AI",
-    links: [
-      { href: "/ai", label: "AI活用の始め方" },
-      { href: "/ai/automation", label: "業務の自動化" },
-      { href: "/ai/workflow", label: "仕事の流れの見直し" },
-      { href: "/ai/internal-tools", label: "社内の道具" },
-      { href: "/ai/chatbot", label: "チャットボット" },
-      { href: "/ai/customer-support", label: "お客様への対応" },
-      { href: "/ai/content", label: "文章の下書き" },
-      { href: "/ai/blog-automation", label: "ブログの下書き" },
-      { href: "/ai/sns-automation", label: "SNSの下書き" },
-      { href: "/ai/prompt-design", label: "AIへの頼み方" },
-    ],
+    links: [{ href: "/ai", label: "AI活用の始め方" }, ...guideLinks(AI_GUIDES)],
   },
   {
     heading: "業種別の集客",

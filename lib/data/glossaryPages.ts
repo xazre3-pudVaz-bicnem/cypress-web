@@ -580,7 +580,7 @@ const ALL_GLOSSARY_PAGES: GlossaryPage[] = [
     ],
     related: [
       { href: "/services/sns", label: "SNS運用代行", desc: "プロによるSNS運用" },
-      { href: "/sns/instagram", label: "Instagram運用", desc: "ビジュアル系SNS" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/meo/store-marketing", label: "店舗集客の方法", desc: "地図・SNS・LINE・チラシの役割" },
       { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/problems/no-inquiries", label: "CV率", desc: "SNS集客の効果測定" },

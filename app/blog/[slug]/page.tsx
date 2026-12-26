@@ -53,12 +53,16 @@ const RELATED_PAGES: Record<
   sns: [
     { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
     { href: "/services/sns", label: "SNS運用サービス", desc: "サイプレスのSNS支援" },
-    { href: "/sns/instagram", label: "Instagram運用", desc: "Instagram活用法" },
+    { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
+    { href: "/sns/post-planning", label: "投稿の計画表と、題材の一覧", desc: "業種と月を選ぶと、1か月分の予定が表になります" },
+    { href: "/sns/line-official", label: "LINE公式アカウントの始め方", desc: "料金の計算と、あいさつの例文" },
   ],
   ai: [
     { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
     { href: "/services/ai", label: "AI活用サービス", desc: "業務効率化・自動化" },
-    { href: "/ai/automation", label: "業務自動化", desc: "AI自動化の実践" },
+    { href: "/ai/prompt-design", label: "指示の文の作り方", desc: "そのまま写して直せる、仕事ごとの型" },
+    { href: "/ai/automation", label: "仕事の自動化", desc: "減る時間の計算と、道具の選び方" },
+    { href: "/ai/chatbot", label: "AIの相談窓口", desc: "答えてよいこと、いけないことの決め方" },
     { href: "/aio", label: "AIO対策", desc: "AI検索への対応" },
   ],
 };

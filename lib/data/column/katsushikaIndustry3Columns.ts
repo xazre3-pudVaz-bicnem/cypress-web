@@ -46,7 +46,7 @@ export const KATSUSHIKA_INDUSTRY3_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/sns/line-official", label: "LINE公式アカウントの始め方", desc: "料金の計算と、あいさつの例文" },
-      { href: "/sns/instagram", label: "Instagram運用支援", desc: "ビフォーアフター発信の設計" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-juku-shukyaku", label: "葛飾区の教室・塾の生徒募集", desc: "体験の申し込みを増やす" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
@@ -92,7 +92,7 @@ export const KATSUSHIKA_INDUSTRY3_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
-      { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram", desc: "見つけてもらい、来てもらう" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/sns/line-official", label: "LINE公式アカウントの始め方", desc: "料金の計算と、あいさつの例文" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-juku-shukyaku", label: "葛飾区の教室・塾の生徒募集", desc: "体験の申し込みを増やす" },

@@ -103,7 +103,7 @@ export const KATSUSHIKA_INDUSTRY_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/industries/beauty", label: "美容室・理容室の集客", desc: "指名と再来につながる見せ方" },
       { href: "/meo/beauty-salon-meo", label: "美容室のMEO対策", desc: "サロン向けGBP最適化" },
-      { href: "/sns/instagram", label: "Instagram運用支援", desc: "指名検索を増やす運用" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
@@ -457,7 +457,7 @@ export const KATSUSHIKA_INDUSTRY_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/industries/nail-salon", label: "ネイルサロンの集客支援", desc: "業種特化のサービス詳細" },
       { href: "/industries/beauty", label: "美容サロンの集客支援", desc: "エステ・サロン向け" },
-      { href: "/sns/instagram", label: "Instagram運用支援", desc: "予約につながる運用設計" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-clinic-shukyaku", label: "葛飾区のクリニックの集患", desc: "診療科別の情報の出し方" },
@@ -508,7 +508,7 @@ export const KATSUSHIKA_INDUSTRY_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/industries/pet-shop", label: "ペットショップの集客支援", desc: "業種特化のサービス詳細" },
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
-      { href: "/sns/instagram", label: "Instagram運用支援", desc: "拡散される投稿設計" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/meo/photo-posting", label: "Googleマップの写真の載せ方", desc: "枚数・サイズ・カバー写真" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-clinic-shukyaku", label: "葛飾区のクリニックの集患", desc: "診療科別の情報の出し方" },
@@ -610,7 +610,7 @@ export const KATSUSHIKA_INDUSTRY_COLUMNS: ColumnTopicPage[] = [
       { href: "/industries/local-store", label: "地域店舗の集客支援", desc: "業種特化のサービス詳細" },
       { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "3つの大きさと、費用の決まり方" },
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
-      { href: "/sns/instagram", label: "Instagram運用支援", desc: "商品の魅力を伝える発信" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],

@@ -364,7 +364,7 @@ export const KATSUSHIKA_MEDICAL_SPECIAL_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/column/katsushika-hair-salon-shukyaku", label: "葛飾区の美容室・サロンの集客", desc: "予約につながる見せ方" },
-      { href: "/sns/instagram", label: "Instagram運用支援", desc: "サロン発信の設計" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],

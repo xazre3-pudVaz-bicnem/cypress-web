@@ -372,7 +372,6 @@ export const NEW_CASE_STUDY_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "SNS対応HP制作" },
-      { href: "/column/sns-content-seo-linkage", label: "SNSとSEOの連動を読む", desc: "SNS×SEO統合戦略" },
       { href: "/contact", label: "SNS・ホームページ連動の相談をする", desc: "統合集客設計の支援" },
     ],
   },

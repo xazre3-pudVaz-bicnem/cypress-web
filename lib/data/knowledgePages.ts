@@ -445,7 +445,7 @@ const ALL_KNOWLEDGE_PAGES: KnowledgePage[] = [
       { href: "/aio", label: "AIO対策とは", desc: "AI検索で紹介されるための基本" },
       { href: "/seo/content-seo", label: "検索されるページの書き方", desc: "役に立つ中身と、直す順番" },
       { href: "/seo/structured-data", label: "構造化データの実装", desc: "種類・書き方・確認の方法" },
-      { href: "/ai/content", label: "ChatGPTをSEOに活用する方法", desc: "AI活用コンテンツ戦略" },
+      { href: "/ai/content", label: "文章づくりへの使い方", desc: "聞き取りのメモから、記事や投稿の下書きへ" },
       { href: "/seo", label: "SEO対策", desc: "検索からの集客の支援内容" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "AIO対策のご相談" },
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
@@ -702,7 +702,7 @@ const ALL_KNOWLEDGE_PAGES: KnowledgePage[] = [
     related: [
       { href: "/services/sns", label: "SNS運用代行", desc: "SNS運用サービス" },
       { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
-      { href: "/sns/instagram", label: "Instagram活用術", desc: "Instagram集客のコツ" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/sns/line-official", label: "LINE公式アカウントの始め方", desc: "料金の計算と、あいさつの例文" },
       { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
       { href: "/seo", label: "SEO対策", desc: "検索からの集客の支援内容" },
@@ -790,7 +790,7 @@ const ALL_KNOWLEDGE_PAGES: KnowledgePage[] = [
       { q: "LINE公式とInstagramDMを併用する場合の役割分担は？", a: "InstagramのDMは問い合わせ・新規顧客との最初のコミュニケーションに向いており、LINEは登録後の継続的なリピーター育成に向いています。Instagramでファンを獲得しLINE登録に誘導するという流れが、多くの店舗ビジネスで効果的です。各プラットフォームの特性を活かした導線設計が集客力を高めます。" },
     ],
     related: [
-      { href: "/sns/instagram", label: "Instagram活用術", desc: "Instagram集客のコツ" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/services/sns", label: "SNS運用代行", desc: "SNS運用サービス" },
       { href: "/meo/review-request", label: "口コミの頼み方", desc: "例文とQRコードの作り方" },
@@ -880,8 +880,7 @@ const ALL_KNOWLEDGE_PAGES: KnowledgePage[] = [
     related: [
       { href: "/services/ai", label: "AI活用支援サービス", desc: "AI導入支援" },
       { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
-      { href: "/column/chatgpt", label: "ChatGPT活用コラム", desc: "ChatGPT実践ガイド" },
-      { href: "/ai/content", label: "ChatGPTをSEOに活用する方法", desc: "AI活用コンテンツ戦略" },
+      { href: "/ai/content", label: "文章づくりへの使い方", desc: "聞き取りのメモから、記事や投稿の下書きへ" },
       { href: "/aio", label: "AIO対策とは", desc: "AI検索で紹介されるための基本" },
       { href: "/seo", label: "SEO対策", desc: "検索からの集客の支援内容" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "AI活用のご相談" },
@@ -967,7 +966,6 @@ const ALL_KNOWLEDGE_PAGES: KnowledgePage[] = [
     related: [
       { href: "/seo/content-seo", label: "検索されるページの書き方", desc: "役に立つ中身と、直す順番" },
       { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
-      { href: "/column/chatgpt", label: "ChatGPT活用コラム", desc: "ChatGPT実践ガイド" },
       { href: "/aio", label: "AIO対策とは", desc: "AI検索で紹介されるための基本" },
       { href: "/seo/keyword-research", label: "キーワードの選び方", desc: "お客様が打つ言葉の集め方と、決め方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示支援" },

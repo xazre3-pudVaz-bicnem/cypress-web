@@ -38,10 +38,10 @@ export const snsServiceGuide: BusinessGuide = {
           head: ["いまの状況", "先にすること", "読んでおくとよいページ"],
           rows: [
             ["どのSNSにするか、決まらない", "来てほしい人の年代と目的から、まず1つに決める", "[年代ごとの利用率と選び方](/sns)"],
-            ["はじめたのに、止まっている", "月に何回なら続くかを決め直し、まとめて撮る日を作る", "[投稿の計画](/sns/content-calendar)"],
+            ["はじめたのに、止まっている", "月に何回なら続くかを決め直し、まとめて撮る日を作る", "[投稿の計画表](/sns/post-planning)"],
             ["見られているのに、予約が増えない", "プロフィールの1行目と、リンクの行き先を直す", "[Instagramの使い方](/sns/instagram)"],
             ["一度来た人に、また来てほしい", "LINE公式アカウントで、送る内容と回数を決める", "[LINEの始め方](/sns/line-official)"],
-            ["載せる写真が思いつかない", "撮る場面を10個書き出し、同じ場所と光で撮る", "[写真の撮り方](/sns/photo-direction)"],
+            ["載せる写真が思いつかない", "撮る場面を10個書き出し、同じ場所と光で撮る", "[写真の撮り方](/sns/instagram#photo)"],
             ["担当者が辞めて、入れない", "持ち主のメールアドレスを確かめ、入れる人を2人にする", "[権限の考え方](#promise)"],
           ],
         },
@@ -180,8 +180,8 @@ export const snsServiceGuide: BusinessGuide = {
           links: [
             { href: "/sns", title: "SNS集客の始め方", body: "年代ごとの利用率、選び方、きまり、数字の見方" },
             { href: "/sns/instagram", title: "Instagramの使い方", body: "プロフィール・投稿・リールの整え方" },
-            { href: "/sns/post-planning", title: "投稿の中身の決め方", body: "何を出すかで迷わないための、題材の作り方" },
-            { href: "/sns/photo-direction", title: "写真の撮り方", body: "スマホで撮るときの、光・向き・背景" },
+            { href: "/sns/post-planning", title: "投稿の計画表と、題材の一覧", body: "業種と月を選ぶと、1か月分の予定が表になります" },
+            { href: "/sns/line-official", title: "LINE公式アカウントの始め方", body: "料金の計算、あいさつの例文、友だちの集め方" },
             { href: "/meo/google-post", title: "Googleマップの投稿", body: "そのまま直して使える例文と、消される投稿" },
           ],
         },

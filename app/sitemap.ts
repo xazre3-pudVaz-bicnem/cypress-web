@@ -72,7 +72,7 @@ async function allEntries(): Promise<MetadataRoute.Sitemap> {
       "/company/history", "/company/value", "/company/support-policy",
     ], { changeFrequency: "monthly", priority: 0.7 }),
 
-    // サービスと、自分で進める人のための手引き（SEO・ホームページ・LINE・お悩み・用語集など）。更新日は、公式の案内で確かめ直した日
+    // サービスと、自分で進める人のための手引き（SEO・ホームページ・SNS・AI・お悩み・用語集など）。更新日は、公式の案内で確かめ直した日
     ...ALL_SERVICE_GUIDES.map((g) => ({ url: `${BASE}${g.path}`, lastModified: new Date(g.checkedAt), changeFrequency: "monthly" as const, priority: 0.9 })),
     ...urls(["/services/aio", "/aio"], { changeFrequency: "monthly", priority: 0.9 }),
     ...urls(["/seo/structured-data"], { changeFrequency: "monthly", priority: 0.8 }),
@@ -86,20 +86,6 @@ async function allEntries(): Promise<MetadataRoute.Sitemap> {
       "/aio/chatgpt", "/aio/ai-overview", "/aio/llms-txt", "/aio/faq-optimization",
       "/aio/answer-engine-optimization", "/aio/entity-optimization",
     ], { changeFrequency: "monthly", priority: 0.8 }),
-
-    // AI活用
-    ...urls([
-      "/ai/automation", "/ai/chatbot", "/ai/content", "/ai/workflow",
-      "/ai/blog-automation", "/ai/customer-support", "/ai/internal-tools",
-      "/ai/prompt-design", "/ai/sns-automation",
-    ], { changeFrequency: "monthly", priority: 0.7 }),
-
-    // SNS
-    ...urls([
-      "/sns/instagram", "/sns/post-planning", "/sns/hashtag",
-      "/sns/local-sns",
-      "/sns/content-calendar", "/sns/photo-direction",
-    ], { changeFrequency: "monthly", priority: 0.7 }),
 
     // 業種別
     ...urls([

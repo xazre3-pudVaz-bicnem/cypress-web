@@ -89,7 +89,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/meo/beauty-salon-meo", label: "美容室のMEO対策", desc: "写真・口コミ・予約の整え方" },
-      { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/contact", label: "美容室のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -441,7 +441,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "BtoBコンテンツSEOの支援" },
       { href: "/column/web-marketing-for-b2b", label: "BtoBのWeb集客を読む", desc: "BtoB集客の全体戦略" },
-      { href: "/column/ai-powered-content-marketing", label: "AIコンテンツマーケティングを読む", desc: "AI活用のコンテンツ制作" },
+      { href: "/ai/content", label: "文章づくりへの使い方", desc: "聞き取りのメモから、記事や投稿の下書きへ" },
       { href: "/contact", label: "コンサル会社のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -484,7 +484,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
       { href: "/contact", label: "小売店のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
@@ -573,7 +573,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
-      { href: "/column/sns-homepage-integration-inquiry", label: "SNS×HP連携集客を読む", desc: "SNSと自社サイトの連携" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/contact", label: "ホテル・旅館のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -617,7 +617,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
-      { href: "/column/sns-strategy-for-sme", label: "中小企業SNS戦略を読む", desc: "SNS運用の実践" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/contact", label: "保育施設のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -660,7 +660,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/problems/no-inquiries", label: "問い合わせが来ないとき", desc: "止まっている所の見つけ方" },
       { href: "/contact", label: "フィットネスジムのWeb集客を相談する", desc: "無料相談はこちら" },
     ],
@@ -705,7 +705,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービスを見る", desc: "コンテンツSEO戦略" },
-      { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/contact", label: "スクール集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -749,7 +749,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/sns", label: "SNS運用サービスを見る", desc: "Instagram運用代行" },
-      { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/contact", label: "ペットサロン集客を相談する", desc: "無料相談はこちら" },
     ],
   },

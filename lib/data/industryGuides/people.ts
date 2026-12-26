@@ -307,7 +307,7 @@ export const petShop: BusinessGuide = {
   related: [
     { href: "/industries/local-store", label: "小売店・地域の店の集客", desc: "物販もある店に" },
     { href: "/industries/beauty", label: "美容室・理容室の集客", desc: "指名と再来の増やし方" },
-    { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィールと投稿の役割" },
+    { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
     { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
   ],
   cta: {

@@ -3,6 +3,7 @@
 import { useId, useMemo, useState } from "react";
 import CopyButton from "@/components/ui/CopyButton";
 import { ExampleButtons } from "@/components/shared/NumberField";
+import PillChoice from "@/components/shared/PillChoice";
 import { convertPrices, MAX_ROWS, type PriceBase, type Rounding } from "@/lib/foodTax";
 
 /** 使い方を見るための例。実在のお店の価格ではない */
@@ -19,25 +20,6 @@ const ROUNDINGS: { value: Rounding; label: string }[] = [
 ];
 
 const yen = (n: number) => n.toLocaleString("ja-JP");
-
-function Choice<T extends string>({ legend, name, options, value, onChange }: { legend: string; name: string; options: { value: T; label: string }[]; value: T; onChange: (v: T) => void }) {
-  return (
-    <fieldset>
-      <legend className="text-[14px] font-bold leading-[1.6]">{legend}</legend>
-      <div className="mt-1.5 flex flex-wrap gap-2">
-        {options.map((o) => (
-          <label
-            key={o.value}
-            className="flex min-h-[44px] cursor-pointer items-center rounded-full border border-[#c6cbd1] bg-white px-4 text-[14px] transition-colors has-[:checked]:border-[var(--v2-blue)] has-[:checked]:bg-[var(--v2-blue-pale)] has-[:checked]:font-bold has-[:checked]:text-[var(--v2-blue-deep)] has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-[var(--v2-blue)]"
-          >
-            <input type="radio" name={name} value={o.value} checked={value === o.value} onChange={() => onChange(o.value)} className="sr-only" />
-            {o.label}
-          </label>
-        ))}
-      </div>
-    </fieldset>
-  );
-}
 
 /** 食べ物・飲み物の価格をまとめて貼ると、2027年4月からの税込価格の一覧を出す（画面の中だけで計算する。送信はしない） */
 export default function FoodTaxConverter() {
@@ -71,8 +53,8 @@ export default function FoodTaxConverter() {
             className="mt-1.5 block w-full resize-y rounded-[10px] border border-[#c6cbd1] bg-white px-4 py-3 text-[16px] leading-[1.8] outline-none transition-[border-color,box-shadow] duration-200 placeholder:text-[#8a9099] focus:border-[var(--v2-blue)] focus:shadow-[0_0_0_3px_rgba(9,111,200,0.16)]"
           />
         </div>
-        <Choice legend="貼った価格は" name={`${id}-base`} options={BASES} value={base} onChange={setBase} />
-        <Choice legend="1円より下は" name={`${id}-rounding`} options={ROUNDINGS} value={rounding} onChange={setRounding} />
+        <PillChoice legend="貼った価格は" name={`${id}-base`} options={BASES} value={base} onChange={setBase} />
+        <PillChoice legend="1円より下は" name={`${id}-rounding`} options={ROUNDINGS} value={rounding} onChange={setRounding} />
         <ExampleButtons
           onExample={() => {
             setText(EXAMPLE);

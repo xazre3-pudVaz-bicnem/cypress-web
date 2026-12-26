@@ -518,7 +518,7 @@ export const CASES: CaseStudy[] = [
     related: [
       { href: "/industries/cleaning", label: "清掃・ハウスクリーニングの集客", desc: "家に入る仕事の見せ方" },
       { href: "/meo/photo-posting", label: "Googleマップの写真の載せ方", desc: "枚数・サイズ・カバー写真" },
-      { href: "/sns/instagram", label: "Instagramの運用", desc: "続けられる型の作り方" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/meo/category-setting", label: "Googleマップの業種の選び方", desc: "1つ目に置く業種の決め方" },
     ],
     publishedAt: "2026-06-10",

@@ -86,7 +86,7 @@ const ALL_SOLUTION_PAGES: SolutionPage[] = [
       { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/sns", label: "SNS運用代行", desc: "Instagram・LINE運用" },
       { href: "/meo/review-management", label: "口コミの返信の例文", desc: "場面ごとの文面と、消せる口コミの見分け方" },
-      { href: "/sns/instagram", label: "Instagram運用", desc: "飲食・美容向け" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
     ],
   },
   {
@@ -304,7 +304,7 @@ const ALL_SOLUTION_PAGES: SolutionPage[] = [
     related: [
       { href: "/industries/restaurant", label: "飲食店向けサービス", desc: "業種別対応ページ" },
       { href: "/meo/review-management", label: "口コミの返信の例文", desc: "場面ごとの文面と、消せる口コミの見分け方" },
-      { href: "/sns/instagram", label: "Instagram運用", desc: "飲食店向けSNS" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/meo/store-marketing", label: "店舗集客の方法", desc: "地図・SNS・LINE・チラシの役割" },
     ],
   },
@@ -341,7 +341,7 @@ const ALL_SOLUTION_PAGES: SolutionPage[] = [
     related: [
       { href: "/industries/beauty", label: "美容室向けサービス", desc: "業種別対応" },
       { href: "/meo/store-marketing", label: "店舗集客の方法", desc: "地図・SNS・LINE・チラシの役割" },
-      { href: "/sns/instagram", label: "Instagram運用", desc: "ビューティ向けSNS" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/meo/review-management", label: "口コミの返信の例文", desc: "場面ごとの文面と、消せる口コミの見分け方" },
     ],
   },
@@ -617,7 +617,7 @@ const ALL_SOLUTION_PAGES: SolutionPage[] = [
     related: [
       { href: "/services/ai", label: "AI活用支援", desc: "AI業務活用" },
       { href: "/seo/content-seo", label: "検索されるページの書き方", desc: "役に立つ中身と、直す順番" },
-      { href: "/column/ai-blog-content-strategy", label: "AIコンテンツコラム", desc: "品質を保つ活用法" },
+      { href: "/ai/content", label: "文章づくりへの使い方", desc: "聞き取りのメモから、記事や投稿の下書きへ" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示" },
       { href: "/services/aio", label: "AIO対策サービス", desc: "AI検索最適化" },
       { href: "/seo", label: "SEO対策", desc: "検索からの集客の支援内容" },

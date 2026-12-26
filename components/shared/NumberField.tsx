@@ -42,7 +42,7 @@ export default function NumberField({
           onBlur={onBlur}
           className={inputClass}
         />
-        <span className="w-[1.4em] shrink-0 text-[14px]">{unit}</span>
+        <span className="min-w-[1.4em] shrink-0 whitespace-nowrap text-[14px]">{unit}</span>
       </span>
     </div>
   );

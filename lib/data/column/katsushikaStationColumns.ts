@@ -191,7 +191,7 @@ export const KATSUSHIKA_STATION_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/column/katsushika-restaurant-meo", label: "葛飾区の飲食店のMEO", desc: "飲食業の実践ガイド" },
-      { href: "/sns/instagram", label: "Instagram運用支援", desc: "拡散される投稿設計" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "立石は訪問対応可" },
       { href: "/column/aoto-takasago-ohanajaya-horikiri-meo", label: "葛飾区の小さな駅のお店の集客", desc: "青砥・高砂・堀切・四つ木・水元" },
       { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "3つの大きさと、費用の決まり方" },

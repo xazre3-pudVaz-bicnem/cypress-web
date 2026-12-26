@@ -1,6 +1,10 @@
 import type { BusinessGuide } from "@/lib/data/industryGuides/types";
 import { aiServiceGuide } from "./ai";
+import { aiAutomationGuide } from "./aiAutomation";
+import { aiChatbotGuide } from "./aiChatbot";
+import { aiContentGuide } from "./aiContent";
 import { aiHub } from "./aiHub";
+import { aiPromptGuide } from "./aiPrompt";
 import { glossaryGuide } from "./glossaryGuide";
 import { problemGoogleGuide } from "./problemGoogle";
 import { problemInquiriesGuide } from "./problemInquiries";
@@ -21,7 +25,9 @@ import { seoSearchConsoleGuide } from "./seoSearchConsole";
 import { servicesHub } from "./servicesHub";
 import { snsServiceGuide } from "./sns";
 import { snsHub } from "./snsHub";
+import { snsInstagramGuide } from "./snsInstagram";
 import { snsLineGuide } from "./snsLine";
+import { snsPostPlanningGuide } from "./snsPostPlanning";
 import { webContactFormGuide } from "./webContactForm";
 import { webCorporateGuide } from "./webCorporate";
 import { webDesignServiceGuide } from "./webDesign";
@@ -65,9 +71,10 @@ export const WEB_GUIDES: BusinessGuide[] = [
   webMaintenanceGuide,
   webFoodTaxGuide,
 ];
-export const SNS_GUIDES: BusinessGuide[] = [snsLineGuide];
+export const SNS_GUIDES: BusinessGuide[] = [snsInstagramGuide, snsPostPlanningGuide, snsLineGuide];
+export const AI_GUIDES: BusinessGuide[] = [aiPromptGuide, aiContentGuide, aiChatbotGuide, aiAutomationGuide];
 /** お悩みから探す（/problems）と、その下のページ */
 export const PROBLEM_GUIDES: BusinessGuide[] = [problemsHub, problemInquiriesGuide, problemGoogleGuide, problemRankingGuide];
 /** 相談の前後に見るページ（流れ・公開前の点検・用語集） */
 export const HELP_GUIDES: BusinessGuide[] = [processGuide, webLaunchGuide, glossaryGuide];
-export const ALL_SERVICE_GUIDES: BusinessGuide[] = [...SERVICE_GUIDES, ...SERVICE_HUBS, ...SEO_GUIDES, ...WEB_GUIDES, ...SNS_GUIDES, ...PROBLEM_GUIDES, ...HELP_GUIDES];
+export const ALL_SERVICE_GUIDES: BusinessGuide[] = [...SERVICE_GUIDES, ...SERVICE_HUBS, ...SEO_GUIDES, ...WEB_GUIDES, ...SNS_GUIDES, ...AI_GUIDES, ...PROBLEM_GUIDES, ...HELP_GUIDES];

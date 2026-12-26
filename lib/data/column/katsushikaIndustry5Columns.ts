@@ -292,7 +292,7 @@ export const KATSUSHIKA_INDUSTRY5_COLUMNS: ColumnTopicPage[] = [
       { q: "大手カルチャースクールとの違いをどう伝えればいいですか？", a: "少人数制による丁寧な指導と、個々のペースに合わせた対応を具体的なエピソードとともに伝えてください。個人経営ならではの強みです。" },
     ],
     related: [
-      { href: "/sns/instagram", label: "Instagram運用支援", desc: "作品発信の設計" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/column/katsushika-juku-shukyaku", label: "葛飾区の学習塾の生徒募集", desc: "習い事全般の集客設計" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },

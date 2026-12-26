@@ -8,6 +8,7 @@ import { REVIEW_MODEL, TOPICS_MODEL, emptyUsage } from "@/lib/daily-post-claude"
 import { BlobStore } from "@/lib/daily-post-store";
 import { MIN_UNUSED_TOPICS, runTopicsSlot, type TopicsRunResult } from "@/lib/daily-post-topics";
 import { verifyPublishedPage, type PageCheck } from "@/lib/daily-post-verify";
+import { pingIndexNow } from "@/lib/indexnow";
 import { warmPages } from "@/lib/warm-pages";
 
 /**
@@ -25,7 +26,7 @@ import { warmPages } from "@/lib/warm-pages";
  * 認証：Authorization: Bearer CRON_SECRET（Vercel Cron が自動で付ける）。手で動かすとき：`vercel crons run /api/cron/daily-post`
  * 失敗しても Vercel は再試行しない → 予備の回。関数の上限：チームは Pro（Fluid compute）＝ 800 秒。Claude の呼び出しは 560 秒までに収める。
  * 毎回の結果は Vercel Blob の blog/runs/<日付>/<時刻>-<回>-<結果>[-<slug>].json に残す（検査に落ちた記事の本文も、ここにだけ残す）。
- * ログは Vercel の Logs で "blog.daily"・"blog.topics"・"site.warm" を検索。
+ * ログは Vercel の Logs で "blog.daily"・"blog.topics"・"site.warm"・"indexnow" を検索。
  */
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -49,19 +50,20 @@ function authorized(req: Request): boolean {
  * sitemap.xml は revalidatePath では描き直せない（Vercel のビルドでただの静的ファイルになる）→ app/sitemap.ts は要求ごとに作り、
  * 中身を BLOB_TAG のキャッシュに置く。上の revalidateTag(BLOB_TAG) で新しい記事が載る
  */
-function refreshSite() {
+function refreshSite(published?: string) {
   revalidateTag(BLOB_TAG, { expire: 0 });
   revalidatePath("/", "layout");
   revalidatePath("/llms.txt", "layout");
   revalidatePath("/llms.txt");
-  warmSite();
+  warmSite(published);
 }
 
 /**
  * 描き直したページを、応答を返したあとに1度ずつ開いておく（その日に最初に開いた方を、描き直しで待たせない。lib/warm-pages.ts）。
- * 開くのはサイトマップに載せているページだけ。優先度の高いページから。本番の実行だけ。結果はログの "site.warm"
+ * 開くのはサイトマップに載せているページだけ。優先度の高いページから。本番の実行だけ。結果はログの "site.warm"。
+ * 記事を公開した回は、そのあとで、記事と一覧の URL を Bing などに知らせる（lib/indexnow.ts。結果はログの "indexnow"）
  */
-function warmSite() {
+function warmSite(published?: string) {
   if (process.env.VERCEL_ENV !== "production") return;
   after(async () => {
     try {
@@ -71,6 +73,7 @@ function warmSite() {
     } catch (e) {
       console.warn("[blog] 描き直したページを先に開いておけませんでした", e);
     }
+    if (published) console.log(JSON.stringify({ evt: "indexnow", ...(await pingIndexNow(SITE.url, [`/blog/${published}`, "/blog"])) }));
   });
 }
 
@@ -137,7 +140,7 @@ export async function GET(req: Request) {
   } else {
     result = await runDailyPost({ store: new BlobStore(), deadline: started + BUDGET_MS });
     if (result.status === "published") {
-      refreshSite();
+      refreshSite(result.slug);
     } else if (result.status === "skipped") {
       // その日の記事がある回：本番のページで公開を確かめる。出ていなければ、描き直しをもう一度指示する
       const today = await new BlobStore().todaysPost(result.date).catch(() => null);

@@ -429,8 +429,7 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
-      { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
-      { href: "/column/sns-strategy-for-sme", label: "中小企業SNS戦略を読む", desc: "SNS全般の戦略" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/contact", label: "東京のSNS集客を相談する", desc: "無料相談はこちら" },
     ],
   },

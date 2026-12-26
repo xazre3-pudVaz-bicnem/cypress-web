@@ -198,10 +198,9 @@ export const KATSUSHIKA_TACTICS_COLUMNS: ColumnTopicPage[] = [
       { q: "InstagramとGoogleマップ、どちらを優先すべきですか？", a: "来店型ビジネスならGBP（Googleマップ）が先です。「今探している人」に届くのは検索とマップだからです。Instagramは発見と指名検索の増加を担い、結果的にMEOの順位にも好影響を与えます。" },
     ],
     related: [
-      { href: "/sns/instagram", label: "Instagram運用支援", desc: "サービスの詳細" },
-      { href: "/sns/local-sns", label: "地域SNS運用の実践", desc: "地域店舗向けの設計" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
-      { href: "/sns/hashtag", label: "ハッシュタグ戦略", desc: "タグ選定の考え方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "SNS運用の相談も可" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
       { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
@@ -249,7 +248,7 @@ export const KATSUSHIKA_TACTICS_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作", desc: "3つの大きさと、費用の決まり方" },
-      { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram", desc: "見つけてもらい、来てもらう" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "LINE運用の相談も可" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
@@ -358,7 +357,7 @@ export const KATSUSHIKA_TACTICS_COLUMNS: ColumnTopicPage[] = [
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "競合分析もご相談ください" },
       { href: "/meo/review-request", label: "口コミの頼み方", desc: "例文とQRコードの作り方" },
       { href: "/meo/ranking", label: "MEOの順位が上がらないとき", desc: "順位の決まり方と、見直す順番" },
-      { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram", desc: "見つけてもらい、来てもらう" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
     ],
   },
   {
@@ -458,7 +457,7 @@ export const KATSUSHIKA_TACTICS_COLUMNS: ColumnTopicPage[] = [
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "サイト診断も無料" },
       { href: "/meo/local-keyword", label: "MEOのキーワードの選び方", desc: "地域の言葉と、書く場所" },
       { href: "/seo/keyword-research", label: "キーワードの選び方", desc: "お客様が打つ言葉の集め方と、決め方" },
-      { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram", desc: "見つけてもらい、来てもらう" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
     ],
   },
   {

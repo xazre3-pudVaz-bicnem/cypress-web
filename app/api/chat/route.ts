@@ -9,14 +9,11 @@ import {
 } from "@/lib/chatbot";
 import { CHAT_SYSTEM_PROMPT } from "@/lib/chatPrompt";
 import { isUuid, logExchange } from "@/lib/chat-db";
+import { CHAT_MODELS, nextModelAllowed } from "@/lib/chat-model";
 
 // Claude APIへのストリーミング中継のため、静的最適化やキャッシュを一切効かせない。
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
-
-const MODEL = "claude-haiku-4-5";
-/** 誰でも叩ける公開エンドポイントなので、1回の出力に上限を設けて費用を抑える。 */
-const MAX_TOKENS = 1500;
 
 const UNAVAILABLE_MESSAGE =
   "ただいまチャットをご利用いただけません。お手数ですが、お問い合わせフォームからご連絡ください。";
@@ -137,35 +134,49 @@ export async function POST(request: NextRequest) {
   }
 
   const client = new Anthropic();
-  const stream = client.messages.stream(
-    {
-      model: MODEL,
-      max_tokens: MAX_TOKENS,
-      system: [
-        { type: "text", text: CHAT_SYSTEM_PROMPT, cache_control: { type: "ephemeral" } },
-      ],
-      messages: parsed.messages,
-    },
-    // 訪問者がチャットを閉じた・ページを離れた時点で生成を止め、無駄な課金を避ける。
-    { signal: request.signal }
-  );
+  // 誰でも叩ける公開エンドポイントなので、1回の出力の上限（max_tokens）はモデルごとに決めて費用を抑える（lib/chat-model.ts）。
+  const open = (index: number) =>
+    client.messages.stream(
+      {
+        ...CHAT_MODELS[index],
+        system: [
+          { type: "text", text: CHAT_SYSTEM_PROMPT, cache_control: { type: "ephemeral" } },
+        ],
+        messages: parsed.messages,
+      },
+      // 訪問者がチャットを閉じた・ページを離れた時点で生成を止め、無駄な課金を避ける。
+      { signal: request.signal }
+    );
+  let stream = open(0);
 
   const encoder = new TextEncoder();
   const responseBody = new ReadableStream<Uint8Array>({
     async start(controller) {
       let reply = "";
+      const say = (text: string) => {
+        reply += text;
+        controller.enqueue(encoder.encode(text));
+      };
       try {
-        for await (const event of stream) {
-          if (event.type === "content_block_delta" && event.delta.type === "text_delta") {
-            reply += event.delta.text;
-            controller.enqueue(encoder.encode(event.delta.text));
+        let message: Anthropic.Message | null = null;
+        for (let i = 0; !message; i++) {
+          if (i > 0) stream = open(i);
+          try {
+            for await (const event of stream) {
+              // 考える段階（thinking）は送らず、返事の文だけを流す
+              if (event.type === "content_block_delta" && event.delta.type === "text_delta") say(event.delta.text);
+            }
+            message = await stream.finalMessage();
+          } catch (error) {
+            if (reply || !nextModelAllowed(error, i)) throw error;
           }
         }
-        const message = await stream.finalMessage();
-        if (message.stop_reason === "refusal" && !reply) {
-          reply =
-            "申し訳ありません。その内容にはお答えできません。Web集客についてのご相談でしたら、お気軽にお聞かせください。";
-          controller.enqueue(encoder.encode(reply));
+        if (message.stop_reason === "refusal") {
+          say(
+            reply
+              ? "\n\n申し訳ありません。この先はお答えできません。続きは、お問い合わせフォームからお聞かせください。"
+              : "申し訳ありません。その内容にはお答えできません。Web集客についてのご相談でしたら、お気軽にお聞かせください。",
+          );
         }
         // 応答を閉じる前に保存する。閉じた後の処理はサーバーレス環境では完了が保証されない。
         if (parsed.conversationId && reply.trim()) {

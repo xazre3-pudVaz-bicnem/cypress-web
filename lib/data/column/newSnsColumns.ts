@@ -91,7 +91,7 @@ export const NEW_SNS_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/contact", label: "LINE公式アカウント運用の相談をする", desc: "SNS集客の始め方" },
     ],
   },
@@ -184,7 +184,7 @@ export const NEW_SNS_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
-      { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/sns/line-official", label: "LINE公式アカウントの始め方", desc: "料金の計算と、あいさつの例文" },
       { href: "/contact", label: "SNS運用の無料相談をする", desc: "戦略設計から支援" },
     ],

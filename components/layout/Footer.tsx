@@ -187,7 +187,9 @@ const COL_KNOWLEDGE: FooterSection[] = [
     heading: "道具・調べもの",
     links: [
       { href: "/checklist/website-launch", label: "公開前のチェックリスト" },
+      { href: "/sns/post-planning", label: "SNSの投稿の計画表" },
       { href: "/sns/line-official", label: "LINE公式アカウントの始め方" },
+      { href: "/ai/prompt-design", label: "AIへの指示の文の見本" },
       { href: "/seo/ads-vs-seo", label: "広告とSEOの使い分け" },
       { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い" },
       { href: "/glossary", label: "用語集" },
@@ -234,7 +236,9 @@ function FooterColumn({ sections }: { sections: FooterSection[] }) {
     <div className="min-w-0 space-y-9">
       {sections.map((sec) => (
         <div key={sec.heading}>
-          <p className="text-[14px] font-bold text-white">{sec.heading}</p>
+          <p className="text-[14px] font-bold text-white">
+            <Phrase>{sec.heading}</Phrase>
+          </p>
           <ul className="mt-4 space-y-2.5">
             {sec.links.map((l) => (
               <FooterLinkItem key={l.href} {...l} />

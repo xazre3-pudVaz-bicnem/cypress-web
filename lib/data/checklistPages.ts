@@ -452,7 +452,7 @@ const ALL_CHECKLIST_PAGES: ChecklistPage[] = [
     ],
     related: [
       { href: "/services/sns", label: "SNS運用代行", desc: "開設後の運用支援" },
-      { href: "/sns/instagram", label: "Instagram運用", desc: "Instagram活用ガイド" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/sns/line-official", label: "LINE公式アカウントの始め方", desc: "料金の計算と、あいさつの例文" },
       { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/services/web-design", label: "ホームページ制作", desc: "SNSと連動したサイト制作" },
@@ -954,7 +954,7 @@ const ALL_CHECKLIST_PAGES: ChecklistPage[] = [
       { href: "/services/sns", label: "SNS運用代行", desc: "月次運用の代行" },
       { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/meo/store-marketing", label: "店舗集客の方法", desc: "地図・SNS・LINE・チラシの役割" },
-      { href: "/sns/instagram", label: "Instagram運用ガイド", desc: "Instagram月次改善のポイント" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/sns/line-official", label: "LINE公式アカウントの始め方", desc: "料金の計算と、あいさつの例文" },
       { href: "/contact", label: "無料相談", desc: "SNS運用改善のご相談" },
     ],

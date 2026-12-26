@@ -1,13 +1,12 @@
 import Anthropic from "@anthropic-ai/sdk";
 import type { ChatMessage } from "@/lib/chatbot";
 import type { AiVerdict } from "@/lib/chat-db";
+import { CHAT_MODELS, nextModelAllowed } from "@/lib/chat-model";
 
 /**
  * 会話のAI事前チェック。人が全件を読まなくて済むよう、確認が必要な会話だけを拾い上げる。
  * 最終判定は管理画面で人が行う。
  */
-
-const MODEL = "claude-haiku-4-5";
 
 const SYSTEM_PROMPT = `あなたは、株式会社サイプレス（Webマーケティング会社）のサイトに設置されたAI相談チャットの品質を点検する担当です。訪問者とチャットボットの会話を読み、人が確認すべき会話かどうかを判定します。
 
@@ -44,18 +43,25 @@ export async function reviewConversation(
   messages: ChatMessage[]
 ): Promise<{ verdict: AiVerdict; reason: string }> {
   const client = new Anthropic();
-  const response = await client.messages.create({
-    model: MODEL,
-    max_tokens: 1000,
-    system: [{ type: "text", text: SYSTEM_PROMPT, cache_control: { type: "ephemeral" } }],
-    output_config: { format: { type: "json_schema", schema: SCHEMA } },
-    messages: [
-      {
-        role: "user",
-        content: `次の会話を判定してください。\n\n<conversation>\n${transcript(messages)}\n</conversation>`,
-      },
-    ],
-  });
+  let response: Anthropic.Message | null = null;
+  for (let i = 0; !response; i++) {
+    const setup = CHAT_MODELS[i];
+    try {
+      response = await client.messages.create({
+        ...setup,
+        system: [{ type: "text", text: SYSTEM_PROMPT, cache_control: { type: "ephemeral" } }],
+        output_config: { ...setup.output_config, format: { type: "json_schema", schema: SCHEMA } },
+        messages: [
+          {
+            role: "user",
+            content: `次の会話を判定してください。\n\n<conversation>\n${transcript(messages)}\n</conversation>`,
+          },
+        ],
+      });
+    } catch (error) {
+      if (!nextModelAllowed(error, i)) throw error;
+    }
+  }
 
   const text = response.content.find((b) => b.type === "text")?.text ?? "";
   const parsed = JSON.parse(text) as { verdict?: unknown; reason?: unknown };

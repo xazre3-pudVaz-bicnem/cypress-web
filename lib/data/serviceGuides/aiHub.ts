@@ -183,9 +183,8 @@ export const aiHub: BusinessGuide = {
           links: [
             { href: "/ai/prompt-design", title: "指示の文の作り方", body: "そのまま写して直せる、仕事ごとの型" },
             { href: "/ai/content", title: "文章づくりへの使い方", body: "聞き取りのメモから、記事や投稿の下書きへ" },
-            { href: "/ai/automation", title: "仕事の自動化", body: "転記・集計・お知らせを、道具どうしでつなぐ" },
+            { href: "/ai/automation", title: "仕事の自動化", body: "減る時間の計算と、道具の選び方、止まったときの決めごと" },
             { href: "/ai/chatbot", title: "AIの相談窓口", body: "答えてよいこと、いけないことの決め方" },
-            { href: "/ai/internal-tools", title: "社内で使う道具", body: "問い合わせの一覧、手順書の検索" },
             { href: "/aio", title: "AIの検索に出るための対策", body: "ChatGPTやGoogleのAIに、正しく紹介されるために" },
           ],
         },

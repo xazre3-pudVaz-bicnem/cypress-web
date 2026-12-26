@@ -7,7 +7,7 @@ import { COLUMN_CATEGORIES } from "@/lib/data/columnCategories";
 import { INDUSTRY_GUIDES, MEO_GUIDES } from "@/lib/data/industryGuides";
 import { ALL_MEO_GUIDES } from "@/lib/data/meoGuides";
 import { OWN_CASES } from "@/lib/data/ownCases";
-import { HELP_GUIDES, PROBLEM_GUIDES, SEO_GUIDES, SERVICE_HUBS, SNS_GUIDES, WEB_GUIDES } from "@/lib/data/serviceGuides";
+import { AI_GUIDES, HELP_GUIDES, PROBLEM_GUIDES, SEO_GUIDES, SERVICE_HUBS, SNS_GUIDES, WEB_GUIDES } from "@/lib/data/serviceGuides";
 
 const SITE_URL = "https://www.cypress-all.co.jp";
 
@@ -30,6 +30,7 @@ export async function GET() {
     list("ホームページの作り方・直し方", WEB_GUIDES),
     list("検索（SEO）の手引き", [...SEO_GUIDES, { path: "/seo/structured-data", label: "構造化データの種類と書き方" }]),
     list("SNSの手引き", SNS_GUIDES),
+    list("AI活用の手引き", AI_GUIDES),
     list("お悩みから探す", PROBLEM_GUIDES),
     list("相談の前後に見るページ", [...HELP_GUIDES, { path: "/faq", label: "よくある質問" }]),
     list("地域ごとの案内（区や市の補助金と、葛飾区の集客）", AREA_PAGES),

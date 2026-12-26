@@ -112,7 +112,7 @@ const ALL_FAQ_PAGES: FaqPage[] = [
     ],
     related: [
       { href: "/services/sns", label: "SNS運用代行サービス", desc: "サービス詳細" },
-      { href: "/sns/instagram", label: "Instagram運用", desc: "ビジュアル系SNS" },
+      { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },
       { href: "/sns/line-official", label: "LINE公式アカウントの始め方", desc: "料金の計算と、あいさつの例文" },
       { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/contact", label: "無料相談", desc: "お気軽にご相談ください" },

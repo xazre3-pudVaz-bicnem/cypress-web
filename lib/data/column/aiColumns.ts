@@ -26,10 +26,8 @@ export const AI_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
-      { href: "/ai/content", label: "AIコンテンツ作成", desc: "AI活用コンテンツ戦略" },
-      { href: "/ai/automation", label: "AI業務自動化", desc: "業務効率化の具体策" },
-      { href: "/column/ai-blog-content-strategy", label: "AIブログ活用", desc: "AIを使ったコンテンツ戦略" },
-      { href: "/column/ai-powered-content-marketing", label: "AIコンテンツマーケティングの効率化", desc: "AI活用時の気をつけること" },
+      { href: "/ai/content", label: "文章づくりへの使い方", desc: "聞き取りのメモから、記事や投稿の下書きへ" },
+      { href: "/ai/automation", label: "仕事の自動化", desc: "減る時間の計算と、道具の選び方" },
       { href: "/contact", label: "無料相談", desc: "AI活用についてご相談ください" },
     ],
   },
@@ -57,9 +55,8 @@ export const AI_COLUMNS: ColumnTopicPage[] = [
       { q: "社内でAIコンテンツ作成を習慣化するには？", a: "プロンプトテンプレートを整備し（ブログ構成用・SNS投稿用・FAQ作成用など）、誰でも同じ品質でAIを使えるようにします。AI活用のガイドライン（使って良い場面・ダメな場面・編集のポイント）を文書化し、定期的に使い方の共有・改善を行います。" },
     ],
     related: [
-      { href: "/ai/content", label: "AIコンテンツ作成サービス", desc: "AI活用コンテンツ支援" },
+      { href: "/ai/content", label: "文章づくりへの使い方", desc: "聞き取りのメモから、記事や投稿の下書きへ" },
       { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
-      { href: "/column/ai-powered-content-marketing", label: "AIコンテンツマーケティングの効率化", desc: "品質担保のポイント" },
       { href: "/seo/content-seo", label: "検索されるページの書き方", desc: "役に立つ中身と、直す順番" },
       { href: "/contact", label: "無料相談", desc: "AIコンテンツ戦略のご相談" },
     ],
@@ -88,7 +85,7 @@ export const AI_COLUMNS: ColumnTopicPage[] = [
       { q: "競合店舗のGBP投稿をAIで分析できますか？", a: "競合のGBP投稿（公開されている投稿）をコピーしてAIに貼り付け、「この投稿の良い点・改善点を分析して、同じ業種でより効果的な投稿例を作成してください」というプロンプトで競合分析と改善案生成が可能です。" },
     ],
     related: [
-      { href: "/ai/content", label: "AIコンテンツ作成", desc: "AI活用コンテンツ戦略" },
+      { href: "/ai/content", label: "文章づくりへの使い方", desc: "聞き取りのメモから、記事や投稿の下書きへ" },
       { href: "/meo/google-post", label: "Googleマップの投稿の書き方", desc: "そのまま直して使える例文" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
@@ -120,7 +117,7 @@ export const AI_COLUMNS: ColumnTopicPage[] = [
       { q: "FAQはどのページに設置すれば最も効果がありますか？", a: "サービスページ・ホームページ・料金ページに設置することが最も効果的です。ユーザーが疑問を持つタイミングに近い位置にFAQを配置することで、問い合わせへの後押しになります。専用のFAQページも作成してSEO評価を高めることを推奨します。" },
     ],
     related: [
-      { href: "/ai/content", label: "AIコンテンツ作成", desc: "AI活用コンテンツ戦略" },
+      { href: "/ai/content", label: "文章づくりへの使い方", desc: "聞き取りのメモから、記事や投稿の下書きへ" },
       { href: "/aio/faq-optimization", label: "FAQ最適化", desc: "AI引用されるFAQ設計" },
       { href: "/aio", label: "AIO対策", desc: "AI検索最適化" },
       { href: "/seo/structured-data", label: "構造化データの種類と書き方", desc: "いま検索の表示に使われるもの" },

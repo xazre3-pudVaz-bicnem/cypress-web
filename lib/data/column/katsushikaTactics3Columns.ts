@@ -264,7 +264,7 @@ export const KATSUSHIKA_TACTICS3_COLUMNS: ColumnTopicPage[] = [
       { q: "チャットボットだけで対応を完結させるべきですか？", a: "いいえ。想定外の質問や複雑な相談には、有人対応への切り替え導線を必ず用意してください。チャットボットはあくまで一次対応の効率化が目的です。" },
     ],
     related: [
-      { href: "/ai/customer-support", label: "AIカスタマーサポート導入", desc: "サービスの詳細" },
+      { href: "/ai/chatbot", label: "AIの相談窓口", desc: "答えてよいこと、いけないことの決め方" },
       { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "チャットボット導入のご相談も可" },
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
