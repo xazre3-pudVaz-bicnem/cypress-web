@@ -191,7 +191,7 @@ const relatedLinks = [
   { href: "/seo", label: "SEO対策とは", desc: "検索上位表示の基礎" },
   { href: "/services/sns", label: "SNS運用サービス詳細", desc: "サイプレスのSNS支援プラン" },
   { href: "/industries/restaurant", label: "飲食店のSNS集客", desc: "飲食店向けInstagram戦略" },
-  { href: "/industries/hair-salon", label: "美容室のSNS集客", desc: "美容室向けInstagram戦略" },
+  { href: "/industries/beauty", label: "美容室・理容室の集客", desc: "指名と再来につながる見せ方" },
   { href: "/industries/clinic", label: "クリニックのSNS活用", desc: "医療機関のSNS運用" },
   { href: "/area/katsushika", label: "葛飾区のSNS集客", desc: "葛飾区エリアの集客支援" },
   { href: "/area/tokyo", label: "東京のSNS集客", desc: "東京都内のSNS運用支援" },

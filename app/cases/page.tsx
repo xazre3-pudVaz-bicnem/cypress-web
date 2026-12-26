@@ -9,6 +9,7 @@ import ArrowLink from "@/components/ui/ArrowLink";
 import { Phrase } from "@/components/ui/Phrase";
 import { CaseHeading, ServicePills, SiteScreens } from "@/components/cases/CaseParts";
 import { CASES } from "@/lib/data/cases";
+import { INDUSTRY_GUIDES } from "@/lib/data/industryGuides";
 import { OWN_CASES } from "@/lib/data/ownCases";
 
 const BASE = "https://www.cypress-all.co.jp";
@@ -33,21 +34,7 @@ export const metadata: Metadata = {
 };
 
 /** 業種別の進め方（事例の無い業種も、考え方と始め方はこちらで読める） */
-const INDUSTRIES: { href: string; label: string }[] = [
-  { href: "/industries/restaurant", label: "飲食店" },
-  { href: "/industries/beauty", label: "美容室・サロン" },
-  { href: "/industries/clinic", label: "クリニック・歯科" },
-  { href: "/industries/osteopathic", label: "整体・リラクゼーション" },
-  { href: "/industries/construction", label: "建設・工事" },
-  { href: "/industries/renovation", label: "リフォーム" },
-  { href: "/industries/plumbing", label: "水道・給湯器" },
-  { href: "/industries/real-estate", label: "不動産" },
-  { href: "/industries/professional-service", label: "士業・専門職" },
-  { href: "/industries/school", label: "学習塾・スクール" },
-  { href: "/industries/cleaning", label: "清掃" },
-  { href: "/industries/pet-shop", label: "ペット" },
-  { href: "/industries/local-store", label: "地域のお店" },
-];
+const INDUSTRIES: { href: string; label: string }[] = INDUSTRY_GUIDES.map(({ guide }) => ({ href: guide.path, label: guide.label }));
 
 const collectionJsonLd = {
   "@context": "https://schema.org",

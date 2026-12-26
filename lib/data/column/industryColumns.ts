@@ -27,10 +27,9 @@ export const INDUSTRY_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/industries/restaurant", label: "飲食店向けサービス", desc: "飲食店の集客支援" },
       { href: "/meo/restaurant-meo", label: "飲食店MEO", desc: "Googleマップ集客" },
-      { href: "/industries/restaurant/sns", label: "飲食店SNS", desc: "Instagram運用" },
       { href: "/meo", label: "MEO対策", desc: "Googleマップ最適化" },
       { href: "/sns/instagram", label: "Instagram運用", desc: "SNS集客支援" },
-      { href: "/industries/hair-salon", label: "美容室の集客", desc: "マップとInstagramの使い方" },
+      { href: "/industries/beauty", label: "美容室・理容室の集客", desc: "指名と再来につながる見せ方" },
       { href: "/contact", label: "無料相談", desc: "飲食店集客のご相談" },
     ],
   },
@@ -60,7 +59,6 @@ export const INDUSTRY_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/industries/beauty", label: "美容サロン向けサービス", desc: "美容室・サロンの集客支援" },
       { href: "/meo/beauty-salon-meo", label: "美容室MEO", desc: "Googleマップ集客" },
-      { href: "/industries/beauty/sns", label: "美容室SNS", desc: "Instagram運用支援" },
       { href: "/meo", label: "MEO対策", desc: "Googleマップ最適化" },
       { href: "/sns/instagram", label: "Instagram運用", desc: "SNS集客支援" },
       { href: "/industries/restaurant", label: "飲食店の集客", desc: "マップ・口コミ・SNSの使い方" },
@@ -92,8 +90,6 @@ export const INDUSTRY_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/industries/osteopathic", label: "整体院向けサービス", desc: "整体院・接骨院の集客支援" },
-      { href: "/industries/osteopathic/meo", label: "整体院MEO", desc: "Googleマップ集客" },
-      { href: "/industries/osteopathic/sns", label: "整体院SNS", desc: "Instagram運用支援" },
       { href: "/meo", label: "MEO対策", desc: "Googleマップ最適化" },
       { href: "/seo", label: "SEO対策", desc: "検索流入増加" },
       { href: "/industries/restaurant", label: "飲食店の集客", desc: "マップ・口コミ・SNSの使い方" },

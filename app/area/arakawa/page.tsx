@@ -77,7 +77,7 @@ const relatedLinks = [
   { href: "/services/meo", label: "MEO対策サービス", desc: "サービス内容・進め方" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "サービス内容・進め方" },
   { href: "/industries/restaurant", label: "飲食店の集客", desc: "飲食業向け支援" },
-  { href: "/industries/hair-salon", label: "美容室の集客", desc: "美容業向け支援" },
+  { href: "/industries/beauty", label: "美容室・理容室の集客", desc: "指名と再来につながる見せ方" },
   { href: "/contact", label: "無料相談・お問い合わせ", desc: "まずはご相談ください" },
 ];
 

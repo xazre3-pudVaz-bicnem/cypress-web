@@ -5,6 +5,7 @@ import Footer from "@/components/layout/Footer";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import { Phrase } from "@/components/ui/Phrase";
+import { INDUSTRY_GUIDES, MEO_GUIDES } from "@/lib/data/industryGuides";
 export const metadata: Metadata = {
   title: "サイトマップ｜株式会社サイプレス",
   alternates: { canonical: "https://www.cypress-all.co.jp/sitemap" },
@@ -141,18 +142,12 @@ const sections: SitemapSection[] = [
     ],
   },
   {
-    heading: "業種別対応",
+    heading: "業種別の集客",
     headingEn: "Industries",
     links: [
-      { href: "/industries", label: "業種別対応一覧" },
-      { href: "/industries/restaurant", label: "飲食店" },
-      { href: "/industries/beauty", label: "美容室" },
-      { href: "/industries/clinic", label: "医療・歯科" },
-      { href: "/industries/construction", label: "建設業" },
-      { href: "/industries/real-estate", label: "不動産" },
-      { href: "/industries/professional-service", label: "士業" },
-      { href: "/industries/cleaning", label: "清掃業" },
-      { href: "/industries/local-store", label: "地域店舗" },
+      { href: "/industries", label: "業種別の集客ときまり" },
+      ...INDUSTRY_GUIDES.map(({ guide }) => ({ href: guide.path, label: guide.label })),
+      ...MEO_GUIDES.map((guide) => ({ href: guide.path, label: guide.label })),
     ],
   },
   {
@@ -203,7 +198,6 @@ const sections: SitemapSection[] = [
       { href: "/solutions", label: "ソリューション一覧" },
       { href: "/solutions/meo-seo", label: "MEO×SEO統合対策" },
       { href: "/solutions/local-complete", label: "地域集客完全パッケージ" },
-      { href: "/solutions/restaurant-marketing", label: "飲食店特化マーケティング" },
       { href: "/solutions/new-store-opening", label: "新規開店集客" },
     ],
   },

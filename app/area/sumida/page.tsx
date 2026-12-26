@@ -106,7 +106,7 @@ const relatedLinks = [
   { href: "/services/seo", label: "SEO対策サービス", desc: "SEOサービス詳細" },
   { href: "/services/web-design", label: "Web制作サービス", desc: "ホームページ制作詳細" },
   { href: "/industries/restaurant", label: "飲食店の集客", desc: "飲食業向け支援" },
-  { href: "/industries/hair-salon", label: "美容室・サロンの集客", desc: "美容業向け支援" },
+  { href: "/industries/beauty", label: "美容室・理容室の集客", desc: "指名と再来につながる見せ方" },
   { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域SEOの基礎知識" },
   { href: "/web-design/corporate-site", label: "コーポレートサイト制作", desc: "企業サイト制作事例" },
   { href: "/seo", label: "SEO対策とは", desc: "SEO基礎知識" },

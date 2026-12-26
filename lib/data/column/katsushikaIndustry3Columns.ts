@@ -238,8 +238,8 @@ export const KATSUSHIKA_INDUSTRY3_COLUMNS: ColumnTopicPage[] = [
     primaryKeyword: "葛飾区 介護施設 集客",
     publishedAt: "2026-07-09",
     readingTime: 7,
-    eyecatchImage: "/images/v2/og/i-school.jpg",
-    eyecatchAlt: "机と本と黒板の立体イラスト（学習塾・スクールのイメージ）",
+    eyecatchImage: "/images/v2/og/i-local.jpg",
+    eyecatchAlt: "地域の小さな商店が並ぶ通りの立体イラスト",
     metaDescription:
       "葛飾区の介護施設・デイサービス・訪問看護ステーション向け集客ガイド。ケアマネジャーとの連携、家族が施設を選ぶ判断基準、Googleマップと口コミの活用法を解説します。",
     intro:
@@ -283,8 +283,8 @@ export const KATSUSHIKA_INDUSTRY3_COLUMNS: ColumnTopicPage[] = [
     publishedAt: "2026-07-09",
     updatedAt: "2026-12-27",
     readingTime: 7,
-    eyecatchImage: "/images/v2/og/i-retail.jpg",
-    eyecatchAlt: "商品棚と買い物袋の立体イラスト（小売店のイメージ）",
+    eyecatchImage: "/images/v2/og/i-school.jpg",
+    eyecatchAlt: "机と本と黒板の立体イラスト（学習塾・スクールのイメージ）",
     metaDescription:
       "葛飾区の教習所・車検や整備の工場・中古車店のための集客の手引きです。総額と、あとから増える費用の見せ方、代車や送迎の書き方、口コミのお願いのしかたと、仕事別に載せることを表にまとめました。",
     intro:
@@ -411,8 +411,8 @@ export const KATSUSHIKA_INDUSTRY3_COLUMNS: ColumnTopicPage[] = [
     publishedAt: "2026-07-09",
     updatedAt: "2026-12-27",
     readingTime: 7,
-    eyecatchImage: "/images/v2/og/i-beauty.jpg",
-    eyecatchAlt: "美容室のスタイリングチェアと鏡の立体イラスト",
+    eyecatchImage: "/images/v2/og/i-local.jpg",
+    eyecatchAlt: "地域の小さな商店が並ぶ通りの立体イラスト",
     metaDescription:
       "葛飾区の葬儀社・仏壇店・石材店・ペットの葬儀・遺品整理のための集客の手引きです。急いでいる人の電話を受ける準備と、先に調べている人に見せる料金の書き方を分けて説明し、仕事別に載せることを表にまとめました。",
     intro:

@@ -116,7 +116,7 @@ const relatedLinks = [
   { href: "/services/seo", label: "SEO対策サービス", desc: "サービス詳細・進め方" },
   { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域SEOの基礎知識" },
   { href: "/industries/restaurant", label: "飲食店の集客", desc: "飲食業向け支援" },
-  { href: "/industries/hair-salon", label: "美容室の集客", desc: "美容業向け支援" },
+  { href: "/industries/beauty", label: "美容室・理容室の集客", desc: "指名と再来につながる見せ方" },
   { href: "/industries/clinic", label: "クリニックの集客", desc: "医療・治療院向け支援" },
   { href: "/industries/nail-salon", label: "ネイルサロンの集客", desc: "ネイル業向け支援" },
   { href: "/company", label: "会社情報", desc: "サイプレス会社概要" },

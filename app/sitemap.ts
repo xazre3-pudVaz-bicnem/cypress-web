@@ -8,6 +8,8 @@ import { getAllPosts, lastUpdated } from "@/lib/blog";
 import { BLOB_TAG } from "@/lib/blog-blob";
 import { NEWS } from "@/lib/data/news";
 import { CONSOLIDATED_PAGES } from "@/lib/data/consolidatedPages";
+import { INDUSTRY_GUIDES, MEO_GUIDES } from "@/lib/data/industryGuides";
+import { INDUSTRY_CHECKED_AT } from "@/lib/data/industryGuides/common";
 
 const BASE = "https://www.cypress-all.co.jp";
 
@@ -91,9 +93,8 @@ async function allEntries(): Promise<MetadataRoute.Sitemap> {
     ...urls([
       "/meo/google-business-profile", "/meo/review-management",
       "/meo/ranking", "/meo/photo-posting", "/meo/meo-audit",
-      "/meo/beauty-salon-meo", "/meo/category-setting", "/meo/clinic-meo",
-      "/meo/construction-meo", "/meo/google-post", "/meo/local-keyword",
-      "/meo/map-ranking", "/meo/nap", "/meo/restaurant-meo", "/meo/store-marketing",
+      "/meo/category-setting", "/meo/google-post", "/meo/local-keyword",
+      "/meo/map-ranking", "/meo/nap", "/meo/store-marketing",
     ], { changeFrequency: "monthly", priority: 0.8 }),
 
     // AIO専門
@@ -128,33 +129,8 @@ async function allEntries(): Promise<MetadataRoute.Sitemap> {
 
     // 業種別
     ...urls([
-      "/industries", "/industries/restaurant", "/industries/beauty",
-      "/industries/clinic", "/industries/construction", "/industries/real-estate",
-      "/industries/professional-service", "/industries/cleaning", "/industries/local-store",
-      "/industries/hair-salon", "/industries/nail-salon", "/industries/pet-shop",
-      "/industries/renovation", "/industries/plumbing", "/industries/school",
-      "/industries/osteopathic",
-    ], { changeFrequency: "monthly", priority: 0.7 }),
-
-    // 業種 × サービス sub-pages
-    ...urls([
-      "/industries/restaurant/sns", "/industries/restaurant/web-design",
-      "/industries/restaurant/aio",
-      "/industries/beauty/sns", "/industries/beauty/web-design",
-      "/industries/clinic/web-design", "/industries/clinic/seo",
-      "/industries/construction/seo",
-      "/industries/real-estate/meo", "/industries/real-estate/seo",
-      "/industries/professional-service/meo", "/industries/professional-service/seo",
-      "/industries/cleaning/meo", "/industries/cleaning/seo",
-      "/industries/local-store/meo",
-      "/industries/hair-salon/sns",
-      "/industries/nail-salon/meo", "/industries/nail-salon/sns",
-      "/industries/pet-shop/meo",
-      "/industries/renovation/meo", "/industries/renovation/seo",
-      "/industries/plumbing/meo",
-      "/industries/school/meo", "/industries/school/web-design",
-      "/industries/osteopathic/meo", "/industries/osteopathic/sns",
-    ], { changeFrequency: "monthly", priority: 0.7 }),
+      "/industries", ...INDUSTRY_GUIDES.map(({ guide }) => guide.path), ...MEO_GUIDES.map((guide) => guide.path),
+    ], { changeFrequency: "monthly", priority: 0.8, lastModified: new Date(INDUSTRY_CHECKED_AT) }),
 
     // 対応エリア
     ...urls([
@@ -251,13 +227,8 @@ async function allEntries(): Promise<MetadataRoute.Sitemap> {
       "/solutions/aio-seo",
       "/solutions/meo-web",
       "/solutions/local-complete",
-      "/solutions/restaurant-marketing",
-      "/solutions/beauty-marketing",
-      "/solutions/clinic-marketing",
       "/solutions/corporate-seo",
       "/solutions/startup-web",
-      "/solutions/real-estate-meo",
-      "/solutions/construction-web",
       "/solutions/e-commerce-seo",
       "/solutions/ai-content",
       "/solutions/reputation-management",

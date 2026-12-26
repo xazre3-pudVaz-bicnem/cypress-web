@@ -1,205 +1,196 @@
-import type { Metadata } from "next"
-import Link from "next/link"
-import Image from "next/image"
-import Header from "@/components/layout/Header"
-import Footer from "@/components/layout/Footer"
-import PageContactCTA from "@/components/shared/PageContactCTA"
-import FaqSection from "@/components/shared/FaqSection"
-import RelatedPages from "@/components/shared/RelatedPages"
-
+import Image from "next/image";
+import Link from "next/link";
+import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
+import FaqSection from "@/components/shared/FaqSection";
+import PageContactCTA from "@/components/shared/PageContactCTA";
+import RelatedPages from "@/components/shared/RelatedPages";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { CompareTable, FactRows, GuideHero, GuideSection, SourceList } from "@/components/area/GuideParts";
 import { Phrase } from "@/components/ui/Phrase";
-export const metadata: Metadata = {
-  title: "業種別Webマーケティング支援｜株式会社サイプレス",
-  description: "飲食・美容・医療・建設・不動産・士業など業種ごとに最適化されたWebマーケティング・MEO・SEO対策を提供。業種の特性に合わせた集客戦略で成果を最大化します。",
-  keywords: ["業種別Webマーケティング", "業種別MEO", "業種別SEO", "飲食店集客", "美容室集客", "医療クリニック集客"],
-  openGraph: {
-    title: "業種別Webマーケティング支援｜株式会社サイプレス",
-    description: "業種ごとに最適な集客方法は異なります。飲食・美容・医療・建設など、業種特化のWebマーケティング支援。",
-    locale: "ja_JP",
-    type: "website",
-    images: [{ url: "/hero.jpg", width: 1774, height: 887, alt: "株式会社サイプレス" }],
-  },
-  twitter: { card: "summary_large_image" },
-  alternates: { canonical: "https://www.cypress-all.co.jp/industries" },
-}
+import { INDUSTRY_GUIDES, MEO_GUIDES } from "@/lib/data/industryGuides";
+import { G, INDUSTRY_CHECKED_AT } from "@/lib/data/industryGuides/common";
+import { pageMetadata } from "@/lib/pageMetadata";
 
-const INDUSTRIES = [
-  { href: "/industries/restaurant", label: "飲食店", desc: "MEO対策・Instagram・口コミ獲得で来店数を増やす" },
-  { href: "/industries/beauty", label: "美容室・サロン", desc: "ホットペッパーとの連携・SNS・予約導線設計" },
-  { href: "/industries/hair-salon", label: "ヘアサロン・美容院", desc: "Googleマップ上位・Instagram・指名予約を増やす" },
-  { href: "/industries/nail-salon", label: "ネイルサロン", desc: "デザイン写真SNS・MEOで新規予約と定期来店" },
-  { href: "/industries/osteopathic", label: "整体院・接骨院", desc: "腰痛・肩こり症状検索でのGoogleマップ上位表示" },
-  { href: "/industries/clinic", label: "医療・歯科クリニック", desc: "地域検索対応・患者向けコンテンツ・Web予約連携" },
-  { href: "/industries/construction", label: "建設業・工務店", desc: "施工事例コンテンツ・地域SEO・問い合わせ導線" },
-  { href: "/industries/renovation", label: "リフォーム・リノベーション", desc: "施工事例・MEO・SEOで見積もり依頼を増やす" },
-  { href: "/industries/plumbing", label: "水道・設備工事業", desc: "緊急依頼をGoogleマップから獲得するMEO対策" },
-  { href: "/industries/real-estate", label: "不動産", desc: "物件ページSEO・地域ページ最適化・MEO対応" },
-  { href: "/industries/school", label: "学習塾・スクール", desc: "体験授業申込み特化サイト・MEOで入塾相談増加" },
-  { href: "/industries/pet-shop", label: "ペットショップ・トリミング", desc: "「近くのトリミング」検索でGoogleマップ上位表示" },
-  { href: "/industries/professional-service", label: "士業・コンサル", desc: "専門キーワード・地域検索対応・E-E-A-T構築" },
-  { href: "/industries/cleaning", label: "清掃業", desc: "地域密着MEO・ハウスクリーニング検索対策" },
-  { href: "/industries/local-store", label: "地域店舗", desc: "小売・サービス業の地域集客・MEO・SNS運用" },
-]
+export const metadata = pageMetadata({
+  path: "/industries",
+  title: "業種別の集客｜先に整えることと、広告・ホームページのきまり",
+  description:
+    "飲食店・美容室・クリニック・整骨院・工務店・水道・不動産・塾・士業など14の業種について、選ばれる理由の見せ方と、広告やホームページに書けること・書けないことをまとめました。",
+  keywords: ["業種別 集客", "業種別 ホームページ", "広告 きまり 業種", "店舗 集客 方法", "業種別 MEO対策"],
+  image: "i-local",
+});
+
+const crumbs = [{ name: "ホーム", href: "/" }, { name: "業種別の集客" }];
+const GROUPS = [...new Set(INDUSTRY_GUIDES.map((g) => g.group))];
+
+const linkClass = "font-bold text-[var(--v2-blue)] underline underline-offset-4 hover:no-underline";
+
+/** お客様の探し方で分けると、先に整えるものが決まる */
+const PATTERNS: { how: string; who: string; first: string }[] = [
+  { how: "いますぐ来てほしい", who: "水道・鍵・給湯器・エアコンの修理", first: "地図の登録と電話番号。うかがえる地域と時間、料金の決まり方を1枚のページに" },
+  { how: "近くで探す", who: "飲食店・美容室・クリニック・整骨院・クリーニング", first: "地図の営業時間・写真・口コミへの返信。予約の入口を1つに" },
+  { how: "何社かを比べて決める", who: "リフォーム・工務店・不動産・塾・ハウスクリーニング", first: "総額の例、事例、担当する人。見積もりや体験までの流れ" },
+  { how: "困りごとから調べ始める", who: "弁護士・税理士・行政書士・社会保険労務士", first: "困りごとの言葉で書いた説明のページ。費用の例と、最初の相談でできること" },
+  { how: "写真を見て決める", who: "ネイル・まつげ・トリミング・花屋・菓子店", first: "実際の仕上がりの写真。料金・所要時間・予約の方法へつながる案内" },
+];
 
 const faqItems = [
   {
-    q: "業種によってWebマーケティングの方法が変わるのですか？",
-    a: "はい、業種によって顧客の検索行動・意思決定プロセス・利用するプラットフォームが大きく異なります。例えば飲食店はGoogleマップとInstagramが最重要ですが、士業はSEOと専門性コンテンツが集客の中心です。業種ごとに最適な施策を組み合わせることで、費用対効果が大幅に向上します。",
+    q: "自分の業種が一覧にありません。",
+    a: "「小売店・地域の店の集客」のページに、写真館・宿・運送・修理など、いろいろな業種に共通する内容をまとめています。上の「お客様の探し方」の表で、近いものから始める方法もあります。許可や資格のいる仕事は、広告のきまりがないかを、業界の団体や役所の窓口で先に確かめてください。",
   },
   {
-    q: "どの業種でもMEO対策は効果がありますか？",
-    a: "地域で顧客が検索する業種ではMEO対策が有効です。飲食・美容・医療・建設・不動産・整骨院・税理士など、「近くの〇〇」と検索されやすい業種には特に効果的です。一方、全国向けのEC等はSEOやAIO対策のほうが優先度が高くなります。",
+    q: "ホームページやSNSも、広告のきまりの対象になりますか？",
+    a: "業種によって違いますが、医療機関のホームページは、2018年6月から広告のきまりの対象です。整骨院・鍼灸院でも、案内の内容や見せ方によってはSNSの投稿が広告になり得るとされています。景品表示法は、どの業種のホームページ・チラシ・SNSにも関わります。",
   },
   {
-    q: "複数の業種をまたぐ事業でも対応できますか？",
-    a: "はい、対応可能です。例えばリフォーム会社が建設とインテリアを兼ねる場合など、メインの集客チャネルを整理した上で、業種横断的な施策をご提案します。まずは現状ヒアリングから始めますので、お気軽にご相談ください。",
+    q: "お客様に口コミをお願いしてもよいですか？",
+    a: "多くの店では、来てくださった方へ同じように投稿をお願いできます。割引や品物と引き換えにする、良い感想の人だけを選んで頼む、その場で書いてもらう、書く内容を指定する、といった方法はGoogleが禁止しています。医療機関や、整骨院・鍼灸院は、お願いすること自体に別のきまりがあるため、それぞれのページをご覧ください。",
   },
   {
-    q: "業種特化の支援とは具体的に何が違うのですか？",
-    a: "業種ごとに異なるキーワード戦略・競合環境・プラットフォーム活用・口コミ傾向を踏まえた上で施策を設計します。例えば飲食店では「渋谷 ランチ」のような地域＋シーン系キーワードが重要ですが、医療機関は「症状＋地域名」や「専門外来＋地域名」が集客に直結します。業種理解のないマーケターと業種に精通したマーケターでは成果が大きく変わります。",
+    q: "文章がきまりに合っているか、確かめてもらえますか？",
+    a: "公開されている法律・ガイドラインをもとに、直したほうがよい表現をお伝えできます。最後に決めるのは役所や業界の団体のため、判断が分かれる表現は、保健所などの窓口への確かめ方も合わせてお伝えします。法律の相談は、弁護士にお願いしてください。",
   },
-  {
-    q: "初めてWebマーケティングに取り組む事業者でも大丈夫ですか？",
-    a: "はい、Webマーケティングが初めての事業者様でも安心して取り組めるように、現状分析・優先施策の提案・実装・効果測定まで一貫してサポートします。まずは何もしない状態から最低限整えるべき施策をご提案するところから始めます。",
-  },
-]
+];
 
 export default function IndustriesPage() {
+  const pageJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: "業種別の集客",
+    description: metadata.description,
+    url: "https://www.cypress-all.co.jp/industries",
+    inLanguage: "ja",
+    dateModified: INDUSTRY_CHECKED_AT,
+    publisher: { "@id": "https://www.cypress-all.co.jp/#organization" },
+  };
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd) }} />
+      <BreadcrumbJsonLd items={crumbs} />
       <Header />
       <main>
-        {/* Hero */}
-        <section data-page-hero className="pt-32 pb-20" style={{ background: "#FFFFFF" }}>
-          <div className="max-w-6xl mx-auto px-6">
-            <BreadcrumbJsonLd items={[{ name: "ホーム", href: "/" }, { name: "業種別対応" }]} />
-            <nav className="flex items-center gap-2 text-[12px] mb-8" style={{ color: "#9CA3AF" }}>
-              <Link href="/" className="hover:underline" style={{ color: "#6B7280" }}>ホーム</Link>
-              <span>/</span>
-              <span style={{ color: "#333333" }}>業種別対応</span>
-            </nav>
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280", fontFamily: "var(--font-display)", letterSpacing: "0.25em" }}>
-              Industries
-            </p>
-            <h1 className="font-black text-[40px] md:text-[56px] leading-tight tracking-tight mb-6" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              <Phrase>業種別Webマーケティング支援</Phrase>
-            </h1>
-            <p className="text-[16px] leading-[1.9] max-w-2xl" style={{ color: "#374151" }}>
-              業種によって最適な集客方法は異なります。飲食・美容・医療・建設など、業種ごとに顧客の検索行動・利用するプラットフォーム・意思決定プロセスが違います。サイプレスは各業種の特性を深く理解した上で、成果につながるWebマーケティング戦略を設計します。
-            </p>
-          </div>
-        </section>
+        <GuideHero
+          en="Industries"
+          title="業種別の集客と、広告・ホームページのきまり"
+          lead="同じ「集客」でも、水漏れの修理と塾の体験では、お客様の探し方が違います。広告に書けることも、業種ごとに法律や業界の基準で決まっています。業種ごとに、先に整えることと守ることを分けてまとめました。"
+          crumbs={crumbs}
+        />
 
-        {/* Full-width image */}
-        <section className="relative" style={{ height: "340px", overflow: "hidden" }}>
-          <Image src="/images/v2/i-local.jpg" alt="地域の小さな商店が並ぶ通りの立体イラスト" fill className="object-cover" sizes="100vw" />
-          <div className="absolute inset-0" style={{ background: "rgba(13,27,42,0.45)" }} />
-        </section>
-
-        {/* Why industry-specific matters */}
-        <section className="py-20" style={{ background: "#FFFFFF" }}>
-          <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280", fontFamily: "var(--font-display)", letterSpacing: "0.25em" }}>
-              Why Industry-Specific
-            </p>
-            <h2 className="font-black text-[28px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              <Phrase>業種ごとに集客戦略が変わる理由</Phrase>
-            </h2>
-            <div className="max-w-3xl space-y-6">
-              <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
-                「Webマーケティング」と一口に言っても、飲食店と法律事務所では全く異なる集客チャネルが有効です。飲食店の場合、「渋谷 ランチ」「近く カフェ」のようにGoogleマップとInstagramが購買直前の検索行動の中心となります。一方、弁護士や税理士はGoogleで「離婚 弁護士 東京」などの専門キーワードで検索されるため、SEOと専門性の高いコンテンツが集客の核心です。
-              </p>
-              <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
-                また、業種によってユーザーの口コミへの依存度・予約ツールとの連携ニーズ・季節変動・競合環境も大きく異なります。これらを理解せずに施策を打ち続けることは、費用対効果を下げる原因となります。サイプレスは業種ごとに異なる集客の特性を把握した上で、最適な施策の組み合わせをご提案します。
-              </p>
-              <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
-                対応業種は飲食店・美容室・医療機関・建設業・不動産・士業・清掃業・地域店舗など幅広く対応しています。業種に精通したマーケターが、実際の検索データと競合分析に基づいた施策を立案・実行します。まずはお気軽にご相談ください。
-              </p>
-            </div>
-          </div>
-        </section>
-
-        {/* Industries list */}
-        <section className="py-20" style={{ background: "#f0f1f2" }}>
-          <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280", fontFamily: "var(--font-display)", letterSpacing: "0.25em" }}>
-              Supported Industries
-            </p>
-            <h2 className="font-black text-[28px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              <Phrase>対応業種一覧</Phrase>
-            </h2>
-            <div className="max-w-3xl">
-              {INDUSTRIES.map((industry, i) => (
-                <Link key={industry.href} href={industry.href}>
-                  <div
-                    className="flex gap-6 py-6 hover:opacity-80 transition-opacity"
-                    style={{ borderTop: "1px solid #dde0e4", borderBottom: i === INDUSTRIES.length - 1 ? "1px solid #dde0e4" : undefined }}
-                  >
-                    <span className="text-[12px] font-mono shrink-0 mt-1" style={{ color: "#9CA3AF" }}>
-                      {String(i + 1).padStart(2, "0")}
-                    </span>
-                    <div>
-                      <h3 className="font-bold text-[16px] mb-2 hover:underline" style={{ color: "#333333" }}><Phrase>{industry.label}</Phrase></h3>
-                      <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{industry.desc}</p>
-                    </div>
-                  </div>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* サイプレスの業種別支援 */}
-        <section className="py-20" style={{ background: "#FFFFFF" }}>
-          <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280", fontFamily: "var(--font-display)", letterSpacing: "0.25em" }}>
-              Our Approach
-            </p>
-            <h2 className="font-black text-[28px] mb-8" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              <Phrase>サイプレスの業種別支援アプローチ</Phrase>
-            </h2>
-            <div className="max-w-3xl space-y-5">
-              <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
-                サイプレスでは、支援を開始する前に必ず業種特有の集客環境を調査します。対象業種における主要キーワードの検索ボリューム・競合の施策状況・口コミの傾向・利用されるプラットフォームを確認した上で、優先すべき施策をご提案します。MEO・SEO・SNS・コンテンツマーケティング・Web制作を業種別に組み合わせることで、最短で成果につながる戦略を設計します。
-              </p>
-              <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
-                月次レポートで施策の進捗・効果を共有し、改善点を継続的に対応します。業種ごとの季節変動・新しい競合の出現・Googleのアルゴリズム変更にも迅速に対応します。業種を問わず、成果にこだわった伴走型の支援を提供しています。
-              </p>
-              <div className="pt-4">
-                <Link
-                  href="/services"
-                  className="inline-flex items-center gap-2 px-8 py-3.5 text-[14px] font-medium transition-all hover:bg-[#293540] hover:text-white"
-                  style={{ border: "1px solid #333333", color: "#333333" }}
-                >
-                  サービス一覧を見る
-                  <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
-                  </svg>
-                </Link>
+        <GuideSection id="find" en="Find" title="業種から選ぶ" tone="white" wide>
+          <div className="space-y-12">
+            {GROUPS.map((group) => (
+              <div key={group}>
+                <h3 className="border-b border-[var(--v2-line)] pb-3 text-[15px] font-bold leading-[1.6]">{group}</h3>
+                <ul className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                  {INDUSTRY_GUIDES.filter((g) => g.group === group).map(({ guide, hint }) => (
+                    <li key={guide.path}>
+                      <Link
+                        href={guide.path}
+                        className="group flex h-full overflow-hidden rounded-[12px] border border-[var(--v2-line)] bg-white transition-shadow duration-300 hover:shadow-[0_10px_30px_rgba(41,53,64,0.12)]"
+                      >
+                        <span className="relative block w-[34%] shrink-0 bg-[var(--v2-blue)]">
+                          <Image src={`/images/v2/${guide.image}.jpg`} alt="" fill sizes="(min-width: 1024px) 130px, (min-width: 640px) 17vw, 34vw" className="object-cover object-[72%_50%]" />
+                        </span>
+                        <span className="flex min-w-0 flex-1 flex-col justify-center px-4 py-5">
+                          <span className="block text-[15px] font-bold leading-[1.6] transition-colors group-hover:text-[var(--v2-blue)]">
+                            <Phrase>{guide.label}</Phrase>
+                          </span>
+                          <span className="mt-1 block text-[12px] leading-[1.7] text-[var(--v2-ink-sub)]">
+                            <Phrase>{hint}</Phrase>
+                          </span>
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
               </div>
-            </div>
+            ))}
           </div>
-        </section>
+        </GuideSection>
 
-        <FaqSection structuredData items={faqItems} heading="業種別Webマーケティングに関するよくある質問" bgColor="#f0f1f2" />
+        <GuideSection
+          id="patterns"
+          en="How they look"
+          title="お客様の探し方で、先に整えるものが変わる"
+          tone="gray"
+          wide
+          intro={<p>業種の名前よりも、「どんなときに探されるか」で考えると、最初の一手が決まります。1つの会社に、2つの探し方があることもあります。</p>}
+        >
+          <CompareTable caption="お客様の探し方と、先に整えるもの" head={["探し方", "業種の例", "先に整えるもの"]} rows={PATTERNS.map((p) => [p.how, p.who, p.first])} />
+        </GuideSection>
+
+        <GuideSection
+          id="rules"
+          en="Rules"
+          title="業種ごとの、広告とホームページの主なきまり"
+          tone="white"
+          wide
+          intro={<p>いちばん見落としやすいものを1つずつ選びました。くわしい内容と、もとになる法律・業界の基準は、それぞれのページにあります。</p>}
+        >
+          <CompareTable
+            caption="業種ごとの広告とホームページの主なきまり"
+            head={["業種（くわしいページへ）", "見落としやすいきまり"]}
+            rows={INDUSTRY_GUIDES.map(({ guide }) => [
+              <Link key={guide.path} href={guide.path} className={`${linkClass} hover:[&_.ib]:no-underline [&_.ib]:underline`}>
+                <Phrase>{guide.label}</Phrase>
+              </Link>,
+              guide.rule,
+            ])}
+          />
+        </GuideSection>
+
+        <GuideSection
+          id="google"
+          en="Google Maps"
+          title="どの業種でも同じ、Googleマップのきまり"
+          tone="gray"
+          intro={<p>守らないと、登録が止まったり、口コミが消えたりすることがあります。</p>}
+        >
+          <FactRows
+            rows={[
+              { label: "店の名前", value: "看板と同じ名前だけにします。地域の名前、宣伝の言葉、営業時間、電話番号は足しません。" },
+              { label: "カテゴリ", value: "中心の仕事に合うものを、できるだけ少なく選びます。" },
+              { label: "住所", value: "店の名前の看板が常に出ている場所だけです。お客様のところへ行く仕事は、住所を隠して、うかがう地域を登録します。" },
+              { label: "営業時間", value: "お客様に対応できる時間を入れます。完全予約制や、日によって変わる仕事は、時間を入れません。" },
+              { label: "口コミ", value: "割引や品物と引き換えにしない、良い感想の人だけに頼まない、その場で書かせない、内容を指定しない。" },
+              { label: "順位", value: "お金を払って上げてもらうことはできません。関連性・距離・知名度をもとに決まると説明されています。" },
+            ]}
+          />
+          <p className="mt-6 text-[15px] leading-[2]">
+            項目ごとの入れ方は
+            <Link href="/meo/google-business-profile" className={linkClass}>
+              Googleビジネスプロフィールの登録と直し方
+            </Link>
+            、口コミの返し方は
+            <Link href="/meo/review-management" className={linkClass}>
+              口コミの返信と増やし方
+            </Link>
+            にまとめています。
+          </p>
+        </GuideSection>
+
+        <FaqSection structuredData items={faqItems} heading="業種別の集客の、よくある質問" bgColor="#FFFFFF" />
+
+        <SourceList
+          sources={[G.info, G.prohibited, G.reviews, G.rank, G.area]}
+          checkedAt={INDUSTRY_CHECKED_AT}
+          note="業種ごとの法律・業界の基準の出典は、それぞれのページの下にあります。"
+        />
+
+        <PageContactCTA heading="あなたの業種で、先に直すところをお伝えします" body="業種と、ホームページかGoogleマップのURLをお知らせください。お客様の探し方に合わせて、直す順番をお返事します。" />
 
         <RelatedPages
           links={[
-            { href: "/meo", label: "MEO対策", desc: "Googleマップ上位表示" },
-            { href: "/seo", label: "SEO対策", desc: "Google検索での集客" },
-            { href: "/services", label: "サービス一覧", desc: "全サービスの概要" },
-            { href: "/area", label: "対応エリア", desc: "全国対応・オンライン完結" },
-            { href: "/contact", label: "無料相談", desc: "まずはご相談ください" },
+            ...MEO_GUIDES.map((g) => ({ href: g.path, label: g.label, desc: "Googleマップの登録と口コミのきまり" })),
+            { href: "/cases", label: "事例", desc: "行ったことと、いまのサイト" },
+            { href: "/services", label: "サービス一覧", desc: "お手伝いできること" },
           ]}
-        />
-
-        <PageContactCTA
-          heading="業種別Webマーケティングのご相談はサイプレスへ"
-          body="業種特有の集客課題に対して、最適な施策の組み合わせをご提案します。まずは現状の集客状況と課題をお聞かせください。無料診断・初回相談を承っています。"
         />
       </main>
       <Footer />
     </>
-  )
+  );
 }

@@ -112,7 +112,10 @@ export function MarkList({ kind, title, items }: { kind: "yes" | "no"; title: st
             {yes ? <path d="m2.5 7.5 3 3 6-7" /> : <path d="m3.5 3.5 7 7m0-7-7 7" />}
           </svg>
         </span>
-        <Phrase>{title}</Phrase>
+        {/* flex の中に文節を直接置くと、文節の間にすき間が空くので、1つの箱に入れる */}
+        <span>
+          <Phrase>{title}</Phrase>
+        </span>
       </h3>
       <ul className="mt-5 space-y-3 text-[14px] leading-[1.9]">
         {items.map((it, i) => (

@@ -229,7 +229,7 @@ export const CASES: CaseStudy[] = [
       },
       {
         heading: "口コミのお願いは、流れに組み込む",
-        body: "思い出したときにお願いする形だと続きません。会計のとき・お礼のLINEなど、毎回ある場面に決めておきます。割引やプレゼントと引きかえに口コミを頼むことは、Googleのポリシーで禁止されています。",
+        body: "思い出したときにお願いする形だと続きません。会計のとき・お礼のLINEなど、毎回ある場面に決めておきます。割引やプレゼントと引きかえに頼むこと、良い感想の人だけに頼むこと、その場で書いてもらうことは、Googleのポリシーで禁止されています。",
       },
       {
         heading: "使う言葉を、先に確かめる",
@@ -247,7 +247,7 @@ export const CASES: CaseStudy[] = [
       },
     ],
     related: [
-      { href: "/industries/osteopathic", label: "整体・リラクゼーションの集客", desc: "使う言葉と見せ方" },
+      { href: "/industries/osteopathic", label: "整骨院・鍼灸院・整体の集客", desc: "広告に使える言葉と、口コミのきまり" },
       { href: "/problems/new-store-no-customers", label: "新しいお店で集客できない", desc: "開業の時期に整えること" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィール", desc: "登録と整え方" },
       { href: "/area/chiba", label: "千葉県のWeb集客", desc: "千葉県での対応" },

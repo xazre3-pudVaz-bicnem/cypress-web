@@ -18,11 +18,6 @@ export const SEARCH_CONSOLE_PRIORITY_PAGES: SearchConsolePriorityPage[] = [
   { url: `${BASE}/cases`, targetQueries: ["ホームページ制作 事例", "MEO対策 事例"], currentStatus: "index", priority: "high", action: "インデックス確認" },
   { url: `${BASE}/area/katsushika`, targetQueries: ["葛飾区 ホームページ制作", "葛飾区 SEO対策", "葛飾区 MEO対策"], currentStatus: "index", priority: "high", action: "表示回数・クリック確認" },
   { url: `${BASE}/area/tokyo`, targetQueries: ["東京 MEO対策", "東京 SEO対策"], currentStatus: "index", priority: "high", action: "表示回数確認" },
-  { url: `${BASE}/industries/restaurant`, targetQueries: ["飲食店 MEO対策", "飲食店 ホームページ制作"], currentStatus: "index", priority: "medium", action: "インデックス登録リクエスト" },
-  { url: `${BASE}/industries/beauty`, targetQueries: ["美容室 MEO対策", "美容室 ホームページ制作"], currentStatus: "index", priority: "medium", action: "インデックス登録リクエスト" },
-  { url: `${BASE}/industries/clinic`, targetQueries: ["クリニック ホームページ制作", "クリニック MEO対策"], currentStatus: "index", priority: "medium", action: "インデックス登録リクエスト" },
-  { url: `${BASE}/industries/construction`, targetQueries: ["リフォーム会社 ホームページ制作", "工務店 SEO対策"], currentStatus: "index", priority: "medium", action: "インデックス登録リクエスト" },
-  { url: `${BASE}/industries/real-estate`, targetQueries: ["不動産会社 SEO対策", "不動産 ホームページ制作"], currentStatus: "index", priority: "medium", action: "インデックス登録リクエスト" },
   { url: `${BASE}/company/about-cypress`, targetQueries: ["株式会社サイプレスとは", "サイプレス 会社概要"], currentStatus: "index", priority: "medium", action: "インデックス確認" },
   { url: `${BASE}/contact`, targetQueries: ["株式会社サイプレス 問い合わせ", "サイプレス 相談"], currentStatus: "index", priority: "medium", action: "インデックス確認" },
 ];

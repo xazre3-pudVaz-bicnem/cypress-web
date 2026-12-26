@@ -127,14 +127,16 @@ const COL_AIO_AI: FooterSection[] = [
 
 const COL_INDUSTRIES: FooterSection[] = [
   {
-    heading: "業種別対応",
+    heading: "業種別の集客（店舗・医療）",
     links: [
+      { href: "/industries", label: "業種別の集客ときまり" },
       { href: "/industries/restaurant", label: "飲食店" },
-      { href: "/industries/beauty", label: "美容室" },
-      { href: "/industries/clinic", label: "医療・歯科" },
-      { href: "/industries/construction", label: "建設業" },
-      { href: "/industries/professional-service", label: "士業" },
-      { href: "/industries/local-store", label: "地域店舗" },
+      { href: "/industries/beauty", label: "美容室・理容室" },
+      { href: "/industries/nail-salon", label: "ネイル・まつげ・エステ" },
+      { href: "/industries/osteopathic", label: "整骨院・鍼灸院・整体" },
+      { href: "/industries/clinic", label: "クリニック・歯科医院" },
+      { href: "/industries/pet-shop", label: "ペットサロン・ホテル" },
+      { href: "/industries/local-store", label: "小売店・地域の店" },
     ],
   },
   {
@@ -190,14 +192,15 @@ const COL_KNOWLEDGE: FooterSection[] = [
     ],
   },
   {
-    heading: "新業種対応",
+    heading: "業種別の集客（住まい・教室・専門職）",
     links: [
-      { href: "/industries/hair-salon", label: "ヘアサロン集客" },
-      { href: "/industries/nail-salon", label: "ネイルサロン集客" },
-      { href: "/industries/osteopathic", label: "整体院・接骨院" },
+      { href: "/industries/construction", label: "建設業・工務店" },
       { href: "/industries/renovation", label: "リフォーム会社" },
-      { href: "/industries/school", label: "学習塾・スクール" },
-      { href: "/industries/pet-shop", label: "ペットショップ" },
+      { href: "/industries/plumbing", label: "水道・設備の会社" },
+      { href: "/industries/cleaning", label: "清掃・ハウスクリーニング" },
+      { href: "/industries/real-estate", label: "不動産会社" },
+      { href: "/industries/school", label: "学習塾・教室" },
+      { href: "/industries/professional-service", label: "士業・専門家" },
     ],
   },
 ];

@@ -1,24 +1,23 @@
 import RelatedPages from "@/components/shared/RelatedPages";
-import { getServiceIndustryLinks } from "@/lib/data/industrySubPages";
-
-/** 説明文の最初の一文（長ければ切る）を、リンクの補足に使う */
-function firstSentence(text: string): string {
-  const end = text.indexOf("。");
-  const sentence = end > 0 ? text.slice(0, end + 1) : text;
-  return sentence.length > 48 ? `${sentence.slice(0, 47)}…` : sentence;
-}
+import { INDUSTRY_GUIDES, MEO_GUIDES } from "@/lib/data/industryGuides";
 
 /**
- * サービスのページ（/meo・/seo など）から、業種ごとの解説ページへの入口。
- * 業種別ページは業種ページからしかリンクされておらず、「業種名＋サービス名」で評価されにくかった。
+ * サービスのページ（/meo・/seo など）から、業種ごとのページへの入口。
+ * Googleマップのページ（/meo）からは、MEO のページがある業種（飲食店・美容室・クリニック）はそちらへつなぐ。
  */
 export default function ServiceIndustryLinks({ service, serviceName }: { service: string; serviceName: string }) {
-  const links = getServiceIndustryLinks(service);
-  if (links.length === 0) return null;
-  return (
-    <RelatedPages
-      heading={`業種別の${serviceName}`}
-      links={links.map(({ href, page }) => ({ href, label: page.title, desc: firstSentence(page.metaDescription) }))}
-    />
-  );
+  const own = service === "meo" ? MEO_GUIDES : [];
+  const covered = new Set(own.map((g) => MEO_PARENT[g.path]));
+  const links = [
+    ...own.map((g) => ({ href: g.path, label: g.label, desc: "登録のきまりと、口コミの扱い" })),
+    ...INDUSTRY_GUIDES.filter(({ guide }) => !covered.has(guide.path)).map(({ guide, hint }) => ({ href: guide.path, label: guide.label, desc: hint })),
+  ];
+  return <RelatedPages heading={`業種ごとの${serviceName}と、広告のきまり`} links={links} />;
 }
+
+/** MEO のページと、同じ業種の集客のページ */
+const MEO_PARENT: Record<string, string> = {
+  "/meo/restaurant-meo": "/industries/restaurant",
+  "/meo/beauty-salon-meo": "/industries/beauty",
+  "/meo/clinic-meo": "/industries/clinic",
+};

@@ -1,3 +1,5 @@
+import { CONSOLIDATED_PAGES } from "./consolidatedPages";
+
 export interface SolutionPage {
   slug: string;
   title: string;
@@ -12,7 +14,7 @@ export interface SolutionPage {
   related: { href: string; label: string; desc: string }[];
 }
 
-export const solutionPages: SolutionPage[] = [
+const ALL_SOLUTION_PAGES: SolutionPage[] = [
   {
     slug: "meo-seo",
     title: "MEO×SEO統合対策",
@@ -746,3 +748,6 @@ export const solutionPages: SolutionPage[] = [
     ],
   },
 ];
+
+/** 公開中の解決策のページ。より詳しいページへまとめたもの（consolidatedPages.ts）は除く */
+export const solutionPages: SolutionPage[] = ALL_SOLUTION_PAGES.filter((p) => !CONSOLIDATED_PAGES[`/solutions/${p.slug}`]);

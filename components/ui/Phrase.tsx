@@ -119,6 +119,13 @@ const KEEP = [
   "AI Overview",
   "Core Web Vitals",
   "SOLAR SHIFT",
+  "きゅう師",
+  "まちがえ",
+  "さかのぼ",
+  "するか",
+  "はい・いいえ",
+  "〜円",
+  "子ども用",
 ];
 
 export function Phrase({ children }: { children: ReactNode }) {
