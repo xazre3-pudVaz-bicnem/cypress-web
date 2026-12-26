@@ -6,6 +6,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import { knowledgePages } from "@/lib/data/knowledgePages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "Web集客ナレッジ｜MEO・SEO・AIO・SNS解説｜株式会社サイプレス",
   description: "MEO・SEO・AIO・SNS・Web制作・AI活用に関する専門的な知識を解説するナレッジページ。中小企業のWeb集客担当者向けに実践的な情報を提供します。",
@@ -63,7 +64,7 @@ export default function KnowledgePage() {
                 marginBottom: "20px",
               }}
             >
-              Web集客ナレッジ
+              <Phrase>Web集客ナレッジ</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "600px" }}>
               MEO・SEO・AIO・SNS・Web制作・AI活用に関する専門知識を分かりやすく解説します。
@@ -121,7 +122,7 @@ export default function KnowledgePage() {
                         marginBottom: "10px",
                       }}
                     >
-                      {page.title}
+                      <Phrase>{page.title}</Phrase>
                     </h2>
                     <p
                       style={{

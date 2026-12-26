@@ -3,6 +3,7 @@ import Link from "next/link";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "代理店募集FAQ｜よくある質問まとめ｜株式会社サイプレス",
@@ -290,7 +291,7 @@ export default function AgentFaqPage() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "rgba(255,255,255,0.35)", fontSize: "11px", marginBottom: "16px" }}>Agent FAQ</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,4vw,42px)", color: "#ffffff", fontWeight: 700, lineHeight: 1.2, marginBottom: "24px" }}>
-              代理店募集に関する<br />よくある質問
+              <Phrase>代理店募集に関する</Phrase><br /><Phrase>よくある質問</Phrase>
             </h1>
             <p style={{ fontSize: "15px", color: "rgba(255,255,255,0.7)", lineHeight: "1.9", maxWidth: "560px" }}>
               サイプレスの販売代理店・取次店制度についての疑問にお答えします。カテゴリ別に整理しましたのでご参照ください。
@@ -316,7 +317,7 @@ export default function AgentFaqPage() {
           <section key={cat.id} id={cat.id} style={{ background: ci % 2 === 0 ? "#ffffff" : "#f0f1f2", padding: "64px 0" }}>
             <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
               <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(18px,2.5vw,26px)", color: "#333333", fontWeight: 700, marginBottom: "36px", paddingBottom: "14px", borderBottom: "2px solid #dde0e4" }}>
-                {cat.label}
+                <Phrase>{cat.label}</Phrase>
               </h2>
               <div style={{ maxWidth: "760px" }}>
                 {cat.items.map((item, i) => (
@@ -338,7 +339,7 @@ export default function AgentFaqPage() {
         {/* Related links */}
         <section style={{ background: "#f0f1f2", padding: "64px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
-            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "20px", fontWeight: 700, color: "#333333", marginBottom: "24px" }}>商材別 代理店募集ページ</h2>
+            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "20px", fontWeight: 700, color: "#333333", marginBottom: "24px" }}><Phrase>商材別 代理店募集ページ</Phrase></h2>
             <div className="grid md:grid-cols-2 gap-4" style={{ maxWidth: "680px" }}>
               {[
                 { href: "/agent", label: "販売代理店募集トップ" },

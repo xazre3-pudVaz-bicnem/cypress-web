@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "ページ速度改善｜画像とスクリプトの最適化｜株式会社サイプレス",
   description:
@@ -131,7 +132,7 @@ const relatedLinks = [
   { href: "/industries/local-store", label: "ECサイト制作", desc: "EC高速化" },
   { href: "/industries/professional-service", label: "BtoB向けWeb制作", desc: "法人サイトの最適化" },
   { href: "/industries/clinic", label: "医療機関向けWeb制作", desc: "医療サイトの高速化" },
-  { href: "/cases", label: "制作実績", desc: "速度改善の実績" },
+  { href: "/cases", label: "制作事例", desc: "表示の速さを測った数字つき" },
   { href: "/contact", label: "お問い合わせ", desc: "ご相談はこちら" },
 ];
 
@@ -173,7 +174,7 @@ export default function Page() {
                 lineHeight: 1.3,
               }}
             >
-              ページ速度改善｜Core Web Vitals最適化
+              <Phrase>ページ速度改善｜Core Web Vitals最適化</Phrase>
             </h1>
             <p
               style={{
@@ -242,7 +243,7 @@ export default function Page() {
                 marginBottom: "36px",
               }}
             >
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div style={{ maxWidth: "680px", display: "flex", flexDirection: "column" }}>
               {[
@@ -288,7 +289,7 @@ export default function Page() {
                 marginBottom: "40px",
               }}
             >
-              表示速度が遅いビジネスへの4つのダメージ
+              <Phrase>表示速度が遅いビジネスへの4つのダメージ</Phrase>
             </h2>
             <div
               style={{
@@ -350,7 +351,7 @@ export default function Page() {
                 marginBottom: "40px",
               }}
             >
-              Web制作での速度改善施策
+              <Phrase>Web制作での速度改善施策</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -432,7 +433,7 @@ export default function Page() {
                 marginBottom: "40px",
               }}
             >
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -529,7 +530,7 @@ export default function Page() {
                 marginBottom: "40px",
               }}
             >
-              業種別の速度改善ポイント
+              <Phrase>業種別の速度改善ポイント</Phrase>
             </h2>
             <div
               style={{
@@ -626,7 +627,7 @@ export default function Page() {
                 marginBottom: "40px",
               }}
             >
-              速度改善の実装フロー
+              <Phrase>速度改善の実装フロー</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -723,7 +724,7 @@ export default function Page() {
                 marginBottom: "40px",
               }}
             >
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -820,7 +821,7 @@ export default function Page() {
                 marginBottom: "16px",
               }}
             >
-              まずは現状のLighthouseスコアを確認する
+              <Phrase>まずは現状のLighthouseスコアを確認する</Phrase>
             </h2>
             <p
               style={{

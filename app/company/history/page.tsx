@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "会社の歩み・これからの展望｜株式会社サイプレス",
   description:
@@ -175,7 +176,7 @@ export default function HistoryPage() {
                 marginBottom: "24px",
               }}
             >
-              会社の歩み・これからの展望
+              <Phrase>会社の歩み・これからの展望</Phrase>
             </h1>
             <p
               style={{
@@ -218,7 +219,7 @@ export default function HistoryPage() {
                 marginBottom: "40px",
               }}
             >
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -301,7 +302,7 @@ export default function HistoryPage() {
                 marginBottom: "16px",
               }}
             >
-              設立の沿革
+              <Phrase>設立の沿革</Phrase>
             </h2>
             <p
               style={{
@@ -396,7 +397,7 @@ export default function HistoryPage() {
                     lineHeight: 1.3,
                   }}
                 >
-                  設立に込めた想い
+                  <Phrase>設立に込めた想い</Phrase>
                 </h2>
                 <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "20px" }}>
                   株式会社サイプレスを設立した背景には、ひとつの問題意識があります。
@@ -431,7 +432,7 @@ export default function HistoryPage() {
                 marginBottom: "16px",
               }}
             >
-              私たちが解決したかった課題
+              <Phrase>私たちが解決したかった課題</Phrase>
             </h2>
             <p
               style={{
@@ -521,7 +522,7 @@ export default function HistoryPage() {
                 color: "#FFFFFF",
               }}
             >
-              私たちが目指す未来
+              <Phrase>私たちが目指す未来</Phrase>
             </h2>
             <p
               style={{
@@ -609,7 +610,7 @@ export default function HistoryPage() {
                 marginBottom: "16px",
               }}
             >
-              現在進行中の取り組み
+              <Phrase>現在進行中の取り組み</Phrase>
             </h2>
             <p
               style={{
@@ -701,7 +702,7 @@ export default function HistoryPage() {
                   lineHeight: 1.3,
                 }}
               >
-                株式会社サイプレスについて
+                <Phrase>株式会社サイプレスについて</Phrase>
               </h2>
               <div style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151" }}>
                 <p style={{ marginBottom: "20px" }}>
@@ -773,7 +774,7 @@ export default function HistoryPage() {
                 marginBottom: "16px",
               }}
             >
-              会社の歩みに関するよくある質問
+              <Phrase>会社の歩みに関するよくある質問</Phrase>
             </h2>
             <p
               style={{

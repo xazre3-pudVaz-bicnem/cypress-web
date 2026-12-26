@@ -5,8 +5,10 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
+import CasePicks from "@/components/cases/CasePicks";
 import RelatedPages from "@/components/shared/RelatedPages";
 import ServiceIndustryLinks from "@/components/shared/ServiceIndustryLinks";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "SNS集客の始め方｜Instagram・GBPで地域集客｜株式会社サイプレス",
@@ -194,8 +196,7 @@ const relatedLinks = [
   { href: "/area/katsushika", label: "葛飾区のSNS集客", desc: "葛飾区エリアの集客支援" },
   { href: "/area/tokyo", label: "東京のSNS集客", desc: "東京都内のSNS運用支援" },
   { href: "/knowledge/instagram-tips", label: "Instagram活用ガイド", desc: "ビジネスInstagram基礎知識" },
-  { href: "/cases/service/sns", label: "SNS運用の成功事例", desc: "業種別のSNS運用成功事例一覧" },
-  { href: "/cases", label: "成功事例一覧", desc: "Web集客の成功事例" },
+  { href: "/cases", label: "支援事例", desc: "自社とお客様のサイトの事例" },
 ];
 
 export default function SnsPage() {
@@ -217,7 +218,7 @@ export default function SnsPage() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "16px", textTransform: "uppercase" }}>SNS Marketing</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(30px,4.5vw,54px)", color: "#333333", fontWeight: 900, lineHeight: 1.2, marginBottom: "24px" }}>
-              SNS集客・運用代行
+              <Phrase>SNS集客・運用代行</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "16px" }}>
               Instagram・Googleビジネスプロフィールを活用した中小企業・店舗のSNS集客を一貫支援します。投稿企画・ハッシュタグ戦略・写真ディレクション・コンテンツカレンダー管理まで、SNS運用の全工程をサポートします。
@@ -246,7 +247,7 @@ export default function SnsPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "16px", textTransform: "uppercase" }}>SNS Services</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 900, marginBottom: "12px" }}>
-              SNS集客サービス一覧
+              <Phrase>SNS集客サービス一覧</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               Instagram・GBP投稿・ハッシュタグ戦略・写真ディレクションなど、SNS集客に必要なすべてのサービスを提供します。
@@ -267,7 +268,7 @@ export default function SnsPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "16px", textTransform: "uppercase" }}>Why SNS</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 900, marginBottom: "12px" }}>
-              中小企業・店舗にSNS集客が重要な5つの理由
+              <Phrase>中小企業・店舗にSNS集客が重要な5つの理由</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               広告費をかけずに継続的な集客ができるSNSは、中小企業・地域店舗にとって最もコストパフォーマンスの高い集客手段の一つです。
@@ -298,7 +299,7 @@ export default function SnsPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "16px", textTransform: "uppercase" }}>By Industry</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 900, marginBottom: "12px" }}>
-              業種別SNS活用事例
+              <Phrase>業種別SNS活用事例</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               業種ごとにSNSの活用方法・効果的なコンテンツ・注意点が異なります。業種特性を踏まえた運用設計が重要です。
@@ -320,7 +321,7 @@ export default function SnsPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "16px", textTransform: "uppercase" }}>Instagram Tactics</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#ffffff", fontWeight: 900, marginBottom: "12px" }}>
-              Instagramで集客を強化する6つの施策
+              <Phrase>Instagramで集客を強化する6つの施策</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "rgba(255,255,255,0.7)", maxWidth: "640px", marginBottom: "48px" }}>
               フォロワーを増やすだけでなく、来店・問い合わせ・購買につなげるための具体的なアクション設計が重要です。
@@ -345,7 +346,7 @@ export default function SnsPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "16px", textTransform: "uppercase" }}>GBP × SNS</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 900, marginBottom: "12px" }}>
-              Googleビジネスプロフィール投稿との連携
+              <Phrase>Googleビジネスプロフィール投稿との連携</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "40px" }}>
               GBP（Googleビジネスプロフィール）への投稿はMEO対策の一環として重要です。週1〜2回の投稿継続がGoogleマップ上の評価向上につながります。InstagramとGBPの両方を運用することで、SNSとMEOの相乗効果が生まれます。
@@ -366,7 +367,7 @@ export default function SnsPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "16px", textTransform: "uppercase" }}>Common Mistakes</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 900, marginBottom: "12px" }}>
-              SNS運用でよくある失敗パターン
+              <Phrase>SNS運用でよくある失敗パターン</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               多くの中小企業がSNS運用で陥る失敗パターンを把握し、同じ轍を踏まないようにしましょう。
@@ -391,7 +392,7 @@ export default function SnsPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "16px", textTransform: "uppercase" }}>Our Strengths</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 900, marginBottom: "40px" }}>
-              サイプレスのSNS支援の特徴
+              <Phrase>サイプレスのSNS支援の特徴</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", gap: "24px" }}>
               {cypressStrengths.map((s, i) => (
@@ -409,7 +410,7 @@ export default function SnsPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "16px", textTransform: "uppercase" }}>Platforms</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.5vw,28px)", color: "#333333", fontWeight: 700, marginBottom: "32px" }}>
-              対応SNSプラットフォーム
+              <Phrase>対応SNSプラットフォーム</Phrase>
             </h2>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "12px" }}>
               {["Instagram", "Googleビジネスプロフィール（GBP）", "LINE公式アカウント", "X（旧Twitter）", "Facebook Page", "TikTok", "YouTube Shorts"].map((platform) => (
@@ -424,34 +425,12 @@ export default function SnsPage() {
         <ServiceIndustryLinks service="sns" serviceName="SNS運用" />
         <FaqSection items={faqItems} heading="SNS集客・運用代行についてよくある質問" bgColor="#f0f1f2" />
 
-        {/* SNS運用の成功事例 */}
-        <section style={{ background: "#f0f1f2", padding: "clamp(48px, 7vh, 80px) 0", borderTop: "1px solid #dde0e4" }}>
-          <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Success Cases</p>
-            <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              SNS運用の成功事例
-            </h2>
-            <p className="text-[14px] leading-[1.9] max-w-2xl mb-8" style={{ color: "#6B7280" }}>
-              飲食店・美容室・クリニックなど、業種別のSNS運用・Web集客の成功事例を公開しています。
-            </p>
-            <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
-              {[
-                { label: "SNS運用の成功事例一覧", href: "/cases/service/sns" },
-                { label: "飲食店のSNS事例", href: "/cases/industry/restaurant" },
-                { label: "美容室のSNS事例", href: "/cases/industry/beauty-salon" },
-                { label: "クリニックのSNS事例", href: "/cases/industry/clinic" },
-              ].map((l) => (
-                <Link key={l.href} href={l.href} style={{
-                  fontSize: "13px", color: "#374151", textDecoration: "none",
-                  padding: "8px 16px", border: "1px solid #dde0e4", background: "#FFFFFF",
-                  letterSpacing: "0.02em",
-                }}>
-                  {l.label} →
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
+        <CasePicks
+          heading="SNS運用の支援事例"
+          lead="投稿を続けるための型の決め方と、Googleビジネスプロフィールとの使い分けを、事例で紹介しています。"
+          slugs={["cleaning-meo-sns","relaxation-salon-meo","restaurant-gbp"]}
+          bgColor="#ffffff"
+        />
 
         <RelatedPages links={relatedLinks} />
         <PageContactCTA

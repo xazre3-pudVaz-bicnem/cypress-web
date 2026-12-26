@@ -9,6 +9,7 @@ import RelatedPages from "@/components/shared/RelatedPages";
 import { guidePages } from "@/lib/data/guidePages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "Web集客・SEO・MEOガイド｜選び方・費用・基礎知識｜株式会社サイプレス",
   description:
@@ -60,7 +61,7 @@ export default function GuidePage() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Guide</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3, marginBottom: "20px" }}>
-              Web集客・SEO・MEOガイド
+              <Phrase>Web集客・SEO・MEOガイド</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "12px" }}>
               MEO対策・SEO対策・AIO対策・ホームページ制作に関する実践的なガイドを、専門家がわかりやすく解説します。
@@ -97,7 +98,7 @@ export default function GuidePage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>All Guides</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              ガイド一覧
+              <Phrase>ガイド一覧</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", gap: "1px", background: "#dde0e4" }}>
               {guidePages.map((page) => (
@@ -132,7 +133,7 @@ export default function GuidePage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Other Resources</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              ガイドと合わせて読みたいコンテンツ
+              <Phrase>ガイドと合わせて読みたいコンテンツ</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "1px", background: "rgba(9,111,200,0.2)" }}>
               {[

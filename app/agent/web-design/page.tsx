@@ -5,6 +5,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "ホームページ制作の販売代理店募集｜制作・保守支援｜株式会社サイプレス",
@@ -156,7 +157,7 @@ export default function AgentWebDesignPage() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "rgba(255,255,255,0.35)", fontSize: "11px", marginBottom: "16px" }}>Web Design Agency</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(24px,4vw,48px)", color: "#ffffff", fontWeight: 700, lineHeight: 1.2, marginBottom: "24px" }}>
-              ホームページ制作の<br />販売代理店募集
+              <Phrase>ホームページ制作の</Phrase><br /><Phrase>販売代理店募集</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "rgba(255,255,255,0.8)", maxWidth: "600px", marginBottom: "12px" }}>
               制作・保守管理・運用はサイプレスが全対応。<br />
@@ -170,7 +171,7 @@ export default function AgentWebDesignPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>What Is It</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "28px" }}>
-              ホームページ制作代理店とは
+              <Phrase>ホームページ制作代理店とは</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "2.0", color: "#374151", marginBottom: "18px" }}>
@@ -191,7 +192,7 @@ export default function AgentWebDesignPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Role Division</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              代理店様とサイプレスの役割分担
+              <Phrase>代理店様とサイプレスの役割分担</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-8" style={{ maxWidth: "820px" }}>
               <div>
@@ -239,7 +240,7 @@ export default function AgentWebDesignPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "rgba(255,255,255,0.3)", fontSize: "11px", marginBottom: "14px" }}>Why It Sells</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,3vw,32px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              ホームページ制作が代理店商材として売りやすい5つの理由
+              <Phrase>ホームページ制作が代理店商材として売りやすい5つの理由</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
               {[
@@ -264,7 +265,7 @@ export default function AgentWebDesignPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Ideal Partners</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              相性の良い代理店・パートナー
+              <Phrase>相性の良い代理店・パートナー</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", marginBottom: "36px" }}>以下のような方・企業様にホームページ制作代理店として活動いただきやすい環境です。</p>
             <div className="grid md:grid-cols-3 gap-5">
@@ -290,7 +291,7 @@ export default function AgentWebDesignPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Target Customers</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              提案しやすい顧客の特徴
+              <Phrase>提案しやすい顧客の特徴</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", marginBottom: "32px" }}>以下のような状況にある中小企業・経営者へのアプローチが成約につながりやすいです。</p>
             <div style={{ maxWidth: "720px" }}>
@@ -319,7 +320,7 @@ export default function AgentWebDesignPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Sales Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              ホームページ制作代理店の販売フロー
+              <Phrase>ホームページ制作代理店の販売フロー</Phrase>
             </h2>
             <div style={{ maxWidth: "680px" }}>
               {[
@@ -349,7 +350,7 @@ export default function AgentWebDesignPage() {
         <section style={{ background: "#f0f1f2", padding: "64px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Related Pages</p>
-            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(18px,2.5vw,26px)", color: "#333333", fontWeight: 700, marginBottom: "24px" }}>その他の代理店募集ページ</h2>
+            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(18px,2.5vw,26px)", color: "#333333", fontWeight: 700, marginBottom: "24px" }}><Phrase>その他の代理店募集ページ</Phrase></h2>
             <div className="grid md:grid-cols-2 gap-4">
               {[
                 { href: "/agent", label: "販売代理店募集トップ", desc: "代理店プログラム全体の概要" },

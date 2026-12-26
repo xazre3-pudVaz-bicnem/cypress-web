@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "AIワークフロー設計とは｜導入計画と効果測定｜株式会社サイプレス",
   description:
@@ -67,7 +68,7 @@ const faqItems = [
   },
   {
     q: "既存のシステム・ツールと連携できますか？",
-    a: "Zapier・Make・n8nは数百〜数千のアプリに対応しています。Salesforce・HubSpot・kintone・Google Workspace・Slack・LINE・Notion・Shopify等との連携実績があります。REST APIが公開されているシステムであれば、カスタムHTTPリクエストで連携が可能です。",
+    a: "Zapier・Make・n8nは数百〜数千のアプリに対応しています。Salesforce・HubSpot・kintone・Google Workspace・Slack・LINE・Notion・Shopify等との連携をご相談いただけます。REST APIが公開されているシステムであれば、カスタムHTTPリクエストで連携が可能です。",
   },
   {
     q: "AI活用ガイドラインには何を含めるべきですか？",
@@ -113,19 +114,14 @@ const relatedLinks = [
   { href: "/ai/chatbot", label: "チャットボット構築", desc: "ワークフローとチャットの連携" },
   { href: "/ai/content", label: "AIコンテンツ制作", desc: "コンテンツ制作フローの自動化" },
   { href: "/ai/content", label: "AI×SEO", desc: "AIを活用したSEO戦略" },
-  { href: "/ai", label: "AIアナリティクス", desc: "データ分析の自動化" },
   { href: "/ai/prompt-design", label: "プロンプト設計", desc: "AIフロー内のプロンプト最適化" },
-  { href: "/ai", label: "AIエージェント", desc: "自律型AIエージェントの活用" },
-  { href: "/ai", label: "AIデータ活用", desc: "データパイプライン設計" },
   { href: "/ai/customer-support", label: "AI顧客対応", desc: "顧客接点のAI自動化" },
   { href: "/services/ai", label: "AI活用支援サービス", desc: "ワークフロー設計・構築支援" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "AIを活用したSEO支援" },
   { href: "/services/web-design", label: "Web制作サービス", desc: "AI連携Webサイト構築" },
   { href: "/services", label: "経営・IT相談", desc: "AI戦略の経営相談" },
   { href: "/aio", label: "AIO対策", desc: "AI検索最適化" },
-  { href: "/aio", label: "AIO戦略設計", desc: "AI検索向けコンテンツ戦略" },
-  { href: "/column/seo", label: "SEOコラム", desc: "AI×マーケティングの最新情報" },
-  { href: "/column/ai", label: "AI活用コラム", desc: "AI導入事例・実践ノウハウ" },
+  { href: "/seo", label: "SEO対策とは", desc: "検索で見つけてもらう基本" },
   { href: "/knowledge/ai-business", label: "ChatGPTビジネス活用", desc: "ワークフローでの活用事例" },
   { href: "/ai/prompt-design", label: "プロンプト設計ガイド", desc: "ワークフロー内のプロンプト設計" },
   { href: "/industries", label: "製造業のAI活用", desc: "生産管理・品質管理のAI化" },
@@ -152,7 +148,7 @@ export default function WorkflowPage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>AI Workflow Design</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              AIワークフロー設計・<br />AI導入ロードマップ
+              <Phrase>AIワークフロー設計・</Phrase><br /><Phrase>AI導入ロードマップ</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               AIワークフロー設計とは、組織の業務プロセスにAIをどう組み込み、部門間をどう連携させるかを設計することです。個々のAIツール導入にとどまらず、組織全体のAI活用戦略と段階的な導入ロードマップを策定することで、点在するAI活用を面的な競争優位へと昇華させます。
@@ -174,7 +170,7 @@ export default function WorkflowPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-4">
               {[
@@ -199,7 +195,7 @@ export default function WorkflowPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Tool Comparison</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              主要な自動化ツール比較
+              <Phrase>主要な自動化ツール比較</Phrase>
             </h2>
             <div className="max-w-5xl overflow-x-auto">
               <table className="w-full text-[13px]">
@@ -236,7 +232,7 @@ export default function WorkflowPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Challenges</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -298,7 +294,7 @@ export default function WorkflowPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Example Flows</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よく使われるAIワークフローの例
+              <Phrase>よく使われるAIワークフローの例</Phrase>
             </h2>
             <div className="max-w-4xl space-y-6">
               {[
@@ -321,7 +317,7 @@ export default function WorkflowPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Industry Applications</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <div className="grid gap-0 max-w-4xl">
               {[
@@ -386,7 +382,7 @@ export default function WorkflowPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Implementation Flow</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              導入・実装フロー
+              <Phrase>導入・実装フロー</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -448,7 +444,7 @@ export default function WorkflowPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPI & Metrics</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[

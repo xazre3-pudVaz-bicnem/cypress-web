@@ -8,6 +8,7 @@ import RelatedPages from "@/components/shared/RelatedPages";
 import { glossaryPages } from "@/lib/data/glossaryPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 const categories = Array.from(new Set(glossaryPages.map((p) => p.category)));
 
 export const metadata: Metadata = {
@@ -41,7 +42,7 @@ export default function GlossaryPage() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Glossary</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3, marginBottom: "20px" }}>
-              Webマーケティング用語集
+              <Phrase>Webマーケティング用語集</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "12px" }}>
               MEO・SEO・AIO・Web集客に関する専門用語をわかりやすく解説します。
@@ -79,7 +80,7 @@ export default function GlossaryPage() {
             <section key={cat} style={{ background: "#ffffff", padding: "60px 0", borderBottom: "1px solid #dde0e4" }}>
               <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
                 <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.2em", fontSize: "11px", color: "#9ca3af", marginBottom: "8px" }}>Category</p>
-                <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(16px,2vw,20px)", color: "#333333", fontWeight: 700, marginBottom: "24px" }}>{cat}</h2>
+                <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(16px,2vw,20px)", color: "#333333", fontWeight: 700, marginBottom: "24px" }}><Phrase>{cat}</Phrase></h2>
                 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", gap: "1px", background: "#dde0e4" }}>
                   {pages.map((page) => (
                     <Link
@@ -112,7 +113,7 @@ export default function GlossaryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>How To Use</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "36px" }}>
-              この用語集の使い方
+              <Phrase>この用語集の使い方</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", gap: "24px", maxWidth: "900px" }}>
               {[

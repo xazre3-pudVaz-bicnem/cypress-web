@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "AI社内ツール開発とは｜業務効率化の設計と構築｜株式会社サイプレス",
   description:
@@ -152,13 +153,13 @@ export default function Page() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>AI Internal Tools</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              AI社内ツール開発
+              <Phrase>AI社内ツール開発</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               ChatGPT API・Claude APIを活用した社内業務効率化カスタムツールを開発します。汎用AIサービスをそのまま使うのではなく、自社のデータ・業務フロー・セキュリティ要件に合わせた専用ツールを構築することで、真の業務効率化を実現します。
             </p>
             <p className="text-[15px] leading-[1.9] max-w-2xl" style={{ color: "#374151" }}>
-              RAG（検索拡張生成）・Fine-tuning・既存システムとのAPI連携など、技術選定から設計・開発・研修・運用改善まで一貫してサポートします。製造・建設・士業・医療など業種特有の課題に対応した実績があります。
+              RAG（検索拡張生成）・Fine-tuning・既存システムとのAPI連携など、技術選定から設計・開発・研修・運用改善まで一貫してサポートします。製造・建設・士業・医療など、業種ごとの仕事の流れに合わせて設計します。
             </p>
           </div>
         </section>
@@ -187,7 +188,7 @@ export default function Page() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-4">
               {[
@@ -212,7 +213,7 @@ export default function Page() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Use Cases</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              AI化できる社内業務
+              <Phrase>AI化できる社内業務</Phrase>
             </h2>
             <div className="max-w-4xl">
               {[
@@ -241,7 +242,7 @@ export default function Page() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Challenges</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div className="max-w-4xl">
               {[
@@ -314,7 +315,7 @@ export default function Page() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Industry Use Cases</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-x-16 gap-y-8 max-w-5xl">
               {[
@@ -376,7 +377,7 @@ export default function Page() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Implementation Flow</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              導入・実装フロー
+              <Phrase>導入・実装フロー</Phrase>
             </h2>
             <div className="max-w-4xl">
               {[
@@ -449,7 +450,7 @@ export default function Page() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Why Important</p>
             <h2 className="font-black text-[26px] mb-6" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              社内AIツール導入が重要な理由
+              <Phrase>社内AIツール導入が重要な理由</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               AI社内ツールの導入は単なる効率化にとどまりません。属人化した業務知識を組織のナレッジとして蓄積・活用できるようにすること、採用難の時代に少人数で高い生産性を維持することが、中小企業の競争力維持に直結します。
@@ -475,7 +476,7 @@ export default function Page() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPI & Metrics</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <div className="max-w-4xl">
               {[

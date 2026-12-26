@@ -9,6 +9,7 @@ import IndustryServiceLinks from "@/components/shared/IndustryServiceLinks";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "学習塾・スクールのWeb集客｜体験授業の申込促進｜株式会社サイプレス",
   description: "学習塾・英会話・音楽教室・プログラミングスクール向けWeb集客支援。Googleマップ上位表示（MEO）・SEO・ホームページ制作で体験授業申込みと入塾数を増やします。",
@@ -104,15 +105,14 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/cases/industry/school", label: "学習塾・スクールの成功事例", desc: "スクールのWeb集客成功事例" },
+  { href: "/cases", label: "支援事例", desc: "自社とお客様のサイトの事例" },
   { href: "/industries/school/meo", label: "学習塾のMEO対策", desc: "Googleマップ上位表示で体験申込みを増加" },
   { href: "/industries/school", label: "学習塾のSEO対策", desc: "検索流入で長期集客を強化" },
-  { href: "/industries/school", label: "子ども向け習い事の集客", desc: "習い事・スクールの集客支援" },
   { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ最適化の詳細" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示で集客" },
   { href: "/services/web-design", label: "ホームページ制作サービス", desc: "学習塾向けサイト制作" },
   { href: "/web-design/landing-page", label: "ランディングページ制作", desc: "体験申込み特化型LP" },
-  { href: "/knowledge/review-strategy", label: "口コミ獲得戦略", desc: "口コミを増やす方法" },
+  { href: "/column/review-acquisition-guide", label: "口コミを増やす方法", desc: "お願いする時機とQRコードの使い方" },
   { href: "/industries", label: "業種別Web集客一覧", desc: "全業種の集客支援" },
   { href: "/meo", label: "MEO対策とは", desc: "MEOの基礎知識" },
   { href: "/area/katsushika", label: "葛飾区の集客支援", desc: "葛飾区エリアの対応" },
@@ -123,8 +123,7 @@ const relatedLinks = [
   { href: "/sns/instagram", label: "Instagram運用代行", desc: "学習塾向けInstagram戦略" },
   { href: "/area/tokyo", label: "東京都の集客支援", desc: "東京都内全域対応" },
   { href: "/industries/professional-service", label: "士業・専門サービスの集客", desc: "専門性を活かした集客支援" },
-  { href: "/knowledge/local-seo-guide", label: "ローカルSEOガイド", desc: "地域密着SEOの実践ガイド" },
-  { href: "/knowledge/content-seo", label: "コンテンツSEOの基礎", desc: "検索意図に沿ったコンテンツ設計" },
+  { href: "/seo/content-seo", label: "コンテンツSEOとは", desc: "検索意図に合う記事の作り方" },
   { href: "/sns", label: "LINE公式アカウント活用", desc: "保護者向けLINE集客の設計" },
 ];
 
@@ -157,7 +156,7 @@ export default function SchoolPage() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px" }}>School &amp; Cram School</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              学習塾・スクールのWeb集客
+              <Phrase>学習塾・スクールのWeb集客</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "640px" }}>
               「〇〇駅 学習塾」「〇〇区 英語塾」という地域密着の検索から、「中学受験 塾 選び方」という情報収集段階の検索まで、学習塾・スクールの集客チャネルは多様です。MEO対策で即体験申し込みを獲得しながら、SEOで長期的な認知を積み上げる二軸の集客体制を構築します。
@@ -179,7 +178,7 @@ export default function SchoolPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px" }}>Key Services</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              学習塾・スクール向けサービス
+              <Phrase>学習塾・スクール向けサービス</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", maxWidth: "900px" }}>
               {[
@@ -209,7 +208,7 @@ export default function SchoolPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px" }}>Why It Works</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              学習塾集客でMEO＋SEOが効果的な理由
+              <Phrase>学習塾集客でMEO＋SEOが効果的な理由</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -251,7 +250,7 @@ export default function SchoolPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px" }}>Common Issues</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              学習塾・スクールが抱えるよくある集客課題
+              <Phrase>学習塾・スクールが抱えるよくある集客課題</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -277,7 +276,7 @@ export default function SchoolPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Our Support</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              サイプレスの学習塾・スクール向け支援
+              <Phrase>サイプレスの学習塾・スクール向け支援</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(240px,100%), 1fr))", gap: "1px", background: "rgba(9,111,200,0.2)" }}>
               {[
@@ -300,7 +299,7 @@ export default function SchoolPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px" }}>Implementation Steps</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              集客フロー・実装ステップ
+              <Phrase>集客フロー・実装ステップ</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               学習塾・スクールのWeb集客は、Googleマップとホームページの基盤整備から始め、口コミ獲得・SEOコンテンツ・季節LP・SNS運用へと段階的に積み上げます。各ステップを確実に実施することで、入塾申込みが安定して入り続ける仕組みが完成します。
@@ -333,7 +332,7 @@ export default function SchoolPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px" }}>KPI</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              成果を測るKPI
+              <Phrase>成果を測るKPI</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               学習塾・スクールのWeb集客の効果を正しく把握するために、以下のKPIを定期的に計測します。数値の変化を追うことで、どの施策が成果につながっているかを可視化し、次の優先施策を判断します。
@@ -365,7 +364,7 @@ export default function SchoolPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Why Cypress</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              サイプレスに依頼するメリット
+              <Phrase>サイプレスに依頼するメリット</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", maxWidth: "900px" }}>
               {[
@@ -388,7 +387,7 @@ export default function SchoolPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px" }}>Customer Journey</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "24px" }}>
-              保護者の検討プロセスと接点設計
+              <Phrase>保護者の検討プロセスと接点設計</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -420,7 +419,7 @@ export default function SchoolPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px" }}>SEO Keywords</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "24px" }}>
-              学習塾・スクールのSEOキーワード戦略
+              <Phrase>学習塾・スクールのSEOキーワード戦略</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -463,7 +462,7 @@ export default function SchoolPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px" }}>Target Segments</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              スクール種別・ターゲット別の訴求ポイント
+              <Phrase>スクール種別・ターゲット別の訴求ポイント</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "20px", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", maxWidth: "900px" }}>
               {[
@@ -503,9 +502,9 @@ export default function SchoolPage() {
         <section style={{ background: "#f0f1f2", padding: "56px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px" }}>Service Area</p>
-            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(18px,2.4vw,26px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>主な対応エリア</h2>
+            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(18px,2.4vw,26px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}><Phrase>主な対応エリア</Phrase></h2>
             <p style={{ fontSize: "14px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "24px" }}>
-              東京都・千葉県・埼玉県・神奈川県を中心に全国対応しています。オンラインでのご相談も承りますので、まずはお気軽にご連絡ください。葛飾区・足立区・江戸川区・墨田区・荒川区など東京東部エリアは特に対応実績が豊富です。
+              東京都・千葉県・埼玉県・神奈川県を中心に全国対応しています。オンラインでのご相談も承りますので、まずはお気軽にご連絡ください。葛飾区・足立区・江戸川区・墨田区・荒川区など東京東部エリアは、訪問での打ち合わせにも対応しています。
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
               {["葛飾区", "足立区", "江戸川区", "墨田区", "荒川区", "北区", "板橋区", "練馬区", "新宿区", "渋谷区", "千葉市", "船橋市", "松戸市", "さいたま市", "川口市"].map((area) => (

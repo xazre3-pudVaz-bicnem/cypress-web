@@ -7,6 +7,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 import AreaServiceLinks from "@/components/shared/AreaServiceLinks";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "足立区のSEO・MEO対策・ホームページ制作｜株式会社サイプレス",
@@ -173,7 +174,7 @@ export default function Page() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Adachi Ward</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,48px)", color: "#333333", fontWeight: 700, lineHeight: 1.25, marginBottom: "24px" }}>
-              足立区のSEO・MEO対策<br />ホームページ制作
+              <Phrase>足立区のSEO・MEO対策</Phrase><br /><Phrase>ホームページ制作</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "16px" }}>
               葛飾区に隣接する足立区（北千住・竹ノ塚・西新井・綾瀬・梅島・六町）の中小企業・店舗のSEO対策・MEO対策・ホームページ制作を、葛飾区拠点のサイプレスが支援します。
@@ -202,7 +203,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Local Market</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              足立区のビジネス環境と集客課題
+              <Phrase>足立区のビジネス環境と集客課題</Phrase>
             </h2>
             <div style={{ maxWidth: "800px" }}>
               {[
@@ -230,7 +231,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>SEO / MEO Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              足立区でのSEO対策・MEO対策の特徴
+              <Phrase>足立区でのSEO対策・MEO対策の特徴</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               足立区はエリアによってMEO競合レベルが大きく異なります。北千住周辺は競合が多いため戦略的な差別化が必要ですが、郊外エリアは低コストで上位を狙えます。
@@ -259,7 +260,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Our Services</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              足立区でサイプレスが提供するサービス
+              <Phrase>足立区でサイプレスが提供するサービス</Phrase>
             </h2>
             <div style={{ maxWidth: "800px" }}>
               {[
@@ -286,7 +287,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Local Area</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              足立区の主要スポット・地域特性
+              <Phrase>足立区の主要スポット・地域特性</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(280px,100%), 1fr))", gap: "24px" }}>
               {[
@@ -311,7 +312,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Industry Guide</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              足立区における業種別の集客ポイント
+              <Phrase>足立区における業種別の集客ポイント</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               足立区の主要業種ごとに、地域特性に合わせた集客のポイントを整理しました。業種によって有効な施策・優先すべきチャネルが異なります。
@@ -365,7 +366,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Channel Mix</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              足立区でおすすめの集客チャネル
+              <Phrase>足立区でおすすめの集客チャネル</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(220px,100%), 1fr))", gap: "20px" }}>
               {[
@@ -391,7 +392,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Implementation Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              足立区の事業者がWeb集客を始めるステップ
+              <Phrase>足立区の事業者がWeb集客を始めるステップ</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "56px" }}>
               初めてSEO・MEO対策に取り組む事業者様向けに、サイプレスとの実装フローをわかりやすく説明します。最初のお問い合わせから集客改善まで、一貫してサポートします。
@@ -426,7 +427,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>KPI Metrics</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              足立区の集客支援で成果を測るKPI
+              <Phrase>足立区の集客支援で成果を測るKPI</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               足立区でのMEO・SEO施策の成果を定量的に把握するために、以下のKPIを月次でモニタリングします。データに基づいた改善サイクルで、集客の仕組みを育て続けます。
@@ -459,7 +460,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Area Data</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#FFFFFF", fontWeight: 700, marginBottom: "16px" }}>
-              足立区の集客を知るための基礎データ
+              <Phrase>足立区の集客を知るための基礎データ</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#9CA3AF", maxWidth: "640px", marginBottom: "56px" }}>
               足立区のビジネス環境を正確に把握することが、効果的な集客戦略の出発点です。エリアの規模・商圏・ターゲット層を理解した上で施策を設計します。
@@ -486,7 +487,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Why Cypress</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#FFFFFF", fontWeight: 700, marginBottom: "48px" }}>
-              サイプレスに依頼するメリット
+              <Phrase>サイプレスに依頼するメリット</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(260px,100%), 1fr))", gap: "40px" }}>
               {[
@@ -510,7 +511,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Access & Visit</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              足立区への訪問相談・アクセス
+              <Phrase>足立区への訪問相談・アクセス</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               サイプレスは葛飾区亀有3丁目に拠点を置いており、隣接する足立区全域への訪問相談に対応しています。各エリアへのアクセスと対応可能な相談内容をご確認ください。

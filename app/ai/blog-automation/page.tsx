@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "AIブログ・コンテンツ自動化｜SEO記事制作支援｜株式会社サイプレス",
   description:
@@ -152,7 +153,7 @@ export default function Page() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280", fontFamily: "var(--font-display)" }}>AI Blog Automation</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              AIブログ・コンテンツ自動化
+              <Phrase>AIブログ・コンテンツ自動化</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               コンテンツSEOで成果を出すには継続的な記事制作が必要ですが、毎回ゼロから書くのは時間がかかります。AIを活用した記事制作ワークフローを構築することで、品質を保ちながらコンテンツを効率的に増やせます。
@@ -187,7 +188,7 @@ export default function Page() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Overview</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl">
               {[
@@ -213,7 +214,7 @@ export default function Page() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Workflow</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              AIブログ自動化でできること
+              <Phrase>AIブログ自動化でできること</Phrase>
             </h2>
             <div className="max-w-4xl">
               {[
@@ -242,7 +243,7 @@ export default function Page() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Role Division</p>
             <h2 className="font-black text-[26px] mb-6" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              AIと人間の役割分担
+              <Phrase>AIと人間の役割分担</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               AI活用で重要なのは、AIに何をさせて人間が何をするかの役割分担です。AIが得意なのは「大量の文字を高速に生成すること」ですが、品質保証・事実確認・独自の体験や視点の付与は人間が行う必要があります。
@@ -269,7 +270,7 @@ export default function Page() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Challenges</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               コンテンツSEOに取り組む企業が陥りやすい課題を整理しました。それぞれの原因を理解することで、AI活用の正しい切り口が見えてきます。
@@ -305,7 +306,7 @@ export default function Page() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Industry Use Cases</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               業種によって制作すべきコンテンツの種類・必要な専門性・AI活用の方法は異なります。それぞれの業種特有の活用ポイントを確認してください。
@@ -338,7 +339,7 @@ export default function Page() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Implementation Flow</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              導入・実装フロー
+              <Phrase>導入・実装フロー</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               AIブログ自動化を成果につなげるには、ツールを使い始める前に戦略設計とプロセス設計を行うことが重要です。以下の10ステップで体系的に構築できます。
@@ -374,7 +375,7 @@ export default function Page() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               AIブログ自動化の効果を正しく評価するには、コスト削減・SEO効果・CV効果の3軸で計測することが重要です。以下の指標を定期的にモニタリングしてください。

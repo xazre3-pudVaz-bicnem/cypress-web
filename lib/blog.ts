@@ -3,6 +3,7 @@ import path from "path";
 import matter from "gray-matter";
 import { cache } from "react";
 import { unstable_cache } from "next/cache";
+import { CONSOLIDATED_PAGES } from "./data/consolidatedPages";
 import { BLOB_TAG, POSTS_PREFIX, dateFromPath, isBlobConfigured, mapLimit, slugFromPath, vercelBlobOps, type BlobEntry } from "./blog-blob";
 
 const POSTS_DIR = path.join(process.cwd(), "content/blog");
@@ -138,13 +139,14 @@ async function blobEntries(): Promise<Entry[]> {
 /**
  * 記事の読み出し口（ブログの一覧・カテゴリ・記事・トップの新着・sitemap.xml・llms.txt はここだけを使う）。
  * content/blog（12/5 までの記事）＋ Vercel Blob（12/7 からの毎日の自動投稿）。同じ slug は content/blog を優先
- * （Blob の記事を content/blog に移したときに二重にならないように）。1回の描画の中では1回だけ読む（react の cache）
+ * （Blob の記事を content/blog に移したときに二重にならないように）。1回の描画の中では1回だけ読む（react の cache）。
+ * 固定ページへまとめた記事（lib/data/consolidatedPages.ts）は出さない。ファイルは残してあり、題材の重複チェック（readLocalPosts）には使う
  */
 const allEntries = cache(async (): Promise<Entry[]> => {
   const git = readGitEntries();
   const gitSlugs = new Set(git.map((e) => e.post.slug));
   const blob = (await blobEntries()).filter((e) => !gitSlugs.has(e.post.slug));
-  return [...git, ...blob];
+  return [...git, ...blob].filter((e) => !CONSOLIDATED_PAGES[`/blog/${e.post.slug}`]);
 });
 
 function toMeta(post: BlogPost): BlogPostMeta {

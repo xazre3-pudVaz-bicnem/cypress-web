@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "キーワード調査とは｜SEO対策の基礎・対策キーワードの選び方｜株式会社サイプレス",
   description:
@@ -118,19 +119,10 @@ const relatedLinks = [
   { href: "/seo/seo-audit", label: "SEO診断", desc: "キーワード設計の現状確認" },
   { href: "/meo", label: "MEO対策", desc: "Googleマップでのキーワード最適化" },
   { href: "/aio", label: "AIO対策", desc: "AI検索でのキーワード対策" },
-  { href: "/knowledge/keyword-research", label: "キーワード調査入門", desc: "初心者向けキーワード選定ガイド" },
-  { href: "/knowledge/keyword-research", label: "ロングテール戦略", desc: "競合の少ないキーワードを狙う" },
-  { href: "/knowledge/keyword-research", label: "検索意図の分類と分析", desc: "Know・Do・Go・Buyの理解" },
-  { href: "/knowledge/content-seo", label: "トピッククラスター戦略", desc: "テーマ別サイロ構造の作り方" },
-  { href: "/guide/keyword-research-basics", label: "キーワードマップの作り方", desc: "ページとキーワードの対応表設計" },
   { href: "/checklist/seo-basics", label: "SEOチェックリスト", desc: "キーワード設計の確認項目" },
   { href: "/faq/seo-basics", label: "SEO FAQ", desc: "キーワード調査のよくある質問集" },
-  { href: "/knowledge/keyword-research", label: "キーワード用語集", desc: "KD・サジェスト・共起語などを解説" },
-  { href: "/column/seo", label: "SEOコラム", desc: "キーワード調査の最新情報" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "サイプレスのSEO支援" },
-  { href: "/cases/service/seo", label: "SEO支援事例", desc: "キーワード戦略の成功事例" },
-  { href: "/seo/content-seo", label: "コンテンツマーケティング", desc: "キーワード設計から制作まで" },
-  { href: "/seo/content-seo", label: "コンテンツSEO詳細", desc: "キーワードを活かした記事設計" },
+  { href: "/cases/water-heater-seo", label: "給湯器サイトの事例", desc: "検索語ごとにページを分ける" },
 ];
 
 export default function KeywordResearchPage() {
@@ -151,7 +143,7 @@ export default function KeywordResearchPage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280", fontFamily: "var(--font-display)" }}>Keyword Research</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              キーワード調査
+              <Phrase>キーワード調査</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               キーワード調査とは、ターゲットユーザーがどのような言葉で検索しているかを調べ、SEO対策・コンテンツ制作の方針を決める作業です。どのキーワードを狙うかで、コンテンツSEOの成果は大きく変わります。
@@ -176,7 +168,7 @@ export default function KeywordResearchPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -205,7 +197,7 @@ export default function KeywordResearchPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Keyword Risks</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              キーワード調査なしのSEO施策が抱える4つのリスク
+              <Phrase>キーワード調査なしのSEO施策が抱える4つのリスク</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "24px", maxWidth: "900px" }}>
               {[
@@ -228,7 +220,7 @@ export default function KeywordResearchPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Keyword Types</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              キーワードの種類と選定基準
+              <Phrase>キーワードの種類と選定基準</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -257,7 +249,7 @@ export default function KeywordResearchPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Problems</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              キーワード調査でよくある課題と原因
+              <Phrase>キーワード調査でよくある課題と原因</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -289,7 +281,7 @@ export default function KeywordResearchPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別のキーワード調査活用ポイント
+              <Phrase>業種別のキーワード調査活用ポイント</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               業種によってユーザーの検索パターンとキーワード構造は大きく異なります。自社業種の特性に合ったキーワード戦略を理解することが効率的なSEO対策の近道です。
@@ -343,7 +335,7 @@ export default function KeywordResearchPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Step by Step</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              キーワード調査の具体的な作業手順
+              <Phrase>キーワード調査の具体的な作業手順</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -376,7 +368,7 @@ export default function KeywordResearchPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Strategy</p>
             <h2 className="font-black text-[26px] mb-6" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              トピッククラスター戦略
+              <Phrase>トピッククラスター戦略</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-8" style={{ color: "#374151" }}>
               キーワードを孤立させずに「テーマ群（クラスター）」として設計することで、サイト全体としての専門性をGoogleに示すことができます。ピラーページ（主要テーマ）とクラスターページ（関連テーマ）を内部リンクで結ぶサイロ構造がSEOの基本です。単独ページでの上位表示が難しいビッグキーワードも、クラスター全体の権威性が高まることで上位表示しやすくなります。
@@ -405,7 +397,7 @@ export default function KeywordResearchPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs & Metrics</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標（KPI）
+              <Phrase>成果を見るための指標（KPI）</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               キーワード調査と対策の成果は複数の指標を組み合わせて評価します。単一の指標だけで判断せず、流入・順位・CVの変化を総合的に見ることが重要です。

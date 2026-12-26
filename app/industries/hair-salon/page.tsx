@@ -7,6 +7,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
 import IndustryServiceLinks from "@/components/shared/IndustryServiceLinks";
 import RelatedPages from "@/components/shared/RelatedPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "美容室のMEO・Instagram集客支援｜株式会社サイプレス",
@@ -99,7 +100,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/cases/industry/beauty-salon", label: "美容室の成功事例", desc: "美容室・サロンのWeb集客成功事例" },
+  { href: "/cases/relaxation-salon-meo", label: "サロンの支援事例", desc: "開業の時期に整えた地図・検索・SNS" },
   { href: "/meo/beauty-salon-meo", label: "美容室のMEO対策", desc: "美容室専門のGoogleマップ対策" },
   { href: "/sns/instagram", label: "Instagram運用代行", desc: "美容室向けInstagram戦略" },
   { href: "/sns/photo-direction", label: "写真ディレクション", desc: "サロン向け撮影・写真戦略" },
@@ -110,7 +111,7 @@ const relatedLinks = [
   { href: "/area/tokyo", label: "東京都の集客支援", desc: "東京エリア全域対応" },
   { href: "/industries/nail-salon", label: "ネイルサロンのWeb集客", desc: "ネイル専門の集客支援" },
   { href: "/industries/beauty", label: "エステ・ネイル・まつエクの集客", desc: "美容サロン全般の集客支援" },
-  { href: "/knowledge/review-strategy", label: "口コミ獲得戦略", desc: "口コミを増やす方法" },
+  { href: "/column/review-acquisition-guide", label: "口コミを増やす方法", desc: "お願いする時機とQRコードの使い方" },
   { href: "/meo", label: "MEO対策とは", desc: "Googleマップ上位表示の基礎知識" },
   { href: "/seo/local-seo", label: "ローカルSEO対策", desc: "地域検索での集客強化" },
   { href: "/web-design", label: "Web制作サービス一覧", desc: "サービスメニュー全体" },
@@ -166,7 +167,7 @@ export default function HairSalonIndustryPage() {
               Hair Salon Marketing
             </p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(32px,5vw,56px)", color: "#333333", fontWeight: 900, lineHeight: 1.2, marginBottom: "24px" }}>
-              美容室・ヘアサロンの<br />MEO・Instagram集客
+              <Phrase>美容室・ヘアサロンの</Phrase><br /><Phrase>MEO・Instagram集客</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "16px" }}>
               美容室・ヘアサロンの集客はGoogleマップとInstagramの二本柱が最も効果的です。「○○駅 美容室」という検索でGoogleマップ上位に表示されることで来店意欲の高い新規顧客を獲得し、Instagramでスタイルを見せることでフォロワーを指名顧客に育てます。
@@ -198,7 +199,7 @@ export default function HairSalonIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Challenges</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "40px" }}>
-              美容室・ヘアサロンが抱える集客課題
+              <Phrase>美容室・ヘアサロンが抱える集客課題</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -226,7 +227,7 @@ export default function HairSalonIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>SEO Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              美容室・ヘアサロンのSEO・MEO戦略
+              <Phrase>美容室・ヘアサロンのSEO・MEO戦略</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -247,7 +248,7 @@ export default function HairSalonIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>MEO Tips</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              美容室・ヘアサロンのGoogleマップ活用術（MEO）
+              <Phrase>美容室・ヘアサロンのGoogleマップ活用術（MEO）</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -268,7 +269,7 @@ export default function HairSalonIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>SNS Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              美容室・ヘアサロンのSNS・コンテンツ戦略
+              <Phrase>美容室・ヘアサロンのSNS・コンテンツ戦略</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -289,7 +290,7 @@ export default function HairSalonIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Web Design</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              美容室の選ばれるWebサイトの作り方
+              <Phrase>美容室の選ばれるWebサイトの作り方</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -310,7 +311,7 @@ export default function HairSalonIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Implementation Steps</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "40px" }}>
-              美容室の集客フロー・実装ステップ
+              <Phrase>美容室の集客フロー・実装ステップ</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -382,7 +383,7 @@ export default function HairSalonIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>KPI Metrics</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "12px" }}>
-              成果を測るKPI
+              <Phrase>成果を測るKPI</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "40px" }}>
               美容室のWeb集客では、感覚ではなくデータで成果を判断することが改善を加速させます。以下の指標を定期的にモニタリングし、施策の優先度を調整します。
@@ -445,7 +446,7 @@ export default function HairSalonIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Why Cypress</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#FFFFFF", fontWeight: 800, marginBottom: "40px" }}>
-              サイプレスに依頼するメリット
+              <Phrase>サイプレスに依頼するメリット</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", maxWidth: "900px" }}>
               {[
@@ -480,7 +481,7 @@ export default function HairSalonIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>What We Do</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "40px" }}>
-              美容室・ヘアサロン向けにサイプレスができること
+              <Phrase>美容室・ヘアサロン向けにサイプレスができること</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", maxWidth: "900px" }}>
               {[

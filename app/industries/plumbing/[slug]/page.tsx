@@ -9,6 +9,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import { getIndustrySubPagesByIndustry, getIndustrySubPage } from "@/lib/data/industrySubPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 const INDUSTRY = "plumbing";
 const INDUSTRY_LABEL = "水道・設備工事業";
 const INDUSTRY_HREF = "/industries/plumbing";
@@ -47,7 +48,7 @@ export default async function IndustrySubPage({ params }: { params: Promise<{ sl
               {page.title}
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>{page.titleEn}</p>
-            <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(24px,3.5vw,42px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>{page.title}</h1>
+            <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(24px,3.5vw,42px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}><Phrase>{page.title}</Phrase></h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "680px" }}>{page.intro}</p>
           </div>
         </section>

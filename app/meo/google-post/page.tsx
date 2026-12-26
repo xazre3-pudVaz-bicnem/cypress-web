@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "Googleビジネスプロフィール最新情報投稿の書き方｜株式会社サイプレス",
   description:
@@ -264,7 +265,7 @@ const relatedLinks = [
   { href: "/area/nationwide", label: "大阪のMEO対策", desc: "大阪府内の地域集客" },
   { href: "/area/nationwide", label: "名古屋のMEO対策", desc: "名古屋エリアの地域集客" },
   { href: "/company/about-cypress", label: "サイプレスについて", desc: "会社概要・実績" },
-  { href: "/cases", label: "導入事例", desc: "MEO対策の成功事例" },
+  { href: "/cases/restaurant-gbp", label: "飲食店の支援事例", desc: "投稿と口コミの続け方" },
   { href: "/contact", label: "無料相談・お問い合わせ", desc: "まずはご相談から" },
 ];
 
@@ -291,7 +292,7 @@ export default function GooglePostPage() {
               className="text-[40px] md:text-[52px] font-black leading-tight tracking-tight mb-6"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              Googleビジネスプロフィール<br />最新情報投稿（Googleポスト）戦略
+              <Phrase>Googleビジネスプロフィール</Phrase><br /><Phrase>最新情報投稿（Googleポスト）戦略</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl" style={{ color: "#374151" }}>
               Google投稿はGoogleビジネスプロフィール（GBP）から直接Googleマップ・検索結果に
@@ -323,7 +324,7 @@ export default function GooglePostPage() {
               className="font-black text-[28px] mb-10"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-4">
               {[
@@ -353,7 +354,7 @@ export default function GooglePostPage() {
               className="font-black text-[28px] mb-8"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              Google投稿とは
+              <Phrase>Google投稿とは</Phrase>
             </h2>
             <div className="max-w-3xl space-y-5">
               <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
@@ -386,7 +387,7 @@ export default function GooglePostPage() {
               className="font-black text-[28px] mb-12"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div className="max-w-3xl">
               {issueItems.map((item, i) => (
@@ -397,7 +398,7 @@ export default function GooglePostPage() {
                       className="font-semibold text-[15px] mb-2"
                       style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
                     >
-                      {item.title}
+                      <Phrase>{item.title}</Phrase>
                     </h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
@@ -418,7 +419,7 @@ export default function GooglePostPage() {
               className="font-black text-[28px] mb-12"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              投稿の種類と使い方
+              <Phrase>投稿の種類と使い方</Phrase>
             </h2>
             <div className="max-w-3xl">
               {postTypes.map((item) => (
@@ -431,7 +432,7 @@ export default function GooglePostPage() {
                       className="font-semibold text-[15px] mb-2"
                       style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
                     >
-                      {item.title}
+                      <Phrase>{item.title}</Phrase>
                     </h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
@@ -452,7 +453,7 @@ export default function GooglePostPage() {
               className="font-black text-[28px] mb-12"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <div className="max-w-3xl">
               {industryItems.map((item, i) => (
@@ -465,7 +466,7 @@ export default function GooglePostPage() {
                       className="font-semibold text-[15px] mb-2"
                       style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
                     >
-                      {item.industry}
+                      <Phrase>{item.industry}</Phrase>
                     </h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.note}</p>
                   </div>
@@ -486,7 +487,7 @@ export default function GooglePostPage() {
               className="font-black text-[28px] mb-8"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              投稿がMEO順位に影響する理由
+              <Phrase>投稿がMEO順位に影響する理由</Phrase>
             </h2>
             <div className="max-w-3xl space-y-5">
               <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
@@ -513,7 +514,7 @@ export default function GooglePostPage() {
               className="font-black text-[28px] mb-12"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              実装・改善フロー
+              <Phrase>実装・改善フロー</Phrase>
             </h2>
             <div className="max-w-3xl">
               {flowItems.map((item, i) => (
@@ -524,7 +525,7 @@ export default function GooglePostPage() {
                       className="font-semibold text-[15px] mb-2"
                       style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
                     >
-                      {item.title}
+                      <Phrase>{item.title}</Phrase>
                     </h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
@@ -545,7 +546,7 @@ export default function GooglePostPage() {
               className="font-black text-[28px] mb-12"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <div className="max-w-3xl">
               {kpiItems.map((item, i) => (
@@ -556,7 +557,7 @@ export default function GooglePostPage() {
                       className="font-semibold text-[15px] mb-2"
                       style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
                     >
-                      {item.title}
+                      <Phrase>{item.title}</Phrase>
                     </h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
@@ -577,7 +578,7 @@ export default function GooglePostPage() {
               className="font-black text-[28px] mb-8"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              投稿文の書き方と効率化
+              <Phrase>投稿文の書き方と効率化</Phrase>
             </h2>
             <div className="max-w-3xl space-y-5">
               <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
@@ -602,7 +603,7 @@ export default function GooglePostPage() {
 
         <PageContactCTA
           heading="Google投稿の代行・運用管理はサイプレスへ"
-          body="週1回以上の定期投稿を継続することがMEO評価維持の鍵です。投稿代行・運用管理から投稿戦略の設計まで、サイプレスのMEO専門チームが貴社のGBPを継続的にサポートします。"
+          body="週1回以上の定期投稿を継続することがMEO評価維持の鍵です。投稿代行・運用管理から投稿戦略の設計まで、サイプレスが貴社のGBPを継続してお手伝いします。"
         />
       </main>
       <Footer />

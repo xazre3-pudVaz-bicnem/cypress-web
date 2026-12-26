@@ -6,6 +6,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "応募エントリー｜株式会社サイプレス採用情報",
   alternates: { canonical: "https://www.cypress-all.co.jp/recruit/entry" },
@@ -36,7 +37,7 @@ export default function Page() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Entry</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              応募エントリー
+              <Phrase>応募エントリー</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "640px" }}>
               株式会社サイプレスへの応募エントリーを受け付けています。まずはお問い合わせフォームから「採用エントリー」として送信してください。担当者より3営業日以内にご連絡します。
@@ -48,7 +49,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Process</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              選考フロー
+              <Phrase>選考フロー</Phrase>
             </h2>
             <div style={{ maxWidth: "640px" }}>
               {[

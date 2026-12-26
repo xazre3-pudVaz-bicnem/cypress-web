@@ -6,6 +6,7 @@ import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "AI活用マーケティングとは｜集客と業務効率化｜株式会社サイプレス",
@@ -191,7 +192,7 @@ export default function AiPage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280", fontFamily: "var(--font-display)" }}>AI Marketing</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              AI活用マーケティング
+              <Phrase>AI活用マーケティング</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               ChatGPT・Claude・Geminiなどの生成AIは、マーケティング業務を根本から変えるツールです。コンテンツ制作・SEO・チャットボット・業務自動化にAIを活用することで、限られたリソースで最大の成果を出せるようになります。
@@ -220,7 +221,7 @@ export default function AiPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Key Areas</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              AI活用マーケティングの主要領域
+              <Phrase>AI活用マーケティングの主要領域</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-12" style={{ color: "#374151" }}>
               コンテンツ制作・業務自動化・チャットボット・ワークフロー設計——AIが変革できる4つの主要領域に特化したサービスを提供します。
@@ -247,7 +248,7 @@ export default function AiPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Business Impact</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              AIマーケティングが変えるビジネスの5領域
+              <Phrase>AIマーケティングが変えるビジネスの5領域</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-12" style={{ color: "#374151" }}>
               生成AIはマーケティングのあらゆる領域に影響を与えています。以下の5つの領域で、AI活用による具体的なビジネス変革が起きています。
@@ -272,7 +273,7 @@ export default function AiPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>AI × SEO × AIO</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              AI時代のSEO・AIO統合戦略
+              <Phrase>AI時代のSEO・AIO統合戦略</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-12" style={{ color: "#374151" }}>
               従来のSEOにAI活用・AIO対策を統合することで、Google検索とAI検索の両方から集客できる強固な基盤を構築します。
@@ -293,7 +294,7 @@ export default function AiPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別AI活用事例
+              <Phrase>業種別AI活用事例</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-12" style={{ color: "#374151" }}>
               業種ごとにAI活用の有効な領域・具体的な活用方法が異なります。業種特性を踏まえた導入設計が重要です。
@@ -314,7 +315,7 @@ export default function AiPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "var(--v2-accent)", fontFamily: "var(--font-display)" }}>Our Capabilities</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#ffffff", fontFamily: "var(--font-serif)" }}>
-              サイプレスのAI活用支援でできること
+              <Phrase>サイプレスのAI活用支援でできること</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-12" style={{ color: "rgba(255,255,255,0.7)" }}>
               SEO・AIO・MEO・Web制作とAI活用を統合した支援を一社で提供します。
@@ -340,7 +341,7 @@ export default function AiPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Mistakes</p>
             <h2 className="font-black text-[26px] mb-12" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              AI活用でよくある失敗パターン
+              <Phrase>AI活用でよくある失敗パターン</Phrase>
             </h2>
             <div className="max-w-4xl">
               {aiMistakes.map((item, i) => (

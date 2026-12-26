@@ -8,10 +8,11 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "口コミ管理・返信戦略｜Googleマップ評価向上｜株式会社サイプレス",
   description:
-    "Google口コミ管理で平均評価を向上させる戦略を解説。口コミ獲得の仕組み構築・ネガティブ口コミへの返信・削除申請・月次管理フローまでMEO専門チームが徹底解説。",
+    "Google口コミ管理で平均評価を向上させる戦略を解説。口コミ獲得の仕組み構築・ネガティブ口コミへの返信・削除申請・月次管理の流れまで解説します。",
   keywords: ["口コミ管理", "口コミ返信", "Googleマップ口コミ", "口コミ対策", "Google評価向上", "Googleレビュー対策", "MEO口コミ"],
   openGraph: {
     title: "口コミ管理・返信戦略｜Googleマップ評価向上｜株式会社サイプレス",
@@ -296,7 +297,6 @@ const relatedLinks = [
   { href: "/services/sns", label: "SNS運用", desc: "MEOと連動したSNS集客" },
   { href: "/services/web-design", label: "ウェブサイト制作", desc: "GBPと連動するサイト構築" },
   { href: "/seo", label: "SEO対策", desc: "オーガニック検索からの集客" },
-  { href: "/seo/local-seo", label: "ローカルSEO", desc: "地域キーワードでの上位表示" },
   { href: "/aio", label: "AIO対策", desc: "AI検索への最適化" },
   { href: "/industries/restaurant", label: "飲食店の口コミ対策", desc: "飲食業種特化の返信戦略" },
   { href: "/industries/beauty", label: "美容室の口コミ対策", desc: "美容業種の口コミ管理" },
@@ -306,7 +306,7 @@ const relatedLinks = [
   { href: "/area/tokyo", label: "東京のMEO対策", desc: "東京都内の地域別対策" },
   { href: "/area/nationwide", label: "大阪のMEO対策", desc: "大阪府内の地域別対策" },
   { href: "/area/nationwide", label: "名古屋のMEO対策", desc: "名古屋市周辺の対策" },
-  { href: "/blog/google-review-strategy", label: "口コミ管理ガイド", desc: "詳細な解説記事" },
+  { href: "/column/review-acquisition-guide", label: "口コミの増やし方", desc: "決まりを守ったお願いの仕方" },
 ];
 
 export default function ReviewManagementPage() {
@@ -332,7 +332,7 @@ export default function ReviewManagementPage() {
               className="font-black text-[40px] md:text-[52px] leading-tight tracking-tight mb-6"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              口コミ管理・返信戦略
+              <Phrase>口コミ管理・返信戦略</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl" style={{ color: "#374151" }}>
               Googleマップの口コミはMEO順位と集客の両方に直接影響します。
@@ -364,7 +364,7 @@ export default function ReviewManagementPage() {
               className="font-black text-[28px] mb-10"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-4">
               {[
@@ -394,7 +394,7 @@ export default function ReviewManagementPage() {
               className="font-black text-[28px] mb-8"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              口コミがMEOに与える影響
+              <Phrase>口コミがMEOに与える影響</Phrase>
             </h2>
             <div className="max-w-3xl space-y-5">
               <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
@@ -429,7 +429,7 @@ export default function ReviewManagementPage() {
               className="font-black text-[28px] mb-12"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div className="max-w-3xl">
               {issueItems.map((item, i) => (
@@ -438,7 +438,7 @@ export default function ReviewManagementPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.title}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.title}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
                 </div>
@@ -458,7 +458,7 @@ export default function ReviewManagementPage() {
               className="font-black text-[28px] mb-12"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              口コミ対策の施策
+              <Phrase>口コミ対策の施策</Phrase>
             </h2>
             <div className="max-w-3xl">
               {reviewMeasures.map((item, i) => (
@@ -467,7 +467,7 @@ export default function ReviewManagementPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.title}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.title}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
                 </div>
@@ -487,7 +487,7 @@ export default function ReviewManagementPage() {
               className="font-black text-[28px] mb-12"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <div className="max-w-3xl">
               {industryItems.map((item, i) => (
@@ -496,7 +496,7 @@ export default function ReviewManagementPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.industry}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.industry}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.note}</p>
                   </div>
                 </div>
@@ -516,7 +516,7 @@ export default function ReviewManagementPage() {
               className="font-black text-[28px] mb-12"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              実装・改善フロー
+              <Phrase>実装・改善フロー</Phrase>
             </h2>
             <div className="max-w-3xl">
               {flowItems.map((item, i) => (
@@ -525,7 +525,7 @@ export default function ReviewManagementPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.title}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.title}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
                 </div>
@@ -545,7 +545,7 @@ export default function ReviewManagementPage() {
               className="font-black text-[28px] mb-12"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <div className="max-w-3xl">
               {kpiItems.map((item, i) => (
@@ -554,7 +554,7 @@ export default function ReviewManagementPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.label}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.label}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.desc}</p>
                   </div>
                 </div>
@@ -585,7 +585,7 @@ export default function ReviewManagementPage() {
                   className="font-black text-[26px] mb-6"
                   style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
                 >
-                  口コミ返信文の書き方
+                  <Phrase>口コミ返信文の書き方</Phrase>
                 </h2>
                 <div className="space-y-4">
                   <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
@@ -615,7 +615,7 @@ export default function ReviewManagementPage() {
 
         <PageContactCTA
           heading="口コミ管理・返信戦略のご相談はサイプレスへ"
-          body="口コミ獲得の仕組み化からネガティブ口コミへの対応まで、Googleマップの口コミ管理を専門チームがサポートします。現状の口コミ状況を無料で診断します。"
+          body="口コミ獲得の仕組み化からネガティブ口コミへの対応まで、Googleマップの口コミの管理をお手伝いします。現状の口コミ状況を無料で診断します。"
         />
       </main>
       <Footer />

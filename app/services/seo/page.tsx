@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "SEO対策サービス｜検索流入を問い合わせにつなげる｜株式会社サイプレス",
   description:
@@ -170,7 +171,7 @@ export default function ServicesSeoPage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>SEO Service</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              SEO対策サービス
+              <Phrase>SEO対策サービス</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               株式会社サイプレスのSEO対策サービスは、キーワード調査・コンテンツSEO・テクニカルSEO・内部SEO・ローカルSEOを一貫してご支援します。広告に頼らない継続的な検索流入を積み上げ、問い合わせ・売上につながる集客の土台を構築します。
@@ -200,7 +201,7 @@ export default function ServicesSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Overview</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-4">
               {[
@@ -225,7 +226,7 @@ export default function ServicesSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Service Details</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              SEO対策サービスの内容
+              <Phrase>SEO対策サービスの内容</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -255,7 +256,7 @@ export default function ServicesSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "var(--v2-accent)" }}>Why SEO Matters</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#ffffff", fontFamily: "var(--font-serif)" }}>
-              SEO対策をしないと続く4つの機会損失
+              <Phrase>SEO対策をしないと続く4つの機会損失</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-8 max-w-5xl">
               {[
@@ -279,7 +280,7 @@ export default function ServicesSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Issues</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] mb-10 max-w-2xl" style={{ color: "#374151" }}>
               SEO支援のご依頼前によくお聞きする課題とその背景をまとめました。当てはまる項目が多い場合は、現状診断からご相談ください。
@@ -315,7 +316,7 @@ export default function ServicesSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の支援ポイント
+              <Phrase>業種別の支援ポイント</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] mb-10 max-w-2xl" style={{ color: "#374151" }}>
               業種によって狙うキーワード・検索意図・競合環境は大きく異なります。各業種に特有のSEO戦略を以下にまとめました。
@@ -349,7 +350,7 @@ export default function ServicesSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Process</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              ご支援の流れ
+              <Phrase>ご支援の流れ</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] mb-10 max-w-2xl" style={{ color: "#374151" }}>
               無料相談から継続運用まで、10ステップで進めます。各ステップの目的と成果物を明確にしながら進行します。
@@ -385,7 +386,7 @@ export default function ServicesSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] mb-10 max-w-2xl" style={{ color: "#374151" }}>
               SEO対策の効果を正しく評価するために、以下のKPIを月次でモニタリングします。数値の変化を継続的に追うことで、施策の精度を高めていきます。
@@ -419,7 +420,7 @@ export default function ServicesSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Industries & Areas</p>
             <h2 className="font-black text-[26px] mb-8" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              対応業種・エリア
+              <Phrase>対応業種・エリア</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-x-16 gap-y-8 max-w-4xl">
               <div>

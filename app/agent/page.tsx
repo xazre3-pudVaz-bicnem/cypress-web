@@ -5,6 +5,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "販売代理店募集｜MEO・SEO対策・Web制作｜株式会社サイプレス",
@@ -201,7 +202,7 @@ export default function AgentPage() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "rgba(255,255,255,0.35)", fontSize: "11px", marginBottom: "16px" }}>Sales Agency</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(26px,4.5vw,50px)", color: "#ffffff", fontWeight: 700, lineHeight: 1.2, marginBottom: "28px" }}>
-              販売代理店募集
+              <Phrase>販売代理店募集</Phrase>
             </h1>
             <p style={{ fontSize: "18px", lineHeight: "1.9", color: "#ffffff", fontWeight: 700, maxWidth: "600px", marginBottom: "16px" }}>
               制作・保守・運用はすべてサイプレスが担当。<br />
@@ -219,7 +220,7 @@ export default function AgentPage() {
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Market Background</p>
               <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, lineHeight: 1.4, marginBottom: "28px" }}>
-                なぜ今、Web集客商材の代理店が有望なのか
+                <Phrase>なぜ今、Web集客商材の代理店が有望なのか</Phrase>
               </h2>
               <p style={{ fontSize: "15px", lineHeight: "2.0", color: "#374151", marginBottom: "18px" }}>
                 中小企業のデジタル化は急速に進んでいますが、「何から始めればいいかわからない」という経営者が大多数です。MEO対策・SEO対策・ホームページ制作などのWeb集客支援は、今まさに需要が急増している分野です。
@@ -246,7 +247,7 @@ export default function AgentPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Key Points</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              サイプレスの代理店プログラムが選ばれる理由
+              <Phrase>サイプレスの代理店プログラムの特徴</Phrase>
             </h2>
             <div className="grid md:grid-cols-3 gap-6">
               {[
@@ -281,7 +282,7 @@ export default function AgentPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Role Division</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              代理店様とサイプレスの役割分担
+              <Phrase>代理店様とサイプレスの役割分担</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-8" style={{ maxWidth: "820px" }}>
               <div>
@@ -326,7 +327,7 @@ export default function AgentPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>How to Sell</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              商材別の売り方・提案のポイント
+              <Phrase>商材別の売り方・提案のポイント</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
               {[
@@ -366,7 +367,7 @@ export default function AgentPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Products</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              提案できる商材ラインナップ
+              <Phrase>提案できる商材ラインナップ</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", marginBottom: "40px" }}>制作・保守・運用はすべてサイプレスが対応。代理店様は提案に集中できます。</p>
             <div className="grid md:grid-cols-3 gap-5">
@@ -404,7 +405,7 @@ export default function AgentPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "rgba(255,255,255,0.3)", fontSize: "11px", marginBottom: "14px" }}>Sample Talk</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              提案トーク例
+              <Phrase>提案トーク例</Phrase>
             </h2>
             <div style={{ maxWidth: "760px" }}>
               {[
@@ -441,7 +442,7 @@ export default function AgentPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Who It&apos;s For</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              代理店に向いている会社・向いていない会社
+              <Phrase>代理店に向いている会社・向いていない会社</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-8" style={{ maxWidth: "880px" }}>
               <div>
@@ -486,7 +487,7 @@ export default function AgentPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Target Customers</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              提案先の顧客例
+              <Phrase>提案先の顧客例</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", marginBottom: "36px" }}>Web集客に課題を持つ中小企業であれば、業種を問わず提案できます。</p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", maxWidth: "820px" }}>
@@ -515,7 +516,7 @@ export default function AgentPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Sales Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              顧客への商談フロー（提案から受注まで）
+              <Phrase>顧客への商談フロー（提案から受注まで）</Phrase>
             </h2>
             <div style={{ maxWidth: "680px" }}>
               {[
@@ -548,7 +549,7 @@ export default function AgentPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>After Contract</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "28px" }}>
-              受注後・契約後の流れ
+              <Phrase>受注後・契約後の流れ</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "2.0", color: "#374151", marginBottom: "28px" }}>
@@ -580,7 +581,7 @@ export default function AgentPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Compliance</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "28px" }}>
-              よくあるトラブルと防止策
+              <Phrase>よくあるトラブルと防止策</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "2.0", color: "#374151", marginBottom: "24px" }}>
@@ -615,7 +616,7 @@ export default function AgentPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Support</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              代理店様へのサポート体制
+              <Phrase>代理店様へのサポート体制</Phrase>
             </h2>
             <div className="grid md:grid-cols-3 gap-6">
               {[
@@ -638,7 +639,7 @@ export default function AgentPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>How to Apply</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              代理店申し込みの流れ
+              <Phrase>代理店申し込みの流れ</Phrase>
             </h2>
             <div style={{ maxWidth: "680px" }}>
               {[
@@ -669,7 +670,7 @@ export default function AgentPage() {
         <section style={{ background: "#ffffff", padding: "80px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Company Info</p>
-            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.5vw,28px)", color: "#333333", fontWeight: 700, marginBottom: "32px" }}>運営会社</h2>
+            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.5vw,28px)", color: "#333333", fontWeight: 700, marginBottom: "32px" }}><Phrase>運営会社</Phrase></h2>
             <div style={{ maxWidth: "680px" }}>
               {[
                 { label: "会社名", value: "株式会社サイプレス" },

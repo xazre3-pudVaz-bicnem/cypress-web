@@ -7,6 +7,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "リモートワーク制度｜株式会社サイプレスの働き方",
   alternates: { canonical: "https://www.cypress-all.co.jp/recruit/remote-work" },
@@ -44,7 +45,7 @@ export default function Page() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Remote Work</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              リモートワーク制度
+              <Phrase>リモートワーク制度</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "640px" }}>
               株式会社サイプレスはフルリモート・フルフレックスが基本です。場所を選ばず成果を出せる環境で、自分のペースでWeb集客の専門家として成長できます。
@@ -56,7 +57,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Work Style</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              サイプレスの働き方
+              <Phrase>サイプレスの働き方</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[

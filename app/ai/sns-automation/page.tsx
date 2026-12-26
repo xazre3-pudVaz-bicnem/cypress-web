@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "SNS投稿AI自動化｜投稿文の生成と運用の効率化｜株式会社サイプレス",
   description: "AIを使ったSNS投稿の自動化・効率化。Instagram・X・TikTokの投稿文・キャプション・ハッシュタグをChatGPT/Claude APIで自動生成し、Buffer/Zapier/Makeと連携して継続的な情報発信体制を構築する方法を解説。",
@@ -129,7 +130,6 @@ const relatedLinks = [
   { href: "/industries/real-estate", label: "不動産のAI活用", desc: "不動産業のSNS活用" },
   { href: "/knowledge/ai-business", label: "ChatGPTビジネス活用", desc: "具体的な活用事例" },
   { href: "/ai/prompt-design", label: "プロンプト設計ガイド", desc: "効果的なプロンプトの書き方" },
-  { href: "/column/seo", label: "SEOコラム", desc: "AI×マーケティングの最新情報" },
   { href: "/contact", label: "無料相談", desc: "SNS自動化のご相談" },
 ];
 
@@ -151,7 +151,7 @@ export default function Page() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>AI — SNS Automation</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(28px,4vw,48px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              SNS投稿AI自動化<br />Instagram・X・TikTokの投稿文を自動生成
+              <Phrase>SNS投稿AI自動化</Phrase><br /><Phrase>Instagram・X・TikTokの投稿文を自動生成</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               SNSは継続的な発信が最も重要ですが、毎回投稿文を考えるのは時間がかかります。AIを活用した投稿文・キャプション・ハッシュタグの自動生成と自動スケジューリングで、途切れない情報発信体制を構築します。
@@ -180,7 +180,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 className="font-black mb-10" style={{ fontSize: "clamp(20px,2.8vw,32px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div style={{ maxWidth: "680px", display: "flex", flexDirection: "column", gap: "0" }}>
               {[
@@ -205,7 +205,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "var(--v2-accent)" }}>Hidden Costs</p>
             <h2 className="font-black mb-10" style={{ fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontFamily: "var(--font-serif)" }}>
-              SNS自動化なしで起きる4つのコスト
+              <Phrase>SNS自動化なしで起きる4つのコスト</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "24px", maxWidth: "900px" }}>
               {[
@@ -228,7 +228,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Challenges</p>
             <h2 className="font-black mb-10" style={{ fontSize: "clamp(20px,2.8vw,32px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div style={{ maxWidth: "760px" }}>
               {[
@@ -292,7 +292,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Automatable Tasks</p>
             <h2 className="font-black mb-10" style={{ fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              自動化できるSNS業務
+              <Phrase>自動化できるSNS業務</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -320,7 +320,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black mb-10" style={{ fontSize: "clamp(20px,2.8vw,32px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", gap: "0" }}>
               {[
@@ -383,7 +383,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Implementation Flow</p>
             <h2 className="font-black mb-10" style={{ fontSize: "clamp(20px,2.8vw,32px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              導入・実装フロー
+              <Phrase>導入・実装フロー</Phrase>
             </h2>
             <div style={{ maxWidth: "760px" }}>
               {[
@@ -455,7 +455,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs & Metrics</p>
             <h2 className="font-black mb-10" style={{ fontSize: "clamp(20px,2.8vw,32px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <div style={{ maxWidth: "760px" }}>
               {[

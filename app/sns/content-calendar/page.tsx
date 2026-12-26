@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "コンテンツカレンダー作成｜SNS投稿の計画管理｜株式会社サイプレス",
   description: "SNS投稿を継続するためのコンテンツカレンダーの作り方。季節イベント・投稿カテゴリ・頻度・担当を事前に設計してSNS運用のネタ切れと投稿ムラを防ぎます。",
@@ -100,7 +101,7 @@ export default function Page() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px" }}>Content Calendar</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              コンテンツカレンダー｜SNS投稿を継続する仕組み
+              <Phrase>コンテンツカレンダー｜SNS投稿を継続する仕組み</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "640px" }}>
               SNS集客で最も重要なのは「継続」です。ネタ切れ・投稿ムラを防ぐためのコンテンツカレンダーを作成し、戦略的に計画された投稿を継続できる仕組みを構築します。
@@ -126,7 +127,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>WHAT YOU WILL LEARN</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "0" }}>
               {[
@@ -151,7 +152,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Risks Without Planning</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              コンテンツカレンダーなし運用の4つのリスク
+              <Phrase>コンテンツカレンダーなし運用の4つのリスク</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "24px", maxWidth: "900px" }}>
               {[
@@ -174,13 +175,13 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.2em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px", textAlign: "center" }}>HOW IT WORKS</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, textAlign: "center", marginBottom: "48px" }}>
-              コンテンツカレンダーの設計ステップ
+              <Phrase>コンテンツカレンダーの設計ステップ</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(280px,100%), 1fr))", gap: "32px" }}>
               {contentItems.map((item, i) => (
                 <div key={i} style={{ padding: "32px", background: "#f0f1f2", borderRadius: "4px", borderTop: "3px solid var(--v2-accent)" }}>
                   <p style={{ fontFamily: "var(--font-display)", color: "var(--v2-accent)", fontSize: "11px", letterSpacing: "0.2em", marginBottom: "10px" }}>STEP {String(i + 1).padStart(2, "0")}</p>
-                  <h3 style={{ fontFamily: "var(--font-serif)", fontSize: "17px", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>{item.title}</h3>
+                  <h3 style={{ fontFamily: "var(--font-serif)", fontSize: "17px", color: "#333333", fontWeight: 700, marginBottom: "12px" }}><Phrase>{item.title}</Phrase></h3>
                   <p style={{ fontSize: "14px", lineHeight: "1.85", color: "#374151" }}>{item.body}</p>
                 </div>
               ))}
@@ -193,7 +194,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>COMMON CHALLENGES</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "8px" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.8", marginBottom: "40px", maxWidth: "600px" }}>
               コンテンツカレンダーを導入しても運用が継続しない背景には、よくある共通の課題があります。原因を正確に把握して解決策を設計します。
@@ -229,7 +230,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>INDUSTRY INSIGHTS</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "8px" }}>
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.8", marginBottom: "40px", maxWidth: "600px" }}>
               コンテンツカレンダーの設計は業種ごとに異なる繁忙期・季節イベントを反映させることで、集客効果が最大化されます。
@@ -266,7 +267,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>IMPLEMENTATION FLOW</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "8px" }}>
-              実装・運用フロー
+              <Phrase>実装・運用フロー</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.8", marginBottom: "40px", maxWidth: "600px" }}>
               コンテンツカレンダーを構築し、安定した運用へ移行するための10ステップです。年間計画から始め、月次・週次に落とし込みます。
@@ -302,7 +303,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPI & METRICS</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "8px" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.8", marginBottom: "40px", maxWidth: "600px" }}>
               コンテンツカレンダー運用の成果を数値で確認するためのKPIです。月次で計測して翌月の計画改善に反映します。

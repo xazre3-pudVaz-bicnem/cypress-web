@@ -3,12 +3,13 @@
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
+import { Chunks } from "@/components/ui/Chunks";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
 const BUBBLES = [
-  { label: "Contact", title: "お問い合わせ", text: ["まずはお気軽に", "ご相談ください。"], href: "/contact", tone: "glass" },
-  { label: "Process", title: "ご支援の流れ", text: ["ご相談から運用までの", "進め方をご覧いただけます。"], href: "/process", tone: "glass" },
+  { label: "Contact", title: "お問い合わせ", text: [["まずは", "お気軽に"], ["ご相談ください。"]], href: "/contact", tone: "glass" },
+  { label: "Process", title: "ご支援の流れ", text: [["ご相談から", "運用までの"], ["進め方を", "ご覧いただけます。"]], href: "/process", tone: "glass" },
   { label: "Career", title: "採用情報", text: [], href: "/recruit", tone: "white" },
 ] as const;
 
@@ -71,8 +72,8 @@ export default function HomeContact() {
                   {b.text.length > 0 && (
                     <span className="mt-2 block text-[12px] font-semibold leading-[1.8]">
                       {b.text.map((t) => (
-                        <span key={t} className="md:block">
-                          {t}
+                        <span key={t[0]} className="md:block">
+                          <Chunks parts={t} />
                         </span>
                       ))}
                     </span>

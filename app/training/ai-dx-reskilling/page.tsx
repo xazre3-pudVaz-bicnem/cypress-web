@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 import SubsidyDisclaimer from "@/components/shared/SubsidyDisclaimer";
 import { REFERRAL_FLOW } from "@/lib/data/trainingPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 const BASE = "https://www.cypress-all.co.jp";
 const URL = `${BASE}/training/ai-dx-reskilling`;
@@ -187,7 +188,7 @@ export default function AiDxReskillingPage() {
               AI &amp; DX Reskilling
             </p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(24px,4.2vw,46px)", color: "#ffffff", fontWeight: 700, lineHeight: 1.25, marginBottom: "28px" }}>
-              AI・DXリスキリング研修の導入相談
+              <Phrase>AI・DXリスキリング研修の導入相談</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.95", color: "rgba(255,255,255,0.78)", maxWidth: "640px", marginBottom: "36px" }}>
               「生成AIを導入したが社員が使いこなせない」「DXを進めたいが何から手をつけるか分からない」。そうした課題に対応する法人向け研修を、実績ある提携研修会社へおつなぎします。人材開発支援助成金の活用を検討している企業からのご相談も承っています。
@@ -211,7 +212,7 @@ export default function AiDxReskillingPage() {
             <div style={{ maxWidth: "760px" }}>
               <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Background</p>
               <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, lineHeight: 1.35, marginBottom: "28px" }}>
-                AI・DX研修が必要とされる背景
+                <Phrase>AI・DX研修が必要とされる背景</Phrase>
               </h2>
               <p style={{ fontSize: "15px", lineHeight: "2.05", color: "#374151", marginBottom: "18px" }}>
                 生成AIの登場によって、文書作成・情報整理・アイデア出しといった業務の進め方が大きく変わりました。ツールを契約する企業は増えましたが、実際に使いこなせている社員は一部にとどまり、投資が成果に結びついていないという相談が目立ちます。
@@ -232,7 +233,7 @@ export default function AiDxReskillingPage() {
             <div style={{ maxWidth: "760px" }}>
               <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>What To Learn</p>
               <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, lineHeight: 1.35, marginBottom: "28px" }}>
-                中小企業がAI・DX研修で学ぶべき内容
+                <Phrase>中小企業がAI・DX研修で学ぶべき内容</Phrase>
               </h2>
               <p style={{ fontSize: "15px", lineHeight: "2.05", color: "#374151", marginBottom: "18px" }}>
                 最初に必要なのは、専門的なAIの理論ではなく「自社の業務のどこに使えるか」を判断できる力です。生成AIが得意なこと（下書き作成・要約・言い換え・発想の拡張）と苦手なこと（事実の正確性・最新情報・数値計算）を理解していれば、業務への当てはめは自然に進みます。
@@ -252,7 +253,7 @@ export default function AiDxReskillingPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Themes</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, lineHeight: 1.35, marginBottom: "18px" }}>
-              研修テーマ例
+              <Phrase>研修テーマ例</Phrase>
             </h2>
             <p style={{ fontSize: "14.5px", lineHeight: "2.0", color: "#374151", maxWidth: "720px", marginBottom: "44px" }}>
               以下は提携研修会社と相談できるテーマの例です。これらのテーマが必ず助成金の対象になるという意味ではありません。
@@ -273,7 +274,7 @@ export default function AiDxReskillingPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Audience</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              研修対象者
+              <Phrase>研修対象者</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-5" style={{ maxWidth: "880px" }}>
               {targets.map((item) => (
@@ -292,7 +293,7 @@ export default function AiDxReskillingPage() {
             <div style={{ maxWidth: "760px" }}>
               <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Before You Apply</p>
               <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, lineHeight: 1.35, marginBottom: "28px" }}>
-                人材開発支援助成金の活用を検討する場合の注意点
+                <Phrase>人材開発支援助成金の活用を検討する場合の注意点</Phrase>
               </h2>
               <p style={{ fontSize: "15px", lineHeight: "2.05", color: "#374151", marginBottom: "18px" }}>
                 AI・DXをテーマとする研修は、人材開発支援助成金の趣旨と重なる領域です。しかし、研修テーマがAI・DXであれば自動的に助成の対象になるわけではありません。訓練計画の内容、対象となる労働者、研修の実施形態、申請のタイミングなどが個別に確認されます。
@@ -313,7 +314,7 @@ export default function AiDxReskillingPage() {
             <div style={{ maxWidth: "760px" }}>
               <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "rgba(255,255,255,0.3)", fontSize: "11px", marginBottom: "14px" }}>Referral</p>
               <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#ffffff", fontWeight: 700, lineHeight: 1.35, marginBottom: "26px" }}>
-                提携研修会社の紹介について
+                <Phrase>提携研修会社の紹介について</Phrase>
               </h2>
               <p style={{ fontSize: "15px", lineHeight: "2.05", color: "rgba(255,255,255,0.75)", marginBottom: "18px" }}>
                 株式会社サイプレスは研修会社ではありません。ご相談内容をお伺いしたうえで、AI・DXのテーマに対応できる実績ある提携研修会社をご紹介します。研修の実施・契約・カリキュラム詳細の説明・受講証明等の発行は、提携研修会社が対応します。
@@ -337,7 +338,7 @@ export default function AiDxReskillingPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              相談から紹介までの流れ
+              <Phrase>相談から紹介までの流れ</Phrase>
             </h2>
             <div style={{ maxWidth: "760px" }}>
               {REFERRAL_FLOW.map((item) => (

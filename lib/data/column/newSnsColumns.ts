@@ -44,7 +44,7 @@ export const NEW_SNS_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/sns", label: "SNS運用サービスを見る", desc: "Instagram運用支援" },
       { href: "/meo", label: "MEO対策サービスを見る", desc: "Googleマップとの連動集客" },
-      { href: "/column/beauty-salon-meo-photo-review", label: "美容室のMEO対策を読む", desc: "Instagram×MEO連動" },
+      { href: "/meo/beauty-salon-meo", label: "美容室のMEO対策", desc: "写真・口コミ・予約の整え方" },
       { href: "/contact", label: "Instagram運用の無料相談をする", desc: "SNS集客の始め方" },
     ],
   },
@@ -64,7 +64,7 @@ export const NEW_SNS_COLUMNS: ColumnTopicPage[] = [
     sections: [
       {
         heading: "LINE公式アカウントが地域ビジネスに向いている理由",
-        body: "LINE公式アカウントが地域ビジネスに特に向いている理由は：①日本人の9割以上がLINEを使用しており、メールより高い開封率（LINE公式アカウントのメッセージ開封率は50〜60%が目安）、②スマートフォンからの操作が直感的で問い合わせ・予約が簡単、③メッセージ配信・クーポン・予約受付・チャットを1つのプラットフォームで完結できる、④既存顧客（友だち登録者）への再来店促進に有効です。新規集客よりもリピーター育成・既存顧客への情報発信に特に効果的なツールです。",
+        body: "LINE公式アカウントが地域ビジネスに特に向いている理由は：①普段の連絡にLINEを使っている方が多く、メールより気づいてもらいやすい、②スマートフォンからの操作が直感的で問い合わせ・予約が簡単、③メッセージ配信・クーポン・予約受付・チャットを1つのプラットフォームで完結できる、④既存顧客（友だち登録者）への再来店促進に有効です。新規集客よりもリピーター育成・既存顧客への情報発信に特に効果的なツールです。",
       },
       {
         heading: "友だちを増やすための施策",
@@ -91,7 +91,7 @@ export const NEW_SNS_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/sns", label: "SNS運用サービスを見る", desc: "LINE公式アカウント運用支援" },
       { href: "/meo", label: "MEO対策サービスを見る", desc: "Googleマップからの集客" },
-      { href: "/column/instagram-local-business-strategy", label: "Instagram地域集客を読む", desc: "Instagram×LINEの連動" },
+      { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
       { href: "/contact", label: "LINE公式アカウント運用の相談をする", desc: "SNS集客の始め方" },
     ],
   },
@@ -138,7 +138,7 @@ export const NEW_SNS_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/meo", label: "MEO対策サービスを見る", desc: "GBP最適化の専門支援" },
       { href: "/sns", label: "SNS運用サービスを見る", desc: "GBP運用含むSNS支援" },
-      { href: "/column/gbp-post-effective-use", label: "GBP投稿の活用方法を読む", desc: "GBP投稿の詳細" },
+      { href: "/meo/google-post", label: "Googleビジネスプロフィールの投稿", desc: "種類・頻度・文章の書き方" },
       { href: "/contact", label: "GBP運用の無料相談をする", desc: "MEO対策の始め方" },
     ],
   },
@@ -184,8 +184,8 @@ export const NEW_SNS_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/sns", label: "SNS運用サービスを見る", desc: "SNS戦略設計の支援" },
-      { href: "/column/instagram-local-business-strategy", label: "Instagram地域集客を読む", desc: "Instagram運用の詳細" },
-      { href: "/column/line-official-account-local-seo", label: "LINE公式アカウント活用を読む", desc: "LINE運用の詳細" },
+      { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
+      { href: "/knowledge/line-official", label: "LINE公式アカウントの使い方", desc: "友だち登録と配信の工夫" },
       { href: "/contact", label: "SNS運用の無料相談をする", desc: "戦略設計から支援" },
     ],
   },

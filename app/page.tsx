@@ -14,7 +14,9 @@ import HomeCompany from "@/components/home/HomeCompany";
 import HomeCareers from "@/components/home/HomeCareers";
 import HomeContact from "@/components/home/HomeContact";
 import Deferred from "@/components/ui/Deferred";
+import { phrases } from "@/components/ui/Phrase";
 import { CASES } from "@/lib/data/cases";
+import { OWN_CASES } from "@/lib/data/ownCases";
 import { getLatestColumnTopics } from "@/lib/data/column";
 import { getLatestNews } from "@/lib/data/news";
 import { HOME_FAQ } from "@/lib/data/homeFaq";
@@ -90,17 +92,6 @@ const homePageJsonLd = {
   ],
 };
 
-/** 事例ごとのイメージ画像（2026-10 刷新で作成した立体イラスト） */
-const CASE_IMAGES: Record<string, string> = {
-  "water-heater-seo": "/images/v2/case-water-heater.jpg",
-  "tatami-store-renewal": "/images/v2/case-tatami.jpg",
-  "relaxation-salon-meo": "/images/v2/case-salon.jpg",
-  "freight-jobs-seo": "/images/v2/case-freight.jpg",
-  "interior-corporate-site": "/images/v2/case-interior.jpg",
-  "restaurant-gbp": "/images/v2/case-restaurant.jpg",
-  "cleaning-meo-sns": "/images/v2/case-cleaning.jpg",
-};
-
 /** コラムのカテゴリごとのカード画像 */
 const COLUMN_IMAGES: Record<string, string> = {
   SEO: "/images/v2/svc-seo.jpg",
@@ -127,19 +118,21 @@ const BLOG_IMAGES: Record<string, string> = {
 export const revalidate = 3600;
 
 export default async function Home() {
-  const caseCards: CaseCard[] = [...CASES]
-    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
-    .map((c) => ({
-      slug: c.slug,
-      title: c.title,
-      industry: c.industry,
-      region: c.region,
-      services: c.services,
-      image: CASE_IMAGES[c.slug] ?? "/images/v2/case-interior.jpg",
-    }));
+  // 自社で運営しているサイト（実際の画面）を先に、名前を伏せたお客様の事例（イラスト）を後に並べる
+  const caseCards: CaseCard[] = [
+    ...OWN_CASES.map((c) => ({ ...c, image: c.imagePhone })),
+    ...[...CASES].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)),
+  ].map((c) => ({
+    slug: c.slug,
+    title: phrases(c.title),
+    industry: c.industry,
+    region: c.region,
+    services: c.services,
+    image: c.image,
+  }));
   const insights: InsightCard[] = getLatestColumnTopics(3).map((c) => ({
     href: `/column/${c.slug}`,
-    title: c.title,
+    title: phrases(c.title),
     date: c.updatedAt || c.publishedAt || "",
     tags: [c.category, c.primaryKeyword].filter((t): t is string => Boolean(t)),
     image: c.eyecatchImage ?? COLUMN_IMAGES[c.category] ?? "/images/v2/life-desk.jpg",
@@ -195,7 +188,7 @@ export default async function Home() {
           </Deferred>
           {/* 7. よくあるご質問 */}
           <Deferred size={800}>
-            <HomeFaq items={HOME_FAQ} />
+            <HomeFaq items={HOME_FAQ.map((f) => ({ q: phrases(f.q), a: f.a }))} />
           </Deferred>
           {/* 8. 会社情報 */}
           <Deferred size={1450}>

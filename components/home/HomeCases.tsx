@@ -6,10 +6,12 @@ import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import RevealLines from "@/components/motion/RevealLines";
 import ArrowLink from "@/components/ui/ArrowLink";
+import { Chunks } from "@/components/ui/Chunks";
 
 export interface CaseCard {
   slug: string;
-  title: string;
+  /** 文節に区切った題名（サーバー側の phrases() で作る。語の途中で折り返さないため） */
+  title: readonly string[];
   industry: string;
   region: string;
   services: string[];
@@ -97,7 +99,7 @@ export default function HomeCases({ cases }: { cases: CaseCard[] }) {
                       ))}
                     </span>
                     <h3 className="mt-3 text-[clamp(18px,1.55vw,22px)] font-bold leading-[1.4] transition-colors duration-300 group-hover:text-[var(--v2-blue)]">
-                      {c.title}
+                      <Chunks parts={c.title} />
                     </h3>
                     <p className="mt-2 text-[12px] font-medium text-[var(--v2-ink-sub)]">
                       {c.region}｜{c.industry}

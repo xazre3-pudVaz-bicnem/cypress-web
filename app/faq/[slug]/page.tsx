@@ -8,6 +8,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import { faqPages } from "@/lib/data/faqPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export async function generateStaticParams() {
   return faqPages.map((p) => ({ slug: p.slug }));
 }
@@ -67,7 +68,7 @@ export default async function FaqSlugPage({ params }: { params: Promise<{ slug: 
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>{page.titleEn}</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,48px)", color: "#333333", fontWeight: 700, lineHeight: 1.25 }}>
-              {page.title}
+              <Phrase>{page.title}</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "24px", maxWidth: "680px" }}>
               {page.intro}

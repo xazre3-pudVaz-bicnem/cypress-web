@@ -9,6 +9,7 @@ import RelatedPages from "@/components/shared/RelatedPages";
 import { checklistPages } from "@/lib/data/checklistPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "Webマーケティングチェックリスト｜施策の点検｜株式会社サイプレス",
   description:
@@ -56,11 +57,11 @@ export default function ChecklistPage() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Checklist</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3, marginBottom: "20px" }}>
-              Webマーケティング<br />チェックリスト
+              <Phrase>Webマーケティング</Phrase><br /><Phrase>チェックリスト</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "12px" }}>
               MEO対策・SEO対策・SNS運用・ホームページ公開・AIO対策の各場面で確認すべき項目をまとめたチェックリストです。
-              施策の漏れを防ぎ、確実に成果につなげてください。
+              やり残しが無いかを確かめるのに、お使いください。
             </p>
             <p style={{ fontSize: "14px", lineHeight: "1.9", color: "#374151", maxWidth: "640px" }}>
               チェックリストで自社の状況を把握し、優先的に取り組むべき施策を特定しましょう。
@@ -93,7 +94,7 @@ export default function ChecklistPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>All Checklists</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              チェックリスト一覧
+              <Phrase>チェックリスト一覧</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", gap: "1px", background: "#dde0e4" }}>
               {checklistPages.map((page) => {

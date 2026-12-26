@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "サイト構造設計とは｜SEOに強いWebサイトの情報設計｜株式会社サイプレス",
   description:
@@ -126,7 +127,7 @@ const relatedLinks = [
   { href: "/knowledge/internal-linking", label: "内部リンク設計ガイド", desc: "PageRank伝播の仕組み" },
   { href: "/seo/site-structure", label: "URL設計ガイド", desc: "SEOに強いURL命名規則" },
   { href: "/seo/site-structure", label: "パンくず実装ガイド", desc: "BreadcrumbList構造化データ" },
-  { href: "/cases/service/seo", label: "SEO改善事例", desc: "構造改善による順位向上の実績" },
+  { href: "/cases/katsushika-tatami", label: "サイトの整理の事例", desc: "約2,600ページを約130に" },
   { href: "/aio", label: "AIO対策", desc: "AI検索に対応したコンテンツ構造" },
   { href: "/services/seo", label: "無料SEO診断", desc: "サイト構造の問題点を無料で確認" },
 ];
@@ -149,7 +150,7 @@ export default function SiteStructurePage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280", fontFamily: "var(--font-display)" }}>Site Architecture</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サイト構造設計
+              <Phrase>サイト構造設計</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               サイト構造設計とは、WebサイトのURL階層・ナビゲーション・内部リンク・サイトマップを設計し、ユーザーとGooglebotの両方にとってわかりやすいサイトの「骨格」を作る作業です。情報アーキテクチャ（IA）とも呼ばれ、制作前に固めるべき最重要の設計要素のひとつです。
@@ -178,7 +179,7 @@ export default function SiteStructurePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-0">
               {[
@@ -204,7 +205,7 @@ export default function SiteStructurePage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Structure Risks</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              サイト構造が整っていないと起きる4つのSEO問題
+              <Phrase>サイト構造が整っていないと起きる4つのSEO問題</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "24px", maxWidth: "900px" }}>
               {[
@@ -227,7 +228,7 @@ export default function SiteStructurePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Issues</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               サイト構造の問題は、気づかないまま放置されることが多い課題です。以下のような状態に心当たりがある場合、構造設計の見直しが必要なサインです。
@@ -263,7 +264,7 @@ export default function SiteStructurePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Key Elements</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              SEOに強いサイト構造の設計要素
+              <Phrase>SEOに強いサイト構造の設計要素</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-x-16 gap-y-8 max-w-5xl">
               {[
@@ -288,7 +289,7 @@ export default function SiteStructurePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別のサイト構造パターン
+              <Phrase>業種別のサイト構造パターン</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               業種によって「ユーザーが何を検索するか」「どのページがコンバージョンになるか」が異なります。業種の特性に合わせた構造設計が重要です。
@@ -354,7 +355,7 @@ export default function SiteStructurePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Implementation Flow</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サイト構造設計から実装までのフロー
+              <Phrase>サイト構造設計から実装までのフロー</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               サイト構造設計は「なんとなく決める」ではなく、キーワード調査と情報設計を根拠に進めます。以下が標準的な設計から実装までのフローです。
@@ -390,7 +391,7 @@ export default function SiteStructurePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               サイト構造設計の改善効果は、以下のKPIで計測します。Google Search ConsoleとGoogle Analyticsを組み合わせて定期的にモニタリングします。
@@ -426,7 +427,7 @@ export default function SiteStructurePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Our Support</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サイプレスのサイト構造設計支援
+              <Phrase>サイプレスのサイト構造設計支援</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[

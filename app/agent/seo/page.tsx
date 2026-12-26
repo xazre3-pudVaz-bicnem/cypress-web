@@ -5,6 +5,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "SEO対策の販売代理店募集｜記事制作・運用支援｜株式会社サイプレス",
@@ -156,7 +157,7 @@ export default function AgentSeoPage() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "rgba(255,255,255,0.35)", fontSize: "11px", marginBottom: "16px" }}>SEO Agency</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(24px,4vw,48px)", color: "#ffffff", fontWeight: 700, lineHeight: 1.2, marginBottom: "24px" }}>
-              SEO対策の<br />販売代理店募集
+              <Phrase>SEO対策の</Phrase><br /><Phrase>販売代理店募集</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "rgba(255,255,255,0.8)", maxWidth: "580px" }}>
               内部SEO・コンテンツ制作・ブログ運用まで、サイプレスが全対応。<br />
@@ -170,7 +171,7 @@ export default function AgentSeoPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Why SEO</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              SEO対策が代理店商材として有効な理由
+              <Phrase>SEO対策が代理店商材として有効な理由</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -196,7 +197,7 @@ export default function AgentSeoPage() {
         <section style={{ background: "#f0f1f2", padding: "80px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              代理店様とサイプレスの役割分担
+              <Phrase>代理店様とサイプレスの役割分担</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-8" style={{ maxWidth: "820px" }}>
               <div>
@@ -226,7 +227,7 @@ export default function AgentSeoPage() {
         {/* 提案しやすい顧客 */}
         <section style={{ background: "#ffffff", padding: "80px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
-            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>提案しやすい顧客の特徴</h2>
+            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}><Phrase>提案しやすい顧客の特徴</Phrase></h2>
             <p style={{ fontSize: "14px", color: "#374151", marginBottom: "32px" }}>以下のような状況の中小企業は、SEO対策の必要性を感じており提案が受け入れられやすいです。</p>
             <div className="grid md:grid-cols-2 gap-5" style={{ maxWidth: "820px" }}>
               {[
@@ -251,7 +252,7 @@ export default function AgentSeoPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "rgba(255,255,255,0.3)", fontSize: "11px", marginBottom: "14px" }}>Ideal Partners</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,3vw,32px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              SEO対策代理店に向いている会社・個人
+              <Phrase>SEO対策代理店に向いている会社・個人</Phrase>
             </h2>
             <div className="grid md:grid-cols-3 gap-5">
               {[
@@ -276,7 +277,7 @@ export default function AgentSeoPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Sales Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              SEO対策代理店の販売フロー
+              <Phrase>SEO対策代理店の販売フロー</Phrase>
             </h2>
             <div style={{ maxWidth: "680px" }}>
               {[
@@ -305,7 +306,7 @@ export default function AgentSeoPage() {
         {/* 関連ページ */}
         <section style={{ background: "#f0f1f2", padding: "64px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
-            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "20px", fontWeight: 700, color: "#333333", marginBottom: "24px" }}>関連ページ</h2>
+            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "20px", fontWeight: 700, color: "#333333", marginBottom: "24px" }}><Phrase>関連ページ</Phrase></h2>
             <div className="grid md:grid-cols-3 gap-4">
               {[
                 { href: "/agent", label: "販売代理店募集トップ" },

@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "ローカルSEOとは｜地域検索対策とページ設計｜株式会社サイプレス",
   description:
@@ -138,7 +139,6 @@ const relatedLinks = [
   { href: "/industries/clinic", label: "クリニックのSEO対策", desc: "医療機関の地域集客SEO" },
   { href: "/industries/beauty", label: "美容室・サロンのSEO", desc: "美容業界のローカルSEO" },
   { href: "/industries/construction", label: "建設・リフォームのSEO", desc: "建設業の地域集客SEO" },
-  { href: "/knowledge/local-seo-guide", label: "ローカルSEO基礎", desc: "地域SEOの入門ガイド" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "サイプレスのSEO支援" },
   { href: "/seo/mobile-seo", label: "モバイルSEO", desc: "スマホ対応とCore Web Vitals" },
   { href: "/seo/seo-audit", label: "SEO監査・診断", desc: "現状の課題発見と改善計画" },
@@ -162,7 +162,7 @@ export default function LocalSeoPage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Local SEO</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              ローカルSEO
+              <Phrase>ローカルSEO</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               ローカルSEOとは、「葛飾区 Web制作」「東京 SEO対策」など地域名を含むキーワードでの検索上位表示を目指す施策です。地域密着型ビジネスにとって、エリアページの設計・地域特化コンテンツ・NAP情報の統一・LocalBusiness構造化データが重要な武器となります。
@@ -190,7 +190,7 @@ export default function LocalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -219,7 +219,7 @@ export default function LocalSeoPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Local SEO Risks</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              ローカルSEO未対応が地域ビジネスに与える4つの影響
+              <Phrase>ローカルSEO未対応が地域ビジネスに与える4つの影響</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "24px", maxWidth: "900px" }}>
               {[
@@ -242,7 +242,7 @@ export default function LocalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Problems</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] mb-10 max-w-2xl" style={{ color: "#374151" }}>
               ローカルSEOが機能していないサイトに共通して見られる問題パターンを整理しました。自社サイトに当てはまる項目がないか確認してください。
@@ -308,7 +308,7 @@ export default function LocalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] mb-10 max-w-2xl" style={{ color: "#374151" }}>
               ローカルSEOは業種によって設計のポイントが異なります。エリアページで伝えるべき情報・強調すべきコンテンツを業種ごとに整理しました。
@@ -409,7 +409,7 @@ export default function LocalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Key Tactics</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              ローカルSEOの主要施策
+              <Phrase>ローカルSEOの主要施策</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -440,7 +440,7 @@ export default function LocalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Implementation Flow</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              実装フロー
+              <Phrase>実装フロー</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] mb-10 max-w-2xl" style={{ color: "#374151" }}>
               ローカルSEO施策は順序が重要です。リサーチなしに大量のエリアページを作っても効果は得られません。以下の手順でシステマティックに進めます。
@@ -516,7 +516,7 @@ export default function LocalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] mb-10 max-w-2xl" style={{ color: "#374151" }}>
               ローカルSEOの効果は複数の指標を組み合わせて判断します。単一指標での評価は施策の方向性を誤る原因になります。
@@ -577,7 +577,7 @@ export default function LocalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Service Areas</p>
             <h2 className="font-black text-[26px] mb-6" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サイプレスのSEO対応エリア
+              <Phrase>サイプレスのSEO対応エリア</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] mb-8 max-w-2xl" style={{ color: "#374151" }}>
               サイプレスは東京都葛飾区を拠点に、東京・千葉・埼玉・神奈川のローカルSEO対策をリモートで支援しています。全国のビジネスにも対応しています。葛飾区・足立区・江戸川区・墨田区など東京東部エリアは特に実績が豊富です。

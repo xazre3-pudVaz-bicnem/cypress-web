@@ -4,6 +4,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "葛飾区の起業者向け販売パートナー制度｜Web集客｜株式会社サイプレス",
@@ -78,7 +79,7 @@ const faqItems = [
   },
   {
     q: "葛飾区外の事業者にも紹介できますか？",
-    a: "はい、全国対応可能です。葛飾区・東京都内が最も対応実績が豊富ですが、オンラインでのサービス提供のため、地域を問わず紹介いただけます。",
+    a: "はい、全国対応可能です。オンラインでのサービス提供のため、地域を問わず紹介いただけます。葛飾区とその周辺は、訪問での打ち合わせもできます。",
   },
   {
     q: "取次店と販売代理店の違いは何ですか？",
@@ -159,7 +160,7 @@ export default function Page() {
             </nav>
             <p style={S.label}>Katsushika — Startup Partner</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(26px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3, marginBottom: "20px" }}>
-              葛飾区で起業する方向け<br />販売パートナー制度
+              <Phrase>葛飾区で起業する方向け</Phrase><br /><Phrase>販売パートナー制度</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "12px" }}>
               創業初期の収益柱の一つとして、地域事業者にホームページ制作・SEO・MEO・AIOなどのWeb集客サービスを紹介できる制度です。
@@ -182,7 +183,7 @@ export default function Page() {
         <section style={{ background: "#ffffff", padding: "96px 0" }}>
           <div style={S.container}>
             <p style={S.label}>For Whom</p>
-            <h2 style={S.h2}>このパートナー制度が向いている方</h2>
+            <h2 style={S.h2}><Phrase>このパートナー制度が向いている方</Phrase></h2>
             <p style={S.body}>
               葛飾区での創業・起業を予定している方、または創業直後の方で、以下のいずれかに当てはまる場合に活動しやすい制度です。
             </p>
@@ -209,7 +210,7 @@ export default function Page() {
         <section style={{ background: "#f0f1f2", padding: "96px 0" }}>
           <div style={S.container}>
             <p style={S.label}>Local Market</p>
-            <h2 style={S.h2}>葛飾区でWeb集客ニーズのある業種</h2>
+            <h2 style={S.h2}><Phrase>葛飾区でWeb集客ニーズのある業種</Phrase></h2>
             <p style={S.body}>
               葛飾区は地域密着型の事業者が多く、Web集客の整備が追いついていない事業者が広く存在します。地域事業者との接点を活かしやすい商材です。
             </p>
@@ -239,7 +240,7 @@ export default function Page() {
         <section style={{ background: "#ffffff", padding: "96px 0" }}>
           <div style={S.container}>
             <p style={S.label}>Products</p>
-            <h2 style={S.h2}>紹介できるサイプレスの商材</h2>
+            <h2 style={S.h2}><Phrase>紹介できるサイプレスの商材</Phrase></h2>
             <p style={S.body}>地域事業者のニーズに応じた多様なWeb集客サービスを紹介できます。</p>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", gap: "20px", maxWidth: "900px" }}>
               {[
@@ -268,7 +269,7 @@ export default function Page() {
         <section style={{ background: "#f0f1f2", padding: "72px 0" }}>
           <div style={S.container}>
             <p style={S.label}>Referral Targets</p>
-            <h2 style={S.h2}>紹介先・提案先の例</h2>
+            <h2 style={S.h2}><Phrase>紹介先・提案先の例</Phrase></h2>
             <p style={S.body}>
               特別な営業ルートがなくても、身近なつながりから紹介活動を始めることができます。
             </p>
@@ -297,7 +298,7 @@ export default function Page() {
         <section style={{ background: "#ffffff", padding: "72px 0" }}>
           <div style={S.container}>
             <p style={S.label}>Reward</p>
-            <h2 style={S.h2}>報酬体系について</h2>
+            <h2 style={S.h2}><Phrase>報酬体系について</Phrase></h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "20px" }}>
               報酬体系の詳細は、ご参加いただく制度（取次店・販売代理店）や紹介案件の内容によって異なります。個別のご相談の中でご案内します。
             </p>
@@ -327,7 +328,7 @@ export default function Page() {
         <section style={{ background: "#f0f1f2", padding: "96px 0" }}>
           <div style={S.container}>
             <p style={S.label}>Partner Types</p>
-            <h2 style={S.h2}>代理店・取次店・紹介パートナーの違い</h2>
+            <h2 style={S.h2}><Phrase>代理店・取次店・紹介パートナーの違い</Phrase></h2>
             <p style={S.body}>
               パートナー制度にはいくつかの種類があります。活動スタイル・時間・専門性によって最適なモデルが変わります。
             </p>
@@ -369,7 +370,7 @@ export default function Page() {
         <section style={{ background: "#f0f1f2", padding: "96px 0" }}>
           <div style={S.container}>
             <p style={S.label}>How It Works</p>
-            <h2 style={S.h2}>パートナー活動・取次の流れ</h2>
+            <h2 style={S.h2}><Phrase>パートナー活動・取次の流れ</Phrase></h2>
             <div style={{ maxWidth: "800px" }}>
               {[
                 { n: "01", t: "お問い合わせ・制度説明", b: "まずはお問い合わせフォームからご連絡ください。パートナー制度の詳細・報酬体系・活動のルールについて個別にご説明します。" },
@@ -395,7 +396,7 @@ export default function Page() {
         <section style={{ background: "#ffffff", padding: "96px 0" }}>
           <div style={S.container}>
             <p style={S.label}>Why Trust</p>
-            <h2 style={S.h2}>安心して紹介できる理由</h2>
+            <h2 style={S.h2}><Phrase>安心して紹介できる理由</Phrase></h2>
             <p style={S.body}>専門知識がなくても、紹介しやすい環境を整えています。</p>
             <div style={{ maxWidth: "800px" }}>
               {[
@@ -421,7 +422,7 @@ export default function Page() {
         <section style={{ background: "#f0f1f2", padding: "72px 0" }}>
           <div style={S.container}>
             <p style={S.label}>NG Rules</p>
-            <h2 style={S.h2}>NG営業・使ってはいけない表現</h2>
+            <h2 style={S.h2}><Phrase>NG営業・使ってはいけない表現</Phrase></h2>
             <p style={S.body}>
               パートナー活動において絶対に使用してはいけない表現・禁止行為を明示します。これらはサイプレス・パートナー双方の信頼を守るために設けています。
             </p>
@@ -476,14 +477,14 @@ export default function Page() {
         <section style={{ background: "#ffffff", padding: "72px 0" }}>
           <div style={S.container}>
             <p style={S.label}>Related Pages</p>
-            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.5vw,28px)", color: "#333333", fontWeight: 700, marginBottom: "28px" }}>関連ページ</h2>
+            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.5vw,28px)", color: "#333333", fontWeight: 700, marginBottom: "28px" }}><Phrase>関連ページ</Phrase></h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(200px,100%), 1fr))", gap: "14px" }}>
               {[
                 { href: "/partner/local-sales-agent", label: "全国向け代理店・取次店募集", desc: "詳細な制度説明・全国対応" },
                 { href: "/partner/referral", label: "取次店（紹介パートナー）", desc: "最もシンプルな紹介制度" },
-                { href: "/area/tokyo/katsushika/start-business", label: "葛飾区で起業・創業する方へ", desc: "創業準備の総合ガイド" },
-                { href: "/area/tokyo/katsushika/startup-revenue-streams", label: "創業初期の収益柱を増やす方法", desc: "収益柱づくりの考え方" },
-                { href: "/area/tokyo/katsushika/startup-web-marketing", label: "葛飾区Web集客ガイド", desc: "ホームページ・SEO・MEO" },
+                { href: "/area/katsushika/start-business", label: "葛飾区で起業・開業する人の手引き", desc: "創業塾・融資・届出の順番" },
+                { href: "/partner/katsushika-startup", label: "葛飾区の販売パートナー制度", desc: "開業したばかりの方の、もう1つの収入" },
+                { href: "/area/katsushika/startup-web-marketing", label: "葛飾区で開業するときの集客の準備", desc: "いつ・何を・どの順番で" },
                 { href: "/services", label: "サービス一覧", desc: "支援メニューを一覧で見る" },
                 { href: "/web-design", label: "ホームページ制作", desc: "制作サービス詳細" },
                 { href: "/seo", label: "SEO対策", desc: "検索上位表示支援" },

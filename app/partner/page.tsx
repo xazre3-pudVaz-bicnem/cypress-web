@@ -3,6 +3,7 @@ import Link from "next/link";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "パートナー制度｜取次店・販売代理店・紹介パートナー募集｜株式会社サイプレス",
@@ -80,7 +81,7 @@ export default function Page() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Partner Programs</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(26px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3, marginBottom: "24px" }}>
-              パートナー制度
+              <Phrase>パートナー制度</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "16px" }}>
               株式会社サイプレスでは、ホームページ制作・SEO対策・MEO対策・AIO対策などのWeb集客サービスを地域事業者へ紹介できる複数のパートナー制度を用意しています。
@@ -95,7 +96,7 @@ export default function Page() {
         <section style={{ background: "#ffffff", padding: "96px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Programs</p>
-            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>パートナー制度の一覧</h2>
+            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}><Phrase>パートナー制度の一覧</Phrase></h2>
             <div style={{ display: "flex", flexDirection: "column", gap: "32px", maxWidth: "800px" }}>
               {programs.map((prog) => (
                 <Link key={prog.href} href={prog.href} style={{ display: "block", background: "#f0f1f2", border: "1px solid #dde0e4", borderRadius: "8px", padding: "32px 28px", textDecoration: "none" }}>

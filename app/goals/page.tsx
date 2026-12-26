@@ -9,6 +9,7 @@ import RelatedPages from "@/components/shared/RelatedPages";
 import { goalPages } from "@/lib/data/goalPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "目的別Web集客プラン｜問い合わせ増加・上位表示・口コミ獲得｜株式会社サイプレス",
   description:
@@ -64,7 +65,7 @@ export default function GoalsPage() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Goals</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3, marginBottom: "20px" }}>
-              目的からWeb集客の施策を選ぶ
+              <Phrase>目的からWeb集客の施策を選ぶ</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "12px" }}>
               達成したいビジネス目標から逆算して、必要な施策・ステップ・担当サービスをわかりやすくご説明します。
@@ -102,7 +103,7 @@ export default function GoalsPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>All Goals</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              目的別施策プラン一覧
+              <Phrase>目的別施策プラン一覧</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", gap: "1px", background: "#dde0e4" }}>
               {goalPages.map((page) => (
@@ -137,7 +138,7 @@ export default function GoalsPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>How It Works</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              目的別ページの使い方
+              <Phrase>目的別ページの使い方</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[

@@ -9,6 +9,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import { getIndustrySubPagesByIndustry, getIndustrySubPage } from "@/lib/data/industrySubPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 const INDUSTRY = "construction";
 const INDUSTRY_LABEL = "建設業・工務店";
 const INDUSTRY_HREF = "/industries/construction";
@@ -59,7 +60,7 @@ export default async function IndustrySubPage({ params }: { params: Promise<{ sl
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>{page.titleEn}</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(24px,3.5vw,42px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              {page.title}
+              <Phrase>{page.title}</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "680px" }}>
               {page.intro}
@@ -71,7 +72,7 @@ export default async function IndustrySubPage({ params }: { params: Promise<{ sl
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Our Approach</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,28px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              {INDUSTRY_LABEL}に特化した対策ポイント
+              <Phrase>{INDUSTRY_LABEL}に特化した対策ポイント</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", gap: "1px", background: "#dde0e4" }}>
               {page.points.map((pt) => (

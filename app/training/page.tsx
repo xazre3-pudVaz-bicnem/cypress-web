@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 import SubsidyDisclaimer from "@/components/shared/SubsidyDisclaimer";
 import { CYPRESS_SCOPE, REFERRAL_FLOW, TRAINING_THEMES } from "@/lib/data/trainingPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 const BASE = "https://www.cypress-all.co.jp";
 const URL = `${BASE}/training`;
@@ -231,7 +232,7 @@ export default function TrainingHubPage() {
               Corporate Training
             </p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(24px,4.2vw,46px)", color: "#ffffff", fontWeight: 700, lineHeight: 1.25, marginBottom: "28px" }}>
-              法人研修の導入相談
+              <Phrase>法人研修の導入相談</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.95", color: "rgba(255,255,255,0.78)", maxWidth: "660px", marginBottom: "36px" }}>
               AI研修・DX研修・Webマーケティング研修の導入を検討している企業向けの相談窓口です。株式会社サイプレスは研修会社ではなく、課題に合った実績ある提携研修会社をおつなぎする紹介窓口として対応します。人材開発支援助成金の活用を検討している企業からのご相談も承ります。
@@ -263,7 +264,7 @@ export default function TrainingHubPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Pages</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, marginBottom: "44px" }}>
-              目的から選ぶ
+              <Phrase>目的から選ぶ</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
               {PAGES.map((p) => (
@@ -295,7 +296,7 @@ export default function TrainingHubPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Themes</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, marginBottom: "18px" }}>
-              相談できる研修テーマ
+              <Phrase>相談できる研修テーマ</Phrase>
             </h2>
             <p style={{ fontSize: "14.5px", lineHeight: "2.0", color: "#374151", maxWidth: "720px", marginBottom: "44px" }}>
               以下は提携研修会社と相談できるテーマの例です。これらのテーマが必ず助成金の対象になるという意味ではありません。
@@ -316,7 +317,7 @@ export default function TrainingHubPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "rgba(255,255,255,0.3)", fontSize: "11px", marginBottom: "14px" }}>Our Position</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#ffffff", fontWeight: 700, lineHeight: 1.35, marginBottom: "24px" }}>
-              サイプレスは「紹介窓口」です
+              <Phrase>サイプレスは「紹介窓口」です</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "2.05", color: "rgba(255,255,255,0.75)", maxWidth: "760px", marginBottom: "48px" }}>
               研修の実施・契約・カリキュラム詳細の説明・受講証明等の発行は提携研修会社が対応します。助成金の申請手続き、計画届作成、支給申請、労働局対応は、申請企業自身または社労士等の専門家が行うものです。
@@ -349,7 +350,7 @@ export default function TrainingHubPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              相談から紹介までの流れ
+              <Phrase>相談から紹介までの流れ</Phrase>
             </h2>
             <div style={{ maxWidth: "760px" }}>
               {REFERRAL_FLOW.map((item) => (

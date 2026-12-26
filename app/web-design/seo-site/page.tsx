@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "SEO特化サイト制作｜検索流入を最大化するWebサイト設計｜株式会社サイプレス",
   description:
@@ -151,7 +152,7 @@ export default function SeoSitePage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>SEO-Focused Site</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              SEO特化サイト制作
+              <Phrase>SEO特化サイト制作</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               SEO特化サイトとは、検索エンジンからの流入を主な集客チャネルとして設計されたWebサイトです。キーワード設計・コンテンツ構造・Core Web Vitals・構造化データ・内部リンク設計が最優先で組み込まれたサイトを制作します。
@@ -176,7 +177,7 @@ export default function SeoSitePage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>SEO Risks</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              SEO未対応サイトが失い続ける4つのビジネス機会
+              <Phrase>SEO未対応サイトが失い続ける4つのビジネス機会</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "24px", maxWidth: "900px" }}>
               {[
@@ -199,7 +200,7 @@ export default function SeoSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-0">
               {[
@@ -225,7 +226,7 @@ export default function SeoSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Problems</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              SEO特化サイトでよくある課題と原因
+              <Phrase>SEO特化サイトでよくある課題と原因</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -288,7 +289,7 @@ export default function SeoSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別のSEO特化サイト設計ポイント
+              <Phrase>業種別のSEO特化サイト設計ポイント</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-x-16 gap-y-0 max-w-5xl">
               {[
@@ -320,7 +321,7 @@ export default function SeoSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Implementation Flow</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              SEO特化サイト制作・実装フロー
+              <Phrase>SEO特化サイト制作・実装フロー</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -353,7 +354,7 @@ export default function SeoSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための7つのSEO指標
+              <Phrase>成果を見るための7つのSEO指標</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -384,7 +385,7 @@ export default function SeoSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Design Strategy</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              SEO特化サイトの設計戦略
+              <Phrase>SEO特化サイトの設計戦略</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-x-16 gap-y-8 max-w-5xl">
               {[
@@ -409,7 +410,7 @@ export default function SeoSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Why It Matters</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              SEO特化サイト制作がなぜ重要か
+              <Phrase>SEO特化サイト制作がなぜ重要か</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -436,7 +437,7 @@ export default function SeoSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Why Cypress</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サイプレスのSEO特化サイト制作が選ばれる理由
+              <Phrase>サイプレスのSEO特化サイト制作の特徴</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-x-16 gap-y-0 max-w-5xl">
               {[
@@ -465,7 +466,7 @@ export default function SeoSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Plans</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              SEO特化サイト制作の3つのプラン
+              <Phrase>SEO特化サイト制作の3つのプラン</Phrase>
             </h2>
             <div className="grid md:grid-cols-3 gap-6 max-w-5xl mb-8">
               {[
@@ -494,7 +495,7 @@ export default function SeoSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Misconceptions</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              SEO特化サイトについてよくある誤解
+              <Phrase>SEO特化サイトについてよくある誤解</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[

@@ -6,6 +6,7 @@ import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "内部SEOとは｜タイトル・見出し・URL最適化の完全ガイド｜株式会社サイプレス",
@@ -200,17 +201,12 @@ const relatedLinks = [
   { href: "/seo/site-structure", label: "サイト構造設計", desc: "情報設計とURL設計" },
   { href: "/seo/seo-audit", label: "SEO診断", desc: "内部SEOの現状評価" },
   { href: "/seo/search-console", label: "サーチコンソール活用", desc: "内部SEO改善のデータ活用" },
-  { href: "/aio/structured-data", label: "AIO構造化データ", desc: "AI検索対応の情報設計" },
   { href: "/meo", label: "MEO対策", desc: "Googleマップ上位表示" },
-  { href: "/knowledge/seo-basics", label: "SEO基礎知識", desc: "初心者向けSEO完全ガイド" },
   { href: "/knowledge/meta-tags", label: "メタタグの設定方法", desc: "titleとdescriptionの書き方" },
-  { href: "/knowledge/seo-basics", label: "SEOランキング要因", desc: "Googleが評価する内部・外部の要素" },
   { href: "/knowledge/internal-linking", label: "内部リンク最適化", desc: "リンク設計とアンカーテキストの基本" },
-  { href: "/guide/how-to-choose-seo-company", label: "SEO会社の選び方", desc: "外注先選びのポイント" },
-  { href: "/guide/keyword-research-basics", label: "キーワード調査の基本", desc: "初心者向けキーワード選定ガイド" },
+  { href: "/column/how-to-choose-seo-company-guide", label: "SEO会社の選び方", desc: "比べ方と契約前の確認" },
   { href: "/checklist/seo-basics", label: "SEO基本チェックリスト", desc: "内部SEO確認項目一覧" },
   { href: "/faq/seo-basics", label: "SEOよくある質問", desc: "初心者向けSEO疑問集" },
-  { href: "/knowledge/technical-seo", label: "canonicalタグとは", desc: "正規化URLの仕組みと設定方法" },
   { href: "/glossary/schema-org", label: "構造化データ用語集", desc: "JSON-LD・Schema.orgの基本用語" },
   { href: "/solutions/seo-content", label: "SEOコンテンツ制作", desc: "内部SEO込みのコンテンツ支援" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "サイプレスのSEO支援" },
@@ -237,7 +233,7 @@ export default function InternalSeoPage() {
               On-Page SEO
             </p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              内部SEO対策
+              <Phrase>内部SEO対策</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               内部SEO（オンページSEO）とは、Webサイトの内部構造・HTML要素・コンテンツを最適化することで、検索エンジンによる評価を高める施策です。外部対策（被リンク）より先に整えるべき、すべてのSEOの土台です。
@@ -259,7 +255,7 @@ export default function InternalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 className="font-black text-[26px] mb-8" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <ul className="max-w-3xl space-y-0">
               {[
@@ -286,7 +282,7 @@ export default function InternalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Why It Matters</p>
             <h2 className="font-black text-[26px] mb-8" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              内部SEOが重要な理由
+              <Phrase>内部SEOが重要な理由</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-10 max-w-5xl">
               <div className="space-y-5">
@@ -314,7 +310,7 @@ export default function InternalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Elements</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              内部SEOの主要要素と最適化方法
+              <Phrase>内部SEOの主要要素と最適化方法</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-12" style={{ color: "#374151" }}>
               内部SEOには多数の最適化要素があります。重要度の高いものから優先的に対応することが効率的なSEO改善につながります。
@@ -340,7 +336,7 @@ export default function InternalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Problems</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               内部SEO対策が不十分なサイトに共通して見られる課題を整理しました。自社サイトに当てはまる項目がないか確認してください。
@@ -406,7 +402,7 @@ export default function InternalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Mistakes</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              内部SEOでよくある失敗
+              <Phrase>内部SEOでよくある失敗</Phrase>
             </h2>
             <div className="max-w-4xl">
               {[
@@ -449,7 +445,7 @@ export default function InternalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の内部SEO活用ポイント
+              <Phrase>業種別の内部SEO活用ポイント</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               業種によって内部SEOの優先施策は異なります。自社の業種に合った内部SEO改善から着手することが、費用対効果の高い改善につながります。
@@ -504,7 +500,7 @@ export default function InternalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Implementation Flow</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              内部SEO 実装・改善フロー
+              <Phrase>内部SEO 実装・改善フロー</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               内部SEO改善は優先度を明確にして進めることが重要です。以下のフローに沿って実施することで、最短で成果につながる改善を進められます。
@@ -580,7 +576,7 @@ export default function InternalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標（KPI）
+              <Phrase>成果を見るための指標（KPI）</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               内部SEO改善の効果を正しく評価するために、以下のKPIをSearch ConsoleとGA4で継続的に計測することを推奨します。
@@ -644,7 +640,7 @@ export default function InternalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Checklist</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              内部SEO チェックリスト（15項目）
+              <Phrase>内部SEO チェックリスト（15項目）</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-0 max-w-4xl">
               {[
@@ -678,7 +674,7 @@ export default function InternalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Our Support</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サイプレスの内部SEO支援内容
+              <Phrase>サイプレスの内部SEO支援内容</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-x-16 gap-y-8 max-w-5xl">
               {[

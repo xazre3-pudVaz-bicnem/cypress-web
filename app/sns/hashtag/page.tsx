@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "ハッシュタグ戦略｜地域・業種に合うタグの設計｜株式会社サイプレス",
   description: "InstagramとXのハッシュタグ戦略。ビッグ・ミドル・ニッチの3層設計・地域タグ・業種タグ・ブランドタグを組み合わせて新規フォロワーを効率的に獲得する方法を解説します。",
@@ -100,7 +101,7 @@ export default function Page() {
             </nav>
             <p style={{ fontFamily: "var(--font-serif)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px" }}>Hashtag Strategy</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              ハッシュタグ戦略｜InstagramとXで新規リーチを拡大する
+              <Phrase>ハッシュタグ戦略｜InstagramとXで新規リーチを拡大する</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "640px" }}>
               ハッシュタグはInstagramとXで新規ユーザーに投稿を発見してもらうための重要な仕組みです。業種・地域・ターゲット層に応じて最適なハッシュタグを選定・設計することで、フォロワー外へのリーチを大きく広げることができます。
@@ -126,7 +127,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>WHAT YOU WILL LEARN</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div style={{ display: "flex", flexDirection: "column", gap: "0" }}>
               {[
@@ -151,7 +152,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>COMMON PROBLEMS</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              ハッシュタグ運用でよくある課題と原因
+              <Phrase>ハッシュタグ運用でよくある課題と原因</Phrase>
             </h2>
             <div style={{ display: "flex", flexDirection: "column", gap: "0" }}>
               {[
@@ -213,7 +214,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>BY INDUSTRY</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              業種別ハッシュタグ活用ポイント
+              <Phrase>業種別ハッシュタグ活用ポイント</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(300px,100%), 1fr))", gap: "24px" }}>
               {[
@@ -273,7 +274,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>IMPLEMENTATION FLOW</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              ハッシュタグ戦略の実装・運用フロー
+              <Phrase>ハッシュタグ戦略の実装・運用フロー</Phrase>
             </h2>
             <div style={{ display: "flex", flexDirection: "column", gap: "0" }}>
               {[
@@ -305,7 +306,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPI METRICS</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              ハッシュタグ施策の成果を見るための指標
+              <Phrase>ハッシュタグ施策の成果を見るための指標</Phrase>
             </h2>
             <div style={{ display: "flex", flexDirection: "column", gap: "0" }}>
               {[
@@ -335,7 +336,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p style={{ fontFamily: "var(--font-serif)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Hashtag Mistakes</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              ハッシュタグ選定を間違えると起きる4つの問題
+              <Phrase>ハッシュタグ選定を間違えると起きる4つの問題</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "24px" }}>
               {[
@@ -358,12 +359,12 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>TAG STRUCTURE</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, textAlign: "center", marginBottom: "48px" }}>
-              効果的なハッシュタグの6つのカテゴリ
+              <Phrase>効果的なハッシュタグの6つのカテゴリ</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(280px,100%), 1fr))", gap: "32px" }}>
               {contentItems.map((item, i) => (
                 <div key={i} style={{ padding: "32px", background: "#f0f1f2", borderRadius: "4px", borderLeft: "3px solid var(--v2-accent)" }}>
-                  <h3 style={{ fontFamily: "var(--font-serif)", fontSize: "17px", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>{item.label}</h3>
+                  <h3 style={{ fontFamily: "var(--font-serif)", fontSize: "17px", color: "#333333", fontWeight: 700, marginBottom: "12px" }}><Phrase>{item.label}</Phrase></h3>
                   <p style={{ fontSize: "14px", lineHeight: "1.85", color: "#374151" }}>{item.body}</p>
                 </div>
               ))}
@@ -376,7 +377,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>TAG TIERS</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              ハッシュタグ3層の特性比較
+              <Phrase>ハッシュタグ3層の特性比較</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.85", marginBottom: "40px", maxWidth: "640px" }}>
               投稿数・競合性・滞在時間・ターゲット精度はタグの規模によって大きく異なります。3層を組み合わせることで「広く届ける」と「深く届ける」を同時に実現できます。
@@ -419,7 +420,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>PLATFORM DIFFERENCES</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              InstagramとXのハッシュタグ活用の違い
+              <Phrase>InstagramとXのハッシュタグ活用の違い</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.85", marginBottom: "40px", maxWidth: "640px" }}>
               プラットフォームによってハッシュタグの機能・使い方・最適な個数は大きく異なります。同じタグ戦略を両方に適用するのではなく、各プラットフォームの特性に合わせて設計することが集客効率を高めます。
@@ -470,7 +471,7 @@ export default function Page() {
           <div style={{ maxWidth: "56rem", margin: "0 auto", textAlign: "center" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "var(--v2-accent)" }}>FREE CONSULTATION</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,3vw,30px)", color: "#FFFFFF", fontWeight: 700, marginBottom: "16px" }}>
-              ハッシュタグ戦略の無料相談を受け付けています
+              <Phrase>ハッシュタグ戦略の無料相談を受け付けています</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "rgba(255,255,255,0.75)", lineHeight: "1.85", marginBottom: "32px", maxWidth: "480px", margin: "0 auto 32px" }}>
               現在の投稿タグを見せていただければ、業種・エリアに合った改善ポイントをお伝えします。まずはお気軽にご連絡ください。

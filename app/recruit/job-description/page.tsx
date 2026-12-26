@@ -6,6 +6,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "募集要項｜株式会社サイプレス採用情報",
   alternates: { canonical: "https://www.cypress-all.co.jp/recruit/job-description" },
@@ -36,7 +37,7 @@ export default function Page() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Job Description</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              募集要項
+              <Phrase>募集要項</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "640px" }}>
               株式会社サイプレスでは、Web集客・コンテンツ制作・Web開発に関わるメンバーを募集しています。
@@ -73,7 +74,7 @@ export default function Page() {
               ].map((job, ji) => (
                 <div key={ji} style={{ marginBottom: "64px" }}>
                   <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "18px", color: "#333333", fontWeight: 700, marginBottom: "24px", paddingBottom: "12px", borderBottom: "2px solid #333333" }}>
-                    {job.role}
+                    <Phrase>{job.role}</Phrase>
                   </h2>
                   <table style={{ width: "100%", fontSize: "14px", borderCollapse: "collapse" }}>
                     <tbody>
@@ -90,7 +91,7 @@ export default function Page() {
 
               <div>
                 <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "18px", color: "#333333", fontWeight: 700, marginBottom: "24px", paddingBottom: "12px", borderBottom: "2px solid #333333" }}>
-                  共通福利厚生・環境
+                  <Phrase>共通福利厚生・環境</Phrase>
                 </h2>
                 <table style={{ width: "100%", fontSize: "14px", borderCollapse: "collapse" }}>
                   <tbody>

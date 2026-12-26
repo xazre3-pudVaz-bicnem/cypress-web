@@ -5,8 +5,10 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
+import CasePicks from "@/components/cases/CasePicks";
 import RelatedPages from "@/components/shared/RelatedPages";
 import ServiceIndustryLinks from "@/components/shared/ServiceIndustryLinks";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "SEO対策とは｜検索上位表示の基礎から実践まで｜株式会社サイプレス",
@@ -327,15 +329,11 @@ const relatedLinks = [
   { href: "/seo/structured-data", label: "構造化データ", desc: "Schema.org・JSON-LD実装" },
   { href: "/meo", label: "MEO対策", desc: "Googleマップでの地域集客" },
   { href: "/aio", label: "AIO対策", desc: "ChatGPT・AI検索での引用" },
-  { href: "/column/seo", label: "SEOコラム", desc: "SEOの基礎知識・最新情報" },
-  { href: "/knowledge/seo-basics", label: "SEO基礎知識", desc: "初めてのSEO完全ガイド" },
-  { href: "/knowledge/keyword-research", label: "キーワード調査の方法", desc: "実践的なキーワード選定法" },
-  { href: "/guide/how-to-choose-seo-company", label: "SEO会社の選び方", desc: "外注先を選ぶポイント" },
+  { href: "/column/how-to-choose-seo-company-guide", label: "SEO会社の選び方", desc: "比べ方と契約前の確認" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "サイプレスのSEO支援内容" },
-  { href: "/cases/service/seo", label: "SEO対策の成功事例", desc: "業種別のSEO成功事例一覧" },
   { href: "/training/web-marketing-training", label: "Webマーケティング研修", desc: "SEOを社内で判断できる人材を育てる" },
   { href: "/training", label: "法人研修の導入相談", desc: "提携研修会社の紹介窓口" },
-  { href: "/cases", label: "成功事例一覧", desc: "Web集客の成功事例" },
+  { href: "/cases", label: "支援事例", desc: "自社とお客様のサイトの事例" },
 ];
 
 export default function SeoPage() {
@@ -359,7 +357,7 @@ export default function SeoPage() {
               Search Engine Optimization
             </p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              SEO対策とは
+              <Phrase>SEO対策とは</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-8" style={{ color: "#374151" }}>
               SEO対策（検索エンジン最適化）とは、GoogleやYahoo!などの検索エンジンで自社サイトを上位表示させ、継続的な自然検索流入を獲得するための施策です。広告費用なしに見込み顧客へリーチできる、最も費用対効果の高いWebマーケティング手法の一つです。
@@ -381,7 +379,7 @@ export default function SeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Contents</p>
             <h2 className="font-black text-[24px] mb-8" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="grid md:grid-cols-3 gap-4 max-w-4xl">
               {[
@@ -405,7 +403,7 @@ export default function SeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>The 5 Pillars</p>
             <h2 className="font-black text-[28px] md:text-[34px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              SEO対策の5つの領域
+              <Phrase>SEO対策の5つの領域</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-12" style={{ color: "#374151" }}>
               SEO対策は単一の施策ではなく、複数の領域を体系的に整備することで効果を発揮します。各領域が相互に作用し、サイト全体の検索評価を高めます。
@@ -419,7 +417,7 @@ export default function SeoPage() {
                   >
                     <span className="text-[12px] font-mono shrink-0 mt-1" style={{ color: "#9CA3AF" }}>{p.num}</span>
                     <div>
-                      <h3 className="font-bold text-[17px] mb-2 hover:underline" style={{ color: "#333333" }}>{p.title}</h3>
+                      <h3 className="font-bold text-[17px] mb-2 hover:underline" style={{ color: "#333333" }}><Phrase>{p.title}</Phrase></h3>
                       <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{p.body}</p>
                     </div>
                   </div>
@@ -434,7 +432,7 @@ export default function SeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Sub Pages</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              SEO専門ページ一覧
+              <Phrase>SEO専門ページ一覧</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-0 max-w-4xl">
               {subPages.map((p, i) => (
@@ -462,7 +460,7 @@ export default function SeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Challenges</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              こんな課題を抱えていませんか？
+              <Phrase>こんな課題を抱えていませんか？</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               SEO対策に取り組みたいと思いつつ、どこから手をつければいいかわからない方が多いです。以下のような課題に一つでも当てはまる場合は、SEO対策が集客改善の鍵になります。
@@ -487,7 +485,7 @@ export default function SeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#475569" }}>Why SEO Matters</p>
             <h2 className="font-black text-white text-[26px] md:text-[32px] mb-8" style={{ fontFamily: "var(--font-serif)" }}>
-              なぜSEO対策が重要なのか
+              <Phrase>なぜSEO対策が重要なのか</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-10 max-w-4xl">
               <div>
@@ -515,7 +513,7 @@ export default function SeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Our Services</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サイプレスのSEO支援内容
+              <Phrase>サイプレスのSEO支援内容</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-12" style={{ color: "#374151" }}>
               SEO対策は施策が多岐にわたるため、どこから手をつけるかが重要です。サイプレスでは現状診断から施策実施・月次改善まで一気通貫で対応し、ビジネス成果につながる施策を優先して実施します。
@@ -536,7 +534,7 @@ export default function SeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Industries</p>
             <h2 className="font-black text-[26px] mb-8" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別SEO対策のポイント
+              <Phrase>業種別SEO対策のポイント</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               業種によってターゲットキーワードの特徴・競合状況・コンテンツの設計方針が異なります。業種特有の検索行動を理解した上で施策を設計することで、集客の精度が大幅に向上します。
@@ -564,7 +562,7 @@ export default function SeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Flow</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              SEO対策の進め方（サイプレスの実施フロー）
+              <Phrase>SEO対策の進め方（サイプレスの実施フロー）</Phrase>
             </h2>
             <div className="max-w-3xl">
               {[
@@ -592,38 +590,12 @@ export default function SeoPage() {
         <ServiceIndustryLinks service="seo" serviceName="SEO対策" />
         <FaqSection items={faqItems} heading="SEO対策についてよくある質問" bgColor="#f0f1f2" />
 
-        {/* SEO成功事例 */}
-        <section style={{ background: "#f0f1f2", padding: "clamp(48px, 7vh, 80px) 0", borderTop: "1px solid #dde0e4" }}>
-          <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Success Cases</p>
-            <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              SEO対策の成功事例
-            </h2>
-            <p className="text-[14px] leading-[1.9] max-w-2xl mb-8" style={{ color: "#6B7280" }}>
-              飲食店・美容室・クリニック・工務店など、業種別のSEO対策成功事例を公開しています。
-            </p>
-            <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
-              {[
-                { label: "SEO対策の成功事例一覧", href: "/cases/service/seo" },
-                { label: "飲食店のSEO事例", href: "/cases/industry/restaurant" },
-                { label: "美容室のSEO事例", href: "/cases/industry/beauty-salon" },
-                { label: "整体・整骨院のSEO事例", href: "/cases/industry/relaxation" },
-                { label: "クリニック・医療のSEO事例", href: "/cases/industry/clinic" },
-                { label: "建設・リフォームのSEO事例", href: "/cases/industry/construction" },
-                { label: "不動産会社のSEO事例", href: "/cases/industry/real-estate" },
-                { label: "学習塾・スクールのSEO事例", href: "/cases/industry/school" },
-              ].map((l) => (
-                <Link key={l.href} href={l.href} style={{
-                  fontSize: "13px", color: "#374151", textDecoration: "none",
-                  padding: "8px 16px", border: "1px solid #dde0e4", background: "#FFFFFF",
-                  letterSpacing: "0.02em",
-                }}>
-                  {l.label} →
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
+        <CasePicks
+          heading="SEO対策の事例"
+          lead="似たページの整理、検索語ごとのページの分け方、出典のある記事の作り方を、公開中のサイトとお客様の事例で紹介しています。"
+          slugs={["katsushika-tatami","katsushika-kyuto","water-heater-seo"]}
+          bgColor="#ffffff"
+        />
 
         <RelatedPages links={relatedLinks} />
 

@@ -47,7 +47,7 @@ export const solutionPages: SolutionPage[] = [
       { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ上位表示" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示" },
       { href: "/solutions/local-complete", label: "地域集客完全パッケージ", desc: "MEO+SEO+SNSの統合" },
-      { href: "/guide/meo-vs-seo", label: "MEO vs SEO ガイド", desc: "違いと使い分け方" },
+      { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらから始めるか" },
     ],
   },
   {
@@ -120,8 +120,7 @@ export const solutionPages: SolutionPage[] = [
     related: [
       { href: "/services/seo", label: "SEO対策サービス", desc: "検索順位改善" },
       { href: "/seo/content-seo", label: "コンテンツSEO", desc: "記事SEO戦略" },
-      { href: "/guide/content-seo-basics", label: "コンテンツSEO入門", desc: "基礎ガイド" },
-      { href: "/column/seo-blog-writing-complete-guide", label: "コンテンツSEOコラム", desc: "評価される記事の書き方" },
+      { href: "/seo/seo-writing", label: "SEOライティング", desc: "検索意図に沿った書き方" },
     ],
   },
   {

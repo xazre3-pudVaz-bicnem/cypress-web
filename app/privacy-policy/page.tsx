@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import { Phrase } from "@/components/ui/Phrase";
 
 const BASE = "https://www.cypress-all.co.jp";
 const URL = `${BASE}/privacy-policy`;
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
   },
 };
 
-const LAST_UPDATED = "2026年7月10日";
+const LAST_UPDATED = "2026年12月26日";
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -68,7 +69,9 @@ const SECTIONS: Section[] = [
       "会社名・団体名",
       "メールアドレス",
       "電話番号（お客様が任意でご提供いただいた場合）",
+      "ホームページ・GoogleマップなどのURL（お客様が任意でご提供いただいた場合）",
       "お問い合わせ種別およびお問い合わせ内容",
+      "お問い合わせの直前にご覧になっていた、当社サイト内のページ",
       "ウェブサイトの閲覧履歴・アクセス解析により取得する情報（個人を特定しない形式）",
     ],
   },
@@ -178,7 +181,7 @@ export default function PrivacyPolicyPage() {
               className="font-black text-[#333333] leading-tight tracking-tight mb-5"
               style={{ fontSize: "clamp(26px, 3.6vw, 44px)" }}
             >
-              プライバシーポリシー
+              <Phrase>プライバシーポリシー</Phrase>
             </h1>
             <p className="text-[#374151] text-[15px] leading-[1.95] max-w-2xl">
               株式会社サイプレスは、お客様の個人情報を適切に保護することが事業活動の基本であると考え、個人情報の保護に関する法律その他の関係法令を遵守します。
@@ -194,7 +197,7 @@ export default function PrivacyPolicyPage() {
               {SECTIONS.map((sec) => (
                 <div key={sec.heading} className="py-9" style={{ borderTop: "1px solid #dde0e4" }}>
                   <h2 className="font-bold text-[17px] mb-5 leading-snug" style={{ color: "#333333" }}>
-                    {sec.heading}
+                    <Phrase>{sec.heading}</Phrase>
                   </h2>
                   {sec.paragraphs?.map((p) => (
                     <p key={p} className="text-[14px] leading-[2.0] mb-4" style={{ color: "#374151" }}>
@@ -225,7 +228,7 @@ export default function PrivacyPolicyPage() {
               {/* 事業者情報 */}
               <div className="py-9" style={{ borderTop: "1px solid #dde0e4" }}>
                 <h2 className="font-bold text-[17px] mb-6 leading-snug" style={{ color: "#333333" }}>
-                  12. 事業者情報・お問い合わせ窓口
+                  <Phrase>12. 事業者情報・お問い合わせ窓口</Phrase>
                 </h2>
                 <div>
                   {CONTACT_ROWS.map((row) => (

@@ -94,7 +94,7 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "東京のSEO対策支援" },
       { href: "/area/tokyo/seo", label: "東京都のSEO対策ページ", desc: "東京特化SEO" },
-      { href: "/guide/how-to-choose-seo-company", label: "SEO会社の選び方ガイド", desc: "詳細な選定ガイド" },
+      { href: "/column/how-to-choose-seo-company-guide", label: "SEO会社の選び方", desc: "比べ方と契約前の確認" },
       { href: "/contact", label: "東京のSEO対策を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -234,8 +234,7 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
       { href: "/company/about-cypress", label: "株式会社サイプレスについて", desc: "葛飾区の会社概要" },
       { href: "/contact", label: "東京東部エリアのWeb集客を相談する", desc: "無料相談はこちら" },
       { href: "/column/tateishi-meo-shukyaku", label: "立石の店舗集客ガイド", desc: "エリア別の集客戦略" },
-      { href: "/column/katsushika-yotsugi-meo-shukyaku", label: "四つ木・東四つ木の集客", desc: "エリア別の集客戦略" },
-      { href: "/column/katsushika-niijuku-okudo-meo", label: "新宿(にいじゅく)・奥戸の集客", desc: "エリア別の集客戦略" },
+      { href: "/column/aoto-takasago-ohanajaya-horikiri-meo", label: "葛飾区の小さな駅のお店の集客", desc: "青砥・高砂・堀切・四つ木・水元" },
     ],
   },
   {
@@ -278,7 +277,7 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/aio", label: "AIO対策サービスを見る", desc: "東京のAI検索対策支援" },
       { href: "/area/tokyo/aio", label: "東京都のAIO対策ページ", desc: "東京特化AIO" },
-      { href: "/column/what-is-aio-vs-seo", label: "AIOとSEOの違いを読む", desc: "AIO基礎知識" },
+      { href: "/aio/answer-engine-optimization", label: "AIO・AEO・GEO・LLMOの違い", desc: "言葉の意味と、見積もりの見方" },
       { href: "/contact", label: "東京のAIO対策を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -435,7 +434,7 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/sns", label: "SNS運用サービスを見る", desc: "東京のSNS運用代行" },
-      { href: "/column/instagram-local-business-strategy", label: "Instagram地域ビジネス戦略を読む", desc: "Instagram集客の実践" },
+      { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
       { href: "/column/sns-strategy-for-sme", label: "中小企業SNS戦略を読む", desc: "SNS全般の戦略" },
       { href: "/contact", label: "東京のSNS集客を相談する", desc: "無料相談はこちら" },
     ],

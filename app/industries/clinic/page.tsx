@@ -7,6 +7,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
 import IndustryServiceLinks from "@/components/shared/IndustryServiceLinks";
 import RelatedPages from "@/components/shared/RelatedPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "クリニック・整骨院のMEO対策・Web集客支援｜株式会社サイプレス",
@@ -99,7 +100,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/cases/industry/clinic", label: "クリニックの成功事例", desc: "医療機関のWeb集客成功事例" },
+  { href: "/cases", label: "支援事例", desc: "自社とお客様のサイトの事例" },
   { href: "/meo", label: "MEO対策とは", desc: "Googleマップ上位表示の基礎知識" },
   { href: "/meo/clinic-meo", label: "医療クリニックのMEO対策", desc: "Googleマップ上位表示で新患獲得" },
   { href: "/seo/local-seo", label: "ローカルSEO対策", desc: "地域検索での集客強化" },
@@ -107,13 +108,12 @@ const relatedLinks = [
   { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示で新患獲得" },
   { href: "/web-design/corporate-site", label: "コーポレートサイト制作", desc: "クリニック向けホームページ制作" },
   { href: "/seo/structured-data", label: "構造化データ実装", desc: "Schema.orgで検索リッチ表示" },
-  { href: "/aio/organization-data", label: "AIO・組織情報最適化", desc: "AI検索からの引用を増やす" },
+  { href: "/aio/entity-optimization", label: "会社情報のそろえ方", desc: "AIと検索に正しく紹介されるために" },
   { href: "/seo", label: "SEO対策", desc: "検索からの集客の支援内容" },
   { href: "/area/tokyo", label: "東京都の集客支援", desc: "東京エリア全域対応" },
   { href: "/area/katsushika", label: "葛飾区の集客支援", desc: "葛飾区エリア対応" },
   { href: "/industries/osteopathic", label: "整骨院・接骨院の集客", desc: "整骨院のWebマーケティング" },
   { href: "/knowledge/eeat", label: "E-E-A-Tとは", desc: "Googleが重視する信頼性の指標" },
-  { href: "/knowledge/local-seo-guide", label: "ローカルSEOガイド", desc: "地域密着集客の完全ガイド" },
   { href: "/industries/restaurant", label: "飲食店の集客", desc: "飲食店のWebマーケティング" },
   { href: "/industries/hair-salon", label: "美容室の集客", desc: "ヘアサロンの集客支援" },
   { href: "/web-design", label: "ホームページ制作", desc: "クリニック向けサイト制作" },
@@ -166,7 +166,7 @@ export default function ClinicIndustryPage() {
               Medical Clinic
             </p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(32px,5vw,56px)", color: "#333333", fontWeight: 900, lineHeight: 1.2, marginBottom: "24px" }}>
-              クリニック・整骨院の<br />MEO対策・Web集客
+              <Phrase>クリニック・整骨院の</Phrase><br /><Phrase>MEO対策・Web集客</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "16px" }}>
               医療機関のWeb集客は、患者が安心して受診を決断できる信頼構築が最優先です。「○○区 内科」「○○駅 歯科」という地域密着の検索でGoogleマップに表示され、ホームページで診療内容・院内の雰囲気・医師のプロフィールを伝えることが新患獲得の基本です。
@@ -201,7 +201,7 @@ export default function ClinicIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Challenges</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "40px" }}>
-              クリニック・整骨院が抱える集客課題
+              <Phrase>クリニック・整骨院が抱える集客課題</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -229,7 +229,7 @@ export default function ClinicIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>SEO Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              クリニック・整骨院のSEO・MEO戦略
+              <Phrase>クリニック・整骨院のSEO・MEO戦略</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -253,7 +253,7 @@ export default function ClinicIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>MEO Tips</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              クリニック・整骨院のGoogleマップ活用術（MEO）
+              <Phrase>クリニック・整骨院のGoogleマップ活用術（MEO）</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -274,7 +274,7 @@ export default function ClinicIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Content Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              クリニック・整骨院のSNS・コンテンツ戦略
+              <Phrase>クリニック・整骨院のSNS・コンテンツ戦略</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -295,7 +295,7 @@ export default function ClinicIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>What We Do</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#FFFFFF", fontWeight: 800, marginBottom: "40px" }}>
-              クリニック・整骨院向けにサイプレスができること
+              <Phrase>クリニック・整骨院向けにサイプレスができること</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", maxWidth: "900px" }}>
               {[
@@ -321,7 +321,7 @@ export default function ClinicIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Web Design</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              クリニック・整骨院の選ばれるWebサイトの作り方
+              <Phrase>クリニック・整骨院の選ばれるWebサイトの作り方</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -342,7 +342,7 @@ export default function ClinicIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Implementation Steps</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "12px" }}>
-              クリニック・整骨院の集客フロー・実装ステップ
+              <Phrase>クリニック・整骨院の集客フロー・実装ステップ</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               医療機関のWeb集客は、土台づくりから運用改善まで段階的に実装することで効果が積み上がります。GBP設定（医療カテゴリの正確な選択）から始まり、医療広告審査への対応・ホームページSEO・診療科別ランディングページ・予約システム連携・口コミ獲得・コンテンツSEOまで、以下の順序で取り組むことで無駄なく新患獲得の仕組みを構築できます。
@@ -377,7 +377,7 @@ export default function ClinicIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>KPI Metrics</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "12px" }}>
-              成果を測るKPI
+              <Phrase>成果を測るKPI</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "16px" }}>
               クリニック・整骨院のWeb集客では、GBPからの問い合わせ・電話数・WEB予約数・診療科別キーワード順位・口コミ評価と件数・新患数・再診率・ページセッション数を月次でモニタリングすることで、施策の効果を定量的に把握し改善につなげます。
@@ -418,7 +418,7 @@ export default function ClinicIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>By Specialty</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "16px" }}>
-              診療科別・業態別の集客特性
+              <Phrase>診療科別・業態別の集客特性</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               内科・歯科・整形外科・皮膚科・眼科・整骨院・鍼灸院それぞれで、患者の検索行動・有効な施策・注意すべき規制が異なります。診療科の特性に合わせた設計が集患効果を最大化します。
@@ -464,7 +464,7 @@ export default function ClinicIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Why Cypress</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#FFFFFF", fontWeight: 800, marginBottom: "48px" }}>
-              サイプレスに依頼するメリット
+              <Phrase>サイプレスに依頼するメリット</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "32px", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", maxWidth: "960px" }}>
               {[
@@ -480,8 +480,8 @@ export default function ClinicIndustryPage() {
                 },
                 {
                   n: "03",
-                  t: "地域密着の集客ノウハウと東京エリアの対応実績",
-                  b: "葛飾区・足立区・江戸川区など東京東部エリアを中心に、地域密着型クリニックの集客支援を行ってきた経験があります。地域特性に合わせたキーワード設計と、地域顧客に響くコンテンツ制作が強みです。",
+                  t: "葛飾区から、東京東部の地域に合わせた設計",
+                  b: "葛飾区亀有に事務所があり、葛飾区・足立区・江戸川区など東京東部は訪問でも打ち合わせができます。駅や町の名前での探され方に合わせたキーワードの設計と、地域の方に伝わるページづくりをします。",
                 },
                 {
                   n: "04",
@@ -504,7 +504,7 @@ export default function ClinicIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Checklist</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "16px" }}>
-              クリニック・整骨院のWeb集客チェックリスト
+              <Phrase>クリニック・整骨院のWeb集客チェックリスト</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "16px" }}>
               以下の項目を自院のWebマーケティングと照らし合わせて、未対応の施策を特定してください。対応できていない項目が多いほど、改善による集患増加のポテンシャルがあります。

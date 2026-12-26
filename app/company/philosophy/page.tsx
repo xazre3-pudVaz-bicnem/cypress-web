@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "経営理念・ミッション・ビジョン・バリュー | 株式会社サイプレス",
   description: "株式会社サイプレスの経営理念。ミッション「地域企業が、正しく選ばれる仕組みをつくる」、ビジョン、バリュー、行動指針10条を詳しくご紹介します。",
@@ -232,7 +233,7 @@ export default function PhilosophyPage() {
               className="font-black leading-tight tracking-tight mb-8"
               style={{ fontSize: "clamp(32px, 4.5vw, 56px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              経営理念
+              <Phrase>経営理念</Phrase>
             </h1>
             <p className="text-[15px] leading-[1.9] max-w-2xl" style={{ color: "#374151" }}>
               私たちが何のために存在し、どこを目指し、どのように行動するか。サイプレスの根幹となる考え方をお伝えします。
@@ -250,7 +251,7 @@ export default function PhilosophyPage() {
               className="font-black leading-tight tracking-tight mb-10"
               style={{ fontSize: "clamp(22px, 2.8vw, 34px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-0">
               {[
@@ -295,7 +296,7 @@ export default function PhilosophyPage() {
                 className="font-black leading-[1.15] tracking-tight mb-10"
                 style={{ fontSize: "clamp(30px, 4.5vw, 58px)", color: "#FFFFFF", fontFamily: "var(--font-serif)" }}
               >
-                地域企業が、<br />正しく選ばれる<br />仕組みをつくる。
+                <Phrase>地域企業が、</Phrase><br /><Phrase>正しく選ばれる</Phrase><br /><Phrase>仕組みをつくる。</Phrase>
               </h2>
               <p className="text-[16px] leading-[1.9]" style={{ color: "#94A3B8" }}>
                 素晴らしいサービス・技術・想いを持ちながら、Webやデジタルマーケティングの壁に阻まれ、本来届くべき顧客に届いていない中小企業・地域ビジネスのために、集客の仕組みを根本から変えます。
@@ -315,7 +316,7 @@ export default function PhilosophyPage() {
                 className="font-black leading-tight tracking-tight mb-8"
                 style={{ fontSize: "clamp(24px, 3vw, 40px)", color: "#333333", fontFamily: "var(--font-serif)" }}
               >
-                地域企業が、正しく選ばれる仕組みをつくる。
+                <Phrase>地域企業が、正しく選ばれる仕組みをつくる。</Phrase>
               </h2>
               <div className="space-y-4 text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
                 <p>
@@ -343,7 +344,7 @@ export default function PhilosophyPage() {
                 className="font-black leading-tight tracking-tight mb-8"
                 style={{ fontSize: "clamp(24px, 3vw, 40px)", color: "#333333", fontFamily: "var(--font-serif)" }}
               >
-                AIとWebの力で、地域経済を再生する。
+                <Phrase>AIとWebの力で、地域経済を再生する。</Phrase>
               </h2>
               <div className="space-y-4 text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
                 <p>
@@ -370,7 +371,7 @@ export default function PhilosophyPage() {
               className="font-black leading-tight tracking-tight mb-4"
               style={{ fontSize: "clamp(24px, 3vw, 40px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              7つのバリュー
+              <Phrase>7つのバリュー</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-12" style={{ color: "#374151" }}>
               私たちが日々の仕事において判断基準としている7つの価値観です。どれも独立した美徳ではなく、相互に支え合うことで機能します。
@@ -384,7 +385,7 @@ export default function PhilosophyPage() {
                 >
                   <span className="text-[12px] font-mono shrink-0 mt-1" style={{ color: "#9CA3AF" }}>{v.num}</span>
                   <div>
-                    <h3 className="font-black text-[17px] mb-3" style={{ color: "#333333" }}>{v.title}</h3>
+                    <h3 className="font-black text-[17px] mb-3" style={{ color: "#333333" }}><Phrase>{v.title}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{v.body}</p>
                   </div>
                 </div>
@@ -404,7 +405,7 @@ export default function PhilosophyPage() {
               className="font-black leading-tight tracking-tight mb-4"
               style={{ fontSize: "clamp(24px, 3vw, 40px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              行動指針10条
+              <Phrase>行動指針10条</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-12" style={{ color: "#374151" }}>
               バリューを日々の行動に落とし込んだ10の指針です。すべての業務・判断・コミュニケーションにおいて、これらを実践します。
@@ -418,7 +419,7 @@ export default function PhilosophyPage() {
                 >
                   <span className="text-[12px] font-mono shrink-0 mt-1" style={{ color: "#9CA3AF" }}>{p.num}</span>
                   <div>
-                    <h3 className="font-black text-[17px] mb-3" style={{ color: "#333333" }}>{p.title}</h3>
+                    <h3 className="font-black text-[17px] mb-3" style={{ color: "#333333" }}><Phrase>{p.title}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{p.body}</p>
                   </div>
                 </div>
@@ -464,7 +465,7 @@ export default function PhilosophyPage() {
                 className="font-black leading-tight tracking-tight mb-8"
                 style={{ fontSize: "clamp(22px, 2.8vw, 34px)", color: "#333333", fontFamily: "var(--font-serif)" }}
               >
-                なぜ、この理念が生まれたか
+                <Phrase>なぜ、この理念が生まれたか</Phrase>
               </h2>
               <div className="space-y-5 text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
                 <p>
@@ -497,7 +498,7 @@ export default function PhilosophyPage() {
               className="font-black leading-tight tracking-tight mb-10"
               style={{ fontSize: "clamp(22px, 2.8vw, 34px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              理念を体現するサービス設計
+              <Phrase>理念を体現するサービス設計</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-0 max-w-4xl">
               {[
@@ -539,7 +540,7 @@ export default function PhilosophyPage() {
                 >
                   <span className="text-[12px] font-mono shrink-0 mt-0.5" style={{ color: "#9CA3AF" }}>{item.num}</span>
                   <div>
-                    <h3 className="font-black text-[15px] mb-2" style={{ color: "#333333" }}>{item.service}</h3>
+                    <h3 className="font-black text-[15px] mb-2" style={{ color: "#333333" }}><Phrase>{item.service}</Phrase></h3>
                     <p className="text-[13px] leading-[1.8]" style={{ color: "#374151" }}>{item.philosophy}</p>
                   </div>
                 </div>

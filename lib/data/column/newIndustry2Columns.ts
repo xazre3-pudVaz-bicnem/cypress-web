@@ -41,7 +41,7 @@ export const NEW_INDUSTRY2_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/industries/clinic", label: "クリニック向けWeb集客", desc: "医療業種の集客戦略" },
       { href: "/meo", label: "MEO対策完全ガイド", desc: "MEO全体像" },
-      { href: "/column/google-business-profile-setup-complete", label: "GBP設定完全ガイド", desc: "GBP設定の基本" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの最適化", desc: "登録・カテゴリ・写真・投稿の整え方" },
       { href: "/contact", label: "歯科医院のMEO相談", desc: "無料相談はこちら" },
     ],
   },
@@ -173,7 +173,7 @@ export const NEW_INDUSTRY2_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/aio", label: "AIO対策完全ガイド", desc: "AI検索最適化の全体像" },
       { href: "/seo", label: "SEO対策完全ガイド", desc: "SEO対策の基本" },
-      { href: "/column/aio-strategy-tokyo-small-business", label: "東京中小企業のAIO対策", desc: "AIO実践ガイド" },
+      { href: "/area/tokyo/aio", label: "東京都のAI検索対策", desc: "AIに紹介されるために" },
       { href: "/contact", label: "士業のSEO・AIO相談", desc: "無料相談はこちら" },
     ],
   },

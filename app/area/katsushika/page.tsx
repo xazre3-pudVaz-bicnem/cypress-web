@@ -5,7 +5,9 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
+import CasePicks from "@/components/cases/CasePicks";
 import RelatedPages from "@/components/shared/RelatedPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "葛飾区のSEO対策・MEO対策・ホームページ制作｜株式会社サイプレス",
@@ -123,7 +125,7 @@ const relatedLinks = [
   { href: "/services", label: "サービス一覧", desc: "全サービスを見る" },
   { href: "/services/meo", label: "MEO無料診断", desc: "無料でGBP診断" },
   { href: "/faq", label: "よくある質問", desc: "サービスへのご質問" },
-  { href: "/cases", label: "導入事例", desc: "業種別の事例紹介" },
+  { href: "/cases", label: "支援事例", desc: "自社とお客様のサイトの事例" },
   { href: "/sitemap", label: "サイトマップ", desc: "全ページ一覧" },
 ];
 
@@ -195,7 +197,7 @@ export default function Page() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Katsushika — Base Area</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,48px)", color: "#333333", fontWeight: 700, lineHeight: 1.25, marginBottom: "24px" }}>
-              葛飾区のSEO・MEO対策<br />ホームページ制作
+              <Phrase>葛飾区のSEO・MEO対策</Phrase><br /><Phrase>ホームページ制作</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "16px" }}>
               株式会社サイプレスは葛飾区亀有に拠点を置くWeb集客の専門会社です。亀有・柴又・金町・新小岩・立石・お花茶屋・堀切エリアの店舗・中小企業のSEO対策・MEO対策・ホームページ制作を、地域密着の対面サポートで支援します。
@@ -240,7 +242,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Local Market</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              葛飾区のビジネス環境と集客課題
+              <Phrase>葛飾区のビジネス環境と集客課題</Phrase>
             </h2>
             <div style={{ maxWidth: "800px" }}>
               {[
@@ -268,7 +270,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>SEO / MEO Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              葛飾区でのSEO対策・MEO対策の特徴
+              <Phrase>葛飾区でのSEO対策・MEO対策の特徴</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               葛飾区は東京23区のなかでもSEO・MEO競合がまだ少ないエリアが点在しています。適切なキーワード選定と継続的な施策により、比較的短期間での上位表示が期待できます。
@@ -297,7 +299,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Our Services</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              葛飾区でサイプレスが提供するサービス
+              <Phrase>葛飾区でサイプレスが提供するサービス</Phrase>
             </h2>
             <div style={{ maxWidth: "800px" }}>
               {[
@@ -324,7 +326,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Local Area</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              葛飾区の主要スポット・地域特性
+              <Phrase>葛飾区の主要スポット・地域特性</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(280px,100%), 1fr))", gap: "24px" }}>
               {[
@@ -349,7 +351,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Channel Mix</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              エリア別おすすめの集客チャネル
+              <Phrase>エリア別おすすめの集客チャネル</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "640px", marginBottom: "48px" }}>
               葛飾区の業種・エリア特性に合わせた集客チャネルを選定します。MEO・SEO・Web制作・SNSを組み合わせることで、複数の接点から新規顧客を獲得できます。
@@ -378,7 +380,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Industry Focus</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              業種別の集客ポイント（葛飾区）
+              <Phrase>業種別の集客ポイント（葛飾区）</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               葛飾区の主要業種ごとに、MEO・SEO・Web集客の重点ポイントが異なります。業種特性と地域性を掛け合わせた戦略を設計します。
@@ -443,7 +445,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Implementation Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              葛飾区での集客支援 — 実装フロー
+              <Phrase>葛飾区での集客支援 — 実装フロー</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "56px" }}>
               ご相談から施策実行・効果測定まで、葛飾区拠点のサイプレスが一貫して対応します。各ステップで対面またはリモートにて進捗を確認しながら進めます。
@@ -510,7 +512,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Why Cypress</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#FFFFFF", fontWeight: 700, marginBottom: "48px" }}>
-              サイプレスに葛飾区の集客を依頼するメリット
+              <Phrase>サイプレスに葛飾区の集客を依頼するメリット</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(260px,100%), 1fr))", gap: "32px" }}>
               {[
@@ -536,7 +538,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Web Design & Subsidy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              葛飾区でホームページ制作や補助金活用を検討する場合
+              <Phrase>葛飾区でホームページ制作や補助金活用を検討する場合</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "36px" }}>
               葛飾区にはホームページ作成費補助など、区内事業者向けの支援制度が用意されている場合があります。制度内容は年度によって変わるため、必ず葛飾区公式サイトで最新情報をご確認ください。補助金の対象になるかどうかだけでなく、SEO・MEO・問い合わせ導線まで含めて制作内容を設計することが、集客効果を高める上で重要です。
@@ -599,7 +601,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Katsushika Columns</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              葛飾区のWeb集客 — 専門コラム
+              <Phrase>葛飾区のWeb集客 — 専門コラム</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "40px" }}>
               業種別・エリア別・施策別に、葛飾区でのWeb集客の実務ノウハウを解説しています。地元で実際に支援している視点から、具体的な手順と数字でお伝えします。
@@ -617,90 +619,42 @@ export default function Page() {
                   { href: "/column/katsushika-shigyo-shukyaku", label: "士業のWeb集客" },
                   { href: "/column/katsushika-juku-shukyaku", label: "学習塾の生徒募集" },
                   { href: "/column/katsushika-fudosan-shukyaku", label: "不動産会社のWeb集客" },
-                  { href: "/column/katsushika-nail-esthe-shukyaku", label: "ネイル・エステサロンの集客" },
                   { href: "/column/katsushika-pet-shop-trimming", label: "ペットショップ・トリミング" },
                   { href: "/column/katsushika-cleaning-service", label: "ハウスクリーニング・便利屋" },
                   { href: "/column/katsushika-local-store-ec", label: "商店・小売店のネット販売" },
-                  { href: "/column/katsushika-gym-fitness-shukyaku", label: "フィットネスジムの集客" },
-                  { href: "/column/katsushika-yoga-dance-studio", label: "ヨガ・ダンススタジオの集客" },
-                  { href: "/column/katsushika-eikaiwa-shukyaku", label: "英会話・プログラミング教室" },
-                  { href: "/column/katsushika-ongaku-kyoshitsu", label: "音楽教室・そろばん教室" },
-                  { href: "/column/katsushika-hoikuen-yochien", label: "保育園・幼稚園・学童保育" },
                   { href: "/column/katsushika-kaigo-shisetsu", label: "介護施設・訪問看護" },
                   { href: "/column/katsushika-jidousha-kyoshujo", label: "自動車教習所・整備工場" },
-                  { href: "/column/katsushika-hikkoshi-unsou", label: "引越し業者・運送会社" },
-                  { href: "/column/katsushika-kekkon-soudanjo", label: "結婚相談所・探偵事務所" },
                   { href: "/column/katsushika-sougi-butsudan", label: "葬儀社・仏壇店" },
-                  { href: "/column/katsushika-cafe-bakery-shukyaku", label: "カフェ・ベーカリーの集客" },
-                  { href: "/column/katsushika-izakaya-bar-shukyaku", label: "居酒屋・バーの集客" },
-                  { href: "/column/katsushika-ramen-curry-shukyaku", label: "ラーメン店・カレー店の集客" },
-                  { href: "/column/katsushika-wagashi-sakaya", label: "和菓子屋・酒屋の集客" },
-                  { href: "/column/katsushika-hanaya-shashinkan", label: "花屋・写真館の集客" },
-                  { href: "/column/katsushika-jitensha-ten", label: "自転車店の集客" },
-                  { href: "/column/katsushika-chuuko-jidousha", label: "中古車販売・買取店の集客" },
-                  { href: "/column/katsushika-kimono-rental-ryokou", label: "着物レンタル・旅行会社" },
-                  { href: "/column/katsushika-insatsu-kanban", label: "印刷会社・看板製作会社" },
-                  { href: "/column/katsushika-sekkei-denki-suido", label: "設計事務所・電気水道工事店" },
+                  { href: "/column/shibamata-inbound-shukyaku", label: "柴又の観光客の集客" },
+                  { href: "/column/web-marketing-for-b2b", label: "BtoBの会社のWeb集客" },
                 ],
               },
               {
                 group: "専門サービス・その他業種",
                 items: [
-                  { href: "/column/katsushika-manshon-kanri", label: "マンション管理会社の集客" },
-                  { href: "/column/katsushika-coworking-rental-space", label: "コワーキング・レンタルスペース" },
-                  { href: "/column/katsushika-zoen-kaitai", label: "造園業・解体工事業の集客" },
-                  { href: "/column/katsushika-kaji-daikou", label: "家事代行・ベビーシッター" },
-                  { href: "/column/katsushika-biyou-clinic", label: "美容クリニックの集患" },
-                  { href: "/column/katsushika-karate-budo", label: "空手・柔道場の集客" },
-                  { href: "/column/katsushika-ryouri-kyoshitsu", label: "料理教室・パン教室の集客" },
-                  { href: "/column/katsushika-pet-reien", label: "ペット霊園・ペット葬儀" },
-                  { href: "/column/katsushika-keiei-consul", label: "経営コンサルタントの集客" },
-                  { href: "/column/katsushika-souzoku-shukatsu", label: "生前整理・終活サポート" },
-                  { href: "/column/katsushika-yakiniku-shukyaku", label: "焼肉店の集客" },
-                  { href: "/column/katsushika-sushi-shukyaku", label: "寿司店の集客" },
-                  { href: "/column/katsushika-chuka-shukyaku", label: "中華料理店の集客" },
-                  { href: "/column/katsushika-teishokuya-shukyaku", label: "定食屋・食堂の集客" },
-                  { href: "/column/katsushika-cake-patisserie", label: "ケーキ屋・パティスリーの集客" },
-                  { href: "/column/katsushika-shokuhin-kouri", label: "米屋・青果店・鮮魚店の集客" },
-                  { href: "/column/katsushika-shoten-bunbougu", label: "書店・文房具店の集客" },
-                  { href: "/column/katsushika-recycle-kaitori", label: "リサイクルショップ・買取店" },
-                  { href: "/column/katsushika-futon-shingu", label: "布団店・寝具店の集客" },
-                  { href: "/column/katsushika-kagu-interior", label: "家具店・インテリアショップ" },
-                  { href: "/column/katsushika-gaiheki-tosou", label: "外壁塗装専門店の集客" },
-                  { href: "/column/katsushika-gaichuu-kujo", label: "シロアリ・害虫駆除の集客" },
-                  { href: "/column/katsushika-bousui-amamori", label: "防水工事・雨漏り修理" },
-                  { href: "/column/katsushika-aircon-kyuutouki", label: "エアコン工事・給湯器交換" },
-                  { href: "/column/katsushika-kitchen-reform", label: "キッチンリフォーム専門店" },
+                  { href: "/column/katsushika-fudosan-shukyaku", label: "葛飾区の不動産会社の集客" },
+                  { href: "/column/katsushika-komuten-reform", label: "葛飾区の工務店・工事店の集客" },
+                  { href: "/column/katsushika-cleaning-service", label: "葛飾区の出張サービスの集客" },
+                  { href: "/column/katsushika-clinic-shukyaku", label: "葛飾区のクリニックの集患" },
+                  { href: "/column/katsushika-juku-shukyaku", label: "葛飾区の教室・塾の生徒募集" },
+                  { href: "/column/katsushika-sougi-butsudan", label: "葛飾区の葬儀・供養の仕事の集客" },
+                  { href: "/column/katsushika-shigyo-shukyaku", label: "葛飾区の士業・相談業の集客" },
+                  { href: "/column/katsushika-restaurant-meo", label: "葛飾区の飲食店の集客" },
+                  { href: "/column/katsushika-local-store-ec", label: "葛飾区の商店・小売店の集客" },
                 ],
               },
               {
                 group: "医療・専門サービスの集客",
                 items: [
-                  { href: "/column/katsushika-ganka-shukyaku", label: "眼科の集患" },
-                  { href: "/column/katsushika-hifuka-shukyaku", label: "皮膚科の集患" },
-                  { href: "/column/katsushika-shinryonaika-shukyaku", label: "精神科・心療内科の集患" },
-                  { href: "/column/katsushika-doubutsu-byoin", label: "動物病院の集患" },
-                  { href: "/column/katsushika-shinkyuin-shukyaku", label: "鍼灸院の集客" },
-                  { href: "/column/katsushika-bengoshi-shukyaku", label: "弁護士事務所の集客" },
-                  { href: "/column/katsushika-chiropractic-shukyaku", label: "カイロプラクティックの集客" },
-                  { href: "/column/katsushika-datsumou-salon", label: "脱毛サロンの集客" },
-                  { href: "/column/katsushika-barber-mens-biyou", label: "メンズ美容室・バーバー" },
-                  { href: "/column/katsushika-kagiya-shukyaku", label: "鍵屋・鍵交換業者の集客" },
-                  { href: "/column/katsushika-jinzai-haken", label: "人材紹介・派遣会社の集客" },
-                  { href: "/column/katsushika-office-seisou", label: "オフィス清掃業の集客" },
-                  { href: "/column/katsushika-hoken-dairiten", label: "保険代理店の集客" },
-                  { href: "/column/katsushika-jutaku-loan-fp", label: "住宅ローン相談・FPの集客" },
-                  { href: "/column/katsushika-boseki-sekizaiten", label: "墓石店・石材店の集客" },
-                  { href: "/column/katsushika-bridal-photo-wedding", label: "フォトウェディングの集客" },
-                  { href: "/column/katsushika-karaoke-shukyaku", label: "カラオケ店の集客" },
-                  { href: "/column/katsushika-sento-onyoku", label: "スーパー銭湯・温浴施設" },
-                  { href: "/column/katsushika-tennis-school", label: "テニススクールの集客" },
-                  { href: "/column/katsushika-swimming-school", label: "スイミングスクールの集客" },
-                  { href: "/column/katsushika-golf-school", label: "ゴルフスクールの集客" },
-                  { href: "/column/katsushika-yobikou-daigaku-juken", label: "予備校・大学受験専門塾" },
-                  { href: "/column/katsushika-shikaku-school", label: "資格スクールの集客" },
-                  { href: "/column/katsushika-pet-hotel", label: "ペットホテルの集客" },
-                  { href: "/column/katsushika-pc-shuuri-support", label: "パソコン修理・ITサポート" },
+                  { href: "/column/katsushika-clinic-shukyaku", label: "葛飾区のクリニックの集患" },
+                  { href: "/column/katsushika-seikotsuin-shukyaku", label: "葛飾区の整骨院・鍼灸院の集客" },
+                  { href: "/column/katsushika-shigyo-shukyaku", label: "葛飾区の士業・相談業の集客" },
+                  { href: "/column/katsushika-hair-salon-shukyaku", label: "葛飾区の美容室・サロンの集客" },
+                  { href: "/column/katsushika-cleaning-service", label: "葛飾区の出張サービスの集客" },
+                  { href: "/column/web-marketing-for-b2b", label: "BtoBの会社のWeb集客" },
+                  { href: "/column/katsushika-sougi-butsudan", label: "葛飾区の葬儀・供養の仕事の集客" },
+                  { href: "/column/katsushika-juku-shukyaku", label: "葛飾区の教室・塾の生徒募集" },
+                  { href: "/column/katsushika-pet-shop-trimming", label: "葛飾区のペットの店の集客" },
                 ],
               },
               {
@@ -712,61 +666,53 @@ export default function Page() {
                   { href: "/column/tateishi-meo-shukyaku", label: "立石の店舗集客ガイド" },
                   { href: "/column/shibamata-inbound-shukyaku", label: "柴又の観光集客・インバウンド" },
                   { href: "/column/aoto-takasago-ohanajaya-horikiri-meo", label: "青砥・高砂・お花茶屋・堀切" },
-                  { href: "/column/katsushika-yotsugi-meo-shukyaku", label: "四つ木・東四つ木の集客" },
-                  { href: "/column/katsushika-niijuku-okudo-meo", label: "新宿(にいじゅく)・奥戸の集客" },
-                  { href: "/column/katsushika-mizumoto-meo-shukyaku", label: "水元・西水元の集客" },
                 ],
               },
               {
                 group: "施策別の実践ノウハウ",
                 items: [
-                  { href: "/column/katsushika-gbp-setup", label: "GBP設定完全ガイド" },
-                  { href: "/column/katsushika-kuchikomi-taisaku", label: "口コミを増やす方法" },
-                  { href: "/column/katsushika-google-map-junni-sagaru", label: "マップ順位が上がらない9つの原因" },
-                  { href: "/column/katsushika-local-seo-keyword", label: "ローカルSEOキーワード選定術" },
-                  { href: "/column/katsushika-competitor-analysis", label: "競合分析のやり方" },
-                  { href: "/column/katsushika-instagram-shukyaku", label: "Instagram集客の運用設計" },
-                  { href: "/column/katsushika-line-shukyaku", label: "LINE公式アカウント活用" },
-                  { href: "/column/katsushika-aio-taisaku", label: "AIO対策（AI検索）" },
-                  { href: "/column/katsushika-hp-seo-checklist", label: "ホームページSEOチェックリスト" },
-                  { href: "/column/katsushika-inbound-tagengo", label: "インバウンド・多言語対応" },
-                  { href: "/column/katsushika-saiyo-site", label: "採用サイト戦略" },
+                  { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方" },
+                  { href: "/column/review-acquisition-guide", label: "口コミの増やし方" },
+                  { href: "/column/meo-not-improving-reasons", label: "地図の順位が伸びない理由" },
+                  { href: "/column/local-name-keyword-selection", label: "地域名キーワードの選び方" },
+                  { href: "/column/local-seo-competitor-analysis", label: "地域の競合の調べ方" },
+                  { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram" },
+                  { href: "/knowledge/line-official", label: "LINE公式アカウントの使い方" },
+                  { href: "/aio", label: "AI検索対策（AIO）とは" },
+                  { href: "/checklist/website-launch", label: "ホームページ公開前のチェック" },
+                  { href: "/column/shibamata-inbound-shukyaku", label: "柴又の観光客の集客" },
+                  { href: "/web-design/recruit-site", label: "採用サイト制作" },
                   { href: "/area/katsushika/web-design", label: "葛飾区のホームページ制作" },
                   { href: "/column/katsushika-web-design-company-guide", label: "制作会社の選び方" },
                   { href: "/column/katsushika-homepage-renewal", label: "ホームページのリニューアル" },
-                  { href: "/column/katsushika-startup-web-design", label: "開業・創業時のHP準備" },
-                  { href: "/column/katsushika-gbp-photo-strategy", label: "GBP写真戦略の完全ガイド" },
-                  { href: "/column/katsushika-page-speed-mobile", label: "表示速度・スマホ最適化" },
-                  { href: "/column/katsushika-blog-content-seo", label: "店舗ブログのコンテンツSEO" },
-                  { href: "/column/katsushika-youtube-shukyaku", label: "YouTube集客のはじめ方" },
+                  { href: "/area/katsushika/startup-web-marketing", label: "葛飾区で開業するときの集客の準備" },
+                  { href: "/meo/photo-posting", label: "Googleマップの写真" },
+                  { href: "/seo/page-speed", label: "ページの表示速度" },
+                  { href: "/seo/blog-strategy", label: "ブログの続け方" },
+                  { href: "/column/youtube-shorts-store-guide", label: "YouTubeショートの使い方" },
                   { href: "/column/katsushika-yoyaku-system", label: "予約システム導入ガイド" },
-                  { href: "/column/katsushika-chatbot-donyuu", label: "チャットボット導入ガイド" },
-                  { href: "/column/katsushika-it-hojokin", label: "IT導入補助金の活用" },
+                  { href: "/ai/chatbot", label: "AIチャットボット" },
+                  { href: "/area/katsushika/web-design-subsidy", label: "葛飾区のホームページ作成費補助" },
                   { href: "/column/katsushika-domain-server", label: "ドメイン・サーバー選び" },
-                  { href: "/column/katsushika-analytics-kaizen", label: "アクセス解析・改善サイクル" },
-                  { href: "/column/katsushika-fukusuu-tenpo-gbp", label: "複数店舗のGBP管理術" },
+                  { href: "/column/access-analysis-improvement-cycle", label: "アクセス解析から直す手順" },
+                  { href: "/column/multi-location-local-seo", label: "複数の店舗の地域SEO" },
                   { href: "/column/katsushika-google-ads-nyumon", label: "Google広告（リスティング）入門" },
-                  { href: "/column/katsushika-sns-ads-nyumon", label: "SNS広告入門ガイド" },
-                  { href: "/column/katsushika-multi-channel-senryaku", label: "複数チャネル戦略でリスク分散" },
-                  { href: "/column/katsushika-gbp-zokusei-guide", label: "GBP「属性」設定完全ガイド" },
-                  { href: "/column/katsushika-claim-taiou-enjou-boushi", label: "クレーム対応・炎上防止ガイド" },
-                  { href: "/column/katsushika-tenpo-tenkai-fc", label: "多店舗展開・フランチャイズ化" },
-                  { href: "/column/katsushika-gbp-qanda-katsuyou", label: "GBP「Q&A」機能活用ガイド" },
+                  { href: "/column/meta-ads-for-local-business", label: "Instagram・Facebook広告" },
+                  { href: "/column/negative-review-handling", label: "悪い口コミへの対応" },
                 ],
               },
               {
                 group: "比較・課題解決",
                 items: [
-                  { href: "/column/katsushika-seo-vs-listing-ad", label: "SEO vs リスティング広告" },
-                  { href: "/column/katsushika-jisaku-vs-seisakugaisha", label: "HP自作 vs 制作会社" },
-                  { href: "/column/katsushika-wordpress-vs-static", label: "WordPress vs 静的サイト" },
+                  { href: "/knowledge/google-ads-vs-seo", label: "SEOとGoogle広告の違い" },
+                  { href: "/column/katsushika-web-design-company-guide", label: "葛飾区の制作会社の選び方" },
+                  { href: "/column/wordpress-vs-nextjs-comparison", label: "WordPressとNext.jsの違い" },
                   { href: "/column/katsushika-hotpepper-vs-jishagata", label: "ポータルサイト vs 自社集客" },
-                  { href: "/column/katsushika-ooteagency-vs-chiiki", label: "大手代理店 vs 地域密着会社" },
                   { href: "/column/katsushika-hp-koka-nai", label: "HPの効果が出ない原因" },
-                  { href: "/column/katsushika-shukyaku-dekinai-tenpo", label: "集客できない店舗の特徴" },
-                  { href: "/column/katsushika-kaigyou-hangaku-shukyaku-zero", label: "開業半年で集客ゼロから脱出" },
-                  { href: "/column/katsushika-repeat-fuenai", label: "リピーターが増えない原因" },
-                  { href: "/column/katsushika-kyuujin-konai", label: "求人応募が来ない原因" },
+                  { href: "/column/why-inquiries-not-coming", label: "問い合わせが来ない原因" },
+                  { href: "/area/katsushika/startup-web-marketing", label: "葛飾区で開業するときの集客の準備" },
+                  { href: "/problems/no-repeat-customers", label: "リピーターが増えない" },
+                  { href: "/column/recruitment-web-marketing", label: "採用に効くWebの使い方" },
                 ],
               },
             ].map((block) => (
@@ -790,37 +736,12 @@ export default function Page() {
           </div>
         </section>
 
-        {/* 成功事例への誘導 */}
-        <section style={{ background: "#FFFFFF", padding: "clamp(48px, 7vh, 80px) 0", borderTop: "1px solid #dde0e4" }}>
-          <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
-            <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "16px", textTransform: "uppercase" }}>Success Cases</p>
-            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "26px", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              業種別・施策別のWeb集客成功事例
-            </h2>
-            <p style={{ fontSize: "14px", color: "#6B7280", lineHeight: "1.9", maxWidth: "620px", marginBottom: "24px" }}>
-              飲食店・美容室・クリニックなど業種別、MEO・SEO・ホームページ制作など施策別の成功事例を公開しています。
-            </p>
-            <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
-              {[
-                { label: "成功事例一覧", href: "/cases" },
-                { label: "MEO対策の成功事例", href: "/cases/service/meo" },
-                { label: "SEO対策の成功事例", href: "/cases/service/seo" },
-                { label: "ホームページ制作の成功事例", href: "/cases/service/web-design" },
-                { label: "飲食店の成功事例", href: "/cases/industry/restaurant" },
-                { label: "美容室・サロンの成功事例", href: "/cases/industry/beauty-salon" },
-                { label: "クリニックの成功事例", href: "/cases/industry/clinic" },
-              ].map((l) => (
-                <Link key={l.href} href={l.href} style={{
-                  fontSize: "13px", color: "#374151", textDecoration: "none",
-                  padding: "8px 16px", border: "1px solid #dde0e4", background: "#FFFFFF",
-                  letterSpacing: "0.02em",
-                }}>
-                  {l.label} →
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
+        <CasePicks
+          heading="葛飾区で運営しているサイトの事例"
+          lead="サイプレスは、葛飾区で給湯器・畳・太陽光の事業も運営しています。地域の検索で見つけてもらうためにしたことを、公開中のサイトで紹介します。"
+          slugs={["katsushika-kyuto","katsushika-tatami","solar-shift"]}
+          bgColor="#ffffff"
+        />
 
         <RelatedPages links={relatedLinks} />
         <PageContactCTA

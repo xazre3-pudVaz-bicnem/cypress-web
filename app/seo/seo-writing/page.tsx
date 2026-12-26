@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "SEOライティング｜検索意図に沿ったコンテンツ作成｜サイプレス",
   description: "SEOライティングの基本原則と実践方法。検索意図の4分類・見出し設計・E-E-A-T対応・AI生成コンテンツへの対応・定期更新の重要性まで、検索上位を狙うコンテンツ作成の全体像を解説します。",
@@ -68,7 +69,7 @@ const relatedLinks = [
   { href: "/seo/content-seo", label: "コンテンツマーケティング", desc: "コンテンツ制作サービス" },
   { href: "/services/web-design", label: "Webコンサルティング", desc: "包括的なサイト改善" },
   { href: "/contact", label: "無料相談・お問い合わせ", desc: "SEOライティングのご依頼" },
-  { href: "/cases", label: "制作実績・事例", desc: "改善成功事例" },
+  { href: "/cases", label: "支援事例", desc: "自社とお客様のサイトの事例" },
   { href: "/faq", label: "よくある質問", desc: "SEO全般のQ&A" },
   { href: "/seo", label: "SEO対策とは", desc: "SEO対策の基礎と全体像" },
   { href: "/blog", label: "ブログ・コラム", desc: "SEOに関する最新情報" },
@@ -92,7 +93,7 @@ export default function Page() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>SEO Writing</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              SEOライティング｜検索意図に応えるコンテンツ
+              <Phrase>SEOライティング｜検索意図に応えるコンテンツ</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "640px" }}>
               SEOライティングとは、検索エンジンとユーザーの両方に価値を提供する文章を書く技術です。キーワードの詰め込みではなく、検索意図を正確に把握し、専門性と読みやすさを両立したコンテンツ作成が求められます。
@@ -121,7 +122,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "36px" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div style={{ maxWidth: "760px" }}>
               {[
@@ -146,7 +147,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "var(--v2-accent)" }}>Common Mistakes</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              SEOライティングで失敗する4つのパターン
+              <Phrase>SEOライティングで失敗する4つのパターン</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "24px", maxWidth: "900px" }}>
               {[
@@ -169,7 +170,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Challenges</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div style={{ maxWidth: "760px" }}>
               {[
@@ -201,7 +202,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Principles</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              SEOライティングの基本原則
+              <Phrase>SEOライティングの基本原則</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -231,7 +232,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              業種別の記事設計ポイント
+              <Phrase>業種別の記事設計ポイント</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "40px", maxWidth: "680px" }}>
               業種によって検索されるキーワードの種類・検索意図・コンテンツに求められる深さは大きく異なります。以下に主要業種の記事設計の考え方を示します。
@@ -276,7 +277,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Writing Process</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              SEO記事制作の実施フロー
+              <Phrase>SEO記事制作の実施フロー</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -307,7 +308,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Key Metrics</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "40px", maxWidth: "680px" }}>
               SEOライティングの成果はすぐには現れません。公開後2〜6ヶ月のスパンで以下の指標を追跡し、改善サイクルを回します。
@@ -339,7 +340,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "var(--v2-accent)" }}>AI Content Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              AI生成コンテンツとSEOの考え方
+              <Phrase>AI生成コンテンツとSEOの考え方</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "24px", maxWidth: "900px" }}>
               {[

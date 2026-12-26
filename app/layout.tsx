@@ -2,14 +2,18 @@
 import { Noto_Sans_JP, Google_Sans_Flex } from "next/font/google";
 import "./globals.css";
 import ChatWidget from "@/components/chatbot/ChatWidget";
+import LastPage from "@/components/shared/LastPage";
 import SmoothScroll from "@/components/motion/SmoothScroll";
 import { BUSINESSES, COMPANY } from "@/lib/company";
 
+// 日本語の書体は PC（幅 768px 以上）だけで使う。1ページで約1MBあり、スマホの回線では表示が落ち着くまで20秒以上かかるため、
+// スマホは端末に入っている書体で出す（app/globals.css の --font-sans）。先読み（preload）もしない。
 const notoSansJP = Noto_Sans_JP({
   variable: "--font-sans",
   subsets: ["latin"],
   weight: ["400", "500", "700"],
   display: "swap",
+  preload: false,
 });
 
 // 英字の見出し・ナビに使う可変フォント。幅・光学サイズの軸まで読むと 315KB になるため、太さの軸だけ（約51KB）を使う。
@@ -262,6 +266,7 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col antialiased">
         <SmoothScroll>{children}</SmoothScroll>
         {/* AI相談チャット。APIキー未設定の環境で壊れたUIを出さないよう、明示的に有効化したときだけ表示する。 */}
+        <LastPage />
         {process.env.CHATBOT_ENABLED === "true" && <ChatWidget />}
       </body>
     </html>

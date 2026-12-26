@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "店舗集客マーケティング｜MEOとSNSの連携｜株式会社サイプレス",
   description:
@@ -357,7 +358,7 @@ export default function StoreMarketingPage() {
               className="font-black text-[40px] md:text-[52px] leading-tight tracking-tight mb-6"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              店舗集客マーケティング
+              <Phrase>店舗集客マーケティング</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl" style={{ color: "#374151" }}>
               MEO・SNS・ウェブサイトを組み合わせた実店舗集客マーケティングの全体戦略を解説します。
@@ -388,7 +389,7 @@ export default function StoreMarketingPage() {
               className="font-black text-[28px] mb-10"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-4">
               {[
@@ -418,7 +419,7 @@ export default function StoreMarketingPage() {
               className="font-black text-[28px] mb-8"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              来店につながるMEO設計
+              <Phrase>来店につながるMEO設計</Phrase>
             </h2>
             <div className="max-w-3xl space-y-5">
               <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
@@ -452,7 +453,7 @@ export default function StoreMarketingPage() {
               className="font-black text-[28px] mb-12"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              来店導線の最適化
+              <Phrase>来店導線の最適化</Phrase>
             </h2>
             <div className="max-w-3xl">
               {visitMeasures.map((item, i) => (
@@ -461,7 +462,7 @@ export default function StoreMarketingPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.title}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.title}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
                 </div>
@@ -481,7 +482,7 @@ export default function StoreMarketingPage() {
               className="font-black text-[28px] mb-12"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div className="max-w-3xl">
               {challenges.map((item, i) => (
@@ -490,7 +491,7 @@ export default function StoreMarketingPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.title}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.title}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
                 </div>
@@ -510,7 +511,7 @@ export default function StoreMarketingPage() {
               className="font-black text-[28px] mb-12"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <div className="max-w-3xl">
               {industries.map((item, i) => (
@@ -519,7 +520,7 @@ export default function StoreMarketingPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.name}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.name}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.point}</p>
                   </div>
                 </div>
@@ -550,7 +551,7 @@ export default function StoreMarketingPage() {
                   className="font-black text-[26px] mb-6"
                   style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
                 >
-                  チャネルを統合した集客設計
+                  <Phrase>チャネルを統合した集客設計</Phrase>
                 </h2>
                 <div className="space-y-4">
                   <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
@@ -578,7 +579,7 @@ export default function StoreMarketingPage() {
               className="font-black text-[28px] mb-12"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              実装・改善フロー
+              <Phrase>実装・改善フロー</Phrase>
             </h2>
             <div className="max-w-3xl">
               {flowSteps.map((item, i) => (
@@ -587,7 +588,7 @@ export default function StoreMarketingPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.title}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.title}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
                 </div>
@@ -607,7 +608,7 @@ export default function StoreMarketingPage() {
               className="font-black text-[28px] mb-12"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <div className="max-w-3xl">
               {kpis.map((item, i) => (
@@ -616,7 +617,7 @@ export default function StoreMarketingPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-1" style={{ color: "#333333" }}>{item.label}</h3>
+                    <h3 className="font-bold text-[16px] mb-1" style={{ color: "#333333" }}><Phrase>{item.label}</Phrase></h3>
                     <p className="text-[12px] font-semibold mb-2" style={{ color: "var(--v2-accent)" }}>
                       計測場所：{item.where}
                     </p>
@@ -635,7 +636,7 @@ export default function StoreMarketingPage() {
 
         <PageContactCTA
           heading="店舗集客マーケティングのご相談はサイプレスへ"
-          body="MEO・SNS・LINE公式アカウントを組み合わせた実店舗集客戦略を専門チームがトータルサポートします。現状の集客経路分析から施策設計・実装・効果測定まで一貫して対応します。"
+          body="MEO・SNS・LINE公式アカウントを組み合わせた実店舗の集客をまとめてお手伝いします。現状の集客経路分析から施策設計・実装・効果測定まで一貫して対応します。"
         />
       </main>
       <Footer />

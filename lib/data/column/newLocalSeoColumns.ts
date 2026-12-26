@@ -44,7 +44,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "地域SEOの専門支援" },
       { href: "/meo", label: "MEO対策サービスを見る", desc: "Googleマップの上位表示" },
-      { href: "/column/gbp-setup-first-steps", label: "Googleビジネスプロフィール設定を読む", desc: "MEO基本設定" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの最適化", desc: "登録・カテゴリ・写真・投稿の整え方" },
       { href: "/contact", label: "地域SEOの無料相談をする", desc: "地域集客の改善" },
     ],
   },
@@ -91,7 +91,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "地域ページのSEO対策" },
       { href: "/meo", label: "MEO対策サービスを見る", desc: "地域ビジネスのGBP最適化" },
-      { href: "/column/local-seo-what-is-it", label: "地域SEOとは何かを読む", desc: "地域SEOの全体像" },
+      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
       { href: "/contact", label: "対応エリアページの相談をする", desc: "エリア別集客の設計" },
     ],
   },
@@ -137,8 +137,8 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策サービスを見る", desc: "口コミを活用したMEO対策" },
-      { href: "/column/local-seo-what-is-it", label: "地域SEOの基本を読む", desc: "地域SEO全体像" },
-      { href: "/column/review-reply-meo-importance", label: "口コミ返信のMEO効果を読む", desc: "口コミ返信の詳細" },
+      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
+      { href: "/meo/review-management", label: "口コミの返信と管理", desc: "返信文の書き方と低評価への対応" },
       { href: "/contact", label: "口コミ対策の無料相談をする", desc: "口コミ増加の支援" },
     ],
   },
@@ -185,7 +185,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "サイテーション戦略の支援" },
       { href: "/meo", label: "MEO対策サービスを見る", desc: "GBP・NAP最適化" },
-      { href: "/column/local-seo-what-is-it", label: "地域SEOの基本を読む", desc: "地域SEOの全体像" },
+      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
       { href: "/contact", label: "地域SEO・NAP対策の相談をする", desc: "NAP整合性の診断" },
     ],
   },
@@ -279,7 +279,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "競合分析に基づくSEO戦略" },
       { href: "/meo", label: "MEO対策サービスを見る", desc: "競合を上回るGBP最適化" },
-      { href: "/column/local-seo-what-is-it", label: "地域SEOの基本を読む", desc: "地域SEO全体像" },
+      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
       { href: "/contact", label: "地域SEO競合分析を相談する", desc: "競合調査・改善提案" },
     ],
   },
@@ -326,7 +326,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "季節コンテンツSEO支援" },
       { href: "/meo", label: "MEO対策サービスを見る", desc: "GBP投稿の最適化" },
-      { href: "/column/local-seo-what-is-it", label: "地域SEOの基本を読む", desc: "地域SEO全体戦略" },
+      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
       { href: "/contact", label: "季節コンテンツSEOの相談をする", desc: "コンテンツ企画の支援" },
     ],
   },
@@ -373,7 +373,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/meo", label: "MEO対策サービスを見る", desc: "複数拠点MEO管理" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "複数拠点サイトのSEO戦略" },
-      { href: "/column/local-seo-what-is-it", label: "地域SEOの基本を読む", desc: "地域SEO全体像" },
+      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
       { href: "/contact", label: "複数拠点SEO・MEO対策を相談する", desc: "一括管理の提案" },
     ],
   },
@@ -420,7 +420,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "構造化データ実装支援" },
       { href: "/meo", label: "MEO対策サービスを見る", desc: "GBP最適化との連動" },
-      { href: "/column/structured-data-ai-search", label: "構造化データがAI検索対策で重要な理由を読む", desc: "構造化データのAIO効果" },
+      { href: "/seo/structured-data", label: "構造化データの種類と書き方", desc: "いま検索の表示に使われるもの" },
       { href: "/contact", label: "LocalBusiness構造化データの実装を相談する", desc: "技術的な実装支援" },
     ],
   },
@@ -467,7 +467,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/meo", label: "MEO対策サービスを見る", desc: "サービスエリアビジネスのGBP対策" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "地域ランディングページの設計" },
-      { href: "/column/local-seo-what-is-it", label: "地域SEOの基本を読む", desc: "地域SEO全体像" },
+      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
       { href: "/contact", label: "実店舗なしビジネスの地域SEOを相談する", desc: "対応エリア別集客の設計" },
     ],
   },

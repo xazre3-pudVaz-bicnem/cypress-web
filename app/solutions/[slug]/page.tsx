@@ -9,6 +9,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import { solutionPages } from "@/lib/data/solutionPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export async function generateStaticParams() {
   return solutionPages.map((p) => ({ slug: p.slug }));
 }
@@ -71,7 +72,7 @@ export default async function SolutionSlugPage({ params }: { params: Promise<{ s
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>{page.titleEn}</p>
             <p style={{ fontSize: "12px", color: "#9ca3af", fontStyle: "italic", marginBottom: "12px" }}>{page.tagline}</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,48px)", color: "#333333", fontWeight: 700, lineHeight: 1.25 }}>
-              {page.title}
+              <Phrase>{page.title}</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "24px", maxWidth: "680px" }}>
               {page.intro}
@@ -84,7 +85,7 @@ export default async function SolutionSlugPage({ params }: { params: Promise<{ s
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Features</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              このソリューションの特徴
+              <Phrase>このソリューションの特徴</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", gap: "1px", background: "#dde0e4" }}>
               {page.features.map((item) => (
@@ -103,7 +104,7 @@ export default async function SolutionSlugPage({ params }: { params: Promise<{ s
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>For Whom</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "32px" }}>
-              こんな企業に最適です
+              <Phrase>こんな企業に最適です</Phrase>
             </h2>
             <ul style={{ listStyle: "none", padding: 0, margin: 0, maxWidth: "640px" }}>
               {page.targetCustomer.map((item, i) => (
@@ -123,7 +124,7 @@ export default async function SolutionSlugPage({ params }: { params: Promise<{ s
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "rgba(255,255,255,0.4)", fontSize: "11px", marginBottom: "12px" }}>Process</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              実施の流れ
+              <Phrase>実施の流れ</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {page.process.map((item, i) => (

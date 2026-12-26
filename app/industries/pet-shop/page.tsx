@@ -9,6 +9,7 @@ import IndustryServiceLinks from "@/components/shared/IndustryServiceLinks";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "ペットショップ・動物病院のWeb集客とMEO対策｜株式会社サイプレス",
   description: "ペットショップ・動物病院・トリミングサロン向けWeb集客支援。Googleマップ上位表示（MEO）・Instagram運用・犬種猫種別SEOで新規顧客来店と定期利用を増やします。",
@@ -144,7 +145,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/cases/industry/pet", label: "ペット関連の成功事例", desc: "ペット関連事業のWeb集客成功事例" },
+  { href: "/cases", label: "支援事例", desc: "自社とお客様のサイトの事例" },
   { href: "/meo", label: "MEO対策とは", desc: "MEOの基礎知識" },
   { href: "/sns/instagram", label: "Instagram運用支援", desc: "ペット写真でフォロワーを集客に転換" },
   { href: "/services/meo", label: "MEO対策サービス詳細", desc: "Googleビジネスプロフィール最適化" },
@@ -156,8 +157,7 @@ const relatedLinks = [
   { href: "/area/katsushika", label: "葛飾区の集客支援", desc: "葛飾区エリアの集客サポート" },
   { href: "/industries/clinic", label: "クリニック・医療院の集客", desc: "医療系ビジネスのWeb集客" },
   { href: "/industries/local-store", label: "地域店舗向けサービス", desc: "地域密着型店舗の集客" },
-  { href: "/knowledge/local-seo-guide", label: "ローカルSEOガイド", desc: "地域密着業種のSEO入門" },
-  { href: "/knowledge/review-strategy", label: "口コミ獲得戦略ガイド", desc: "口コミを継続的に集める仕組み" },
+  { href: "/column/review-acquisition-guide", label: "口コミを増やす方法", desc: "お願いする時機とQRコードの使い方" },
   { href: "/industries/pet-shop/meo", label: "ペットショップのMEO対策", desc: "Googleマップ上位表示で来店増加" },
   { href: "/services/sns", label: "SNS運用サービス", desc: "Instagram運用代行の詳細" },
   { href: "/sns", label: "LINE公式アカウント活用", desc: "定期利用促進の仕組み化" },
@@ -196,7 +196,7 @@ export default function PetShopPage() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Pet Shop & Veterinary</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              ペットショップ・動物病院のWeb集客
+              <Phrase>ペットショップ・動物病院のWeb集客</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "640px" }}>
               ペットショップ・動物病院・トリミングサロンは「〇〇駅 トリミング」「近くの動物病院」でGoogleマップ検索されることが多く、MEO対策が特に効果的です。かわいいペットのビフォーアフター写真を活用したInstagram集客、犬種・猫種別のSEOコンテンツとの組み合わせで、新規来店と定期利用の両方を実現します。
@@ -213,7 +213,7 @@ export default function PetShopPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Key Services</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              ペットショップ・動物病院向けサービス
+              <Phrase>ペットショップ・動物病院向けサービス</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", maxWidth: "900px" }}>
               {[
@@ -242,7 +242,7 @@ export default function PetShopPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Why It Works</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              ペットショップ・動物病院集客でMEOが特に効果的な理由
+              <Phrase>ペットショップ・動物病院集客でMEOが特に効果的な理由</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -284,7 +284,7 @@ export default function PetShopPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Common Issues</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              ペットショップ・動物病院が抱えるよくある集客課題
+              <Phrase>ペットショップ・動物病院が抱えるよくある集客課題</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -310,7 +310,7 @@ export default function PetShopPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Our Support</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              サイプレスのペットショップ・動物病院向け支援
+              <Phrase>サイプレスのペットショップ・動物病院向け支援</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(240px,100%), 1fr))", gap: "1px", background: "rgba(9,111,200,0.2)" }}>
               {[
@@ -333,7 +333,7 @@ export default function PetShopPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Implementation Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              集客フロー・実装ステップ
+              <Phrase>集客フロー・実装ステップ</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.9", maxWidth: "640px", marginBottom: "48px" }}>
               初回のヒアリングから継続的な成果創出まで、ペットショップ・動物病院に特化した実装の流れをご紹介します。
@@ -398,7 +398,7 @@ export default function PetShopPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>KPI Metrics</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              成果を測るKPI
+              <Phrase>成果を測るKPI</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.9", maxWidth: "640px", marginBottom: "48px" }}>
               ペットショップ・動物病院のWeb集客では、以下のKPIを定期的に確認し、施策の効果を可視化します。
@@ -453,7 +453,7 @@ export default function PetShopPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Why Cypress</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "48px" }}>
-              サイプレスに依頼するメリット
+              <Phrase>サイプレスに依頼するメリット</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", gap: "32px" }}>
               {[
@@ -492,7 +492,7 @@ export default function PetShopPage() {
         <section style={{ background: "#f0f1f2", padding: "48px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Service Area</p>
-            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(18px,2.4vw,26px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>対応エリア</h2>
+            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(18px,2.4vw,26px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}><Phrase>対応エリア</Phrase></h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.9", maxWidth: "680px" }}>
               葛飾区・足立区・江戸川区・墨田区・荒川区・台東区をはじめ、東京都内全域および埼玉・千葉・神奈川の一部エリアに対応しています。ペットショップ・動物病院・トリミングサロンのWeb集客について、まずはお気軽にご相談ください。
             </p>

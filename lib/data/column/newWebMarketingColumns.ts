@@ -97,17 +97,18 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
   },
   {
     slug: "web-marketing-for-b2b",
-    title: "BtoB中小企業のWeb集客戦略と実践ポイント",
+    title: "会社相手の仕事（BtoB）の集客｜製造・印刷・人材などの業種別に載せること",
     titleEn: "B2B Web Marketing Strategy for Small Businesses",
     category: "Web集客戦略",
     categorySlug: "web-marketing",
     primaryKeyword: "BtoB Web集客 中小企業",
     publishedAt: "2026-06-03",
+    updatedAt: "2026-12-27",
     readingTime: 11,
     eyecatchImage: "/images/v2/og/b-seo-chart.jpg",
     eyecatchAlt: "右肩上がりの棒グラフの立体イラスト（検索順位改善のイメージ）",
-    metaDescription: "BtoB中小企業のWeb集客戦略と実践ポイントを解説。コンテンツSEO・ホワイトペーパー・問い合わせフォーム最適化・LinkedIn・メールマーケティングなど、B2B特有の長い意思決定プロセスに対応したWeb集客施策を実践的に紹介します。",
-    intro: "BtoB（企業間取引）の中小企業のWeb集客はBtoC（一般消費者向け）と異なる特性があります。意思決定に時間がかかる・複数の担当者が関与する・比較検討が入念という特性を踏まえたWeb集客戦略を解説します。",
+    metaDescription: "会社を相手にする仕事のための集客の手引きです。担当者が社内で説明しやすいページの作り方、資料と事例の使い方、メールでの続け方と、製造・印刷・人材・卸売など業種別に先に載せておくことを表にまとめました。",
+    intro: "会社どうしの取引では、決まるまでに時間がかかり、何人もの人が内容を見ます。この記事では、はじめに調べる担当者と、あとで判断する上司の両方に伝わるページの作り方と、業種別に先に載せておくことを説明します。",
     sections: [
       {
         heading: "BtoBのWeb集客でSEOが有効な理由",
@@ -115,7 +116,7 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
       },
       {
         heading: "BtoB向けホームページのコンテンツ設計",
-        body: "BtoBの担当者がホームページで確認したい情報は：①「自社の課題をこの会社は解決できるか」、②「実績・事例はあるか」、③「費用・対応範囲・期間は」、④「担当者・会社は信頼できるか」です。ホームページには：課題・ソリューション・実績（業種・規模・改善内容）・料金目安・代表者・チームの専門性・問い合わせ・資料請求の導線を充実させます。一般的なBtoBサービスのCVRは0.5〜2%が目安で、問い合わせまでの多段階の信頼獲得プロセスを設計することが重要です。",
+        body: "BtoBの担当者がホームページで確認したい情報は：①「自社の課題をこの会社は解決できるか」、②「実績・事例はあるか」、③「費用・対応範囲・期間は」、④「担当者・会社は信頼できるか」です。ホームページには：課題・ソリューション・実績（業種・規模・改善内容）・料金目安・代表者・チームの専門性・問い合わせ・資料請求の導線を充実させます。会社どうしの取引では、はじめて見た日にすぐ問い合わせる人は多くありません。資料・事例・よくある質問を用意して、何度か見に来てもらえるようにします。",
       },
       {
         heading: "資料・ホワイトペーパーでリードを獲得する",
@@ -123,7 +124,7 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
       },
       {
         heading: "BtoBでのSNS・LinkedInの活用",
-        body: "BtoBのSNS活用で最も効果的なのはLinkedIn（ビジネス特化型SNS）です。LinkedInでは：①経営者・担当者への専門コンテンツの発信で業界内での認知を高める、②LinkedIn広告で「特定業種の経営者・担当者」に広告を配信する（ターゲット精度が高い）、③LinkedInの自社ページを整備してGooglebotにインデックスされやすい情報を発信する、ができます。国内のBtoBビジネスではX（Twitter）での情報発信も有効なケースがあります。業種・ターゲットに合ったプラットフォームを選択します。",
+        body: "会社の担当者に向けて使われるSNSに、LinkedIn（仕事向けのSNS）があります。できることは：①経営者・担当者への専門コンテンツの発信で業界内での認知を高める、②LinkedIn広告で「特定業種の経営者・担当者」に広告を配信する（ターゲット精度が高い）、③LinkedInの自社ページを整備してGooglebotにインデックスされやすい情報を発信する、ができます。国内のBtoBビジネスではX（Twitter）での情報発信も有効なケースがあります。業種・ターゲットに合ったプラットフォームを選択します。",
       },
       {
         heading: "メールマーケティングと顧客育成",
@@ -279,7 +280,6 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "コンテンツSEO支援" },
       { href: "/aio", label: "AIO対策サービスを見る", desc: "AI検索時代のコンテンツ戦略" },
-      { href: "/column/ai-era-web-marketing-basics", label: "AI時代のWeb集客を読む", desc: "AIとWeb集客の全体像" },
       { href: "/contact", label: "コンテンツマーケティングを相談する", desc: "AI×専門性のコンテンツ設計" },
     ],
   },
@@ -326,7 +326,6 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services", label: "サービス一覧を見る", desc: "2026年のWeb集客サービス" },
       { href: "/aio", label: "AIO対策サービスを見る", desc: "AI検索対策の専門支援" },
-      { href: "/column/ai-era-web-marketing-basics", label: "AI時代のWeb集客基礎を読む", desc: "AI時代の集客戦略" },
       { href: "/contact", label: "2026年のWeb集客戦略を相談する", desc: "最新トレンドへの対応支援" },
     ],
   },

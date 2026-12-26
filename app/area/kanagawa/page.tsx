@@ -7,6 +7,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 import AreaServiceLinks from "@/components/shared/AreaServiceLinks";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "神奈川県のSEO・MEO対策・ホームページ制作｜株式会社サイプレス",
@@ -86,7 +87,7 @@ const faqItems = [
   },
   {
     q: "神奈川県の工務店・リフォーム会社のMEO対策にも対応できますか？",
-    a: "はい。工務店・リフォーム会社・外壁塗装業者など住宅関連業種への神奈川県対応実績があります。「横浜市 リフォーム」「川崎市 外壁塗装」など地域×業種キーワードのMEO・SEO対策と、信頼性を高めるホームページ制作をセットで提供します。",
+    a: "はい。工務店・リフォーム会社・外壁塗装業者など住宅関連の業種も、神奈川県でご相談を承っています。「横浜市 リフォーム」「川崎市 外壁塗装」など地域×業種キーワードのMEO・SEO対策と、信頼性を高めるホームページ制作をセットで提供します。",
   },
   {
     q: "神奈川県でホームページを新規制作する場合のポイントは何ですか？",
@@ -117,7 +118,6 @@ const relatedLinks = [
   { href: "/seo", label: "SEO対策とは", desc: "SEO基礎知識" },
   { href: "/aio", label: "AIO対策とは", desc: "AI検索対策" },
   { href: "/services/web-design", label: "Web制作サービス", desc: "サービス詳細" },
-  { href: "/knowledge/local-seo-guide", label: "ローカルSEOとは", desc: "地域SEOの基礎知識" },
   { href: "/company", label: "会社情報", desc: "サイプレス会社概要" },
   { href: "/contact", label: "無料相談", desc: "まずはお気軽にご相談" },
 ];
@@ -165,7 +165,7 @@ export default function Page() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Kanagawa Prefecture</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,48px)", color: "#333333", fontWeight: 700, lineHeight: 1.25, marginBottom: "24px" }}>
-              神奈川県のSEO・MEO対策<br />ホームページ制作
+              <Phrase>神奈川県のSEO・MEO対策</Phrase><br /><Phrase>ホームページ制作</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "16px" }}>
               神奈川県（横浜市・川崎市・藤沢市・相模原市・横須賀市・茅ヶ崎市・鎌倉市・小田原市）の中小企業・店舗のSEO対策・MEO対策・ホームページ制作をオンラインで支援します。
@@ -194,7 +194,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Local Market</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              神奈川県のビジネス環境と集客課題
+              <Phrase>神奈川県のビジネス環境と集客課題</Phrase>
             </h2>
             <div style={{ maxWidth: "800px" }}>
               {[
@@ -222,7 +222,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>SEO / MEO Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              神奈川県でのSEO対策・MEO対策の特徴
+              <Phrase>神奈川県でのSEO対策・MEO対策の特徴</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               神奈川県はエリアによってMEO・SEO競合レベルが大きく異なります。横浜・川崎は差別化戦略を、郊外エリアは早期参入を最優先にした施策設計が効果的です。
@@ -251,7 +251,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Our Services</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              神奈川県でサイプレスが提供するサービス
+              <Phrase>神奈川県でサイプレスが提供するサービス</Phrase>
             </h2>
             <div style={{ maxWidth: "800px" }}>
               {[
@@ -278,7 +278,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Industry Insights</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              業種別の集客ポイント（神奈川県）
+              <Phrase>業種別の集客ポイント（神奈川県）</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               神奈川県は横浜・川崎の大都市から湘南・鎌倉の観光エリア、相模原・横須賀の生活圏まで多様な市場特性を持ちます。業種ごとに最適な集客戦略が異なります。
@@ -332,7 +332,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Area Breakdown</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              主要エリア別特性
+              <Phrase>主要エリア別特性</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(280px,100%), 1fr))", gap: "24px" }}>
               {[
@@ -375,7 +375,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Implementation Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              実装フロー
+              <Phrase>実装フロー</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               神奈川県の事業者向け集客支援は、以下の8ステップで進めます。すべてオンラインで完結し、横浜・川崎から湘南・小田原まで全県対応します。
@@ -408,7 +408,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Channel Mix</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              神奈川県でおすすめの集客チャネル
+              <Phrase>神奈川県でおすすめの集客チャネル</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(220px,100%), 1fr))", gap: "20px" }}>
               {[
@@ -433,7 +433,7 @@ export default function Page() {
         <section style={{ background: "#ffffff", padding: "80px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Common Mistakes</p>
-            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "16px" }}>神奈川県で集客が伸び悩む理由</h2>
+            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "16px" }}><Phrase>神奈川県で集客が伸び悩む理由</Phrase></h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.9", maxWidth: "640px", marginBottom: "40px" }}>
               神奈川県の事業者から相談を受ける中で見えてきた、集客施策が機能しない典型的なパターンをご紹介します。思い当たる点があれば、現状の改善から始めましょう。
             </p>
@@ -445,7 +445,7 @@ export default function Page() {
                 { t: "ホームページとMEOが連携していない", b: "GBPに掲載しているサービス内容・営業時間・写真とホームページの情報が一致していない場合、Googleからの評価が下がります。MEOとホームページを一体として設計・管理することが神奈川県での集客を安定させる基本です。" },
               ].map((item, i) => (
                 <div key={i} style={{ background: "#fff", border: "1px solid #dde0e4", borderRadius: "8px", padding: "24px" }}>
-                  <h3 style={{ fontFamily: "var(--font-serif)", fontWeight: 700, color: "#333333", marginBottom: "8px" }}>{item.t}</h3>
+                  <h3 style={{ fontFamily: "var(--font-serif)", fontWeight: 700, color: "#333333", marginBottom: "8px" }}><Phrase>{item.t}</Phrase></h3>
                   <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.9" }}>{item.b}</p>
                 </div>
               ))}
@@ -458,7 +458,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Why Cypress</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#FFFFFF", fontWeight: 700, marginBottom: "48px" }}>
-              サイプレスに依頼するメリット
+              <Phrase>サイプレスに依頼するメリット</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(260px,100%), 1fr))", gap: "32px" }}>
               {[
@@ -481,7 +481,7 @@ export default function Page() {
         <section style={{ background: "#f0f1f2", padding: "64px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Market Data</p>
-            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.5vw,28px)", color: "#333333", fontWeight: 800, marginBottom: "32px" }}>神奈川県の市場概要</h2>
+            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.5vw,28px)", color: "#333333", fontWeight: 800, marginBottom: "32px" }}><Phrase>神奈川県の市場概要</Phrase></h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(200px,100%), 1fr))", gap: "20px" }}>
               {[
                 { label: "人口（全国2位）", value: "約920万人", note: "消費規模は東京に次ぐ大市場" },

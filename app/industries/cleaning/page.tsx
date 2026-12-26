@@ -7,6 +7,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
 import IndustryServiceLinks from "@/components/shared/IndustryServiceLinks";
 import RelatedPages from "@/components/shared/RelatedPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "ハウスクリーニング・清掃業のMEO・SEO対策｜株式会社サイプレス",
@@ -108,7 +109,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/cases/industry/cleaning", label: "清掃業の成功事例", desc: "清掃業のWeb集客成功事例" },
+  { href: "/cases/cleaning-meo-sns", label: "ハウスクリーニングの支援事例", desc: "GoogleマップとInstagramの続け方" },
   { href: "/meo", label: "MEO対策とは", desc: "MEOの基礎知識" },
   { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ最適化の詳細" },
   { href: "/seo/local-seo", label: "ローカルSEO対策", desc: "地域検索での集客強化" },
@@ -121,8 +122,7 @@ const relatedLinks = [
   { href: "/industries/plumbing", label: "水道・設備工事業のWeb集客", desc: "設備系業者の集客" },
   { href: "/industries/renovation", label: "リフォーム会社のWeb集客", desc: "リフォーム業の集客支援" },
   { href: "/industries/construction", label: "建設・工務店のWeb集客", desc: "建設業の集客支援" },
-  { href: "/knowledge/local-seo-guide", label: "ローカルSEOの基礎知識", desc: "地域SEOの基本を学ぶ" },
-  { href: "/knowledge/review-strategy", label: "口コミ獲得戦略", desc: "口コミを増やす方法" },
+  { href: "/column/review-acquisition-guide", label: "口コミを増やす方法", desc: "お願いする時機とQRコードの使い方" },
   { href: "/meo/photo-posting", label: "GBP写真の撮り方ガイド", desc: "Googleビジネスプロフィール写真の最適化" },
   { href: "/seo/content-seo", label: "コンテンツSEO対策", desc: "コンテンツで検索上位を目指す" },
   { href: "/seo", label: "SEO対策", desc: "検索からの集客の支援内容" },
@@ -175,7 +175,7 @@ export default function CleaningIndustryPage() {
               Cleaning Service
             </p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(32px,5vw,56px)", color: "#333333", fontWeight: 900, lineHeight: 1.2, marginBottom: "24px" }}>
-              ハウスクリーニング・清掃業の<br />MEO対策・Web集客
+              <Phrase>ハウスクリーニング・清掃業の</Phrase><br /><Phrase>MEO対策・Web集客</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "16px" }}>
               ハウスクリーニング・エアコンクリーニング・清掃業のWeb集客は、地域検索での見つかりやすさ・料金の透明性・施工実績の見せ方が鍵です。「○○区 ハウスクリーニング」「エアコン掃除 ○○市」で検索したユーザーに選ばれる仕組みを構築します。
@@ -207,7 +207,7 @@ export default function CleaningIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Challenges</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#ffffff", fontWeight: 800, marginBottom: "40px" }}>
-              ハウスクリーニング業が抱える集客課題
+              <Phrase>ハウスクリーニング業が抱える集客課題</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "1px", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", background: "rgba(9,111,200,0.2)" }}>
               {[
@@ -247,7 +247,7 @@ export default function CleaningIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "40px" }}>
-              清掃業のWeb集客戦略
+              <Phrase>清掃業のWeb集客戦略</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -275,7 +275,7 @@ export default function CleaningIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>SEO Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              清掃業のSEO・MEO戦略
+              <Phrase>清掃業のSEO・MEO戦略</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -296,7 +296,7 @@ export default function CleaningIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>MEO Tips</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              清掃業のGoogleマップ活用術（MEO）
+              <Phrase>清掃業のGoogleマップ活用術（MEO）</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -317,7 +317,7 @@ export default function CleaningIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Sub Services</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              清掃業の種別ごとの集客アプローチ
+              <Phrase>清掃業の種別ごとの集客アプローチ</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -344,7 +344,7 @@ export default function CleaningIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Implementation</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "40px" }}>
-              清掃業の集客フロー・実装ステップ
+              <Phrase>清掃業の集客フロー・実装ステップ</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -416,7 +416,7 @@ export default function CleaningIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>KPI</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "16px" }}>
-              成果を測るKPI
+              <Phrase>成果を測るKPI</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "40px" }}>
               清掃業のWeb集客では、施策ごとに適切な指標を設定して効果を継続的に計測します。数値で状況を把握することで、投資対効果の高い施策への集中と改善サイクルが確立できます。
@@ -479,7 +479,7 @@ export default function CleaningIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Why Cypress</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#ffffff", fontWeight: 800, marginBottom: "40px" }}>
-              サイプレスに依頼するメリット
+              <Phrase>サイプレスに依頼するメリット</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", maxWidth: "900px" }}>
               {[
@@ -514,7 +514,7 @@ export default function CleaningIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>What We Do</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "40px" }}>
-              清掃業向けにサイプレスができること
+              <Phrase>清掃業向けにサイプレスができること</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", maxWidth: "900px" }}>
               {[

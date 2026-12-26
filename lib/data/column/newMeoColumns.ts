@@ -49,8 +49,8 @@ export const NEW_MEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策サービスの詳細を見る", desc: "GBP最適化の支援内容" },
-      { href: "/column/meo-homepage-link", label: "MEOとホームページを連動させる方法を読む", desc: "GBPと公式サイトの相乗効果" },
-      { href: "/column/review-reply-meo-importance", label: "口コミ返信がMEO対策で重要な理由を読む", desc: "口コミ戦略" },
+      { href: "/column/meo-homepage-integration", label: "MEOとホームページの連携", desc: "両方をつなげて集客する" },
+      { href: "/meo/review-management", label: "口コミの返信と管理", desc: "返信文の書き方と低評価への対応" },
       { href: "/industries/restaurant", label: "飲食店のWeb集客支援を見る", desc: "業種別MEO対策" },
       { href: "/contact", label: "MEO対策の無料相談をする", desc: "GBP設定のサポート" },
     ],
@@ -102,8 +102,8 @@ export const NEW_MEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策サービスを見る", desc: "専門家による改善支援" },
-      { href: "/column/gbp-setup-first-steps", label: "GBP基本設定の整え方を読む", desc: "基本から見直す" },
-      { href: "/column/review-reply-meo-importance", label: "口コミ返信がMEO対策で重要な理由を読む", desc: "口コミ戦略" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの最適化", desc: "登録・カテゴリ・写真・投稿の整え方" },
+      { href: "/meo/review-management", label: "口コミの返信と管理", desc: "返信文の書き方と低評価への対応" },
       { href: "/contact", label: "MEO対策の無料相談をする", desc: "順位が伸びない原因を診断" },
     ],
   },
@@ -150,7 +150,7 @@ export const NEW_MEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策サービスを見る", desc: "口コミ戦略の支援" },
-      { href: "/column/gbp-setup-first-steps", label: "GBP基本設定の整え方を読む", desc: "プロフィール最適化" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの最適化", desc: "登録・カテゴリ・写真・投稿の整え方" },
       { href: "/column/meo-not-improving-reasons", label: "MEO順位が伸びない理由を読む", desc: "改善の全体像" },
       { href: "/contact", label: "口コミ対策の無料相談をする", desc: "返信戦略のサポート" },
     ],
@@ -198,7 +198,7 @@ export const NEW_MEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策サービスを見る", desc: "写真戦略の支援" },
-      { href: "/column/gbp-setup-first-steps", label: "GBP基本設定の整え方を読む", desc: "プロフィール最適化の全体" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの最適化", desc: "登録・カテゴリ・写真・投稿の整え方" },
       { href: "/industries/restaurant", label: "飲食店のWeb集客支援を見る", desc: "飲食店の写真戦略" },
       { href: "/industries/beauty", label: "美容室のWeb集客支援を見る", desc: "美容室の写真活用" },
       { href: "/contact", label: "MEO対策の無料相談をする", desc: "写真戦略のアドバイス" },
@@ -248,7 +248,7 @@ export const NEW_MEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/meo", label: "MEO対策サービスを見る", desc: "GBP最適化と連動支援" },
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "MEO連動を考慮した制作" },
-      { href: "/column/local-seo-basics-for-region", label: "ローカルSEOの基本を読む", desc: "地域SEOとMEOの連動" },
+      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
       { href: "/contact", label: "MEO・ホームページ連動の無料相談をする", desc: "集客設計のアドバイス" },
     ],
   },
@@ -296,8 +296,8 @@ export const NEW_MEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/industries/restaurant", label: "飲食店のWeb集客支援を見る", desc: "飲食店向けのSEO・MEO支援" },
       { href: "/meo", label: "MEO対策サービスを見る", desc: "飲食店のGoogleマップ集客支援" },
-      { href: "/column/google-map-photo-strategy", label: "Googleマップ写真投稿の活用方法を読む", desc: "飲食店の写真戦略" },
-      { href: "/cases/industry/restaurant", label: "飲食店の集客支援事例を見る", desc: "実際の改善パターン" },
+      { href: "/meo/photo-posting", label: "Googleマップの写真の投稿", desc: "載せる写真の種類と更新の頻度" },
+      { href: "/cases/restaurant-gbp", label: "飲食店の支援事例", desc: "Googleビジネスプロフィールの整え方" },
       { href: "/contact", label: "飲食店MEO対策の無料相談をする", desc: "Googleマップ集客のアドバイス" },
     ],
   },
@@ -344,7 +344,7 @@ export const NEW_MEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/industries/beauty", label: "美容室のWeb集客支援を見る", desc: "美容室向けSEO・MEO戦略" },
       { href: "/meo", label: "MEO対策サービスを見る", desc: "美容室のGoogleマップ集客" },
-      { href: "/column/google-map-photo-strategy", label: "Googleマップ写真投稿の活用方法を読む", desc: "写真戦略の詳細" },
+      { href: "/meo/photo-posting", label: "Googleマップの写真の投稿", desc: "載せる写真の種類と更新の頻度" },
       { href: "/contact", label: "美容室MEO対策の無料相談をする", desc: "集客力向上のアドバイス" },
     ],
   },
@@ -391,7 +391,7 @@ export const NEW_MEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/industries/osteopathic", label: "整体院・整骨院のWeb集客支援を見る", desc: "整体院向けSEO・MEO支援" },
       { href: "/meo", label: "MEO対策サービスを見る", desc: "整骨院のGoogleマップ集客" },
-      { href: "/column/review-reply-meo-importance", label: "口コミ返信がMEO対策で重要な理由を読む", desc: "口コミ戦略" },
+      { href: "/meo/review-management", label: "口コミの返信と管理", desc: "返信文の書き方と低評価への対応" },
       { href: "/contact", label: "整骨院MEO対策の無料相談をする", desc: "集客設計のアドバイス" },
     ],
   },
@@ -438,7 +438,7 @@ export const NEW_MEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策サービスを見る", desc: "GBP運用の専門支援" },
-      { href: "/column/gbp-setup-first-steps", label: "GBP基本設定の整え方を読む", desc: "プロフィール設定の基礎" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの最適化", desc: "登録・カテゴリ・写真・投稿の整え方" },
       { href: "/column/meo-not-improving-reasons", label: "MEO順位が伸びない理由を読む", desc: "投稿以外の改善ポイント" },
       { href: "/contact", label: "GBP運用の無料相談をする", desc: "投稿戦略のアドバイス" },
     ],

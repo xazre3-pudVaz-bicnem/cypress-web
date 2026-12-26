@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "Googleビジネスプロフィール最適化｜MEO対策の基本｜株式会社サイプレス",
   description:
@@ -312,7 +313,6 @@ const relatedLinks = [
   { href: "/services/sns", label: "SNS運用", desc: "MEOと連動したSNS集客" },
   { href: "/services/web-design", label: "ウェブサイト制作", desc: "GBPと連動するサイト構築" },
   { href: "/seo", label: "SEO対策", desc: "オーガニック検索からの集客" },
-  { href: "/seo/local-seo", label: "ローカルSEO", desc: "地域キーワードでの上位表示" },
   { href: "/aio", label: "AIO対策", desc: "AI検索への最適化" },
   { href: "/industries/restaurant", label: "飲食店のMEO対策", desc: "飲食業種特化の戦略" },
   { href: "/industries/beauty", label: "美容室のMEO対策", desc: "美容業種特化の戦略" },
@@ -322,7 +322,6 @@ const relatedLinks = [
   { href: "/area/tokyo", label: "東京のMEO対策", desc: "東京都内の地域別対策" },
   { href: "/area/nationwide", label: "大阪のMEO対策", desc: "大阪府内の地域別対策" },
   { href: "/area/nationwide", label: "名古屋のMEO対策", desc: "名古屋市周辺の対策" },
-  { href: "/blog/gbp-optimization-complete", label: "GBP最適化ガイド", desc: "詳細な解説記事" },
 ];
 
 export default function GoogleBusinessProfilePage() {
@@ -348,7 +347,7 @@ export default function GoogleBusinessProfilePage() {
               className="font-black text-[40px] md:text-[52px] leading-tight tracking-tight mb-6"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              Googleビジネスプロフィール<br />（GBP）最適化
+              <Phrase>Googleビジネスプロフィール</Phrase><br /><Phrase>（GBP）最適化</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl" style={{ color: "#374151" }}>
               Googleビジネスプロフィール（GBP）はMEO対策の根幹をなす無料ツールです。
@@ -380,7 +379,7 @@ export default function GoogleBusinessProfilePage() {
               className="font-black text-[28px] mb-10"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-4">
               {[
@@ -410,7 +409,7 @@ export default function GoogleBusinessProfilePage() {
               className="font-black text-[28px] mb-8"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              GBPとは — MEO対策の最重要ツール
+              <Phrase>GBPとは — MEO対策の最重要ツール</Phrase>
             </h2>
             <div className="max-w-3xl space-y-5">
               <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
@@ -439,7 +438,7 @@ export default function GoogleBusinessProfilePage() {
               className="font-black text-[28px] mb-12"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div className="max-w-3xl">
               {issueItems.map((item, i) => (
@@ -448,7 +447,7 @@ export default function GoogleBusinessProfilePage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.title}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.title}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
                 </div>
@@ -468,7 +467,7 @@ export default function GoogleBusinessProfilePage() {
               className="font-black text-[28px] mb-12"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              GBP最適化の主要ポイント
+              <Phrase>GBP最適化の主要ポイント</Phrase>
             </h2>
             <div className="max-w-3xl">
               {optimizationPoints.map((item, i) => (
@@ -477,7 +476,7 @@ export default function GoogleBusinessProfilePage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.title}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.title}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
                 </div>
@@ -497,7 +496,7 @@ export default function GoogleBusinessProfilePage() {
               className="font-black text-[28px] mb-12"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <div className="max-w-3xl">
               {industryItems.map((item, i) => (
@@ -506,7 +505,7 @@ export default function GoogleBusinessProfilePage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.industry}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.industry}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>
                       {item.note ?? (item as { industry: string; body?: string; note?: string }).body}
                     </p>
@@ -528,7 +527,7 @@ export default function GoogleBusinessProfilePage() {
               className="font-black text-[28px] mb-12"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              実装・改善フロー
+              <Phrase>実装・改善フロー</Phrase>
             </h2>
             <div className="max-w-3xl">
               {flowItems.map((item, i) => (
@@ -537,7 +536,7 @@ export default function GoogleBusinessProfilePage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.title}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.title}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
                 </div>
@@ -557,7 +556,7 @@ export default function GoogleBusinessProfilePage() {
               className="font-black text-[28px] mb-12"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <div className="max-w-3xl">
               {kpiItems.map((item, i) => (
@@ -566,7 +565,7 @@ export default function GoogleBusinessProfilePage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.label}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.label}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.desc}</p>
                   </div>
                 </div>
@@ -588,7 +587,7 @@ export default function GoogleBusinessProfilePage() {
                   className="font-black text-[26px] mb-6"
                   style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
                 >
-                  写真投稿の重要性と戦略
+                  <Phrase>写真投稿の重要性と戦略</Phrase>
                 </h2>
                 <div className="space-y-4">
                   <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>

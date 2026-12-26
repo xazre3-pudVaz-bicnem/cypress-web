@@ -7,6 +7,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 import AreaServiceLinks from "@/components/shared/AreaServiceLinks";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "千葉県のSEO・MEO対策・ホームページ制作｜株式会社サイプレス",
@@ -116,7 +117,6 @@ const relatedLinks = [
   { href: "/area/edogawa", label: "江戸川区", desc: "江戸川区（千葉境界）" },
   { href: "/seo", label: "SEO対策とは", desc: "SEO基礎知識" },
   { href: "/services/web-design", label: "Web制作サービス", desc: "サービス詳細" },
-  { href: "/knowledge/local-seo-guide", label: "ローカルSEOとは", desc: "地域SEOの基礎知識" },
   { href: "/company", label: "会社情報", desc: "サイプレス会社概要" },
   { href: "/aio", label: "AIO対策とは", desc: "AI検索対策の基礎" },
   { href: "/services/aio", label: "AIO対策サービス", desc: "AI検索対策サービス" },
@@ -167,7 +167,7 @@ export default function Page() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Chiba Prefecture</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,48px)", color: "#333333", fontWeight: 700, lineHeight: 1.25, marginBottom: "24px" }}>
-              千葉県のSEO・MEO対策<br />ホームページ制作
+              <Phrase>千葉県のSEO・MEO対策</Phrase><br /><Phrase>ホームページ制作</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "16px" }}>
               東京都葛飾区に隣接する千葉県（松戸市・市川市・船橋市・柏市・千葉市・流山市・浦安市・習志野市）の中小企業・店舗のSEO対策・MEO対策・ホームページ制作を支援します。
@@ -199,7 +199,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Local Market</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              千葉県のビジネス環境と集客課題
+              <Phrase>千葉県のビジネス環境と集客課題</Phrase>
             </h2>
             <div style={{ maxWidth: "800px" }}>
               {[
@@ -227,7 +227,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>SEO / MEO Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              千葉県でのSEO対策・MEO対策の特徴
+              <Phrase>千葉県でのSEO対策・MEO対策の特徴</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               千葉県は東京と比較してMEO・SEO競合が少なく、費用対効果の高い集客が期待できます。エリアと業種に合わせた精度の高いキーワード設計で、短期間での成果を目指します。
@@ -256,7 +256,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Our Services</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              千葉県でサイプレスが提供するサービス
+              <Phrase>千葉県でサイプレスが提供するサービス</Phrase>
             </h2>
             <div style={{ maxWidth: "800px" }}>
               {[
@@ -283,7 +283,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Area Breakdown</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              千葉県の主要エリアと地域特性
+              <Phrase>千葉県の主要エリアと地域特性</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(280px,100%), 1fr))", gap: "24px" }}>
               {[
@@ -308,7 +308,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Channel Mix</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              千葉県でおすすめの集客チャネル
+              <Phrase>千葉県でおすすめの集客チャネル</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(220px,100%), 1fr))", gap: "20px" }}>
               {[
@@ -355,7 +355,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Industry Guide</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              千葉県での業種別集客ポイント
+              <Phrase>千葉県での業種別集客ポイント</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               千葉県の各エリアに根付いた業種別の需要特性を理解した上で、最適な集客戦略を設計します。
@@ -409,10 +409,10 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Sub-Area Characteristics</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              主要エリア別特性
+              <Phrase>主要エリア別特性</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
-              千葉県内でもエリアによって商圏規模・集客競合・顧客層が大きく異なります。各エリアの特性を踏まえた戦略で確実に成果を目指します。
+              千葉県内でもエリアによって商圏規模・集客競合・顧客層が大きく異なります。各エリアの特性を踏まえて、優先する施策を決めます。
             </p>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(300px,100%), 1fr))", gap: "20px" }}>
               {[
@@ -455,7 +455,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Implementation Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              千葉県での集客施策 実装フロー
+              <Phrase>千葉県での集客施策 実装フロー</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "8px" }}>
               ご相談から施策実行・成果報告まで、すべてのステップをオンラインで完結できます。松戸・市川・柏エリアは訪問対応も可能です。
@@ -493,7 +493,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Why Cypress</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#FFFFFF", fontWeight: 700, marginBottom: "48px" }}>
-              サイプレスに依頼するメリット
+              <Phrase>サイプレスに依頼するメリット</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(260px,100%), 1fr))", gap: "32px" }}>
               {[

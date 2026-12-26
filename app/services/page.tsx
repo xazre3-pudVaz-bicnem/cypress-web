@@ -5,6 +5,7 @@ import Footer from "@/components/layout/Footer";
 import { ScrollReveal } from "@/components/ui/ScrollReveal";
 import RelatedPages from "@/components/shared/RelatedPages";
 import { SERVICES } from "@/lib/data/services";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "サービス一覧｜MEO・SEO・AIO・Web制作・SNS・AI｜株式会社サイプレス",
@@ -91,7 +92,7 @@ export default function ServicesIndexPage() {
               className="font-black text-[#333333] leading-tight tracking-tight mb-5"
               style={{ fontSize: "clamp(28px, 4vw, 52px)" }}
             >
-              サービス一覧
+              <Phrase>サービス一覧</Phrase>
             </h1>
             <p className="text-[#374151] text-base leading-relaxed max-w-2xl">
               MEO・SEO・AIO・ホームページ制作・SNS運用・AI導入支援の6サービスを一気通貫で提供。
@@ -122,7 +123,7 @@ export default function ServicesIndexPage() {
                         className="font-black text-[#333333] leading-tight mb-4"
                         style={{ fontSize: "clamp(18px, 2.5vw, 26px)" }}
                       >
-                        {s.name}
+                        <Phrase>{s.name}</Phrase>
                       </h2>
                       <p className="text-[#374151] text-sm leading-relaxed mb-6">
                         {s.description}
@@ -174,7 +175,7 @@ export default function ServicesIndexPage() {
           <div className="max-w-6xl mx-auto px-6">
             <ScrollReveal>
               <h2 className="font-bold text-[#333333] text-xl mb-3">
-                どのサービスから始めればよいか
+                <Phrase>どのサービスから始めればよいか</Phrase>
               </h2>
               <p className="text-[#374151] text-sm leading-relaxed mb-10 max-w-2xl">
                 目的によって最適な入口は異なります。以下を参考に、まずはお問い合わせください。

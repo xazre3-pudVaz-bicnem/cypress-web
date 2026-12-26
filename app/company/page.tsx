@@ -5,6 +5,7 @@ import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "会社情報｜東京・葛飾区のWebマーケティング会社｜株式会社サイプレス",
   description: "株式会社サイプレスの会社情報。代表挨拶・企業理念・会社概要・沿革。東京都葛飾区のWebマーケティング会社。MEO対策・SEO対策・AIO対策・ホームページ制作。",
@@ -72,7 +73,7 @@ export default function CompanyPage() {
               className="font-black leading-tight tracking-tight mb-8"
               style={{ fontSize: "clamp(32px, 4.5vw, 56px)", color: "#333333" }}
             >
-              会社情報
+              <Phrase>会社情報</Phrase>
             </h1>
             <p className="text-[15px] leading-[1.9] max-w-2xl" style={{ color: "#374151" }}>
               株式会社サイプレスは、MEO対策・SEO対策・AIO対策・ホームページ制作・SNS運用・AI活用支援を通じて、地域中小企業のWeb集客を支援するマーケティング会社です。「地域企業が、正しく選ばれる仕組みをつくる」という理念のもと、2026年5月13日に設立しました。
@@ -90,7 +91,7 @@ export default function CompanyPage() {
               className="font-black leading-tight tracking-tight mb-12"
               style={{ fontSize: "clamp(24px, 3vw, 40px)", color: "#333333" }}
             >
-              会社情報メニュー
+              <Phrase>会社情報メニュー</Phrase>
             </h2>
             <div className="space-y-0">
               {SUB_PAGES.map((page, i) => (
@@ -140,7 +141,7 @@ export default function CompanyPage() {
               className="font-black leading-tight tracking-tight mb-12"
               style={{ fontSize: "clamp(24px, 3vw, 40px)", color: "#333333" }}
             >
-              会社基本情報
+              <Phrase>会社基本情報</Phrase>
             </h2>
             <div className="max-w-3xl">
               {PROFILE_ROWS.map((row, i) => (
@@ -185,7 +186,7 @@ export default function CompanyPage() {
                 className="font-black text-white leading-[1.15] tracking-tight mb-8"
                 style={{ fontSize: "clamp(26px, 3.8vw, 48px)" }}
               >
-                地域企業が、<br />正しく選ばれる仕組みをつくる。
+                <Phrase>地域企業が、</Phrase><br /><Phrase>正しく選ばれる仕組みをつくる。</Phrase>
               </h2>
               <p className="text-[15px] leading-[1.9] mb-6" style={{ color: "#94A3B8" }}>
                 優れたサービスや技術・誠実な姿勢を持ちながら、Webやデジタルマーケティングの壁に阻まれ、本来届くべき顧客に届いていない中小企業が数多く存在します。

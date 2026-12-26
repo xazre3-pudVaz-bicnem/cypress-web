@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "採用サイト制作｜求職者の応募意欲を高める採用特化Webサイト｜株式会社サイプレス",
   description:
@@ -116,7 +117,6 @@ const relatedLinks = [
   { href: "/web-design/wordpress", label: "WordPress制作", desc: "運用しやすいCMS制作" },
   { href: "/checklist/website-redesign", label: "サイトリニューアル", desc: "SEO評価を引き継いだ刷新" },
   { href: "/web-design", label: "ECサイト制作", desc: "売れるネットショップ設計" },
-  { href: "/cases/service/web-design", label: "ポートフォリオサイト制作", desc: "実績・作品集のWebサイト" },
   { href: "/web-design/landing-page", label: "ワンページサイト制作", desc: "スクロール型のシンプルな企業サイト" },
   { href: "/seo", label: "SEO対策", desc: "検索上位表示のための施策" },
   { href: "/seo/content-seo", label: "コンテンツSEO", desc: "採用ブログによる集客" },
@@ -129,7 +129,7 @@ const relatedLinks = [
   { href: "/industries/clinic", label: "医療・介護のWeb制作", desc: "看護師・コメディカル採用" },
   { href: "/industries/school", label: "教育・塾のWeb制作", desc: "講師採用のための設計" },
   { href: "/contact", label: "無料相談", desc: "採用サイト制作のご相談" },
-  { href: "/cases", label: "制作実績", desc: "採用サイトの制作事例" },
+  { href: "/cases/cypress-transport", label: "採用サイトの制作事例", desc: "求人のデータを1か所で管理" },
 ];
 
 export default function RecruitSitePage() {
@@ -150,7 +150,7 @@ export default function RecruitSitePage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Recruit Site</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              採用サイト制作
+              <Phrase>採用サイト制作</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               採用サイトは、求職者に「ここで働きたい」と感じてもらうための採用特化Webサイトです。企業の文化・働く環境・社員の声・キャリアパスをビジュアルで伝え、応募率と内定承諾率の向上を目指します。
@@ -175,7 +175,7 @@ export default function RecruitSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-4">
               {[
@@ -200,11 +200,11 @@ export default function RecruitSitePage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px", fontWeight: 600 }}>Recruiting Risks</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              採用サイトがないと起きる4つの採用リスク
+              <Phrase>採用サイトがないと起きる4つの採用リスク</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "24px", maxWidth: "900px" }}>
               {[
-                { t: "優秀な人材が応募をやめる", b: "求職者の90%が応募前にWebサイトを確認します。会社の文化・働く環境・先輩スタッフの様子が伝わらないと、「どんな会社かわからない」という理由で応募候補から外されます。" },
+                { t: "優秀な人材が応募をやめる", b: "応募の前に会社のWebサイトを確かめる求職者は多くいます。会社の文化・働く環境・先輩スタッフの様子が伝わらないと、「どんな会社かわからない」という理由で応募候補から外されます。" },
                 { t: "求人媒体に依存しコストが増え続ける", b: "IndeedやリクナビNEXTへの掲載費は採用1件あたり数十万円かかります。採用サイトで自社への共感度が高い応募者を集めることで、媒体依存から脱却できます。" },
                 { t: "ミスマッチ採用で早期離職が起きる", b: "採用サイトで企業文化・働き方を正直に伝えることで、「こういう会社だと思わなかった」というミスマッチを防ぎます。入社後のギャップが少ない採用が長期定着につながります。" },
                 { t: "競合企業に優秀な候補者を取られる", b: "同じ採用媒体に掲載していても、採用サイトがある競合が候補者から選ばれます。採用はサービス・商品と同じく「選ばれる理由」を設計することが重要です。" },
@@ -223,7 +223,7 @@ export default function RecruitSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Root Causes</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -234,7 +234,7 @@ export default function RecruitSitePage() {
                 { title: "採用応募フォームが使いにくい", body: "入力項目が多すぎる・スマートフォンで入力しにくい・エラーメッセージが不親切、という問題が応募完了率を下げています。フォームの離脱は採用機会の喪失であり、UX改善が即効性のある施策です。" },
                 { title: "SEO対策されていないため検索で見つからない", body: "「会社名 採用」「業種 転職 地域名」などのキーワードで検索結果に表示されないサイトは、指名検索・オーガニック流入がゼロのままです。内部SEO・JobPosting構造化データ・採用ブログの整備が検索流入獲得の基盤です。" },
                 { title: "採用とコーポレートのデザイントーンがバラバラ", body: "コーポレートサイトと採用サイトでブランドイメージが一致していないと、企業全体への信頼感が損なわれます。採用サイト独自の世界観を持ちつつ、コーポレートブランドとの一貫性を保つデザイン設計が必要です。" },
-                { title: "モバイルでの応募導線が悪い", body: "求職者の70%以上がスマートフォンで採用サイトを閲覧しています。PCを前提としたレイアウト・小さすぎるボタン・縦スクロールに不向きなデザインは、スマートフォンユーザーの応募完了率を大きく下げます。" },
+                { title: "モバイルでの応募導線が悪い", body: "採用サイトは、スマートフォンで見る方が多くいます。PCを前提としたレイアウト・小さすぎるボタン・縦スクロールに不向きなデザインは、スマートフォンユーザーの応募完了率を大きく下げます。" },
                 { title: "更新が大変でコンテンツが古い", body: "1〜2年前の求人情報・卒業した社員のインタビューが掲載されたままのサイトは、求職者に「管理が行き届いていない会社」という印象を与えます。更新しやすいCMSの選定と運用フローの設計がコンテンツ鮮度維持の鍵です。" },
                 { title: "採用サイトのデータ分析ができていない", body: "どのページで離脱しているか・どの職種ページからの応募が多いか・どの流入経路で質の高い応募者が来るかを把握していないと、改善施策を打てません。GA4・ヒートマップツールを活用した定量分析が採用サイト改善の起点です。" },
               ].map((item, i) => (
@@ -256,7 +256,7 @@ export default function RecruitSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Key Elements</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              求職者の共感を高める採用サイトの要素
+              <Phrase>求職者の共感を高める採用サイトの要素</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -285,7 +285,7 @@ export default function RecruitSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -316,7 +316,7 @@ export default function RecruitSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Production Flow</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              制作・実装フロー
+              <Phrase>制作・実装フロー</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -349,7 +349,7 @@ export default function RecruitSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Use Cases</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              採用サイトの活用例
+              <Phrase>採用サイトの活用例</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-x-16 gap-y-8 max-w-5xl">
               {[
@@ -372,7 +372,7 @@ export default function RecruitSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs to Track</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -403,7 +403,7 @@ export default function RecruitSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Page Structure</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              採用サイトの標準ページ構成例
+              <Phrase>採用サイトの標準ページ構成例</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               採用サイトの基本構成を以下に示します。職種数・拠点数・採用の力の入れ方によってページ追加・省略を柔軟に行います。各ページのSEO設定・応募フォームへの導線を含めて設計します。
@@ -432,19 +432,19 @@ export default function RecruitSitePage() {
           </div>
         </section>
 
-        {/* サイプレスが選ばれる理由 */}
+        {/* サイプレスの強み */}
         <section className="py-20" style={{ background: "#FFFFFF" }}>
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Why Cypress</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サイプレスの採用サイト制作の強み
+              <Phrase>サイプレスの採用サイト制作の強み</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-x-16 gap-y-8 max-w-5xl">
               {[
                 { title: "採用戦略から設計する採用特化サイト", body: "「採用サイトをきれいに作る」だけでなく、採用課題・採用単価・競合分析をもとに採用戦略から設計します。制作物ではなく採用成果を目標として共有しながら進めます。" },
                 { title: "社員インタビュー取材・ライティング対応", body: "インタビュー企画・取材・プロカメラマン手配・原稿ライティングまで一貫して対応します。「何を聞けば求職者に刺さるか」を熟知したインタビュー設計が採用コンテンツの質を決めます。" },
                 { title: "JobPosting構造化データによるSEO強化", body: "求人情報にJobPosting構造化データを実装し、Googleしごと検索（Google for Jobs）への対応を標準で行います。採用サイトへのオーガニック流入を媒体費用ゼロで獲得する基盤を作ります。" },
-                { title: "スマートフォン最適化・応募導線の徹底設計", body: "求職者の70%以上がスマートフォンで閲覧することを前提に、Mobile Firstで設計します。応募フォームの入力UI・CTAボタンの配置・スクロールの流れを最適化し、応募完了率を高めます。" },
+                { title: "スマートフォン最適化・応募導線の徹底設計", body: "求職者がスマートフォンで見ることを前提に、スマートフォンの画面から先に設計します。応募フォームの入力UI・CTAボタンの配置・スクロールの流れを最適化し、応募完了率を高めます。" },
                 { title: "採用媒体との連携設計", body: "Indeed・Wantedly・リクナビなどの媒体から採用サイトへの誘導フローを設計します。UTMパラメータによる流入元分析・媒体別応募数の計測も含めて対応します。" },
                 { title: "公開後の採用データ分析・改善サポート", body: "GA4・ヒートマップを活用し、公開後の採用サイトのページ改善・コンテンツ追加・SEO施策を継続的に提案します。採用活動は一度作って終わりではなく、データを見ながら継続改善するものです。" },
               ].map((item, i) => (
@@ -462,12 +462,12 @@ export default function RecruitSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Requests</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくあるご要望と対応内容
+              <Phrase>よくあるご要望と対応内容</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
                 { req: "「Indeedに頼り続けているが採用コストが高すぎる」", res: "自社採用サイトを構築し、求人媒体の流入先として活用する仕組みを設計します。採用サイト経由の応募比率を高めることで、中長期的に媒体費用を削減します。まずは現状の採用コスト分析から始めます。" },
-                { req: "「エンジニア採用がうまくいかない」", res: "IT・SaaS業界向けのエンジニア採用サイトの設計実績があります。技術スタック・開発環境・エンジニアブログ連携・GitHubリンクなど、エンジニアが「詳しく調べたい」と思える採用サイトを設計します。" },
+                { req: "「エンジニア採用がうまくいかない」", res: "IT・SaaS業界向けのエンジニア採用サイトの設計にも対応できます。技術スタック・開発環境・エンジニアブログ連携・GitHubリンクなど、エンジニアが「詳しく調べたい」と思える採用サイトを設計します。" },
                 { req: "「社員インタビューを撮影から依頼したい」", res: "インタビュー企画・取材日程調整・プロカメラマン手配・ライティングまで一貫して対応します。求職者の心を動かすインタビューには「質問設計」が最も重要です。お任せいただければ安心して進められます。" },
                 { req: "「コーポレートサイトに採用ページを追加したい」", res: "既存コーポレートサイトのデザイントーンを維持しながら、採用に特化したコンテンツページを追加設計します。社員インタビュー・募集要項・応募フォームを含む採用セクションを構築します。" },
                 { req: "「採用サイトの離脱率が高く応募につながらない」", res: "GA4・ヒートマップによる既存採用サイトの分析から始め、離脱ページ・ボトルネックを特定します。コンテンツ改善・CTA配置変更・フォームUI改善など、データに基づいた改善施策を優先度順に提案します。" },
@@ -491,7 +491,7 @@ export default function RecruitSitePage() {
           <div className="max-w-4xl mx-auto px-6 text-center">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-4" style={{ color: "var(--v2-accent)" }}>Free Consultation</p>
             <h2 className="font-black mb-6" style={{ fontSize: "clamp(22px,3vw,34px)", color: "#FFFFFF", fontFamily: "var(--font-serif)" }}>
-              採用サイト制作のご相談は無料です
+              <Phrase>採用サイト制作のご相談は無料です</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] mb-8 max-w-xl mx-auto" style={{ color: "rgba(255,255,255,0.75)" }}>
               採用課題・現在の媒体依存状況・採用目標をお聞かせください。採用サイトの設計から公開後の運用改善まで一貫してサポートします。

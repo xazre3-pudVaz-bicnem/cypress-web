@@ -7,6 +7,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
 import IndustryServiceLinks from "@/components/shared/IndustryServiceLinks";
 import RelatedPages from "@/components/shared/RelatedPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "エステ・脱毛サロンの集客｜SNS・MEO対策｜株式会社サイプレス",
@@ -111,7 +112,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/cases/industry/beauty-salon", label: "美容室の成功事例", desc: "美容室・サロンのWeb集客成功事例" },
+  { href: "/cases/relaxation-salon-meo", label: "サロンの支援事例", desc: "開業の時期に整えた地図・検索・SNS" },
   { href: "/sns/instagram", label: "Instagram運用代行", desc: "美容サロン向けInstagram戦略" },
   { href: "/meo", label: "MEO対策とは", desc: "Googleマップ上位表示の基礎知識" },
   { href: "/meo/beauty-salon-meo", label: "美容サロンのMEO対策", desc: "美容サロン特化のGoogleマップ対策" },
@@ -123,7 +124,7 @@ const relatedLinks = [
   { href: "/industries/nail-salon", label: "ネイルサロンの集客", desc: "ネイルサロン専門の集客支援" },
   { href: "/industries/hair-salon", label: "美容室・ヘアサロンの集客", desc: "美容室向けWebマーケティング" },
   { href: "/industries/clinic", label: "クリニック・医療機関の集客", desc: "医療機関のWebマーケティング" },
-  { href: "/knowledge/review-strategy", label: "口コミ獲得戦略", desc: "Googleマップ口コミを増やす方法" },
+  { href: "/column/review-acquisition-guide", label: "口コミを増やす方法", desc: "お願いする時機とQRコードの使い方" },
   { href: "/knowledge/eeat", label: "E-E-A-Tとは", desc: "専門性・権威性・信頼性の高め方" },
   { href: "/sns/photo-direction", label: "写真ディレクション", desc: "サロン向け施術写真の撮影指導" },
   { href: "/web-design", label: "ホームページ制作", desc: "美容サロン向けサイト制作" },
@@ -178,7 +179,7 @@ export default function BeautyIndustryPage() {
               Beauty Salon Marketing
             </p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(32px,5vw,56px)", color: "#333333", fontWeight: 900, lineHeight: 1.2, marginBottom: "24px" }}>
-              エステ・脱毛サロンの<br />Instagram×MEO集客
+              <Phrase>エステ・脱毛サロンの</Phrase><br /><Phrase>Instagram×MEO集客</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "16px" }}>
               エステ・脱毛サロン・ネイルサロン・まつエクサロンの集客はInstagramとGoogleマップ（MEO）のダブル戦略が最も効果的です。ビジュアルに特化した業種であるため、施術のビフォーアフター写真と地域検索での上位表示が、新規顧客獲得の最短経路です。
@@ -216,7 +217,7 @@ export default function BeautyIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Challenges</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "40px" }}>
-              エステ・脱毛サロンが抱える集客課題
+              <Phrase>エステ・脱毛サロンが抱える集客課題</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -244,7 +245,7 @@ export default function BeautyIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>SEO Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              エステ・脱毛サロンのSEO・MEO戦略
+              <Phrase>エステ・脱毛サロンのSEO・MEO戦略</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -265,7 +266,7 @@ export default function BeautyIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>MEO Tips</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              エステ・脱毛サロンのGoogleマップ活用術（MEO）
+              <Phrase>エステ・脱毛サロンのGoogleマップ活用術（MEO）</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -286,7 +287,7 @@ export default function BeautyIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>SNS Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              エステ・脱毛サロンのSNS・コンテンツ戦略
+              <Phrase>エステ・脱毛サロンのSNS・コンテンツ戦略</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -307,7 +308,7 @@ export default function BeautyIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Web Design</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              エステ・脱毛サロンの選ばれるWebサイトの作り方
+              <Phrase>エステ・脱毛サロンの選ばれるWebサイトの作り方</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -328,7 +329,7 @@ export default function BeautyIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Implementation Steps</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "12px" }}>
-              集客フロー・実装ステップ
+              <Phrase>集客フロー・実装ステップ</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               エステ・脱毛サロンのWeb集客は、土台となるGBPとホームページの整備から始め、SNS運用とLINEによるリピーター設計へと段階的に構築します。各ステップを順に実施することで、無駄のない集客の仕組みが完成します。
@@ -363,7 +364,7 @@ export default function BeautyIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>KPI</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "12px" }}>
-              成果を測るKPI
+              <Phrase>成果を測るKPI</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               エステ・脱毛サロンのWeb集客の効果を正しく把握するために、以下のKPIを定期的に計測します。数値の変化を追うことで、どの施策が成果につながっているかを可視化できます。
@@ -395,7 +396,7 @@ export default function BeautyIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Why Cypress</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#FFFFFF", fontWeight: 800, marginBottom: "40px" }}>
-              サイプレスに依頼するメリット
+              <Phrase>サイプレスに依頼するメリット</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", maxWidth: "900px" }}>
               {[
@@ -418,7 +419,7 @@ export default function BeautyIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>What We Do</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "40px" }}>
-              エステ・脱毛サロン向けにサイプレスができること
+              <Phrase>エステ・脱毛サロン向けにサイプレスができること</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", maxWidth: "900px" }}>
               {[
@@ -441,7 +442,7 @@ export default function BeautyIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Common Mistakes</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "12px" }}>
-              エステ・脱毛サロンのWebマーケティングでよくある失敗と改善策
+              <Phrase>エステ・脱毛サロンのWebマーケティングでよくある失敗と改善策</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               美容サロンのWeb集客でありがちな失敗パターンと改善策をまとめました。これらを事前に把握することで、無駄な試行錯誤を省いた効率的な集客設計が実現できます。
@@ -470,7 +471,7 @@ export default function BeautyIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Conversion Design</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              エステ・脱毛サロンのコンバージョン設計
+              <Phrase>エステ・脱毛サロンのコンバージョン設計</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -491,7 +492,7 @@ export default function BeautyIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>By Salon Type</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "12px" }}>
-              業種別・メニュー別の集客ポイント
+              <Phrase>業種別・メニュー別の集客ポイント</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               エステ・脱毛・ネイル・まつエクはそれぞれ検索ニーズと競合状況が異なります。自分のサロン業種に合った施策から優先して実施することで、効率的に新規顧客を獲得できます。
@@ -520,7 +521,7 @@ export default function BeautyIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>E-E-A-T / Trust</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              エステ・脱毛サロンのE-E-A-T強化と信頼構築設計
+              <Phrase>エステ・脱毛サロンのE-E-A-T強化と信頼構築設計</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -541,7 +542,7 @@ export default function BeautyIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Service Area</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(18px,2.5vw,26px)", color: "#333333", fontWeight: 800, marginBottom: "16px" }}>
-              対応エリア
+              <Phrase>対応エリア</Phrase>
             </h2>
             <p style={{ fontSize: "14px", lineHeight: "1.9", color: "#374151", maxWidth: "640px" }}>
               葛飾区・江戸川区・墨田区・荒川区・足立区・北区など東京東部エリアを中心に、東京都全域および近隣県のサロンにも対応しています。自宅サロン・プライベートサロン・マンション型サロンなど業態を問わず、GBP・Instagram・ホームページの集客設計をオンラインでご相談いただけます。まずはお気軽にご連絡ください。

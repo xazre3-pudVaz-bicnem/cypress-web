@@ -3,6 +3,7 @@ import Link from "next/link";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "株式会社サイプレスとは｜東京・葛飾区のWebマーケティング会社",
@@ -241,7 +242,7 @@ export default function AboutCypressPage() {
               className="font-black leading-tight tracking-tight mb-8"
               style={{ fontSize: "clamp(28px, 4vw, 52px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              株式会社サイプレスとは
+              <Phrase>株式会社サイプレスとは</Phrase>
             </h1>
             <p className="text-[15px] leading-[1.9] max-w-2xl" style={{ color: "#374151" }}>
               株式会社サイプレスは、東京都葛飾区を拠点に、ホームページ制作・SEO対策・MEO対策・AIO対策・SNS運用・AI活用支援を行うWebマーケティング会社です。
@@ -260,7 +261,7 @@ export default function AboutCypressPage() {
               className="font-black leading-tight tracking-tight mb-12"
               style={{ fontSize: "clamp(22px, 2.8vw, 36px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              会社の基本情報
+              <Phrase>会社の基本情報</Phrase>
             </h2>
             <dl style={{ display: "grid", gap: "0" }}>
               {[
@@ -318,7 +319,7 @@ export default function AboutCypressPage() {
               className="font-black leading-tight tracking-tight mb-8"
               style={{ fontSize: "clamp(22px, 2.8vw, 36px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              「サイプレス（Cypress）」という名前について
+              <Phrase>「サイプレス（Cypress）」という名前について</Phrase>
             </h2>
             <div style={{ maxWidth: "680px" }}>
               <p className="text-[15px] leading-[1.9] mb-6" style={{ color: "#374151" }}>
@@ -348,7 +349,7 @@ export default function AboutCypressPage() {
               className="font-black leading-tight tracking-tight mb-12"
               style={{ fontSize: "clamp(22px, 2.8vw, 36px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              株式会社サイプレスが提供する6つのサービス
+              <Phrase>株式会社サイプレスが提供する6つのサービス</Phrase>
             </h2>
             <div
               style={{
@@ -387,7 +388,7 @@ export default function AboutCypressPage() {
                       fontFamily: "var(--font-serif)",
                     }}
                   >
-                    {svc.label}
+                    <Phrase>{svc.label}</Phrase>
                   </h3>
                   <p style={{ fontSize: "13px", color: "#6B7280", lineHeight: "1.85", marginBottom: "16px" }}>
                     {svc.body}
@@ -437,7 +438,7 @@ export default function AboutCypressPage() {
               className="font-black leading-tight tracking-tight mb-12"
               style={{ fontSize: "clamp(22px, 2.8vw, 36px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              株式会社サイプレスが選ばれる理由
+              <Phrase>株式会社サイプレスの特徴</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "32px" }}>
               {DIFFERENTIATORS.map((d, i) => (
@@ -474,7 +475,7 @@ export default function AboutCypressPage() {
                         fontFamily: "var(--font-serif)",
                       }}
                     >
-                      {d.title}
+                      <Phrase>{d.title}</Phrase>
                     </h3>
                     <p style={{ fontSize: "14px", color: "#6B7280", lineHeight: "1.85" }}>
                       {d.body}
@@ -493,7 +494,7 @@ export default function AboutCypressPage() {
               className="font-bold text-[#333333] mb-8"
               style={{ fontSize: "16px", fontFamily: "var(--font-serif)" }}
             >
-              関連ページ
+              <Phrase>関連ページ</Phrase>
             </h2>
             <div
               style={{

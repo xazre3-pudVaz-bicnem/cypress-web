@@ -7,6 +7,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 import PageContactCTA from "@/components/shared/PageContactCTA";
 import { getAreaSubPagesByArea, getAreaSubPage } from "@/lib/data/areaSubPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 const AREA = "nationwide";
 const AREA_LABEL = "全国";
@@ -108,7 +109,7 @@ export default async function AreaSubPage({ params }: { params: Promise<{ slug: 
             </span>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>{page.titleEn}</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(24px,3.5vw,42px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              {page.title}
+              <Phrase>{page.title}</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "680px" }}>
               {page.intro}
@@ -120,7 +121,7 @@ export default async function AreaSubPage({ params }: { params: Promise<{ slug: 
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Our Approach</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,28px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              {AREA_LABEL}ならではの対策ポイント
+              <Phrase>{AREA_LABEL}ならではの対策ポイント</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", gap: "1px", background: "#dde0e4" }}>
               {page.points.map((pt) => (
@@ -139,7 +140,7 @@ export default async function AreaSubPage({ params }: { params: Promise<{ slug: 
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Related Services</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(18px,2.4vw,24px)", color: "#333333", fontWeight: 700, marginBottom: "24px" }}>
-              {AREA_LABEL}のWeb集客 — 専門ページ
+              <Phrase>{AREA_LABEL}のWeb集客 — 専門ページ</Phrase>
             </h2>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
               {[

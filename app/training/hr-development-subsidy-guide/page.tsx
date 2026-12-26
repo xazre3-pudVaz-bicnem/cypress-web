@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 import SubsidyDisclaimer from "@/components/shared/SubsidyDisclaimer";
 import { CYPRESS_SCOPE, MHLW_SUBSIDY_URL, SUBSIDY_CONFIRMED_ON } from "@/lib/data/trainingPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 const BASE = "https://www.cypress-all.co.jp";
 const URL = `${BASE}/training/hr-development-subsidy-guide`;
@@ -235,7 +236,7 @@ export default function HrDevelopmentSubsidyGuidePage() {
               Subsidy Guide
             </p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(23px,3.9vw,43px)", color: "#ffffff", fontWeight: 700, lineHeight: 1.3, marginBottom: "28px" }}>
-              人材開発支援助成金を活用した研修を<br className="hidden md:block" />検討する前に確認したいこと
+              <Phrase>人材開発支援助成金を活用した研修を</Phrase><br className="hidden md:block" /><Phrase>検討する前に確認したいこと</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.95", color: "rgba(255,255,255,0.78)", maxWidth: "660px", marginBottom: "36px" }}>
               制度の概要と、研修導入・研修会社選び・申請にあたって企業が確認すべきポイントを整理しました。株式会社サイプレスは申請代行を行わない紹介窓口の立場から、事実にもとづく情報のみを掲載しています。
@@ -259,7 +260,7 @@ export default function HrDevelopmentSubsidyGuidePage() {
             <div style={{ maxWidth: "760px" }}>
               <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Overview</p>
               <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, lineHeight: 1.35, marginBottom: "28px" }}>
-                人材開発支援助成金とは
+                <Phrase>人材開発支援助成金とは</Phrase>
               </h2>
               <p style={{ fontSize: "15px", lineHeight: "2.05", color: "#374151", marginBottom: "18px" }}>
                 人材開発支援助成金は、厚生労働省が設けている雇用関係助成金のひとつです。事業主等が雇用する労働者に対して、計画に沿って職務に関連した専門的な知識・技能を習得させる訓練を実施した場合や、教育訓練休暇等の制度を導入して労働者に適用した場合に、訓練経費や訓練期間中の賃金の一部等が助成されます。
@@ -277,7 +278,7 @@ export default function HrDevelopmentSubsidyGuidePage() {
             <div style={{ maxWidth: "760px" }}>
               <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>The Course</p>
               <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, lineHeight: 1.35, marginBottom: "28px" }}>
-                事業展開等リスキリング支援コースとは
+                <Phrase>事業展開等リスキリング支援コースとは</Phrase>
               </h2>
               <p style={{ fontSize: "15px", lineHeight: "2.05", color: "#374151", marginBottom: "18px" }}>
                 事業展開等リスキリング支援コースは、人材開発支援助成金のコースのひとつです。新規事業の立ち上げなどの事業展開に伴い、新たな分野で必要となる知識・技能を習得させるための訓練を実施した場合が対象となりうるほか、事業展開を伴わない場合でも、企業内のDX化やグリーン・カーボンニュートラル化を推進するために必要な人材育成のための訓練が対象となりうるとされています。
@@ -301,7 +302,7 @@ export default function HrDevelopmentSubsidyGuidePage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Checklist</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              研修を検討する前に確認すること
+              <Phrase>研修を検討する前に確認すること</Phrase>
             </h2>
             <div style={{ maxWidth: "760px" }}>
               {beforeTraining.map((item) => (
@@ -323,7 +324,7 @@ export default function HrDevelopmentSubsidyGuidePage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Choosing A Company</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              研修会社を選ぶ前に確認すること
+              <Phrase>研修会社を選ぶ前に確認すること</Phrase>
             </h2>
             <div style={{ maxWidth: "780px" }}>
               {beforeChoosingCompany.map((item) => (
@@ -342,7 +343,7 @@ export default function HrDevelopmentSubsidyGuidePage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Application Notes</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, marginBottom: "36px" }}>
-              助成金申請に関する注意点
+              <Phrase>助成金申請に関する注意点</Phrase>
             </h2>
             <div style={{ maxWidth: "780px" }}>
               {applicationNotes.map((note) => (
@@ -361,7 +362,7 @@ export default function HrDevelopmentSubsidyGuidePage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "rgba(255,255,255,0.3)", fontSize: "11px", marginBottom: "14px" }}>Our Scope</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#ffffff", fontWeight: 700, lineHeight: 1.35, marginBottom: "24px" }}>
-              サイプレスが行うこと、行わないこと
+              <Phrase>サイプレスが行うこと、行わないこと</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "2.05", color: "rgba(255,255,255,0.75)", maxWidth: "760px", marginBottom: "48px" }}>
               株式会社サイプレスはWebマーケティング会社であり、研修会社でも助成金の申請代行業者でもありません。社会保険労務士業務も行いません。できることとできないことを明確にしています。
@@ -395,7 +396,7 @@ export default function HrDevelopmentSubsidyGuidePage() {
             <div style={{ maxWidth: "760px" }}>
               <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Referral</p>
               <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, lineHeight: 1.35, marginBottom: "26px" }}>
-                提携研修会社の紹介
+                <Phrase>提携研修会社の紹介</Phrase>
               </h2>
               <p style={{ fontSize: "15px", lineHeight: "2.05", color: "#374151", marginBottom: "18px" }}>
                 助成金の対象可否とは切り離して、まずは自社の課題に合う研修を検討したいという段階からご相談いただけます。ご相談内容をお伺いしたうえで、AI・DX・Webマーケティングのテーマに対応できる実績ある提携研修会社をご紹介します。
@@ -416,7 +417,7 @@ export default function HrDevelopmentSubsidyGuidePage() {
             <div style={{ maxWidth: "760px" }}>
               <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Official Sources</p>
               <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.6vw,29px)", color: "#333333", fontWeight: 700, marginBottom: "24px" }}>
-                公式情報リンク
+                <Phrase>公式情報リンク</Phrase>
               </h2>
               <p style={{ fontSize: "14.5px", lineHeight: "2.0", color: "#374151", marginBottom: "26px" }}>
                 制度の詳細、対象要件、助成率、上限額、申請期限、必要書類、申請様式については、必ず厚生労働省の公式ページをご確認ください。あわせて、管轄の労働局または社会保険労務士等の専門家へのご相談をおすすめします。

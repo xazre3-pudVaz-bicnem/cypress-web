@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "Instagram運用代行｜投稿設計とリール活用｜株式会社サイプレス",
   description: "中小企業・店舗のInstagram運用代行。フィード設計・リール活用・ストーリーズ・ハッシュタグ戦略・インサイト分析でInstagramを集客エンジンに変えます。",
@@ -100,7 +101,7 @@ export default function Page() {
             </nav>
             <p style={{ fontFamily: "var(--font-serif)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px" }}>Instagram Marketing</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              Instagram運用｜ビジュアル戦略とリール活用で集客する
+              <Phrase>Instagram運用｜ビジュアル戦略とリール活用で集客する</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "640px" }}>
               Instagramは視覚的なコンテンツで商品・サービス・店舗の魅力を伝えられる集客プラットフォームです。フィード設計・リール制作・ストーリーズ活用・ハッシュタグ戦略・インサイト分析を一貫して支援します。
@@ -126,7 +127,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>WHAT YOU WILL LEARN</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div style={{ display: "flex", flexDirection: "column", gap: "0" }}>
               {[
@@ -151,7 +152,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>COMMON PROBLEMS</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              Instagram運用でよくある課題と原因
+              <Phrase>Instagram運用でよくある課題と原因</Phrase>
             </h2>
             <div style={{ display: "flex", flexDirection: "column", gap: "0" }}>
               {[
@@ -213,7 +214,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>BY INDUSTRY</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              業種別Instagram活用ポイント
+              <Phrase>業種別Instagram活用ポイント</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(300px,100%), 1fr))", gap: "24px" }}>
               {[
@@ -273,7 +274,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>IMPLEMENTATION FLOW</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              Instagram運用の実装・運用フロー
+              <Phrase>Instagram運用の実装・運用フロー</Phrase>
             </h2>
             <div style={{ display: "flex", flexDirection: "column", gap: "0" }}>
               {[
@@ -305,7 +306,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPI METRICS</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              Instagram運用の成果を見るための指標
+              <Phrase>Instagram運用の成果を見るための指標</Phrase>
             </h2>
             <div style={{ display: "flex", flexDirection: "column", gap: "0" }}>
               {[
@@ -335,7 +336,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p style={{ fontFamily: "var(--font-serif)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Common Issues</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              Instagramで集客できないアカウントの4つの共通点
+              <Phrase>Instagramで集客できないアカウントの4つの共通点</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "24px" }}>
               {[
@@ -358,13 +359,13 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>OUR APPROACH</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, textAlign: "center", marginBottom: "48px" }}>
-              Instagram運用の6つの施策
+              <Phrase>Instagram運用の6つの施策</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(280px,100%), 1fr))", gap: "32px" }}>
               {contentItems.map((item, i) => (
                 <div key={i} style={{ padding: "32px", background: "#f0f1f2", borderRadius: "4px", borderTop: "3px solid var(--v2-accent)" }}>
                   <p style={{ fontFamily: "var(--font-serif)", color: "var(--v2-accent)", fontSize: "11px", letterSpacing: "0.2em", marginBottom: "10px" }}>{String(i + 1).padStart(2, "0")}</p>
-                  <h3 style={{ fontFamily: "var(--font-serif)", fontSize: "17px", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>{item.title}</h3>
+                  <h3 style={{ fontFamily: "var(--font-serif)", fontSize: "17px", color: "#333333", fontWeight: 700, marginBottom: "12px" }}><Phrase>{item.title}</Phrase></h3>
                   <p style={{ fontSize: "14px", lineHeight: "1.85", color: "#374151" }}>{item.body}</p>
                 </div>
               ))}
@@ -377,7 +378,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>FORMAT GUIDE</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              Instagramフォーマット別の使い分けガイド
+              <Phrase>Instagramフォーマット別の使い分けガイド</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.85", marginBottom: "40px", maxWidth: "640px" }}>
               フォト・カルーセル・リール・ストーリーズはそれぞれ異なる目的と特性を持ちます。投稿タイプを適切に使い分けることでアルゴリズム評価とユーザー体験の両方を向上させることができます。
@@ -420,7 +421,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>PROFILE CHECKLIST</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              Instagramプロフィール最適化チェックリスト
+              <Phrase>Instagramプロフィール最適化チェックリスト</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.85", marginBottom: "40px", maxWidth: "640px" }}>
               プロフィールページはInstagramにおける「ランディングページ」です。訪問者がフォローするかどうかを数秒で判断するため、以下のポイントを一つひとつ確認して整備します。
@@ -497,7 +498,7 @@ export default function Page() {
           <div style={{ maxWidth: "56rem", margin: "0 auto", textAlign: "center" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "var(--v2-accent)" }}>FREE CONSULTATION</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,3vw,30px)", color: "#FFFFFF", fontWeight: 700, marginBottom: "16px" }}>
-              Instagram運用の無料相談を受け付けています
+              <Phrase>Instagram運用の無料相談を受け付けています</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "rgba(255,255,255,0.75)", lineHeight: "1.85", marginBottom: "32px", maxWidth: "480px", margin: "0 auto 32px" }}>
               現在のアカウントを拝見してプロフィール・投稿・ハッシュタグの改善ポイントをお伝えします。業種・エリアを問わず対応しています。

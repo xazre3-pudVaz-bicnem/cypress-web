@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "Googleビジネスプロフィール投稿とSNS連携｜株式会社サイプレス",
   description:
@@ -177,7 +178,7 @@ export default function Page() {
                 lineHeight: 1.3,
               }}
             >
-              Googleビジネスプロフィール投稿活用
+              <Phrase>Googleビジネスプロフィール投稿活用</Phrase>
             </h1>
 
             <p
@@ -226,7 +227,7 @@ export default function Page() {
                 marginBottom: "40px",
               }}
             >
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
 
             <div style={{ maxWidth: "680px" }}>
@@ -277,7 +278,7 @@ export default function Page() {
                 marginBottom: "40px",
               }}
             >
-              GBP投稿の種類と活用法
+              <Phrase>GBP投稿の種類と活用法</Phrase>
             </h2>
 
             <div style={{ maxWidth: "720px" }}>
@@ -339,7 +340,7 @@ export default function Page() {
                 marginBottom: "12px",
               }}
             >
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
 
             <p
@@ -448,7 +449,7 @@ export default function Page() {
                 marginBottom: "12px",
               }}
             >
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
 
             <p
@@ -557,7 +558,7 @@ export default function Page() {
                 marginBottom: "12px",
               }}
             >
-              実装・運用フロー
+              <Phrase>実装・運用フロー</Phrase>
             </h2>
 
             <p
@@ -666,7 +667,7 @@ export default function Page() {
                 marginBottom: "12px",
               }}
             >
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
 
             <p

@@ -43,11 +43,11 @@ export const KATSUSHIKA_LEISURE_EDU_COLUMNS: ColumnTopicPage[] = [
       { q: "幹事向けにはどんな情報が必要ですか？", a: "大部屋の収容人数、フードメニュー、飲み放題プランの総額です。予算内で計画を立てやすい情報提供が、宴会利用の予約につながります。" },
     ],
     related: [
-      { href: "/column/katsushika-izakaya-bar-shukyaku", label: "葛飾区の居酒屋・バーの集客", desc: "夜の時間帯の集客設計" },
+      { href: "/column/katsushika-restaurant-meo", label: "葛飾区の飲食店の集客", desc: "業態別に載せること" },
       { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
-      { href: "/column/katsushika-sento-onyoku", label: "スーパー銭湯・温浴施設", desc: "レジャー施設の集客ノウハウ" },
-      { href: "/column/katsushika-gbp-setup", label: "GBP設定完全ガイド", desc: "Googleマップ集客の基礎" },
+      { href: "/area/katsushika", label: "葛飾区のWeb集客", desc: "地図・検索・ホームページ" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
     ],
   },
   {
@@ -88,8 +88,8 @@ export const KATSUSHIKA_LEISURE_EDU_COLUMNS: ColumnTopicPage[] = [
       { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
       { href: "/sns/instagram", label: "Instagram運用支援", desc: "施設の魅力発信" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
-      { href: "/column/katsushika-karaoke-shukyaku", label: "カラオケ店の集客", desc: "レジャー施設の集客ノウハウ" },
-      { href: "/column/katsushika-gbp-setup", label: "GBP設定完全ガイド", desc: "Googleマップ集客の基礎" },
+      { href: "/area/katsushika", label: "葛飾区のWeb集客", desc: "地図・検索・ホームページ" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
     ],
   },
   {
@@ -131,12 +131,9 @@ export const KATSUSHIKA_LEISURE_EDU_COLUMNS: ColumnTopicPage[] = [
       { q: "雨天時の対応は明記すべきですか？", a: "明記することを推奨します。振替レッスンの有無や屋内コートの利用可否は、継続的な参加を検討する上で重要な判断材料です。" },
     ],
     related: [
-      { href: "/column/katsushika-swimming-school", label: "葛飾区のスイミングスクールの集客", desc: "スポーツ教室全般の集客設計" },
-      { href: "/column/katsushika-karate-budo", label: "葛飾区の空手・柔道場の集客", desc: "習い事全般の訴求方法" },
+      { href: "/column/katsushika-juku-shukyaku", label: "葛飾区の教室・塾の生徒募集", desc: "体験の申し込みを増やす" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
-      { href: "/column/katsushika-gym-fitness-shukyaku", label: "フィットネスジムの集客", desc: "スポーツ教室の集客ノウハウ" },
-      { href: "/column/katsushika-yoga-dance-studio", label: "ヨガ・ダンススタジオの集客", desc: "スポーツ教室の集客ノウハウ" },
-      { href: "/column/katsushika-gbp-setup", label: "GBP設定完全ガイド", desc: "Googleマップ集客の基礎" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
     ],
   },
   {
@@ -178,12 +175,9 @@ export const KATSUSHIKA_LEISURE_EDU_COLUMNS: ColumnTopicPage[] = [
       { q: "進級システムはどう見せるのが分かりやすいですか？", a: "図解やステップ表を使い、現在のレベルからどう成長していくかの道筋を視覚的に示すと、保護者にも子どもにも理解されやすくなります。" },
     ],
     related: [
-      { href: "/column/katsushika-tennis-school", label: "葛飾区のテニススクールの集客", desc: "スポーツ教室全般の集客設計" },
-      { href: "/column/katsushika-hoikuen-yochien", label: "葛飾区の保育園・幼稚園の集客", desc: "乳幼児向け施設の情報設計" },
+      { href: "/column/katsushika-juku-shukyaku", label: "葛飾区の教室・塾の生徒募集", desc: "体験の申し込みを増やす" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
-      { href: "/column/katsushika-yoga-dance-studio", label: "ヨガ・ダンススタジオの集客", desc: "スポーツ教室の集客ノウハウ" },
-      { href: "/column/katsushika-karate-budo", label: "空手・柔道場の集客", desc: "スポーツ教室の集客ノウハウ" },
-      { href: "/column/katsushika-gbp-setup", label: "GBP設定完全ガイド", desc: "Googleマップ集客の基礎" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
     ],
   },
   {
@@ -225,12 +219,10 @@ export const KATSUSHIKA_LEISURE_EDU_COLUMNS: ColumnTopicPage[] = [
       { q: "コースデビューまでのサポートは重要ですか？", a: "重要です。室内練習からコースデビューまでの道筋を示すことで、継続的な通学の目的意識を持ってもらいやすくなります。" },
     ],
     related: [
-      { href: "/column/katsushika-tennis-school", label: "葛飾区のテニススクールの集客", desc: "スポーツ教室全般の集客設計" },
+      { href: "/column/katsushika-juku-shukyaku", label: "葛飾区の教室・塾の生徒募集", desc: "体験の申し込みを増やす" },
       { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
-      { href: "/column/katsushika-karate-budo", label: "空手・柔道場の集客", desc: "スポーツ教室の集客ノウハウ" },
-      { href: "/column/katsushika-swimming-school", label: "スイミングスクールの集客", desc: "スポーツ教室の集客ノウハウ" },
-      { href: "/column/katsushika-gbp-setup", label: "GBP設定完全ガイド", desc: "Googleマップ集客の基礎" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
     ],
   },
   {
@@ -273,11 +265,8 @@ export const KATSUSHIKA_LEISURE_EDU_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/column/katsushika-juku-shukyaku", label: "葛飾区の学習塾の生徒募集", desc: "学習塾全般の集客設計" },
-      { href: "/column/katsushika-shikaku-school", label: "葛飾区の資格スクールの集客", desc: "専門教育機関の集客設計" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
-      { href: "/column/katsushika-ryouri-kyoshitsu", label: "料理教室・パン教室の集客", desc: "教室・教育業種の集客ノウハウ" },
-      { href: "/column/katsushika-hoikuen-yochien", label: "保育園・幼稚園・学童保育", desc: "教室・教育業種の集客ノウハウ" },
-      { href: "/column/katsushika-gbp-setup", label: "GBP設定完全ガイド", desc: "Googleマップ集客の基礎" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
     ],
   },
   {
@@ -319,12 +308,9 @@ export const KATSUSHIKA_LEISURE_EDU_COLUMNS: ColumnTopicPage[] = [
       { q: "オンライン受講は集客に効果がありますか？", a: "効果があります。通学の負担を減らしたい社会人受講者にとって、柔軟な受講形態の提供は選ばれる大きな理由になります。" },
     ],
     related: [
-      { href: "/column/katsushika-yobikou-daigaku-juken", label: "葛飾区の予備校の集客", desc: "受験専門教育機関の集客設計" },
-      { href: "/column/katsushika-eikaiwa-shukyaku", label: "葛飾区の英会話教室の集客", desc: "社会人向け教室の訴求方法" },
+      { href: "/column/katsushika-juku-shukyaku", label: "葛飾区の教室・塾の生徒募集", desc: "体験の申し込みを増やす" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
-      { href: "/column/katsushika-hoikuen-yochien", label: "保育園・幼稚園・学童保育", desc: "教室・教育業種の集客ノウハウ" },
-      { href: "/column/katsushika-juku-shukyaku", label: "学習塾の生徒募集", desc: "教室・教育業種の集客ノウハウ" },
-      { href: "/column/katsushika-gbp-setup", label: "GBP設定完全ガイド", desc: "Googleマップ集客の基礎" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
     ],
   },
   {
@@ -367,10 +353,10 @@ export const KATSUSHIKA_LEISURE_EDU_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/column/katsushika-pet-shop-trimming", label: "葛飾区のペットショップ・トリミングの集客", desc: "ペット関連業種の集客設計" },
-      { href: "/column/katsushika-doubutsu-byoin", label: "葛飾区の動物病院の集患", desc: "提携先としての連携" },
+      { href: "/column/katsushika-clinic-shukyaku", label: "葛飾区のクリニックの集患", desc: "診療科別の情報の出し方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
-      { href: "/column/katsushika-pet-reien", label: "ペット霊園・ペット葬儀", desc: "ペット関連業種の集客ノウハウ" },
-      { href: "/column/katsushika-gbp-setup", label: "GBP設定完全ガイド", desc: "Googleマップ集客の基礎" },
+      { href: "/column/katsushika-sougi-butsudan", label: "葛飾区の葬儀・供養の仕事の集客", desc: "急ぎの人と、先に調べる人" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
     ],
   },
   {
@@ -415,9 +401,8 @@ export const KATSUSHIKA_LEISURE_EDU_COLUMNS: ColumnTopicPage[] = [
       { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "Googleマップ上位表示" },
       { href: "/ai", label: "AI活用支援", desc: "IT関連サービスとの連携" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
-      { href: "/column/katsushika-hikkoshi-unsou", label: "引越し業者・運送会社", desc: "緊急対応サービスの集客" },
-      { href: "/column/katsushika-cleaning-service", label: "ハウスクリーニング・便利屋", desc: "緊急対応サービスの集客" },
-      { href: "/column/katsushika-gbp-setup", label: "GBP設定完全ガイド", desc: "Googleマップ集客の基礎" },
+      { href: "/column/katsushika-cleaning-service", label: "葛飾区の出張サービスの集客", desc: "清掃・鍵・引越し・修理" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
     ],
   },
   {
@@ -460,11 +445,9 @@ export const KATSUSHIKA_LEISURE_EDU_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/column/katsushika-komuten-reform", label: "葛飾区の工務店の集客", desc: "リフォーム業全般の集客設計" },
-      { href: "/column/katsushika-kagu-interior", label: "葛飾区の家具店の集客", desc: "住関連業種の連携先" },
+      { href: "/column/katsushika-local-store-ec", label: "葛飾区の商店・小売店の集客", desc: "店頭・地図・ネット販売" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
-      { href: "/column/katsushika-gaichuu-kujo", label: "シロアリ・害虫駆除の集客", desc: "住宅関連業種の集客ノウハウ" },
-      { href: "/column/katsushika-bousui-amamori", label: "防水工事・雨漏り修理", desc: "住宅関連業種の集客ノウハウ" },
-      { href: "/column/katsushika-gbp-setup", label: "GBP設定完全ガイド", desc: "Googleマップ集客の基礎" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの整え方", desc: "登録・カテゴリ・写真・投稿" },
     ],
   },
 ];

@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "サーチコンソール活用｜SEO分析と順位改善｜株式会社サイプレス",
   description:
@@ -130,16 +131,12 @@ const relatedLinks = [
   { href: "/seo/structured-data", label: "構造化データ", desc: "リッチリザルトの実装" },
   { href: "/seo/local-seo", label: "ローカルSEO・MEO", desc: "地域ビジネスのSEO対策" },
   { href: "/seo/content-seo", label: "コンテンツSEO", desc: "上位表示コンテンツの作り方" },
-  { href: "/guide/core-web-vitals-guide", label: "Core Web Vitals解説", desc: "LCP・CLS・INPの詳細" },
   { href: "/glossary/core-web-vitals", label: "Core Web Vitals用語集", desc: "指標の定義を確認する" },
   { href: "/glossary/kpi", label: "表示回数・CTRとは", desc: "Search Consoleの基本指標" },
   { href: "/seo/search-console", label: "インデックスカバレッジとは", desc: "インデックス管理の基礎" },
   { href: "/glossary/sitemap-xml", label: "サイトマップとは", desc: "XMLサイトマップの作成方法" },
-  { href: "/guide/google-analytics-basics", label: "Google Analytics基礎ガイド", desc: "Analyticsとの連携活用" },
-  { href: "/seo/search-console", label: "Search Console設定ガイド", desc: "初期設定の手順" },
+  { href: "/column/google-analytics-ga4-setup-guide", label: "GA4の設定と使い方", desc: "計測の始め方と見る数字" },
   { href: "/glossary/pdca", label: "SEO改善PDCAガイド", desc: "データドリブンなSEO運用" },
-  { href: "/seo/technical-seo", label: "テクニカルSEOチェックリスト", desc: "Search Console確認項目" },
-  { href: "/column/seo", label: "SEOコラム", desc: "Search Console活用の最新情報" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "データ分析込みのSEO支援" },
   { href: "/web-design/nextjs", label: "Next.jsでのサイト制作", desc: "Search Console対応のサイト構築" },
 ];
@@ -450,7 +447,7 @@ export default function Page() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>SEO Tool</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontWeight: 700, lineHeight: 1.3, marginBottom: "24px" }}>
-              Google Search Console活用
+              <Phrase>Google Search Console活用</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", marginBottom: "16px", maxWidth: "640px" }}>
               Google Search Consoleは、Googleが無料で提供するSEO分析の必須ツールです。「検索パフォーマンス」「インデックスカバレッジ」「Core Web Vitals」「拡張機能」など、SEO改善に不可欠なデータを網羅的に確認できます。
@@ -487,7 +484,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Risks Without Data</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              Search Consoleを活用しないと気づけない4つのSEO盲点
+              <Phrase>Search Consoleを活用しないと気づけない4つのSEO盲点</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "24px", maxWidth: "900px" }}>
               {[
@@ -522,7 +519,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Key Metrics</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              Search Consoleで確認できる主要データ
+              <Phrase>Search Consoleで確認できる主要データ</Phrase>
             </h2>
             <p style={{ fontSize: "14px", lineHeight: "1.8", color: "#374151", marginBottom: "40px", maxWidth: "640px" }}>
               各機能はSearch Consoleの左サイドメニューからアクセスします。それぞれのレポートが示すデータの意味と、確認後に取るべきアクションを理解することが重要です。
@@ -546,7 +543,7 @@ export default function Page() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You&apos;ll Learn</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl">
               {[
@@ -571,7 +568,7 @@ export default function Page() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Issues</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因：データを活かせないパターン
+              <Phrase>よくある課題と原因：データを活かせないパターン</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.8] max-w-2xl mb-10" style={{ color: "#374151" }}>
               Search Consoleを導入していても、データを正しく活用できていないサイトは多くあります。以下の課題に心当たりがある場合は優先的に対処します。
@@ -597,7 +594,7 @@ export default function Page() {
               <div>
                 <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>PDCA Cycle</p>
                 <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,28px)", color: "#333333", fontWeight: 700, marginBottom: "20px" }}>
-                  Search ConsoleによるSEO改善サイクル
+                  <Phrase>Search ConsoleによるSEO改善サイクル</Phrase>
                 </h2>
                 <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "16px" }}>
                   Search ConsoleはSEO改善のPDCAサイクルを回すための中心ツールです。月に1度はデータを確認し、順位が下がったページ・CTRが低いキーワード・インデックスエラーを特定してアクションを取ります。
@@ -633,7 +630,7 @@ export default function Page() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別のSearch Console活用ポイント
+              <Phrase>業種別のSearch Console活用ポイント</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.8] max-w-2xl mb-10" style={{ color: "#374151" }}>
               注目すべきデータと優先すべきアクションは業種によって異なります。自社の業種に合わせたSearch Console活用で、より素早く成果につなげることができます。
@@ -684,7 +681,7 @@ export default function Page() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Step-by-Step</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              Search Console活用の具体的な手順
+              <Phrase>Search Console活用の具体的な手順</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.8] max-w-2xl mb-10" style={{ color: "#374151" }}>
               設定から月次運用まで、Search Consoleを使ったSEO改善の具体的なステップを解説します。初めて使う方も、すでに使っているが成果が出ていない方も参考にしてください。
@@ -708,7 +705,7 @@ export default function Page() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs to Track</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標（KPI）
+              <Phrase>成果を見るための指標（KPI）</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.8] max-w-2xl mb-10" style={{ color: "#374151" }}>
               Search Consoleで追うべきKPIを定義することで、SEO施策が成果につながっているかを客観的に判断できます。施策前後の数値を記録して比較することが重要です。

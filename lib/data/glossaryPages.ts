@@ -47,7 +47,7 @@ export const glossaryPages: GlossaryPage[] = [
       { href: "/area/katsushika", label: "葛飾区のMEO対策", desc: "地域密着の対策事例" },
       { href: "/area/tokyo", label: "東京のMEO対策", desc: "東京都内の集客支援" },
       { href: "/glossary/e-e-a-t", label: "E-E-A-T", desc: "信頼性でMEO評価も向上" },
-      { href: "/knowledge/local-seo-guide", label: "ローカルSEOとは", desc: "MEOと連携する施策" },
+      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
     ],
   },
   {
@@ -84,7 +84,7 @@ export const glossaryPages: GlossaryPage[] = [
       { href: "/meo", label: "MEO対策", desc: "Googleマップ集客の支援内容" },
       { href: "/services/meo", label: "MEO対策サービス", desc: "GBP最適化を依頼する" },
       { href: "/area/tokyo", label: "東京のMEO対策", desc: "地域別のGBP活用事例" },
-      { href: "/knowledge/local-seo-guide", label: "ローカルSEOとは", desc: "GBPと連携するSEO施策" },
+      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "GBP設定を相談する" },
     ],
   },
@@ -123,7 +123,7 @@ export const glossaryPages: GlossaryPage[] = [
       { href: "/area/katsushika", label: "葛飾区のMEO対策", desc: "ローカルパック対策事例" },
       { href: "/area/tokyo", label: "東京のMEO対策", desc: "都内ローカルパック支援" },
       { href: "/glossary/seo", label: "SEO", desc: "ローカルパックと組み合わせる施策" },
-      { href: "/knowledge/local-seo-guide", label: "ローカルSEOとは", desc: "ローカルパックを底上げする手法" },
+      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
     ],
   },
   {
@@ -340,7 +340,7 @@ export const glossaryPages: GlossaryPage[] = [
     related: [
       { href: "/glossary/aio", label: "AIO", desc: "AI検索最適化" },
       { href: "/glossary/seo", label: "SEO", desc: "検索エンジン最適化" },
-      { href: "/guide/schema-markup-guide", label: "構造化データ実装ガイド", desc: "実装の詳細" },
+      { href: "/seo/structured-data", label: "構造化データの実装", desc: "種類・書き方・確認の方法" },
       { href: "/glossary/e-e-a-t", label: "E-E-A-T", desc: "信頼性評価との関係" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "構造化データ実装も対応" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "実装を依頼する" },
@@ -846,10 +846,9 @@ export const glossaryPages: GlossaryPage[] = [
     ],
     related: [
       { href: "/glossary/seo", label: "SEO", desc: "検索エンジン最適化" },
-      { href: "/knowledge/seo-basics", label: "SEO基礎ガイド", desc: "SEOを始める" },
+      { href: "/seo", label: "SEO対策とは", desc: "検索で見つけてもらう基本" },
       { href: "/faq/seo-basics", label: "SEOよくある質問", desc: "メタタグの疑問を解決" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "メタタグ最適化を依頼する" },
-      { href: "/seo", label: "SEO対策", desc: "検索からの集客の支援内容" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "SEO改善を相談する" },
       { href: "/glossary/og-image", label: "OGP", desc: "SNS表示の最適化（OGP連携）" },
       { href: "/glossary/sitemap-xml", label: "サイトマップ", desc: "メタ設定と組み合わせる技術SEO" },

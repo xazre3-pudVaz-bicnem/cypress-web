@@ -7,6 +7,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "代表メッセージ｜株式会社サイプレス 代表 織田 春樹",
   alternates: { canonical: "https://www.cypress-all.co.jp/recruit/message" },
@@ -37,7 +38,7 @@ export default function Page() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Message from CEO</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              代表メッセージ
+              <Phrase>代表メッセージ</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "640px" }}>
               株式会社サイプレス代表 織田 春樹より、採用をご検討の方へのメッセージです。
@@ -58,7 +59,7 @@ export default function Page() {
               <div>
                 <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "16px" }}>Dear Candidates</p>
                 <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(18px,2.5vw,26px)", color: "#333333", fontWeight: 700, lineHeight: 1.4, marginBottom: "28px" }}>
-                  良い仕事をしている人が、正当に選ばれる社会を作りたい
+                  <Phrase>良い仕事をしている人が、正当に選ばれる社会を作りたい</Phrase>
                 </h2>
                 <div style={{ fontSize: "15px", lineHeight: "2", color: "#374151" }}>
                   <p style={{ marginBottom: "20px" }}>

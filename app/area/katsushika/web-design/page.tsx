@@ -5,7 +5,9 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
+import CasePicks from "@/components/cases/CasePicks";
 import RelatedPages from "@/components/shared/RelatedPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "葛飾区のホームページ制作会社｜SEOとスマホ対応｜株式会社サイプレス",
@@ -120,7 +122,7 @@ const relatedLinks = [
   { href: "/web-design/seo-site", label: "SEOに強いサイト制作", desc: "検索される構造設計" },
   { href: "/web-design/mobile-friendly", label: "スマホ対応サイト", desc: "モバイル最適化" },
   { href: "/web-design/maintenance", label: "保守・運用サポート", desc: "公開後の管理体制" },
-  { href: "/cases/service/web-design", label: "ホームページ制作の成功事例", desc: "施策別の事例紹介" },
+  { href: "/cases", label: "ホームページ制作の事例", desc: "自社とお客様のサイトの事例" },
   { href: "/area/adachi", label: "足立区の集客支援", desc: "隣接エリアも対応" },
   { href: "/area/edogawa", label: "江戸川区の集客支援", desc: "隣接エリアも対応" },
   { href: "/area/sumida", label: "墨田区の集客支援", desc: "隣接エリアも対応" },
@@ -210,7 +212,7 @@ export default function Page() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Katsushika — Web Design</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,48px)", color: "#333333", fontWeight: 700, lineHeight: 1.25, marginBottom: "24px" }}>
-              葛飾区のホームページ制作
+              <Phrase>葛飾区のホームページ制作</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", maxWidth: "660px", marginBottom: "16px" }}>
               株式会社サイプレスは、葛飾区亀有に拠点を置くホームページ制作会社です。亀有・金町・新小岩・柴又・立石・青砥・高砂・お花茶屋・堀切など区内全域への訪問打ち合わせに対応し、SEO内部対策・スマホ最適化・高速表示を標準搭載した「集客できるホームページ」を制作します。
@@ -239,7 +241,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Problems</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              葛飾区の事業者様から寄せられるホームページの悩み
+              <Phrase>ホームページで、よくある悩み</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(280px,100%), 1fr))", gap: "24px" }}>
               {[
@@ -257,23 +259,23 @@ export default function Page() {
               ))}
             </div>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginTop: "40px" }}>
-              これらはすべて、葛飾区内の店舗・中小企業・個人事業主の方から実際にご相談いただく内容です。サイプレスは「作って終わり」ではなく、検索で見つかり、問い合わせにつながるホームページを地域密着で制作します。
+              1つでも当てはまるものがあれば、いまのサイトとGoogleマップの状況を見て、何から直すとよいかをお伝えします。サイプレスは「作って終わり」ではなく、検索で見つかり、問い合わせにつながるホームページを葛飾区で制作しています。
             </p>
           </div>
         </section>
 
-        {/* Section 2: 選ばれる理由 */}
+        {/* Section 2: できること */}
         <section style={{ background: "#f0f1f2", padding: "96px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Why Cypress</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              葛飾区のホームページ制作でサイプレスが選ばれる6つの理由
+              <Phrase>葛飾区のホームページ制作で、サイプレスができる6つのこと</Phrase>
             </h2>
             <div style={{ maxWidth: "800px" }}>
               {[
                 { n: "01", t: "葛飾区拠点 — 対面打ち合わせ・訪問対応", b: "葛飾区亀有の地元企業だから、亀有・金町・新小岩・柴又・立石など区内全域へすぐに伺えます。店舗の雰囲気・商圏・お客様層を実際に見てデザインと文章に反映できるのは、地元制作会社ならではの強みです。" },
                 { n: "02", t: "SEO内部対策を標準搭載", b: "「葛飾区 ○○」「亀有 ○○」など地域キーワードで検索されるための内部SEO（タイトル設計・見出し構造・構造化データ・サイトマップ）を制作段階から組み込みます。後付けのSEOより費用対効果が高い方法です。" },
-                { n: "03", t: "高速表示・スマホ最適化", b: "Next.js等のモダン技術による高速なサイトを構築します。表示速度は検索順位と離脱率に直結する要素です。地域検索の7〜8割を占めるスマホユーザーを最優先した設計（モバイルファースト）を徹底します。" },
+                { n: "03", t: "高速表示・スマホ最適化", b: "Next.js等のモダン技術による高速なサイトを構築します。表示速度は検索順位と離脱率に直結する要素です。近くのお店を探す人の多くはスマートフォンを使うので、スマートフォンの画面から先に設計します。" },
                 { n: "04", t: "集客まで見据えたワンストップ支援", b: "制作後のSEO対策・MEO対策（Googleマップ）・SNS運用まで一社で対応します。ホームページとGoogleビジネスプロフィールの情報を統一し、「検索でもマップでも見つかる」状態を作ります。" },
                 { n: "05", t: "中小企業・個人事業主に合わせた段階的な提案", b: "創業期はまず最小構成で公開し、売上に応じて拡張していく段階的なプランを提案します。葛飾区のホームページ関連補助金を活用する場合の見積整理もサポートします。" },
                 { n: "06", t: "公開後の保守・更新も地元で安心", b: "保守プランで更新代行・サーバー管理・セキュリティ対応まで任せられます。「業者と連絡が取れない」という他社制作サイトの引き継ぎ・リニューアル相談にも対応しています。" },
@@ -295,7 +297,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Menu</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              葛飾区のホームページ制作 — 3つの制作メニュー
+              <Phrase>葛飾区のホームページ制作 — 3つの制作メニュー</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               ページ数・デザイン・機能は、目的とご予算に合わせて決めます。どの制作にもSEO内部対策・スマホ対応・SSL設定を含みます。ご要望をお聞きしたうえで、無料でお見積りをご提示します。
@@ -345,7 +347,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              ホームページ制作の流れ（ご相談から公開まで）
+              <Phrase>ホームページ制作の流れ（ご相談から公開まで）</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "56px" }}>
               葛飾区内は訪問での打ち合わせ、遠方・お忙しい方はZoom・メールでも進行できます。小規模サイトで1〜2か月、コーポレートサイトで2〜3か月が公開までの目安です。
@@ -379,7 +381,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Service Area</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              葛飾区全域のホームページ制作に対応
+              <Phrase>葛飾区全域のホームページ制作に対応</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               葛飾区内はすべて訪問打ち合わせの対象エリアです。各エリアの商圏・お客様層を踏まえた構成・デザイン・キーワード設計を行います。隣接する足立区・江戸川区・墨田区も対応しています。
@@ -407,7 +409,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Industry</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              業種別のホームページ制作ポイント（葛飾区）
+              <Phrase>業種別のホームページ制作ポイント（葛飾区）</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               業種によって、ホームページに載せるべき情報・必要な機能・狙うキーワードは大きく異なります。葛飾区の地域特性と業種ノウハウを掛け合わせて設計します。
@@ -440,7 +442,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Subsidy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              葛飾区の補助金を活用したホームページ制作
+              <Phrase>葛飾区の補助金を活用したホームページ制作</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "36px" }}>
               葛飾区では、区内中小企業向けにホームページ作成費の一部を補助する制度が設けられている年度があります。制度の有無・条件・受付状況は年度により変わるため、必ず葛飾区公式サイトで最新情報をご確認ください。サイプレスでは、申請に必要となる制作内容・見積書の整理を無料でサポートしています（採択・支給を保証するものではありません）。
@@ -469,7 +471,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>After Launch</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#FFFFFF", fontWeight: 700, marginBottom: "16px" }}>
-              「作って終わり」にしない。公開後の集客まで一貫支援
+              <Phrase>「作って終わり」にしない。公開後の集客まで一貫支援</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#9CA3AF", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               ホームページは公開してからが本番です。サイプレスは葛飾区の地域検索データを踏まえたSEO対策・MEO対策で、制作したサイトを「集客装置」に育てます。
@@ -494,35 +496,12 @@ export default function Page() {
 
         <FaqSection items={faqItems} heading="葛飾区のホームページ制作 — よくある質問" bgColor="#f0f1f2" />
 
-        {/* 成功事例への誘導 */}
-        <section style={{ background: "#FFFFFF", padding: "clamp(48px, 7vh, 80px) 0", borderTop: "1px solid #dde0e4" }}>
-          <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
-            <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "16px", textTransform: "uppercase" }}>Success Cases</p>
-            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "26px", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              ホームページ制作・Web集客の成功事例
-            </h2>
-            <p style={{ fontSize: "14px", color: "#6B7280", lineHeight: "1.9", maxWidth: "620px", marginBottom: "24px" }}>
-              業種別・施策別の成功事例を公開しています。同業種の事例をご覧いただくと、完成後のイメージが掴みやすくなります。
-            </p>
-            <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
-              {[
-                { label: "ホームページ制作の成功事例", href: "/cases/service/web-design" },
-                { label: "飲食店の成功事例", href: "/cases/industry/restaurant" },
-                { label: "美容室・サロンの成功事例", href: "/cases/industry/beauty-salon" },
-                { label: "クリニックの成功事例", href: "/cases/industry/clinic" },
-                { label: "成功事例一覧", href: "/cases" },
-              ].map((l) => (
-                <Link key={l.href} href={l.href} style={{
-                  fontSize: "13px", color: "#374151", textDecoration: "none",
-                  padding: "8px 16px", border: "1px solid #dde0e4", background: "#FFFFFF",
-                  letterSpacing: "0.02em",
-                }}>
-                  {l.label} →
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
+        <CasePicks
+          heading="葛飾区で作ったサイトの事例"
+          lead="葛飾区で運営している給湯器・畳・太陽光のサイトは、自社で作って育てています。実物の画面と、行ったことを見ていただけます。"
+          slugs={["katsushika-tatami","katsushika-kyuto","solar-shift"]}
+          bgColor="#ffffff"
+        />
 
         <RelatedPages links={relatedLinks} />
         <PageContactCTA

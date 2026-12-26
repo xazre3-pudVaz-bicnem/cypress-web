@@ -7,6 +7,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
 import IndustryServiceLinks from "@/components/shared/IndustryServiceLinks";
 import RelatedPages from "@/components/shared/RelatedPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "地域の小売・専門店のMEO対策・Web集客支援｜株式会社サイプレス",
@@ -108,7 +109,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/cases/industry/retail", label: "小売・店舗の成功事例", desc: "地域店舗のWeb集客成功事例" },
+  { href: "/cases/tatami-store-renewal", label: "老舗の畳店のリニューアル事例", desc: "お店にある強みの見せ方" },
   { href: "/services/meo", label: "MEO対策サービス", desc: "Googleマップ最適化の詳細" },
   { href: "/services/sns", label: "SNS運用サービス", desc: "Instagram運用代行の詳細" },
   { href: "/services/web-design", label: "ホームページ制作サービス", desc: "地域店舗向けサイト制作" },
@@ -116,7 +117,7 @@ const relatedLinks = [
   { href: "/industries/restaurant", label: "飲食店のWebマーケティング", desc: "飲食店専門の集客支援" },
   { href: "/industries/nail-salon", label: "ネイルサロンのWeb集客", desc: "サロン系の集客事例" },
   { href: "/industries/hair-salon", label: "美容室のWeb集客", desc: "美容室の集客支援" },
-  { href: "/knowledge/review-strategy", label: "口コミ獲得戦略", desc: "口コミを増やす方法" },
+  { href: "/column/review-acquisition-guide", label: "口コミを増やす方法", desc: "お願いする時機とQRコードの使い方" },
   { href: "/industries", label: "業種別Web集客一覧", desc: "全業種の集客支援" },
   { href: "/meo", label: "MEO対策とは", desc: "MEOの基礎知識" },
   { href: "/area/katsushika", label: "葛飾区の集客支援", desc: "葛飾区エリアの対応" },
@@ -129,7 +130,6 @@ const relatedLinks = [
   { href: "/area/adachi", label: "足立区の集客支援", desc: "足立区エリアの対応" },
   { href: "/area/tokyo", label: "東京都の集客支援", desc: "東京エリア全域対応" },
   { href: "/meo/store-marketing", label: "店舗マーケティング戦略", desc: "実店舗の集客設計" },
-  { href: "/knowledge/local-seo-guide", label: "ローカルSEOガイド", desc: "地域SEOの実践知識" },
   { href: "/meo/google-post", label: "GBP投稿活用術", desc: "Googleビジネス投稿で差をつける" },
 ];
 
@@ -178,7 +178,7 @@ export default function LocalStoreIndustryPage() {
               Local Specialty Store
             </p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(32px,5vw,56px)", color: "#333333", fontWeight: 900, lineHeight: 1.2, marginBottom: "24px" }}>
-              地域密着型小売・専門店の<br />MEO対策・Web集客
+              <Phrase>地域密着型小売・専門店の</Phrase><br /><Phrase>MEO対策・Web集客</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "16px" }}>
               花屋・文具店・雑貨店・書店・自転車店など地域密着型の小売・専門店のWeb集客は、「近くにいる人に見つけてもらう」ことが最大の課題です。チェーン店やECサイトに押されている今、Googleマップ上位表示とInstagramで「このお店に行きたい」を生み出す仕組みを構築します。
@@ -210,7 +210,7 @@ export default function LocalStoreIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Challenges</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#ffffff", fontWeight: 800, marginBottom: "40px" }}>
-              地域密着型小売・専門店が抱える集客課題
+              <Phrase>地域密着型小売・専門店が抱える集客課題</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "1px", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", background: "rgba(9,111,200,0.2)" }}>
               {[
@@ -250,7 +250,7 @@ export default function LocalStoreIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "40px" }}>
-              地域密着型小売・専門店のWeb集客戦略
+              <Phrase>地域密着型小売・専門店のWeb集客戦略</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -278,7 +278,7 @@ export default function LocalStoreIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>SEO Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              地域小売・専門店のSEO・MEO戦略
+              <Phrase>地域小売・専門店のSEO・MEO戦略</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -299,7 +299,7 @@ export default function LocalStoreIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>SNS Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              地域専門店のInstagram・SNS活用術
+              <Phrase>地域専門店のInstagram・SNS活用術</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -320,7 +320,7 @@ export default function LocalStoreIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Sub Services</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              専門店ジャンル別の集客アプローチ
+              <Phrase>専門店ジャンル別の集客アプローチ</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <div style={{ display: "flex", flexDirection: "column", gap: "0px" }}>
@@ -344,7 +344,7 @@ export default function LocalStoreIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Implementation</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "8px" }}>
-              集客フロー・実装ステップ
+              <Phrase>集客フロー・実装ステップ</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "640px", marginBottom: "40px" }}>
               地域密着型小売・専門店のWeb集客は、施策を順序立てて積み上げることで費用対効果が最大化します。以下のステップを参考に、現在地を把握しながら一つずつ仕組みを整えてください。
@@ -419,7 +419,7 @@ export default function LocalStoreIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>KPI</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "8px" }}>
-              成果を測るKPI
+              <Phrase>成果を測るKPI</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "640px", marginBottom: "40px" }}>
               地域密着型小売・専門店のWebマーケティングは「感覚」ではなく数字で改善します。以下のKPIを月次でモニタリングすることで、どの施策が来店に効いているかを把握し、PDCAを回せます。
@@ -477,7 +477,7 @@ export default function LocalStoreIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Why Cypress</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#ffffff", fontWeight: 800, marginBottom: "40px" }}>
-              サイプレスに依頼するメリット
+              <Phrase>サイプレスに依頼するメリット</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", maxWidth: "900px" }}>
               {[
@@ -486,8 +486,8 @@ export default function LocalStoreIndustryPage() {
                   b: "MEO対策・Instagram運用・LINE設定・ホームページ制作を個別業者に発注すると情報が分散し、連携が取れません。サイプレスはすべての施策を一気通貫で設計するため、各チャネルの相乗効果が最大化します。",
                 },
                 {
-                  t: "地域密着・商店街・専門店への対応実績",
-                  b: "葛飾区を中心とした地域密着型店舗のWeb集客支援を行ってきた経験から、地域特有の顧客行動・商圏特性・競合環境に即した集客設計が可能です。「地元の事情を知らない代理店」との違いがここにあります。",
+                  t: "葛飾区に事務所のある、地域の会社",
+                  b: "葛飾区亀有に事務所があり、畳店・給湯器・太陽光など、地域で仕事をいただくサイトを自社でも運営しています。その運営で分かったことを、お店の商圏や競合に合わせた設計に使います。",
                 },
                 {
                   t: "小規模店舗でも無理のない費用設計",
@@ -512,7 +512,7 @@ export default function LocalStoreIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>What We Do</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#ffffff", fontWeight: 800, marginBottom: "40px" }}>
-              地域密着型小売・専門店向けにサイプレスができること
+              <Phrase>地域密着型小売・専門店向けにサイプレスができること</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", maxWidth: "900px" }}>
               {[

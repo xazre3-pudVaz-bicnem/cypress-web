@@ -1,3 +1,5 @@
+import { CONSOLIDATED_PAGES } from "./consolidatedPages";
+
 export interface GuidePage {
   slug: string;
   title: string;
@@ -10,7 +12,7 @@ export interface GuidePage {
   related: { href: string; label: string; desc: string }[];
 }
 
-export const guidePages: GuidePage[] = [
+const ALL_GUIDE_PAGES: GuidePage[] = [
   {
     slug: "how-to-choose-meo-company",
     title: "MEO対策会社の選び方・比較ポイント",
@@ -191,7 +193,7 @@ export const guidePages: GuidePage[] = [
         desc: "自社サイトのSEO現状確認",
       },
       {
-        href: "/guide/meo-vs-seo",
+        href: "/column/meo-vs-seo-which-better",
         label: "MEOとSEOの違い",
         desc: "どちらが自社に合うか判断する",
       },
@@ -284,12 +286,12 @@ export const guidePages: GuidePage[] = [
         desc: "中長期的な検索集客を実現",
       },
       {
-        href: "/guide/how-to-choose-meo-company",
+        href: "/column/how-to-choose-meo-agency-guide",
         label: "MEO会社の選び方",
         desc: "失敗しない依頼先の選定方法",
       },
       {
-        href: "/guide/local-seo-basics",
+        href: "/seo/local-seo",
         label: "地域SEOの基礎",
         desc: "地域ビジネスのSEO戦略を学ぶ",
       },
@@ -377,12 +379,12 @@ export const guidePages: GuidePage[] = [
         desc: "長期的な検索集客を実現する",
       },
       {
-        href: "/guide/how-to-choose-seo-company",
+        href: "/column/how-to-choose-seo-company-guide",
         label: "SEO会社の選び方",
         desc: "信頼できる会社の見極め方",
       },
       {
-        href: "/guide/keyword-research-basics",
+        href: "/seo/keyword-research",
         label: "キーワード調査の基本",
         desc: "SEOと広告共通の基礎知識",
       },
@@ -475,7 +477,7 @@ export const guidePages: GuidePage[] = [
         desc: "プロによるGBP運用代行",
       },
       {
-        href: "/guide/review-collection",
+        href: "/column/review-acquisition-guide",
         label: "口コミを増やす方法",
         desc: "効果的な口コミ獲得戦略",
       },
@@ -578,7 +580,7 @@ export const guidePages: GuidePage[] = [
         desc: "口コミ戦略を含む総合MEO対策",
       },
       {
-        href: "/guide/google-business-profile-setup",
+        href: "/meo/google-business-profile",
         label: "GBP初期設定ガイド",
         desc: "口コミ設定の前提を整える",
       },
@@ -666,12 +668,12 @@ export const guidePages: GuidePage[] = [
     ],
     related: [
       {
-        href: "/guide/keyword-research-basics",
+        href: "/seo/keyword-research",
         label: "キーワード調査チェックリスト",
         desc: "調査の抜け漏れを防ぐ",
       },
       {
-        href: "/guide/content-seo-basics",
+        href: "/seo/content-seo",
         label: "コンテンツSEOの基礎",
         desc: "キーワードを活かしたコンテンツ作成",
       },
@@ -769,7 +771,7 @@ export const guidePages: GuidePage[] = [
         desc: "地域SEO施策の抜け漏れを確認",
       },
       {
-        href: "/guide/meo-vs-seo",
+        href: "/column/meo-vs-seo-which-better",
         label: "MEOとSEOの違い",
         desc: "使い分けの基準を理解する",
       },
@@ -862,12 +864,12 @@ export const guidePages: GuidePage[] = [
     ],
     related: [
       {
-        href: "/guide/content-seo-basics",
+        href: "/seo/content-seo",
         label: "コンテンツSEOの基礎",
         desc: "ブログSEOの全体像を理解する",
       },
       {
-        href: "/guide/keyword-research-basics",
+        href: "/seo/keyword-research",
         label: "キーワード調査の基本",
         desc: "記事テーマ選定の方法",
       },
@@ -965,7 +967,7 @@ export const guidePages: GuidePage[] = [
         desc: "GA4設定の漏れを確認する",
       },
       {
-        href: "/guide/blog-seo-setup",
+        href: "/seo/blog-strategy",
         label: "ブログSEOの始め方",
         desc: "GA4でブログ効果を計測する",
       },
@@ -1073,7 +1075,7 @@ export const guidePages: GuidePage[] = [
         desc: "SNSと連動したMEO集客戦略",
       },
       {
-        href: "/guide/review-collection",
+        href: "/column/review-acquisition-guide",
         label: "口コミを増やす方法",
         desc: "SNSと口コミの連携戦略",
       },
@@ -1161,7 +1163,7 @@ export const guidePages: GuidePage[] = [
         desc: "サイプレスのAIO最適化サービス",
       },
       {
-        href: "/guide/chatgpt-seo-strategy",
+        href: "/aio/chatgpt",
         label: "ChatGPT時代のSEO戦略",
         desc: "AIO時代の検索集客戦略",
       },
@@ -1259,7 +1261,7 @@ export const guidePages: GuidePage[] = [
         desc: "AI検索対応のWebマーケティング",
       },
       {
-        href: "/guide/aio-basics",
+        href: "/aio",
         label: "AIO対策入門",
         desc: "AIO対策の基礎から学ぶ",
       },
@@ -1352,7 +1354,7 @@ export const guidePages: GuidePage[] = [
     ],
     related: [
       {
-        href: "/guide/schema-markup-guide",
+        href: "/seo/structured-data",
         label: "構造化データチェックリスト",
         desc: "実装の抜け漏れを確認する",
       },
@@ -1362,7 +1364,7 @@ export const guidePages: GuidePage[] = [
         desc: "Schema.orgの基礎知識",
       },
       {
-        href: "/guide/aio-basics",
+        href: "/aio",
         label: "AIO対策入門",
         desc: "構造化データとAIO対策の関係",
       },
@@ -1450,12 +1452,12 @@ export const guidePages: GuidePage[] = [
     ],
     related: [
       {
-        href: "/knowledge/mobile-optimization",
+        href: "/seo/mobile-seo",
         label: "スマホ対応チェックリスト",
         desc: "モバイル対応の抜け漏れを確認",
       },
       {
-        href: "/guide/core-web-vitals-guide",
+        href: "/seo/page-speed",
         label: "Core Web Vitalsガイド",
         desc: "モバイルSEOの重要指標を改善",
       },
@@ -1553,7 +1555,7 @@ export const guidePages: GuidePage[] = [
         desc: "3指標の確認と改善ガイド",
       },
       {
-        href: "/guide/mobile-seo-guide",
+        href: "/seo/mobile-seo",
         label: "モバイルSEOガイド",
         desc: "Core Web Vitalsを含むモバイル最適化",
       },
@@ -1563,7 +1565,7 @@ export const guidePages: GuidePage[] = [
         desc: "3指標の詳細解説",
       },
       {
-        href: "/knowledge/website-speed",
+        href: "/seo/page-speed",
         label: "ページスピードとは",
         desc: "表示速度改善の基礎知識",
       },
@@ -1651,12 +1653,12 @@ export const guidePages: GuidePage[] = [
         desc: "記事品質の確認リスト",
       },
       {
-        href: "/guide/keyword-research-basics",
+        href: "/seo/keyword-research",
         label: "キーワード調査の基本",
         desc: "コンテンツテーマの選定方法",
       },
       {
-        href: "/guide/blog-seo-setup",
+        href: "/seo/blog-strategy",
         label: "ブログSEOの始め方",
         desc: "ブログを使ったコンテンツSEO",
       },
@@ -1749,7 +1751,7 @@ export const guidePages: GuidePage[] = [
         desc: "競合分析の抜け漏れを防ぐ",
       },
       {
-        href: "/guide/keyword-research-basics",
+        href: "/seo/keyword-research",
         label: "キーワード調査の基本",
         desc: "競合のキーワード戦略を学ぶ",
       },
@@ -1766,3 +1768,6 @@ export const guidePages: GuidePage[] = [
     ],
   },
 ];
+
+/** 公開中のガイド。同じ題材のより詳しいページへまとめたもの（consolidatedPages.ts）は除く */
+export const guidePages: GuidePage[] = ALL_GUIDE_PAGES.filter((p) => !CONSOLIDATED_PAGES[`/guide/${p.slug}`]);

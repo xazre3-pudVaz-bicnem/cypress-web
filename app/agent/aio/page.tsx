@@ -5,6 +5,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "AIO対策の販売代理店募集｜制作・運用体制不要｜株式会社サイプレス",
@@ -156,7 +157,7 @@ export default function AgentAioPage() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "rgba(255,255,255,0.35)", fontSize: "11px", marginBottom: "16px" }}>AIO Agency</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(24px,4vw,48px)", color: "#ffffff", fontWeight: 700, lineHeight: 1.2, marginBottom: "24px" }}>
-              AIO対策の<br />販売代理店募集
+              <Phrase>AIO対策の</Phrase><br /><Phrase>販売代理店募集</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "rgba(255,255,255,0.8)", maxWidth: "600px" }}>
               ChatGPT・Gemini・AI Overviewの時代に向けた最新Web集客商材。<br />
@@ -170,7 +171,7 @@ export default function AgentAioPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>What Is AIO</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "28px" }}>
-              AIO対策（AI検索最適化）とは
+              <Phrase>AIO対策（AI検索最適化）とは</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "2.0", color: "#374151", marginBottom: "18px" }}>
@@ -191,7 +192,7 @@ export default function AgentAioPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Market Opportunity</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              なぜ今、AI検索対策が商材になるのか
+              <Phrase>なぜ今、AI検索対策が商材になるのか</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
               {[
@@ -213,7 +214,7 @@ export default function AgentAioPage() {
         <section data-tone="dark" style={{ background: "#293540", padding: "80px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,3vw,32px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              代理店様とサイプレスの役割分担
+              <Phrase>代理店様とサイプレスの役割分担</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-8" style={{ maxWidth: "820px" }}>
               <div style={{ border: "1px solid rgba(255,255,255,0.1)", padding: "28px" }}>
@@ -245,7 +246,7 @@ export default function AgentAioPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Target Customers</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              AIO対策を提案しやすい顧客の特徴
+              <Phrase>AIO対策を提案しやすい顧客の特徴</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", marginBottom: "36px" }}>以下のような状況にある中小企業経営者がAIO対策の価値を理解しやすいです。</p>
             <div className="grid md:grid-cols-2 gap-5" style={{ maxWidth: "820px" }}>
@@ -271,7 +272,7 @@ export default function AgentAioPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Ideal Partners</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              AIO対策代理店に向いている会社・個人
+              <Phrase>AIO対策代理店に向いている会社・個人</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", marginBottom: "36px" }}>AI・デジタル技術・マーケティングへの関心が高い方に特に向いています。</p>
             <div className="grid md:grid-cols-3 gap-5">
@@ -295,7 +296,7 @@ export default function AgentAioPage() {
         {/* 関連ページ */}
         <section style={{ background: "#f0f1f2", padding: "64px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
-            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "20px", fontWeight: 700, color: "#333333", marginBottom: "24px" }}>関連ページ</h2>
+            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "20px", fontWeight: 700, color: "#333333", marginBottom: "24px" }}><Phrase>関連ページ</Phrase></h2>
             <div className="grid md:grid-cols-3 gap-4">
               {[
                 { href: "/agent", label: "販売代理店募集トップ" },

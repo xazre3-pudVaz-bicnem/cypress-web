@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "美容室・美容サロンのMEO対策｜予約と再来店促進｜株式会社サイプレス",
   description: "美容室・ネイルサロン・エステのGoogleマップ集客。GBPでの施術メニュー設定・ビフォーアフター写真・口コミ管理・予約連携など美容サロン特有のMEO対策を徹底解説。",
@@ -129,7 +130,6 @@ const relatedLinks = [
   { href: "/area/nationwide", label: "大阪のMEO対策", desc: "大阪エリア対応" },
   { href: "/area/nationwide", label: "名古屋のMEO対策", desc: "名古屋エリア対応" },
   { href: "/area/nationwide", label: "福岡のMEO対策", desc: "福岡エリア対応" },
-  { href: "/blog/beauty-salon-meo", label: "美容室MEOブログ", desc: "実践的なノウハウ" },
   { href: "/contact", label: "無料相談・お問い合わせ", desc: "まずはご相談ください" },
 ];
 
@@ -151,7 +151,7 @@ export default function Page() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Beauty Salon MEO</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              美容室・美容サロンのMEO対策｜<br />新規集客と再来店促進
+              <Phrase>美容室・美容サロンのMEO対策｜</Phrase><br /><Phrase>新規集客と再来店促進</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "640px" }}>
               美容室・ネイルサロン・エステを探すユーザーの多くはGoogleマップで「〇〇駅 美容室」「近く ネイルサロン」と検索しています。競合が多い美容業では、GBPの充実と口コミ管理が集客力の差を生みます。
@@ -177,7 +177,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "36px" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div style={{ maxWidth: "680px", display: "flex", flexDirection: "column", gap: "16px" }}>
               {[
@@ -202,7 +202,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "var(--v2-accent)" }}>Salon MEO Challenges</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#FFFFFF", fontWeight: 700, marginBottom: "40px" }}>
-              美容室・サロンのMEO対策で解決できる集客課題
+              <Phrase>美容室・サロンのMEO対策で解決できる集客課題</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "24px", maxWidth: "900px" }}>
               {[
@@ -225,7 +225,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Issues</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.8", marginBottom: "40px", maxWidth: "600px" }}>
               美容室・美容サロンのGBP運用でよく見られる課題と、その原因・影響をまとめました。改善優先度の高いものから着手してください。
@@ -290,7 +290,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Service Type</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              施術ジャンル別の活用ポイント
+              <Phrase>施術ジャンル別の活用ポイント</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.8", marginBottom: "40px", maxWidth: "600px" }}>
               美容サロンのMEO対策は取り扱うサービスによって重要なポイントが異なります。自店舗の主力施術に合わせた最適化を行うことで集客の精度が上がります。
@@ -344,7 +344,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Implementation Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              実装・改善フロー
+              <Phrase>実装・改善フロー</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.8", marginBottom: "40px", maxWidth: "600px" }}>
               初期設定から継続運用まで、美容サロンのMEO対策を段階的に進めるための10ステップです。優先度順に整理しているため、上から順番に実施してください。
@@ -409,7 +409,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPI & Metrics</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.8", marginBottom: "40px", maxWidth: "600px" }}>
               MEO対策の効果を感覚ではなく数値で確認します。以下の7つのKPIをGBPインサイトで定期的に計測し、施策の方向性を判断してください。
@@ -442,7 +442,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Why MEO Matters</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              美容室にMEO対策が必要な理由
+              <Phrase>美容室にMEO対策が必要な理由</Phrase>
             </h2>
             <div style={{ maxWidth: "760px" }}>
               {[

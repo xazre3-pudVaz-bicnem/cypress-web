@@ -10,6 +10,7 @@ import { glossaryPages } from "@/lib/data/glossaryPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import { withSiteName } from "@/lib/pageTitle";
+import { Phrase } from "@/components/ui/Phrase";
 export async function generateStaticParams() {
   return glossaryPages.map((p) => ({ slug: p.slug }));
 }
@@ -74,7 +75,7 @@ export default async function GlossarySlugPage({ params }: { params: Promise<{ s
             </span>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.2em", color: "#9ca3af", fontSize: "11px", marginBottom: "8px" }}>{page.termEn}</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(24px,3.5vw,42px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              {page.term}とは
+              <Phrase>{page.term}とは</Phrase>
             </h1>
           </div>
         </section>
@@ -101,7 +102,7 @@ export default async function GlossarySlugPage({ params }: { params: Promise<{ s
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Key Points</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,28px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              知っておくべきポイント
+              <Phrase>知っておくべきポイント</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {page.points.map((point, i) => (

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { CONTACT_EMAIL, CONTACT_HOURS, CONTACT_MAILTO } from "@/lib/contact";
+import { Phrase } from "@/components/ui/Phrase";
 
 interface Props {
   heading?: string;
@@ -17,7 +18,7 @@ export default function PageContactCTA({
   heading = "Web集客に関するご相談",
   body = "MEO、SEO、AIO、ホームページ制作、SNS運用など、Web集客に関するご相談を承っています。現在の状況を確認したうえで、必要な施策をご提案します。",
   href = "/contact",
-  ctaLabel = "お問い合わせ",
+  ctaLabel = "無料で相談する",
   note,
 }: Props) {
   return (
@@ -31,11 +32,23 @@ export default function PageContactCTA({
           <p className="v2-display text-[clamp(52px,8vw,120px)] leading-[0.92]" aria-hidden>
             Get In Touch
           </p>
-          <h2 className="mt-6 text-[20px] font-bold tracking-[0.03em] text-white md:text-[26px]">{heading}</h2>
+          <h2 className="mt-6 text-[20px] font-bold tracking-[0.03em] text-white md:text-[26px]">
+            <Phrase>{heading}</Phrase>
+          </h2>
         </div>
         <div>
           <p className="text-[14px] font-semibold leading-[2]">{body}</p>
-          <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-5">
+          <ul className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-[13px] font-bold">
+            {["相談・お見積りは無料", "2営業日以内にお返事", "合わなければ、お断りいただけます"].map((t) => (
+              <li key={t} className="flex items-center gap-2">
+                <svg aria-hidden width="14" height="14" viewBox="0 0 22 22" fill="none" className="shrink-0">
+                  <path d="M4 11l5 5L18 6" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+                {t}
+              </li>
+            ))}
+          </ul>
+          <div className="mt-7 flex flex-wrap items-center gap-x-8 gap-y-5">
             <Link
               href={href}
               className="group inline-flex items-center gap-3 rounded-full bg-white py-3 pl-7 pr-3 text-[15px] font-bold text-[var(--v2-blue)] transition-transform duration-500 hover:scale-[1.03]"

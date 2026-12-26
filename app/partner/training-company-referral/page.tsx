@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 import SubsidyDisclaimer from "@/components/shared/SubsidyDisclaimer";
 import { REFERRAL_FLOW } from "@/lib/data/trainingPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 const BASE = "https://www.cypress-all.co.jp";
 const URL = `${BASE}/partner/training-company-referral`;
@@ -235,7 +236,7 @@ export default function TrainingCompanyReferralPartnerPage() {
               Referral Model
             </p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(24px,4.2vw,46px)", color: "#ffffff", fontWeight: 700, lineHeight: 1.25, marginBottom: "28px" }}>
-              研修会社紹介パートナー制度
+              <Phrase>研修会社紹介パートナー制度</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.95", color: "rgba(255,255,255,0.78)", maxWidth: "660px", marginBottom: "36px" }}>
               株式会社サイプレスは研修会社そのものではなく、実績ある提携研修会社への紹介窓口です。誰が何を担当するのかを明確にし、企業様が安心して研修導入を検討できる状態をつくります。
@@ -255,7 +256,7 @@ export default function TrainingCompanyReferralPartnerPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Roles</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, lineHeight: 1.35, marginBottom: "18px" }}>
-              それぞれの役割
+              <Phrase>それぞれの役割</Phrase>
             </h2>
             <p style={{ fontSize: "14.5px", lineHeight: "2.0", color: "#374151", maxWidth: "720px", marginBottom: "44px" }}>
               研修導入と助成金の検討には、3つの立場が関わります。役割の境界を曖昧にしないことが、トラブルを防ぐ最も確実な方法です。
@@ -297,7 +298,7 @@ export default function TrainingCompanyReferralPartnerPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Themes</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              紹介できる研修テーマ
+              <Phrase>紹介できる研修テーマ</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
               {referralThemes.map((item) => (
@@ -316,7 +317,7 @@ export default function TrainingCompanyReferralPartnerPage() {
             <div style={{ maxWidth: "760px" }}>
               <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Referral Fee</p>
               <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, lineHeight: 1.35, marginBottom: "28px" }}>
-                紹介手数料モデル
+                <Phrase>紹介手数料モデル</Phrase>
               </h2>
               <p style={{ fontSize: "15px", lineHeight: "2.05", color: "#374151", marginBottom: "18px" }}>
                 株式会社サイプレスは、提携研修会社との間で紹介に関する取り決めを設けています。研修導入を検討する企業様から、ご相談や提携研修会社のご紹介について費用をいただくことはありません。
@@ -336,7 +337,7 @@ export default function TrainingCompanyReferralPartnerPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              問い合わせから紹介までの流れ
+              <Phrase>問い合わせから紹介までの流れ</Phrase>
             </h2>
             <div style={{ maxWidth: "760px" }}>
               {REFERRAL_FLOW.map((item) => (
@@ -358,7 +359,7 @@ export default function TrainingCompanyReferralPartnerPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "rgba(255,255,255,0.3)", fontSize: "11px", marginBottom: "14px" }}>Prohibited</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#ffffff", fontWeight: 700, lineHeight: 1.35, marginBottom: "24px" }}>
-              禁止している営業表現
+              <Phrase>禁止している営業表現</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "2.05", color: "rgba(255,255,255,0.75)", maxWidth: "760px", marginBottom: "44px" }}>
               助成金の活用を訴求する際、事実と異なる期待を与える表現が使われることがあります。サイプレスは、自社のサイト・提案・営業活動において以下の表現を使用しません。他社から同様の説明を受けた場合は、その根拠を慎重にご確認ください。
@@ -383,7 +384,7 @@ export default function TrainingCompanyReferralPartnerPage() {
             <div style={{ maxWidth: "760px" }}>
               <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Privacy</p>
               <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, lineHeight: 1.35, marginBottom: "26px" }}>
-                個人情報の取り扱い
+                <Phrase>個人情報の取り扱い</Phrase>
               </h2>
               <p style={{ fontSize: "15px", lineHeight: "2.05", color: "#374151", marginBottom: "18px" }}>
                 提携研修会社をご紹介するにあたり、会社名・ご担当者名・連絡先・お問い合わせ内容を提携研修会社へ共有します。この共有は、お問い合わせフォームの同意欄にチェックをいただいた場合に限り行います。

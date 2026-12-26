@@ -7,6 +7,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 import AreaServiceLinks from "@/components/shared/AreaServiceLinks";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "全国対応のSEO・AIO対策・Web制作｜株式会社サイプレス",
@@ -141,7 +142,7 @@ const relatedLinks = [
   { href: "/seo", label: "SEO対策とは", desc: "SEO基礎知識" },
   { href: "/aio", label: "AIO対策とは", desc: "AI検索対策基礎知識" },
   { href: "/web-design/corporate-site", label: "コーポレートサイト制作", desc: "法人サイト制作" },
-  { href: "/knowledge/local-seo-guide", label: "ローカルSEOとは", desc: "地域SEOの基礎知識" },
+  { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
   { href: "/company", label: "会社情報", desc: "サイプレス会社概要" },
   { href: "/contact", label: "無料相談・お問い合わせ", desc: "まずはご相談ください" },
   { href: "/services", label: "サービス一覧", desc: "全サービスを見る" },
@@ -194,7 +195,7 @@ export default function Page() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Nationwide Remote</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,48px)", color: "#333333", fontWeight: 700, lineHeight: 1.25, marginBottom: "24px" }}>
-              全国対応｜SEO・AIO・Web制作<br />リモートで日本全国をサポート
+              <Phrase>全国対応｜SEO・AIO・Web制作</Phrase><br /><Phrase>リモートで日本全国をサポート</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "16px" }}>
               株式会社サイプレスのSEO対策・AIO対策・AI活用支援・Web制作はオンラインで完全対応可能です。北海道から沖縄まで、日本全国どこからでもご依頼いただけます。
@@ -223,7 +224,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Remote Support</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              全国対応のビジネス環境とWeb集客の機会
+              <Phrase>全国対応のビジネス環境とWeb集客の機会</Phrase>
             </h2>
             <div style={{ maxWidth: "800px" }}>
               {[
@@ -251,7 +252,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>What We Offer</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              全国対応で提供するSEO・AIO・Web制作の特徴
+              <Phrase>全国対応で提供するSEO・AIO・Web制作の特徴</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               地域を問わず、成果の出るWeb集客のために必要なすべての施策をリモートで提供します。地方エリアの地域特性を踏まえたキーワード設計・コンテンツ設計が得意です。
@@ -280,7 +281,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Remote Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              全国対応のオンラインサービスフロー
+              <Phrase>全国対応のオンラインサービスフロー</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               オンライン相談申込から改善サイクルの定着まで、すべてのステップをリモートで完結します。全国どこからでも東京と同じプロセスで施策を進められます。
@@ -313,7 +314,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Area Guide</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              エリア別対応の強みと特徴
+              <Phrase>エリア別対応の強みと特徴</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               地方エリアはMEO・SEO競合が少なく、同じ月次費用でも東京都心より大きな成果が期待できます。地方こそ今すぐWeb集客に着手するメリットが大きいエリアです。
@@ -340,7 +341,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Channel Mix</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              全国対応のおすすめ集客チャネル
+              <Phrase>全国対応のおすすめ集客チャネル</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(220px,100%), 1fr))", gap: "20px" }}>
               {[
@@ -366,7 +367,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Industry Guide</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              業種別の集客ポイント
+              <Phrase>業種別の集客ポイント</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               全国どのエリアでも、業種ごとの集客特性を理解した施策設計が成果への近道です。地方・郊外では各業種の競合がさらに薄く、早期の参入効果が期待できます。
@@ -420,7 +421,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Implementation Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              実装フロー
+              <Phrase>実装フロー</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               全国どこからでもオンラインで進められるリモート対応の具体的な流れです。初回相談から施策の定着まで、透明性の高いプロセスで一貫サポートします。
@@ -453,7 +454,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Why Cypress</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#FFFFFF", fontWeight: 700, marginBottom: "48px" }}>
-              サイプレスに依頼するメリット
+              <Phrase>サイプレスに依頼するメリット</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(260px,100%), 1fr))", gap: "32px" }}>
               {[
@@ -477,7 +478,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Regional Opportunity</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              地方エリアにこそある、大きなWeb集客の機会
+              <Phrase>地方エリアにこそある、大きなWeb集客の機会</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               東京都心で難しいWeb集客も、地方・郊外エリアでは環境が大きく異なります。競合の少なさという構造的な優位性を活かした集客戦略が、地方ビジネスには有効です。

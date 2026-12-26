@@ -9,6 +9,7 @@ import RelatedPages from "@/components/shared/RelatedPages";
 import { problemPages } from "@/lib/data/problemPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "Web集客のお悩み別ページ｜問い合わせゼロ・順位低下・競合負けを解決｜サイプレス",
   description:
@@ -64,7 +65,7 @@ export default function ProblemsPage() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Problems</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3, marginBottom: "20px" }}>
-              あなたのお悩みから解決策を見つける
+              <Phrase>あなたのお悩みから解決策を見つける</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "12px" }}>
               Web集客・MEO・SEO・ホームページに関するお悩みを症状別にまとめました。
@@ -102,7 +103,7 @@ export default function ProblemsPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>All Problems</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              お悩み別ページ一覧
+              <Phrase>お悩み別ページ一覧</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", gap: "1px", background: "#dde0e4" }}>
               {problemPages.map((page) => (
@@ -137,7 +138,7 @@ export default function ProblemsPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Root Causes</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              Web集客の悩みに共通する4つの根本原因
+              <Phrase>Web集客の悩みに共通する4つの根本原因</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[

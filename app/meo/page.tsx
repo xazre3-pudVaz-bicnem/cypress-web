@@ -5,8 +5,10 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
+import CasePicks from "@/components/cases/CasePicks";
 import RelatedPages from "@/components/shared/RelatedPages";
 import ServiceIndustryLinks from "@/components/shared/ServiceIndustryLinks";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "MEO対策とは｜Googleマップ上位表示の完全ガイド｜株式会社サイプレス",
@@ -84,7 +86,7 @@ const jsonLd = {
         { "@type": "Question", "name": "MEO対策でどのくらい集客が増えますか？", "acceptedAnswer": { "@type": "Answer", "text": "効果は競合状況・エリア・業種・現状の最適化度によって大きく異なります。ローカルパック上位3件に入ると、現在より大幅にインプレッション数と来店数が増えるケースがあります。成果保証はできませんが、当社では現状診断を元に具体的な改善見込みをご説明します。" } },
         { "@type": "Question", "name": "Googleビジネスプロフィールは無料ですか？", "acceptedAnswer": { "@type": "Answer", "text": "はい、Googleビジネスプロフィールの登録・管理は基本的に無料です。ただし、適切に最適化するためには専門知識と継続的な運用工数が必要であり、多くの企業が支援サービスを活用しています。" } },
         { "@type": "Question", "name": "MEO対策の費用はどのように決まりますか？", "acceptedAnswer": { "@type": "Answer", "text": "競合の激しさ・エリアと業種・施策の範囲・店舗数によって変わります。GBPの新規作成や情報整備などの初期設定が必要かどうかでも変わります。サイプレスでは現状を診断したうえで、最適なプランと個別のお見積りをご提案します。ご相談は無料です。" } },
-        { "@type": "Question", "name": "MEO対策とSNSを同時に進めるべきですか？", "acceptedAnswer": { "@type": "Answer", "text": "はい、MEO対策とInstagram・X（Twitter）などのSNS運用を連動させることで集客効果が倍増します。InstagramでUGC（ユーザー投稿）を増やすことでGoogleでの口コミ・評判情報も充実し、MEO順位にも好影響を与えます。SNS投稿のコンテンツをGBP投稿にも流用する効率化も有効です。" } },
+        { "@type": "Question", "name": "MEO対策とSNSを同時に進めるべきですか？", "acceptedAnswer": { "@type": "Answer", "text": "はい、MEO対策とInstagram・X（Twitter）などのSNS運用は、組み合わせて進めるのがおすすめです。InstagramでUGC（ユーザー投稿）を増やすことでGoogleでの口コミ・評判情報も充実し、MEO順位にも好影響を与えます。SNS投稿のコンテンツをGBP投稿にも流用する効率化も有効です。" } },
         { "@type": "Question", "name": "競合他社がすでにMEO対策をしている場合、勝てますか？", "acceptedAnswer": { "@type": "Answer", "text": "競合が既に実施している場合でも、徹底した最適化・口コミ獲得の加速・地域キーワード設計の差別化によって逆転は可能です。競合分析を詳細に行い、競合の弱点を突く施策を組み立てることが重要です。当社では競合分析レポートを元にした差別化戦略をご提案します。" } },
         { "@type": "Question", "name": "Googleビジネスプロフィールの「投稿」機能はMEOに効果がありますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい、GBP投稿は情報鮮度のシグナルとしてMEO順位に貢献します。週1〜2回のペースでキャンペーン・最新情報・お知らせを投稿することで、Googleにビジネスの活発さを伝えられます。写真付き・CTA（ボタン）付きの投稿は来店・問い合わせへの直接的な導線にもなります。" } },
         { "@type": "Question", "name": "NAP情報（名前・住所・電話番号）の一貫性はなぜ重要ですか？", "acceptedAnswer": { "@type": "Answer", "text": "GoogleはWebサイト・GBP・各ポータルサイト・SNSなど複数のソースで自社情報を照合しています。名前・住所・電話番号（NAP情報）に不一致があると、情報の信頼性が低いと評価されMEO順位に悪影響を与えます。全プラットフォームでNAPを統一することがMEO対策の基本です。" } },
@@ -170,7 +172,7 @@ const faqItems = [
   },
   {
     q: "MEO対策とSNSを同時に進めるべきですか？",
-    a: "はい、MEO対策とInstagram・X（Twitter）などのSNS運用を連動させることで集客効果が倍増します。InstagramでUGC（ユーザー投稿）を増やすことでGoogleでの口コミ・評判情報も充実し、MEO順位にも好影響を与えます。SNS投稿のコンテンツをGBP投稿にも流用する効率化も有効です。",
+    a: "はい、MEO対策とInstagram・X（Twitter）などのSNS運用は、組み合わせて進めるのがおすすめです。InstagramでUGC（ユーザー投稿）を増やすことでGoogleでの口コミ・評判情報も充実し、MEO順位にも好影響を与えます。SNS投稿のコンテンツをGBP投稿にも流用する効率化も有効です。",
   },
   {
     q: "競合他社がすでにMEO対策をしている場合、勝てますか？",
@@ -227,7 +229,7 @@ export default function MeoIndexPage() {
               Map Engine Optimization
             </p>
             <h1 className="font-black text-[40px] md:text-[56px] leading-tight tracking-tight mb-6" style={{ color: "#333333" }}>
-              MEO対策とは
+              <Phrase>MEO対策とは</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-4" style={{ color: "#374151" }}>
               MEO（マップエンジン最適化）とは、Googleマップやローカル検索でビジネスの表示順位を改善し、
@@ -236,9 +238,9 @@ export default function MeoIndexPage() {
               購買意欲の高いユーザーに直接リーチできます。
             </p>
             <p className="text-[15px] leading-[1.9] max-w-2xl" style={{ color: "#374151" }}>
-              Googleの調査によると、近くの店舗を検索したユーザーの76%が24時間以内に来店します。
-              MEO対策は他のデジタルマーケティング施策と比較して費用対効果が高く、
-              中小規模の地域ビジネスでも大きな集客効果を生み出せる戦略です。
+              「近くの○○」「駅名＋○○」と検索する方は、これから行くお店・頼む会社を探しています。
+              Googleマップへの掲載そのものは無料で、写真・営業時間・メニュー・口コミへの返信を整えるところから始められるため、
+              広告に費用をかけにくい地域のお店や会社でも取り組めます。
             </p>
           </div>
         </section>
@@ -270,7 +272,7 @@ export default function MeoIndexPage() {
               What is MEO
             </p>
             <h2 className="font-black text-[28px] mb-10" style={{ color: "#333333" }}>
-              MEO対策とは何か
+              <Phrase>MEO対策とは何か</Phrase>
             </h2>
             <div className="max-w-3xl space-y-6">
               <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
@@ -302,7 +304,7 @@ export default function MeoIndexPage() {
               Ranking Factors
             </p>
             <h2 className="font-black text-[28px] mb-4" style={{ color: "#333333" }}>
-              Googleがローカル順位を決める3つの評価軸
+              <Phrase>Googleがローカル順位を決める3つの評価軸</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-12" style={{ color: "#374151" }}>
               Googleは公式に3つの要因でローカル検索順位を決定していると発表しています。
@@ -344,7 +346,7 @@ export default function MeoIndexPage() {
                     >
                       {factor.en}
                     </span>
-                    <h3 className="font-black text-[24px] mt-1" style={{ color: "#333333" }}>{factor.ja}</h3>
+                    <h3 className="font-black text-[24px] mt-1" style={{ color: "#333333" }}><Phrase>{factor.ja}</Phrase></h3>
                   </div>
                   <p className="text-[14px] leading-[1.8] mb-5" style={{ color: "#374151" }}>{factor.desc}</p>
                   <ul className="space-y-1">
@@ -367,7 +369,7 @@ export default function MeoIndexPage() {
               Why Now
             </p>
             <h2 className="font-black text-[28px] mb-10" style={{ color: "#333333" }}>
-              なぜ今MEO対策が重要なのか
+              <Phrase>なぜ今MEO対策が重要なのか</Phrase>
             </h2>
             <div className="max-w-3xl space-y-6">
               <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
@@ -384,8 +386,8 @@ export default function MeoIndexPage() {
               <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
                 競合との差はまだ開いていない今が、MEO対策を始める最大のチャンスです。
                 大手資本が参入しにくい「地域」という市場では、適切な施策を継続することで
-                中小企業でも圧倒的な集客力を手に入れることができます。
-                サイプレスはMEO対策の専門チームが貴社の地域での存在感を最大化します。
+                中小企業でも、近くのお客様に選ばれる機会を増やせます。
+                サイプレスは、登録の整備から運用の続け方まで一緒に考えます。
               </p>
             </div>
           </div>
@@ -398,7 +400,7 @@ export default function MeoIndexPage() {
               Key Actions
             </p>
             <h2 className="font-black text-[28px] mb-12" style={{ color: "#FFFFFF" }}>
-              MEO対策の具体的施策12選
+              <Phrase>MEO対策の具体的施策12選</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-8 max-w-5xl">
               {[
@@ -471,7 +473,7 @@ export default function MeoIndexPage() {
                     {item.num}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#FFFFFF" }}>{item.title}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#FFFFFF" }}><Phrase>{item.title}</Phrase></h3>
                     <p className="text-[13px] leading-[1.8]" style={{ color: "#9CA3AF" }}>{item.body}</p>
                   </div>
                 </div>
@@ -487,7 +489,7 @@ export default function MeoIndexPage() {
               Knowledge
             </p>
             <h2 className="font-black text-[28px] mb-10" style={{ color: "#333333" }}>
-              MEO対策を深く学ぶ
+              <Phrase>MEO対策を深く学ぶ</Phrase>
             </h2>
             <div className="max-w-3xl">
               {subPages.map((page, i) => (
@@ -503,7 +505,7 @@ export default function MeoIndexPage() {
                       {String(i + 1).padStart(2, "0")}
                     </span>
                     <div>
-                      <h3 className="font-bold text-[16px] mb-2 hover:underline" style={{ color: "#333333" }}>{page.label}</h3>
+                      <h3 className="font-bold text-[16px] mb-2 hover:underline" style={{ color: "#333333" }}><Phrase>{page.label}</Phrase></h3>
                       <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{page.desc}</p>
                     </div>
                   </div>
@@ -520,7 +522,7 @@ export default function MeoIndexPage() {
               Industry Cases
             </p>
             <h2 className="font-black text-[28px] mb-4" style={{ color: "#333333" }}>
-              業種別MEO対策の活用事例
+              <Phrase>業種別MEO対策の活用事例</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-12" style={{ color: "#374151" }}>
               MEO対策は業種によって重点を置くべき施策が異なります。
@@ -595,7 +597,7 @@ export default function MeoIndexPage() {
                   style={{ background: "#FFFFFF", border: "1px solid #dde0e4" }}
                 >
                   <div className="text-3xl mb-3">{c.icon}</div>
-                  <h3 className="font-bold text-[16px] mb-4" style={{ color: "#333333" }}>{c.industry}</h3>
+                  <h3 className="font-bold text-[16px] mb-4" style={{ color: "#333333" }}><Phrase>{c.industry}</Phrase></h3>
                   <ul className="space-y-2">
                     {c.points.map((pt, j) => (
                       <li key={j} className="flex gap-2 text-[13px] leading-[1.7]" style={{ color: "#374151" }}>
@@ -617,18 +619,18 @@ export default function MeoIndexPage() {
               Our Support
             </p>
             <h2 className="font-black text-[28px] mb-8" style={{ color: "#333333" }}>
-              サイプレスのMEO支援
+              <Phrase>サイプレスのMEO支援</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-12 items-start">
               <div className="space-y-5">
                 <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
-                  株式会社サイプレスは、MEO対策に特化した専門チームを擁し、地域ビジネスのGoogleマップ上位表示を
-                  支援しています。単なるプロフィール設定代行にとどまらず、競合分析・キーワード設計・
+                  株式会社サイプレスは、地域のお店や会社がGoogleマップで見つけてもらうためのお手伝いをしています。
+                  プロフィールの設定の代行にとどまらず、競合分析・キーワード設計・
                   口コミ獲得の仕組み化・継続的な改善PDCAまでをワンストップで支援します。
                 </p>
                 <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
-                  MEO対策はSEO・SNS・ホームページ制作と組み合わせることで効果が倍増します。
-                  サイプレスはこれらを横断的に対応できるため、各施策の相乗効果を最大限引き出します。
+                  MEO対策はSEO・SNS・ホームページ制作と組み合わせると、見つけてから問い合わせるまでの流れがつながります。
+                  サイプレスはこれらを横断的に対応できるため、別々の会社に頼むより、情報の食い違いや手間を減らせます。
                   まずは現状の無料診断から始めることをお勧めします。
                 </p>
                 <div className="pt-2">
@@ -674,7 +676,7 @@ export default function MeoIndexPage() {
               Support Menu
             </p>
             <h2 className="font-black text-[28px] mb-4" style={{ color: "#333333" }}>
-              MEO対策の支援メニュー
+              <Phrase>MEO対策の支援メニュー</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               MEO対策の費用は、競合の激しさ・対応施策の範囲・店舗数によって変わります。
@@ -734,14 +736,14 @@ export default function MeoIndexPage() {
                   Reviews &amp; MEO
                 </p>
                 <h2 className="font-black text-[26px] mb-6" style={{ color: "#333333" }}>
-                  MEOと口コミの関係
+                  <Phrase>MEOと口コミの関係</Phrase>
                 </h2>
                 <div className="space-y-4">
                   <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
                     Googleマップでの順位を決めるアルゴリズムにおいて、口コミは「知名度（Prominence）」評価の中核を担います。口コミ件数・平均評価スコア・返信率・最新性がすべて順位に影響します。
                   </p>
                   <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
-                    消費者の87%がオンライン口コミを読んでから地域ビジネスを利用するかを決定します。つまり口コミはMEO順位だけでなく、来店転換率にも直接影響する集客の要です。
+                    はじめてのお店を選ぶとき、口コミを読んでから決める方は少なくありません。口コミの数と評価はGoogleマップの順位に関わるとGoogleも案内しており、見つけてもらうためにも、選んでもらうためにも大切な情報です。
                   </p>
                   <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
                     自然に高評価口コミを増やすQRコード導線の設計や、ネガティブ口コミへの誠実な返信戦略が、長期的なMEO成果の土台になります。口コミ対策を後回しにせず、仕組みとして早期から構築することが重要です。
@@ -759,7 +761,7 @@ export default function MeoIndexPage() {
               Common Mistakes
             </p>
             <h2 className="font-black text-[28px] mb-12" style={{ color: "#333333" }}>
-              MEO対策でよくある失敗パターン
+              <Phrase>MEO対策でよくある失敗パターン</Phrase>
             </h2>
             <div className="max-w-3xl space-y-6">
               {[
@@ -792,7 +794,7 @@ export default function MeoIndexPage() {
                     ✕
                   </div>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.title}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.title}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
                 </div>
@@ -804,43 +806,17 @@ export default function MeoIndexPage() {
         <ServiceIndustryLinks service="meo" serviceName="MEO対策" />
         <FaqSection items={faqItems} heading="MEO対策に関するよくある質問" bgColor="#FFFFFF" />
 
-        {/* MEO成功事例 */}
-        <section style={{ background: "#f0f1f2", padding: "clamp(48px, 7vh, 80px) 0", borderTop: "1px solid #dde0e4" }}>
-          <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Success Cases</p>
-            <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              MEO対策の成功事例
-            </h2>
-            <p className="text-[14px] leading-[1.9] max-w-2xl mb-8" style={{ color: "#6B7280" }}>
-              飲食店・美容室・クリニック・整体院など、業種別のMEO対策成功事例を公開しています。
-            </p>
-            <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
-              {[
-                { label: "MEO対策の成功事例一覧", href: "/cases/service/meo" },
-                { label: "飲食店のMEO事例", href: "/cases/industry/restaurant" },
-                { label: "美容室のMEO事例", href: "/cases/industry/beauty-salon" },
-                { label: "リラクゼーション・整体のMEO事例", href: "/cases/industry/relaxation" },
-                { label: "クリニックのMEO事例", href: "/cases/industry/clinic" },
-                { label: "ペットショップのMEO事例", href: "/cases/industry/pet" },
-                { label: "清掃業のMEO事例", href: "/cases/industry/cleaning" },
-              ].map((l) => (
-                <Link key={l.href} href={l.href} style={{
-                  fontSize: "13px", color: "#374151", textDecoration: "none",
-                  padding: "8px 16px", border: "1px solid #dde0e4", background: "#FFFFFF",
-                  letterSpacing: "0.02em",
-                }}>
-                  {l.label} →
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
+        <CasePicks
+          heading="MEO対策の支援事例"
+          lead="Googleビジネスプロフィールの整え方、口コミのお願いの仕方、写真の続け方を、業種ごとの事例で紹介しています。"
+          slugs={["restaurant-gbp","relaxation-salon-meo","cleaning-meo-sns"]}
+          bgColor="#ffffff"
+        />
 
         <RelatedPages
           links={[
             { href: "/services/meo", label: "MEO対策サービス", desc: "サービス内容と進め方" },
-            { href: "/cases/service/meo", label: "MEO対策の成功事例", desc: "業種別のMEO成功事例一覧" },
-            { href: "/cases", label: "成功事例一覧", desc: "Web集客の成功事例" },
+            { href: "/cases", label: "支援事例", desc: "自社とお客様のサイトの事例" },
             { href: "/meo/google-business-profile", label: "Googleビジネスプロフィール", desc: "GBP最適化の完全ガイド" },
             { href: "/meo/review-management", label: "口コミ対策", desc: "高評価口コミを増やす戦略" },
             { href: "/meo/ranking", label: "MEO順位改善", desc: "ローカルパック上位表示の施策" },

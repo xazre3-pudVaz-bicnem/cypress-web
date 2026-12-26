@@ -7,6 +7,7 @@ import { SectionLabel } from "@/components/ui/SectionLabel";
 import { GlassCard } from "@/components/ui/GlassCard";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "キャリアパス｜成長ロードマップ｜株式会社サイプレス採用",
   description:
@@ -89,7 +90,7 @@ export default function CareerPage() {
               className="font-black text-[#333333] leading-tight tracking-tight mb-6"
               style={{ fontSize: "clamp(28px, 4vw, 56px)" }}
             >
-              キャリアパス
+              <Phrase>キャリアパス</Phrase>
             </h1>
             <p className="text-[#334155] text-base max-w-xl leading-relaxed">
               サイプレスでは、入社からの成長ロードマップを透明性を持って公開しています。
@@ -102,7 +103,7 @@ export default function CareerPage() {
         <section className="pb-24 max-w-5xl mx-auto px-6">
           <ScrollReveal>
             <SectionLabel color="#8B5CF6">Growth Roadmap</SectionLabel>
-            <h2 className="font-black text-[#333333] text-xl md:text-2xl mb-10">成長ロードマップ</h2>
+            <h2 className="font-black text-[#333333] text-xl md:text-2xl mb-10"><Phrase>成長ロードマップ</Phrase></h2>
           </ScrollReveal>
           <div className="space-y-5">
             {CAREER_PATHS.map((phase, i) => (
@@ -120,7 +121,7 @@ export default function CareerPage() {
                       <div className="text-[#475569] text-sm">{phase.period}</div>
                     </div>
                     <div className="flex-1">
-                      <h3 className="font-black text-[#333333] text-lg mb-3">{phase.title}</h3>
+                      <h3 className="font-black text-[#333333] text-lg mb-3"><Phrase>{phase.title}</Phrase></h3>
                       <p className="text-[#64748B] text-sm leading-relaxed mb-5">{phase.description}</p>
                       <div className="grid sm:grid-cols-2 gap-2">
                         {phase.goals.map((goal) => (
@@ -143,7 +144,7 @@ export default function CareerPage() {
           <div className="max-w-5xl mx-auto px-6">
             <ScrollReveal>
               <SectionLabel color="#8B5CF6">Employee Voices</SectionLabel>
-              <h2 className="font-black text-[#333333] text-xl md:text-2xl mb-10">先輩社員の声</h2>
+              <h2 className="font-black text-[#333333] text-xl md:text-2xl mb-10"><Phrase>先輩社員の声</Phrase></h2>
             </ScrollReveal>
             <div className="grid md:grid-cols-3 gap-5">
               {VOICES.map((v, i) => (
@@ -164,7 +165,7 @@ export default function CareerPage() {
         {/* CTA */}
         <section className="py-20 max-w-5xl mx-auto px-6 text-center">
           <ScrollReveal>
-            <h2 className="font-black text-[#333333] text-2xl mb-4">あなたのキャリアを、ここから</h2>
+            <h2 className="font-black text-[#333333] text-2xl mb-4"><Phrase>あなたのキャリアを、ここから</Phrase></h2>
             <p className="text-[#64748B] mb-8">まずはカジュアル面談でお話しましょう。</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link

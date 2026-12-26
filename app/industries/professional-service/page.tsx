@@ -7,6 +7,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
 import IndustryServiceLinks from "@/components/shared/IndustryServiceLinks";
 import RelatedPages from "@/components/shared/RelatedPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "士業のSEO・MEO対策｜相談につながるWeb集客｜株式会社サイプレス",
@@ -108,12 +109,12 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/cases/industry/professional", label: "士業・専門職の成功事例", desc: "士業のWeb集客成功事例" },
+  { href: "/cases", label: "支援事例", desc: "自社とお客様のサイトの事例" },
   { href: "/seo", label: "SEO対策とは", desc: "SEOの基礎知識と手法" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "士業向け検索上位表示" },
   { href: "/web-design/corporate-site", label: "コーポレートサイト制作", desc: "信頼性の高い事務所サイト" },
   { href: "/web-design/landing-page", label: "ランディングページ制作", desc: "相談申込みを最大化するLP" },
-  { href: "/aio/organization-data", label: "Organization構造化データ", desc: "AIO対策の組織情報設計" },
+  { href: "/aio/entity-optimization", label: "会社情報のそろえ方", desc: "AIと検索に正しく紹介されるために" },
   { href: "/seo/content-seo", label: "コンテンツSEOとは", desc: "専門記事で長期集客を構築" },
   { href: "/area/tokyo", label: "東京都の集客支援", desc: "東京エリア全域対応" },
   { href: "/area/katsushika", label: "葛飾区の集客支援", desc: "葛飾区エリアの対応" },
@@ -175,7 +176,7 @@ export default function ProfessionalServiceIndustryPage() {
               Professional Services
             </p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(32px,5vw,56px)", color: "#333333", fontWeight: 900, lineHeight: 1.2, marginBottom: "24px" }}>
-              士業・専門家サービスの<br />SEO・MEO対策・Web集客
+              <Phrase>士業・専門家サービスの</Phrase><br /><Phrase>SEO・MEO対策・Web集客</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "16px" }}>
               弁護士・税理士・司法書士・行政書士・社労士など士業・専門家サービスのWeb集客は、「信頼性の可視化」と「専門性の差別化」が核心です。同じ資格を持つ専門家が多い中で、「この先生に相談したい」と思わせるWebサイトとコンテンツを設計します。
@@ -207,7 +208,7 @@ export default function ProfessionalServiceIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Challenges</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#ffffff", fontWeight: 800, marginBottom: "40px" }}>
-              士業・専門家サービスが抱える集客課題
+              <Phrase>士業・専門家サービスが抱える集客課題</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "1px", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", background: "rgba(9,111,200,0.2)" }}>
               {[
@@ -247,7 +248,7 @@ export default function ProfessionalServiceIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "40px" }}>
-              士業・専門家サービスのWeb集客戦略
+              <Phrase>士業・専門家サービスのWeb集客戦略</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -275,7 +276,7 @@ export default function ProfessionalServiceIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>SEO / AIO Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              士業・専門家サービスのSEO・AIO戦略
+              <Phrase>士業・専門家サービスのSEO・AIO戦略</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -296,7 +297,7 @@ export default function ProfessionalServiceIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Web Design</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              士業・専門家の「選ばれる」Webサイトの作り方
+              <Phrase>士業・専門家の「選ばれる」Webサイトの作り方</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -317,7 +318,7 @@ export default function ProfessionalServiceIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Sub Services</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              士業ジャンル別のWeb集客アプローチ
+              <Phrase>士業ジャンル別のWeb集客アプローチ</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <div style={{ display: "flex", flexDirection: "column", gap: "0px" }}>
@@ -341,7 +342,7 @@ export default function ProfessionalServiceIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Implementation Steps</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "40px" }}>
-              集客フロー・実装ステップ
+              <Phrase>集客フロー・実装ステップ</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -413,7 +414,7 @@ export default function ProfessionalServiceIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>KPI</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "12px" }}>
-              成果を測るKPI
+              <Phrase>成果を測るKPI</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "640px", marginBottom: "40px" }}>
               士業・専門家サービスのWeb集客では、以下のKPIを定期的にモニタリングすることで施策の効果を正確に把握し、改善サイクルを回します。
@@ -473,7 +474,7 @@ export default function ProfessionalServiceIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Why Cypress</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#ffffff", fontWeight: 800, marginBottom: "40px" }}>
-              サイプレスに依頼するメリット
+              <Phrase>サイプレスに依頼するメリット</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", maxWidth: "900px" }}>
               {[
@@ -508,7 +509,7 @@ export default function ProfessionalServiceIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>What We Do</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#ffffff", fontWeight: 800, marginBottom: "40px" }}>
-              士業・専門家サービス向けにサイプレスができること
+              <Phrase>士業・専門家サービス向けにサイプレスができること</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", maxWidth: "900px" }}>
               {[

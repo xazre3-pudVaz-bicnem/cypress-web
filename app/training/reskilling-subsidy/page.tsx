@@ -14,6 +14,7 @@ import {
   RESKILLING_DRIVERS,
   TRAINING_THEMES,
 } from "@/lib/data/trainingPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 const BASE = "https://www.cypress-all.co.jp";
 const URL = `${BASE}/training/reskilling-subsidy`;
@@ -206,7 +207,7 @@ export default function ReskillingSubsidyPage() {
               Reskilling Training
             </p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(24px,4.2vw,46px)", color: "#ffffff", fontWeight: 700, lineHeight: 1.25, marginBottom: "28px" }}>
-              人材開発支援助成金の活用を検討できる<br className="hidden md:block" />リスキリング研修相談
+              <Phrase>人材開発支援助成金の活用を検討できる</Phrase><br className="hidden md:block" /><Phrase>リスキリング研修相談</Phrase>
             </h1>
             <p style={{ fontSize: "17px", lineHeight: "1.9", color: "#ffffff", fontWeight: 700, maxWidth: "640px", marginBottom: "18px" }}>
               AI・DX・Webマーケティングのリスキリング研修を、<br className="hidden md:block" />
@@ -244,7 +245,7 @@ export default function ReskillingSubsidyPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Background</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, lineHeight: 1.35, marginBottom: "20px" }}>
-              人材開発支援助成金とリスキリング研修を<br className="hidden md:block" />検討する企業が増えている理由
+              <Phrase>人材開発支援助成金とリスキリング研修を</Phrase><br className="hidden md:block" /><Phrase>検討する企業が増えている理由</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "2.0", color: "#374151", maxWidth: "720px", marginBottom: "44px" }}>
               採用が難しくなるなかで、既存社員のスキルを引き上げる「リスキリング」に取り組む中小企業が増えています。とくにAI活用とDX推進は、業種を問わず共通の課題になっています。
@@ -266,7 +267,7 @@ export default function ReskillingSubsidyPage() {
             <div style={{ maxWidth: "760px" }}>
               <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>About The Program</p>
               <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, lineHeight: 1.35, marginBottom: "28px" }}>
-                事業展開等リスキリング支援コースとは
+                <Phrase>事業展開等リスキリング支援コースとは</Phrase>
               </h2>
               <p style={{ fontSize: "15px", lineHeight: "2.05", color: "#374151", marginBottom: "18px" }}>
                 事業展開等リスキリング支援コースは、厚生労働省の「人材開発支援助成金」に設けられているコースのひとつです。新規事業の立ち上げなどの事業展開に伴い、新たな分野で必要となる知識・技能を習得させるための訓練を実施した場合や、事業展開は伴わないものの企業内のDX化・グリーン化の推進に必要な人材育成のための訓練を実施した場合に、訓練経費や訓練期間中の賃金の一部等が助成される制度です。
@@ -293,7 +294,7 @@ export default function ReskillingSubsidyPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Training Themes</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, lineHeight: 1.35, marginBottom: "18px" }}>
-              助成金の活用を検討できる研修テーマ
+              <Phrase>助成金の活用を検討できる研修テーマ</Phrase>
             </h2>
             <p style={{ fontSize: "14.5px", lineHeight: "2.0", color: "#374151", maxWidth: "720px", marginBottom: "44px" }}>
               以下は、提携研修会社と相談できる研修テーマの例です。これらのテーマが必ず助成金の対象になるという意味ではありません。対象可否は訓練計画・対象者・研修内容などをもとに個別に判断されます。
@@ -314,7 +315,7 @@ export default function ReskillingSubsidyPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "rgba(255,255,255,0.3)", fontSize: "11px", marginBottom: "14px" }}>Our Position</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#ffffff", fontWeight: 700, lineHeight: 1.35, marginBottom: "24px" }}>
-              サイプレスは「紹介窓口」です
+              <Phrase>サイプレスは「紹介窓口」です</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "2.05", color: "rgba(255,255,255,0.75)", maxWidth: "760px", marginBottom: "48px" }}>
               株式会社サイプレスは、研修導入を検討する企業と、実績ある提携研修会社をつなぐ紹介窓口です。研修の実施、契約、カリキュラム詳細の説明、受講証明等の発行は提携研修会社が対応します。助成金の申請手続き、計画届作成、支給申請、労働局対応は、申請企業自身または社労士等の専門家が行うものです。
@@ -352,7 +353,7 @@ export default function ReskillingSubsidyPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Partner Training Companies</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, lineHeight: 1.35, marginBottom: "40px" }}>
-              提携研修会社の特徴
+              <Phrase>提携研修会社の特徴</Phrase>
             </h2>
             <div style={{ maxWidth: "780px" }}>
               {PARTNER_TRAINING_FEATURES.map((item) => (
@@ -371,7 +372,7 @@ export default function ReskillingSubsidyPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              相談から紹介までの流れ
+              <Phrase>相談から紹介までの流れ</Phrase>
             </h2>
             <div style={{ maxWidth: "760px" }}>
               {REFERRAL_FLOW.map((item) => (
@@ -393,7 +394,7 @@ export default function ReskillingSubsidyPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Common Inquiries</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, marginBottom: "36px" }}>
-              よくある相談内容
+              <Phrase>よくある相談内容</Phrase>
             </h2>
             <div className="grid sm:grid-cols-2 gap-x-8" style={{ maxWidth: "820px" }}>
               {commonInquiries.map((item) => (

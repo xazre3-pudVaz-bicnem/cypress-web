@@ -7,6 +7,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 import AreaServiceLinks from "@/components/shared/AreaServiceLinks";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "東京都のSEO対策・MEO対策・Web制作｜葛飾区拠点の集客支援会社",
@@ -165,10 +166,10 @@ export default function Page() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Tokyo Metropolitan</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,48px)", color: "#333333", fontWeight: 700, lineHeight: 1.25, marginBottom: "24px" }}>
-              東京都のSEO・MEO対策<br />Web制作・集客支援
+              <Phrase>東京都のSEO・MEO対策</Phrase><br /><Phrase>Web制作・集客支援</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "16px" }}>
-              株式会社サイプレスは東京都葛飾区を拠点に、東京都23区・多摩地域の中小企業・個人事業主のSEO対策・MEO対策・Web制作を支援します。競争の激しい東京でも、正しい戦略と継続的な施策で確実に成果を出します。
+              株式会社サイプレスは東京都葛飾区を拠点に、東京都23区・多摩地域の中小企業・個人事業主のSEO対策・MEO対策・Web制作を支援します。競争の激しい東京でも、狙う地域と検索語を絞り、続けられる施策から進めます。
             </p>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px" }}>
               葛飾区拠点のため東京東部（葛飾・足立・江戸川・墨田）への訪問対応が得意です。渋谷・新宿・池袋など都心エリア、立川・八王子・町田など多摩地区まで東京都全域にオンラインで対応します。クリニック・飲食店・美容室・士業・工務店など各業種に特化した集客戦略を提供しています。
@@ -194,7 +195,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Tokyo Market</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              東京都のビジネス環境と集客課題
+              <Phrase>東京都のビジネス環境と集客課題</Phrase>
             </h2>
             <div style={{ maxWidth: "800px" }}>
               {[
@@ -222,7 +223,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>SEO / MEO Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              東京都でのSEO対策・MEO対策の特徴
+              <Phrase>東京都でのSEO対策・MEO対策の特徴</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               東京では「どのキーワードで上位を狙うか」の戦略設計が最も重要です。激戦キーワードを避けながら、上位を狙いやすい地域特化・ニッチキーワードを特定し、成果を積み上げます。
@@ -251,7 +252,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Our Services</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              東京都でサイプレスが提供するサービス
+              <Phrase>東京都でサイプレスが提供するサービス</Phrase>
             </h2>
             <div style={{ maxWidth: "800px" }}>
               {[
@@ -278,7 +279,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Industry Insights</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              業種別の集客ポイント（東京都）
+              <Phrase>業種別の集客ポイント（東京都）</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               東京都は23区と多摩地区で市場特性が大きく異なります。エリアと業種の組み合わせで最適な集客戦略が変わります。葛飾区拠点として東京全域の業種別ノウハウを蓄積しています。
@@ -332,7 +333,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Area Breakdown</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              主要エリア別特性
+              <Phrase>主要エリア別特性</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(280px,100%), 1fr))", gap: "24px" }}>
               {[
@@ -375,7 +376,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Implementation Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              実装フロー
+              <Phrase>実装フロー</Phrase>
             </h2>
             <p style={{ fontSize: "15px", color: "#374151", lineHeight: "1.9", maxWidth: "680px", marginBottom: "48px" }}>
               東京都の事業者向け集客支援は、以下の8ステップで進めます。東京東部エリアは訪問対応も可能。都心・多摩地区はオンラインで完結します。
@@ -408,7 +409,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Channel Mix</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              東京都のエリア別おすすめ集客チャネル
+              <Phrase>東京都のエリア別おすすめ集客チャネル</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(220px,100%), 1fr))", gap: "20px" }}>
               {[
@@ -433,7 +434,7 @@ export default function Page() {
         <section style={{ background: "#ffffff", padding: "80px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Common Mistakes</p>
-            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "16px" }}>東京都で集客が伸び悩む理由</h2>
+            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "16px" }}><Phrase>東京都で集客が伸び悩む理由</Phrase></h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.9", maxWidth: "640px", marginBottom: "40px" }}>
               東京都の事業者から相談を受ける中で見えてきた、集客施策が機能しない典型的なパターンをご紹介します。思い当たる点があれば、現状の改善から始めましょう。
             </p>
@@ -445,7 +446,7 @@ export default function Page() {
                 { t: "口コミ管理を放置している", b: "低評価口コミへの返信がない・口コミ数が競合より少ない状態では、東京の情報感度が高い消費者の来店には至りません。口コミ返信・獲得施策の継続は、東京での集客を安定させる重要な要素です。" },
               ].map((item, i) => (
                 <div key={i} style={{ background: "#fff", border: "1px solid #dde0e4", borderRadius: "8px", padding: "24px" }}>
-                  <h3 style={{ fontFamily: "var(--font-serif)", fontWeight: 700, color: "#333333", marginBottom: "8px" }}>{item.t}</h3>
+                  <h3 style={{ fontFamily: "var(--font-serif)", fontWeight: 700, color: "#333333", marginBottom: "8px" }}><Phrase>{item.t}</Phrase></h3>
                   <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.9" }}>{item.b}</p>
                 </div>
               ))}
@@ -458,7 +459,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Why Cypress</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#FFFFFF", fontWeight: 700, marginBottom: "48px" }}>
-              サイプレスに依頼するメリット
+              <Phrase>サイプレスに依頼するメリット</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(260px,100%), 1fr))", gap: "32px" }}>
               {[
@@ -481,7 +482,7 @@ export default function Page() {
         <section style={{ background: "#f0f1f2", padding: "64px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Market Data</p>
-            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.5vw,28px)", color: "#333333", fontWeight: 800, marginBottom: "32px" }}>東京都の市場概要</h2>
+            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.5vw,28px)", color: "#333333", fontWeight: 800, marginBottom: "32px" }}><Phrase>東京都の市場概要</Phrase></h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(200px,100%), 1fr))", gap: "20px" }}>
               {[
                 { label: "人口（全国1位）", value: "約1,400万人", note: "日本最大・最も競争が激しい市場" },

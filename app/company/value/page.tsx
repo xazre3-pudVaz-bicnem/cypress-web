@@ -8,14 +8,15 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "私たちが大切にしていること・企業価値観 | 株式会社サイプレス",
   description:
-    "株式会社サイプレスが大切にしている価値観・選ばれる理由・お客様への約束。誠実さ・専門性・継続支援・最新技術・地域密着の5つの価値を柱に、地域中小企業のWeb集客を支援します。",
+    "株式会社サイプレスが大切にしている価値観と、お客様への約束。誠実さ・専門性・継続支援・最新技術・地域密着の5つの価値を柱に、地域中小企業のWeb集客を支援します。",
   keywords: [
     "企業理念",
     "価値観",
-    "選ばれる理由",
+    "行動指針",
     "株式会社サイプレス",
     "Web集客支援",
     "MEO対策",
@@ -305,10 +306,10 @@ export default function ValuePage() {
               className="font-black leading-tight tracking-tight mb-8"
               style={{ fontSize: "clamp(32px, 4.5vw, 56px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              私たちが大切にしていること
+              <Phrase>私たちが大切にしていること</Phrase>
             </h1>
             <p className="text-[15px] leading-[1.9] max-w-2xl" style={{ color: "#374151" }}>
-              株式会社サイプレスが大切にしている価値観・行動指針・選ばれる理由をお伝えします。誠実さと成果へのコミットメントを核に、地域中小企業の成長を長期的に支援します。
+              株式会社サイプレスが大切にしている価値観と行動指針をお伝えします。誠実さと成果へのコミットメントを核に、地域中小企業の成長を長期的に支援します。
             </p>
           </div>
         </section>
@@ -323,7 +324,7 @@ export default function ValuePage() {
               className="font-black leading-tight tracking-tight mb-10"
               style={{ fontSize: "clamp(22px, 2.8vw, 36px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-0">
               {[
@@ -331,7 +332,7 @@ export default function ValuePage() {
                 { num: "02", text: "お客様への10の具体的なコミットメント（月次レポート・追加費用の事前合意・ガイドライン遵守など）" },
                 { num: "03", text: "サイプレスが支援したい理想のお客様像（5パターン）" },
                 { num: "04", text: "お断りしているケース（5パターン）と、その理由" },
-                { num: "05", text: "よくある質問15問（選ばれる理由・競合との違い・お断りするケースなど）" },
+                { num: "05", text: "よくある質問15問（ほかの会社との違い・お断りするケースなど）" },
                 { num: "06", text: "関連ページへのリンク（サービス詳細・会社概要・代表メッセージなど）" },
               ].map((item) => (
                 <div
@@ -358,7 +359,7 @@ export default function ValuePage() {
               className="font-black leading-tight tracking-tight mb-4"
               style={{ fontSize: "clamp(24px, 3vw, 40px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              選ばれる理由 — 私たちの5つの価値
+              <Phrase>私たちの5つの価値</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-16" style={{ color: "#374151" }}>
               私たちが大切にしている価値観は、サービス設計・日常の業務判断・お客様とのコミュニケーションすべての土台になっています。
@@ -412,7 +413,7 @@ export default function ValuePage() {
               className="font-black leading-tight tracking-tight mb-4"
               style={{ fontSize: "clamp(24px, 3vw, 40px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              お客様への10の約束
+              <Phrase>お客様への10の約束</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-14" style={{ color: "#374151" }}>
               理念だけでなく、具体的な行動レベルでの約束です。支援期間中、これらを守ることを約束します。
@@ -451,7 +452,7 @@ export default function ValuePage() {
               className="font-black leading-tight tracking-tight mb-4"
               style={{ fontSize: "clamp(24px, 3vw, 40px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              私たちが支援したい方
+              <Phrase>私たちが支援したい方</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-14" style={{ color: "#374151" }}>
               すべての依頼に対応するより、特定のお客様に深く寄り添うことを選んでいます。以下に当てはまる方には、最大限の力でお応えします。
@@ -506,7 +507,7 @@ export default function ValuePage() {
               className="font-black leading-tight tracking-tight mb-4"
               style={{ fontSize: "clamp(24px, 3vw, 40px)", color: "#FFFFFF", fontFamily: "var(--font-serif)" }}
             >
-              お断りしているケース
+              <Phrase>お断りしているケース</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-14" style={{ color: "rgba(255,255,255,0.75)" }}>
               誠実なご支援のために、以下のケースはお断りしています。合わないお客様との契約より、合うお客様との深い関係を大切にしています。
@@ -532,7 +533,7 @@ export default function ValuePage() {
 
         <FaqSection structuredData
           items={faqItems}
-          heading="価値観・選ばれる理由についてよくある質問"
+          heading="価値観について、よくある質問"
           bgColor="#f0f1f2"
         />
 

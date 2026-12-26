@@ -3,12 +3,13 @@
 import { useState } from "react";
 import RevealLines from "@/components/motion/RevealLines";
 import ArrowLink from "@/components/ui/ArrowLink";
+import { Chunks } from "@/components/ui/Chunks";
 
 /**
- * よくあるご質問。回答は閉じていても HTML に残し（検索エンジン・AI が読めるように）、
+ * よくあるご質問（質問は、サーバー側の phrases() で文節に区切ったものを受け取る）。回答は閉じていても HTML に残し（検索エンジン・AI が読めるように）、
  * 高さのアニメーションだけで開閉する。
  */
-export default function HomeFaq({ items }: { items: { q: string; a: string }[] }) {
+export default function HomeFaq({ items }: { items: { q: readonly string[]; a: string }[] }) {
   const [open, setOpen] = useState<number | null>(0);
   return (
     <section aria-labelledby="home-faq-title" className="bg-white px-[var(--v2-gutter)] pb-28 pt-8 md:pb-40">
@@ -31,7 +32,7 @@ export default function HomeFaq({ items }: { items: { q: string; a: string }[] }
           {items.map((item, i) => {
             const expanded = open === i;
             return (
-              <li key={item.q} className="border-b" style={{ borderColor: "var(--v2-line)" }}>
+              <li key={i} className="border-b" style={{ borderColor: "var(--v2-line)" }}>
                 <h3>
                   <button
                     type="button"
@@ -43,7 +44,7 @@ export default function HomeFaq({ items }: { items: { q: string; a: string }[] }
                   >
                     <span className="v2-display mt-0.5 text-[18px] text-[var(--v2-blue)]">Q</span>
                     <span className="flex-1 text-[16px] font-bold leading-[1.6] tracking-[0.02em] transition-colors group-hover:text-[var(--v2-blue)] md:text-[18px]">
-                      {item.q}
+                      <Chunks parts={item.q} />
                     </span>
                     <span
                       aria-hidden

@@ -8,6 +8,7 @@ import { SectionLabel } from "@/components/ui/SectionLabel";
 import { GlassCard } from "@/components/ui/GlassCard";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "職場環境・福利厚生｜フルリモート・年間休日130日｜株式会社サイプレス",
   alternates: { canonical: "https://www.cypress-all.co.jp/recruit/environment" },
@@ -98,7 +99,7 @@ export default function EnvironmentPage() {
               className="font-black text-[#333333] leading-tight tracking-tight mb-6"
               style={{ fontSize: "clamp(28px, 4vw, 56px)" }}
             >
-              職場環境・福利厚生
+              <Phrase>職場環境・福利厚生</Phrase>
             </h1>
             <p className="text-[#334155] text-base max-w-xl leading-relaxed">
               成果を出しながら、豊かな生活を送ることができる環境を整えています。
@@ -136,14 +137,14 @@ export default function EnvironmentPage() {
         <section className="pb-24 max-w-5xl mx-auto px-6">
           <ScrollReveal>
             <SectionLabel color="#10B981">Benefits</SectionLabel>
-            <h2 className="font-black text-[#333333] text-xl md:text-2xl mb-10">福利厚生</h2>
+            <h2 className="font-black text-[#333333] text-xl md:text-2xl mb-10"><Phrase>福利厚生</Phrase></h2>
           </ScrollReveal>
           <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-5">
             {BENEFITS.map((b, i) => (
               <ScrollReveal key={b.title} delay={i * 0.07}>
                 <GlassCard className="p-6">
                   <div className="text-2xl mb-4">{b.icon}</div>
-                  <h3 className="font-bold text-[#333333] text-sm mb-2">{b.title}</h3>
+                  <h3 className="font-bold text-[#333333] text-sm mb-2"><Phrase>{b.title}</Phrase></h3>
                   <p className="text-[#64748B] text-xs leading-relaxed">{b.desc}</p>
                 </GlassCard>
               </ScrollReveal>
@@ -156,7 +157,7 @@ export default function EnvironmentPage() {
           <div className="max-w-5xl mx-auto px-6">
             <ScrollReveal>
               <SectionLabel color="#10B981">Culture</SectionLabel>
-              <h2 className="font-black text-[#333333] text-xl md:text-2xl mb-10">カルチャー</h2>
+              <h2 className="font-black text-[#333333] text-xl md:text-2xl mb-10"><Phrase>カルチャー</Phrase></h2>
             </ScrollReveal>
             <div className="grid md:grid-cols-2 gap-5">
               {CULTURE.map((c, i) => (
@@ -164,7 +165,7 @@ export default function EnvironmentPage() {
                   <GlassCard className="p-7">
                     <div className="flex items-center gap-2 mb-3">
                       <div className="w-1.5 h-1.5 rounded-full bg-[#10B981]" />
-                      <h3 className="font-bold text-[#333333] text-sm">{c.title}</h3>
+                      <h3 className="font-bold text-[#333333] text-sm"><Phrase>{c.title}</Phrase></h3>
                     </div>
                     <p className="text-[#64748B] text-sm leading-relaxed">{c.body}</p>
                   </GlassCard>
@@ -177,7 +178,7 @@ export default function EnvironmentPage() {
         {/* CTA */}
         <section className="py-20 max-w-5xl mx-auto px-6 text-center">
           <ScrollReveal>
-            <h2 className="font-black text-[#333333] text-2xl mb-4">この環境で、一緒に働きませんか</h2>
+            <h2 className="font-black text-[#333333] text-2xl mb-4"><Phrase>この環境で、一緒に働きませんか</Phrase></h2>
             <p className="text-[#64748B] mb-8">まずはカジュアル面談でお話しましょう。</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link

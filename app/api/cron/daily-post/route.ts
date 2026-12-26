@@ -1,11 +1,14 @@
 import { timingSafeEqual } from "node:crypto";
 import { revalidatePath, revalidateTag } from "next/cache";
+import { after } from "next/server";
+import sitemap from "@/app/sitemap";
 import { BLOB_TAG, isBlobConfigured, jstTime, runPath, vercelBlobOps } from "@/lib/blog-blob";
 import { MODEL, SITE, runDailyPost, todayStr, type RunResult } from "@/lib/daily-post";
 import { REVIEW_MODEL, TOPICS_MODEL, emptyUsage } from "@/lib/daily-post-claude";
 import { BlobStore } from "@/lib/daily-post-store";
 import { MIN_UNUSED_TOPICS, runTopicsSlot, type TopicsRunResult } from "@/lib/daily-post-topics";
 import { verifyPublishedPage, type PageCheck } from "@/lib/daily-post-verify";
+import { warmPages } from "@/lib/warm-pages";
 
 /**
  * 毎日1本のブログ記事の自動投稿（Vercel Cron：vercel.json の crons）。**2026-12-07 から本番**
@@ -22,7 +25,7 @@ import { verifyPublishedPage, type PageCheck } from "@/lib/daily-post-verify";
  * 認証：Authorization: Bearer CRON_SECRET（Vercel Cron が自動で付ける）。手で動かすとき：`vercel crons run /api/cron/daily-post`
  * 失敗しても Vercel は再試行しない → 予備の回。関数の上限：チームは Pro（Fluid compute）＝ 800 秒。Claude の呼び出しは 560 秒までに収める。
  * 毎回の結果は Vercel Blob の blog/runs/<日付>/<時刻>-<回>-<結果>[-<slug>].json に残す（検査に落ちた記事の本文も、ここにだけ残す）。
- * ログは Vercel の Logs で "blog.daily"・"blog.topics" を検索。
+ * ログは Vercel の Logs で "blog.daily"・"blog.topics"・"site.warm" を検索。
  */
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -51,6 +54,24 @@ function refreshSite() {
   revalidatePath("/", "layout");
   revalidatePath("/llms.txt", "layout");
   revalidatePath("/llms.txt");
+  warmSite();
+}
+
+/**
+ * 描き直したページを、応答を返したあとに1度ずつ開いておく（その日に最初に開いた方を、描き直しで待たせない。lib/warm-pages.ts）。
+ * 開くのはサイトマップに載せているページだけ。優先度の高いページから。本番の実行だけ。結果はログの "site.warm"
+ */
+function warmSite() {
+  if (process.env.VERCEL_ENV !== "production") return;
+  after(async () => {
+    try {
+      const entries = [...(await sitemap())].sort((a, b) => (b.priority ?? 0) - (a.priority ?? 0));
+      const r = await warmPages(SITE.url, entries.map((e) => new URL(e.url).pathname));
+      console.log(JSON.stringify({ evt: "site.warm", ...r }));
+    } catch (e) {
+      console.warn("[blog] 描き直したページを先に開いておけませんでした", e);
+    }
+  });
 }
 
 /** 実行の記録を Blob に残す（失敗しても本体は止めない）。検査に落ちた記事の本文も残す */

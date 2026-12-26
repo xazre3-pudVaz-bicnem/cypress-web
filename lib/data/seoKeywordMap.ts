@@ -45,7 +45,7 @@ export const SEO_KEYWORD_MAP: SeoPageConfig[] = [
     contentType: "hub",
     priority: 9,
     canonicalUrl: `${BASE}/seo`,
-    relatedPages: ["/cases/service/seo", "/seo/content-seo", "/seo/technical-seo", "/seo/local-seo"],
+    relatedPages: ["/seo/content-seo", "/seo/technical-seo", "/seo/local-seo"],
   },
   {
     url: "/meo",
@@ -59,7 +59,7 @@ export const SEO_KEYWORD_MAP: SeoPageConfig[] = [
     contentType: "hub",
     priority: 10,
     canonicalUrl: `${BASE}/meo`,
-    relatedPages: ["/cases/service/meo", "/meo/google-business-profile", "/meo/review-management"],
+    relatedPages: ["/meo/google-business-profile", "/meo/review-management"],
   },
   {
     url: "/aio",
@@ -73,7 +73,7 @@ export const SEO_KEYWORD_MAP: SeoPageConfig[] = [
     contentType: "hub",
     priority: 8,
     canonicalUrl: `${BASE}/aio`,
-    relatedPages: ["/cases/service/aio", "/aio/chatgpt", "/aio/ai-overview", "/aio/structured-data"],
+    relatedPages: ["/aio/chatgpt", "/aio/ai-overview", "/seo/structured-data"],
   },
   {
     url: "/web-design",
@@ -87,7 +87,7 @@ export const SEO_KEYWORD_MAP: SeoPageConfig[] = [
     contentType: "hub",
     priority: 9,
     canonicalUrl: `${BASE}/web-design`,
-    relatedPages: ["/cases/service/web-design", "/web-design/corporate-site", "/web-design/seo-site"],
+    relatedPages: ["/web-design/corporate-site", "/web-design/seo-site"],
   },
   {
     url: "/sns",
@@ -101,11 +101,11 @@ export const SEO_KEYWORD_MAP: SeoPageConfig[] = [
     contentType: "hub",
     priority: 7,
     canonicalUrl: `${BASE}/sns`,
-    relatedPages: ["/cases/service/sns", "/sns/instagram", "/sns/local-sns"],
+    relatedPages: ["/sns/instagram", "/sns/local-sns"],
   },
   {
     url: "/cases",
-    primaryKeyword: "Web集客 成功事例",
+    primaryKeyword: "ホームページ制作 支援事例",
     secondaryKeywords: ["MEO対策 事例", "SEO対策 事例", "ホームページ制作 事例", "中小企業 SEO事例"],
     searchIntent: "informational",
     targetUser: "導入を検討中・比較検討中のユーザー",
@@ -115,7 +115,7 @@ export const SEO_KEYWORD_MAP: SeoPageConfig[] = [
     contentType: "hub",
     priority: 9,
     canonicalUrl: `${BASE}/cases`,
-    relatedPages: ["/cases/service/meo", "/cases/service/seo", "/cases/service/web-design"],
+    relatedPages: ["/web-design", "/meo", "/seo"],
   },
 
   // === Tier 3: 業種系 ===
@@ -131,7 +131,7 @@ export const SEO_KEYWORD_MAP: SeoPageConfig[] = [
     contentType: "industry",
     priority: 8,
     canonicalUrl: `${BASE}/industries/restaurant`,
-    relatedPages: ["/cases/industry/restaurant", "/meo", "/web-design"],
+    relatedPages: ["/cases", "/meo", "/web-design"],
   },
   {
     url: "/industries/beauty",
@@ -145,7 +145,7 @@ export const SEO_KEYWORD_MAP: SeoPageConfig[] = [
     contentType: "industry",
     priority: 8,
     canonicalUrl: `${BASE}/industries/beauty`,
-    relatedPages: ["/cases/industry/beauty-salon", "/meo", "/web-design"],
+    relatedPages: ["/cases", "/meo", "/web-design"],
   },
   {
     url: "/industries/clinic",
@@ -159,7 +159,7 @@ export const SEO_KEYWORD_MAP: SeoPageConfig[] = [
     contentType: "industry",
     priority: 8,
     canonicalUrl: `${BASE}/industries/clinic`,
-    relatedPages: ["/cases/industry/clinic", "/meo", "/web-design", "/seo"],
+    relatedPages: ["/meo", "/web-design", "/seo"],
   },
   {
     url: "/industries/construction",
@@ -173,7 +173,7 @@ export const SEO_KEYWORD_MAP: SeoPageConfig[] = [
     contentType: "industry",
     priority: 7,
     canonicalUrl: `${BASE}/industries/construction`,
-    relatedPages: ["/cases/industry/construction", "/web-design", "/seo"],
+    relatedPages: ["/web-design", "/seo"],
   },
   {
     url: "/industries/real-estate",
@@ -187,7 +187,7 @@ export const SEO_KEYWORD_MAP: SeoPageConfig[] = [
     contentType: "industry",
     priority: 7,
     canonicalUrl: `${BASE}/industries/real-estate`,
-    relatedPages: ["/cases/industry/real-estate", "/web-design", "/seo"],
+    relatedPages: ["/web-design", "/seo"],
   },
   {
     url: "/industries/school",
@@ -201,7 +201,7 @@ export const SEO_KEYWORD_MAP: SeoPageConfig[] = [
     contentType: "industry",
     priority: 7,
     canonicalUrl: `${BASE}/industries/school`,
-    relatedPages: ["/cases/industry/school", "/web-design", "/seo", "/meo"],
+    relatedPages: ["/web-design", "/seo", "/meo"],
   },
 
   // === Tier 5: 地域系 ===

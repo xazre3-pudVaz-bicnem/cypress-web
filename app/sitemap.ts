@@ -1,19 +1,21 @@
 import type { MetadataRoute } from "next";
 import { unstable_cache } from "next/cache";
 import { ALL_COLUMN_TOPICS } from "@/lib/data/column";
-import { COLUMNS } from "@/lib/data/columns";
-import { getAllServiceSlugs, getAllIndustrySlugs } from "@/lib/data/caseStudies";
+import { COLUMN_CATEGORIES } from "@/lib/data/columnCategories";
+import { CASES } from "@/lib/data/cases";
+import { OWN_CASES } from "@/lib/data/ownCases";
 import { getAllPosts, lastUpdated } from "@/lib/blog";
 import { BLOB_TAG } from "@/lib/blog-blob";
 import { NEWS } from "@/lib/data/news";
+import { CONSOLIDATED_PAGES } from "@/lib/data/consolidatedPages";
 
 const BASE = "https://www.cypress-all.co.jp";
 
 // ビルド時刻を毎回lastModifiedにすると、更新していないページまで
 // 「今日更新した」とGoogleに伝えてしまい、鮮度シグナルの信頼性を損なう。
 // サイト全体の基準日（このファイルを最後に手動更新した日）のみ固定値で使う。
-// 2026-10-26: 全ページの構造化データ（パンくず）と内部リンクを更新したため基準日を更新。
-const SITE_BASE_DATE = new Date("2026-10-26");
+// 2026-12-26: 重なっていたページをまとめ、全ページの内部リンク・見出し・本文の見やすさを直したため基準日を更新。
+const SITE_BASE_DATE = new Date("2026-12-26");
 
 function urls(paths: string[], opts: Partial<MetadataRoute.Sitemap[0]> = {}): MetadataRoute.Sitemap {
   return paths.map((p) => ({ url: `${BASE}${p}`, lastModified: SITE_BASE_DATE, ...opts }));
@@ -40,10 +42,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 }
 
 async function buildSitemap(): Promise<MetadataRoute.Sitemap> {
+  // ほかのページへまとめたページ（転送だけになったもの）は、下の一覧に残っていても載せない
+  return (await allEntries()).filter((e) => !CONSOLIDATED_PAGES[e.url.slice(BASE.length)]);
+}
+
+async function allEntries(): Promise<MetadataRoute.Sitemap> {
   const posts = await getAllPosts();
   return [
     // トップ
     ...urls([""], { changeFrequency: "weekly", priority: 1.0 }),
+
+    // お問い合わせ
+    ...urls(["/contact"], { changeFrequency: "monthly", priority: 0.9 }),
 
     // 会社情報
     ...urls([
@@ -88,11 +98,9 @@ async function buildSitemap(): Promise<MetadataRoute.Sitemap> {
 
     // AIO専門
     ...urls([
-      "/aio/chatgpt", "/aio/ai-overview", "/aio/structured-data",
-      "/aio/llms-txt", "/aio/faq-optimization", "/aio/ai-search",
+      "/aio/google-ai-optimization-guide", "/aio/search-console-ai-report",
+      "/aio/chatgpt", "/aio/ai-overview", "/aio/llms-txt", "/aio/faq-optimization",
       "/aio/answer-engine-optimization", "/aio/entity-optimization",
-      "/aio/generative-search", "/aio/knowledge-graph",
-      "/aio/llm-optimization", "/aio/organization-data",
     ], { changeFrequency: "monthly", priority: 0.8 }),
 
     // AI活用
@@ -150,7 +158,7 @@ async function buildSitemap(): Promise<MetadataRoute.Sitemap> {
 
     // 対応エリア
     ...urls([
-      "/area", "/area/tokyo", "/area/katsushika", "/area/tokyo/katsushika", "/area/chiba",
+      "/area", "/area/tokyo", "/area/katsushika", "/area/chiba",
       "/area/saitama", "/area/adachi", "/area/edogawa",
       "/area/sumida", "/area/kanagawa", "/area/nationwide",
       "/area/arakawa", "/area/koto", "/area/taito",
@@ -164,12 +172,6 @@ async function buildSitemap(): Promise<MetadataRoute.Sitemap> {
       "/area/katsushika/web-design-subsidy",
       "/area/katsushika/start-business",
       "/area/katsushika/startup-web-marketing",
-      "/area/tokyo/katsushika/start-business",
-      "/area/tokyo/katsushika/start-business-checklist",
-      "/area/tokyo/katsushika/startup-funding",
-      "/area/tokyo/katsushika/startup-web-marketing",
-      "/area/tokyo/katsushika/startup-revenue-streams",
-      "/area/tokyo/katsushika/web-design-subsidy",
       "/area/adachi/meo", "/area/adachi/seo", "/area/adachi/web-design",
       "/area/edogawa/meo", "/area/edogawa/seo",
       "/area/sumida/meo", "/area/sumida/seo",
@@ -182,30 +184,14 @@ async function buildSitemap(): Promise<MetadataRoute.Sitemap> {
     // ナレッジ
     ...urls([
       "/knowledge",
-      "/knowledge/meo-vs-seo",
-      "/knowledge/google-business-profile-setup",
-      "/knowledge/meo-ranking-factors",
-      "/knowledge/review-strategy",
-      "/knowledge/seo-basics",
-      "/knowledge/keyword-research",
-      "/knowledge/content-seo",
-      "/knowledge/technical-seo",
-      "/knowledge/schema-markup",
-      "/knowledge/aio-basics",
       "/knowledge/eeat",
-      "/knowledge/website-speed",
       "/knowledge/internal-linking",
-      "/knowledge/local-seo-guide",
-      "/knowledge/gbp-posts",
-      "/knowledge/sns-marketing-basics",
       "/knowledge/instagram-tips",
       "/knowledge/line-official",
-      "/knowledge/web-design-guide",
       "/knowledge/ai-business",
       "/knowledge/meta-tags",
       "/knowledge/chatgpt-seo",
       "/knowledge/google-ads-vs-seo",
-      "/knowledge/mobile-optimization",
     ], { changeFrequency: "monthly", priority: 0.8 }),
 
     // お悩み別
@@ -282,23 +268,6 @@ async function buildSitemap(): Promise<MetadataRoute.Sitemap> {
     // ガイド
     ...urls([
       "/guide",
-      "/guide/how-to-choose-meo-company",
-      "/guide/how-to-choose-seo-company",
-      "/guide/meo-vs-seo",
-      "/guide/seo-vs-listing-ads",
-      "/guide/google-business-profile-setup",
-      "/guide/review-collection",
-      "/guide/keyword-research-basics",
-      "/guide/local-seo-basics",
-      "/guide/blog-seo-setup",
-      "/guide/google-analytics-basics",
-      "/guide/sns-for-local-business",
-      "/guide/aio-basics",
-      "/guide/chatgpt-seo-strategy",
-      "/guide/schema-markup-guide",
-      "/guide/mobile-seo-guide",
-      "/guide/core-web-vitals-guide",
-      "/guide/content-seo-basics",
       "/guide/competitor-analysis-method",
     ], { changeFrequency: "monthly", priority: 0.7 }),
 
@@ -361,46 +330,25 @@ async function buildSitemap(): Promise<MetadataRoute.Sitemap> {
       "/faq/comparison", "/faq/ai-tools",
     ], { changeFrequency: "monthly", priority: 0.7 }),
 
-    // 成功事例
-    ...urls(["/cases"], { changeFrequency: "weekly", priority: 0.9 }),
-    ...urls(
-      getAllServiceSlugs().map((s) => `/cases/service/${s}`),
-      { changeFrequency: "monthly", priority: 0.8 }
-    ),
-    ...urls(
-      getAllIndustrySlugs().map((s) => `/cases/industry/${s}`),
-      { changeFrequency: "monthly", priority: 0.8 }
-    ),
-    // 個別の事例ページは共通の型でほぼ同じ本文のため noindex にしている（app/cases/[slug]/page.tsx）。サイトマップにも載せない
+    // 支援事例（自社で運営しているサイト・お客様のサイト）
+    ...urls(["/cases"], { changeFrequency: "monthly", priority: 0.9 }),
+    ...[...OWN_CASES.map((c) => ({ slug: c.slug, date: c.checkedAt })), ...CASES.map((c) => ({ slug: c.slug, date: c.updatedAt }))].map((c) => ({
+      url: `${BASE}/cases/${c.slug}`,
+      lastModified: new Date(c.date),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
 
-    // コラムカテゴリページ
-    ...urls([
-      "/column/category/seo",
-      "/column/category/meo",
-      "/column/category/aio",
-      "/column/category/web-design",
-      "/column/category/industries",
-      "/column/category/local-seo",
-      "/column/category/case-study",
-      "/column/category/sns",
-      "/column/category/search-console",
-      "/column/category/web-marketing",
-      "/column/category/training",
-    ], { changeFrequency: "weekly", priority: 0.85 }),
+    // コラムの一覧と、分類ごとの一覧
+    ...urls(["/column", ...COLUMN_CATEGORIES.map((c) => `/column/category/${c.slug}`)], { changeFrequency: "weekly", priority: 0.7 }),
 
-    // コラム専門ガイド（トピックページ）— 各記事の実際の公開日・更新日を反映
+    // コラム（各記事の実際の公開日・更新日を反映）
     ...ALL_COLUMN_TOPICS.map((t) => ({
       url: `${BASE}/column/${t.slug}`,
       lastModified: new Date(t.updatedAt ?? t.publishedAt ?? SITE_BASE_DATE),
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),
-
-    // コラム記事（薄い記事）
-    ...urls(
-      ["/column", ...COLUMNS.map((c) => `/column/${c.slug}`)],
-      { changeFrequency: "weekly", priority: 0.7 }
-    ),
 
     // ブログ index・カテゴリページ
     ...urls([

@@ -6,6 +6,7 @@ import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
 import { getKnowledgeBySlug, getAllKnowledgeSlugs } from "@/lib/data/knowledgePages";
 import { withSiteName } from "@/lib/pageTitle";
+import { Phrase } from "@/components/ui/Phrase";
 
 export async function generateStaticParams() {
   return getAllKnowledgeSlugs();
@@ -135,7 +136,7 @@ export default async function KnowledgePage({
                 maxWidth: "700px",
               }}
             >
-              {page.title}
+              <Phrase>{page.title}</Phrase>
             </h1>
             <p
               style={{
@@ -228,7 +229,7 @@ export default async function KnowledgePage({
                         margin: 0,
                       }}
                     >
-                      {s.heading}
+                      <Phrase>{s.heading}</Phrase>
                     </h2>
                   </div>
                   <p
@@ -271,7 +272,7 @@ export default async function KnowledgePage({
                 marginBottom: "40px",
               }}
             >
-              よくある質問
+              <Phrase>よくある質問</Phrase>
             </h2>
             <div style={{ maxWidth: "740px" }}>
               {page.faqs.map((faq, i) => (

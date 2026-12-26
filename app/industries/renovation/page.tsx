@@ -9,6 +9,7 @@ import IndustryServiceLinks from "@/components/shared/IndustryServiceLinks";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "リフォーム会社・工務店のWeb集客｜施工事例サイト｜株式会社サイプレス",
   description: "リフォーム会社・工務店向けWeb集客支援。Googleマップ上位表示（MEO）・SEO対策・施工事例サイト制作で無料見積もり依頼を増やします。東京都内・全国対応。",
@@ -124,7 +125,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/cases/industry/construction", label: "建設・リフォームの成功事例", desc: "リフォーム会社のWeb集客成功事例" },
+  { href: "/cases/interior-corporate-site", label: "内装・施工会社の制作事例", desc: "施工事例を自社で足せるサイト" },
   { href: "/industries/renovation/meo", label: "リフォーム会社のMEO対策", desc: "Googleマップ上位表示で見積もり依頼増加" },
   { href: "/industries/renovation/seo", label: "リフォーム会社のSEO対策", desc: "施工事例・費用記事で長期集客" },
   { href: "/meo", label: "MEO対策とは", desc: "MEOの基礎知識" },
@@ -138,11 +139,9 @@ const relatedLinks = [
   { href: "/area/katsushika", label: "葛飾区のWeb集客支援", desc: "葛飾区エリア対応" },
   { href: "/industries/construction", label: "建設業・工務店のWeb集客", desc: "建設業の集客支援" },
   { href: "/industries/plumbing", label: "水道・設備工事業のWeb集客", desc: "設備工事の集客支援" },
-  { href: "/knowledge/content-seo", label: "コンテンツSEOガイド", desc: "コンテンツ戦略の実践手法" },
-  { href: "/knowledge/local-seo-guide", label: "ローカルSEO完全ガイド", desc: "地域密着SEOの進め方" },
   { href: "/services/web-design", label: "ホームページ制作サービス", desc: "リフォーム会社向けサイト制作" },
   { href: "/web-design/landing-page", label: "ランディングページ制作", desc: "見積もり依頼特化型LP" },
-  { href: "/knowledge/review-strategy", label: "口コミ獲得戦略", desc: "口コミを増やす方法" },
+  { href: "/column/review-acquisition-guide", label: "口コミを増やす方法", desc: "お願いする時機とQRコードの使い方" },
   { href: "/glossary/content-marketing", label: "コンテンツマーケティング", desc: "コンテンツ戦略の基礎" },
   { href: "/industries", label: "業種別Web集客一覧", desc: "全業種の集客支援" },
   { href: "/contact", label: "無料相談", desc: "リフォーム・工務店のWeb集客相談" },
@@ -176,7 +175,7 @@ export default function RenovationPage() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Renovation</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              リフォーム会社・工務店のWeb集客
+              <Phrase>リフォーム会社・工務店のWeb集客</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "640px" }}>
               リフォームの問い合わせはGoogleマップとGoogle検索の両方から発生します。「〇〇区 リフォーム会社」「キッチンリフォーム 費用 相場」など、地域検索と費用検索の両方を捕捉するMEO＋SEOの二軸で、見積もり依頼を継続的に獲得します。
@@ -204,7 +203,7 @@ export default function RenovationPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Key Services</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              リフォーム会社・工務店向けサービス
+              <Phrase>リフォーム会社・工務店向けサービス</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", maxWidth: "900px" }}>
               {[
@@ -233,7 +232,7 @@ export default function RenovationPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Why It Works</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              リフォーム会社集客でMEO＋SEOが効果的な理由
+              <Phrase>リフォーム会社集客でMEO＋SEOが効果的な理由</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -280,7 +279,7 @@ export default function RenovationPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>SEO Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "24px" }}>
-              リフォーム会社のSEOキーワード戦略
+              <Phrase>リフォーム会社のSEOキーワード戦略</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "20px" }}>
@@ -301,7 +300,7 @@ export default function RenovationPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Common Issues</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              リフォーム会社・工務店が抱えるよくある集客課題
+              <Phrase>リフォーム会社・工務店が抱えるよくある集客課題</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -328,7 +327,7 @@ export default function RenovationPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Our Support</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              サイプレスのリフォーム会社・工務店向け支援
+              <Phrase>サイプレスのリフォーム会社・工務店向け支援</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(240px,100%), 1fr))", gap: "1px", background: "rgba(9,111,200,0.2)" }}>
               {[
@@ -351,7 +350,7 @@ export default function RenovationPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Implementation Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "8px" }}>
-              集客フロー・実装ステップ
+              <Phrase>集客フロー・実装ステップ</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.8", marginBottom: "48px", maxWidth: "600px" }}>
               リフォーム会社のWeb集客は、基盤整備から口コミ蓄積・コンテンツ拡充まで段階的に進めることで、安定した見積もり依頼の獲得体制が構築されます。
@@ -421,7 +420,7 @@ export default function RenovationPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>KPI</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "8px" }}>
-              成果を測るKPI
+              <Phrase>成果を測るKPI</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.8", marginBottom: "48px", maxWidth: "600px" }}>
               リフォーム会社のWeb集客では、以下のKPIを定期的に計測・改善することで見積もり依頼数と受注数を安定的に増やせます。
@@ -481,7 +480,7 @@ export default function RenovationPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Why Choose Us</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "48px" }}>
-              サイプレスに依頼するメリット
+              <Phrase>サイプレスに依頼するメリット</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", gap: "32px", maxWidth: "900px" }}>
               {[

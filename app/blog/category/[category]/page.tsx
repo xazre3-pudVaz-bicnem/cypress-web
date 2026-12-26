@@ -12,6 +12,7 @@ import {
 } from "@/lib/blog";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 
 const CATEGORY_DESCRIPTIONS: Record<string, string> = {
   seo: "SEO対策の記事一覧。キーワード選定・記事の設計・内部リンク・構造化データ・表示速度の改善など、中小企業が検索で上位を狙うための実践的なノウハウを解説しています。",
@@ -122,7 +123,7 @@ export default async function BlogCategoryPage({
                 lineHeight: 1.3,
               }}
             >
-              {name}
+              <Phrase>{name}</Phrase>
             </h1>
             {description && (
               <p
@@ -287,7 +288,7 @@ export default async function BlogCategoryPage({
                     marginBottom: "12px",
                   }}
                 >
-                  カテゴリ
+                  <Phrase>カテゴリ</Phrase>
                 </h3>
                 {Object.entries(CATEGORY_NAMES).map(([slug, catName]) => {
                   const found = categories.find((c) => c.slug === slug);

@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 import SubsidyDisclaimer from "@/components/shared/SubsidyDisclaimer";
 import { PARTNER_TRAINING_FEATURES, REFERRAL_FLOW } from "@/lib/data/trainingPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 const BASE = "https://www.cypress-all.co.jp";
 const URL = `${BASE}/training/reskilling-training-company-referral`;
@@ -193,7 +194,7 @@ export default function ReskillingTrainingCompanyReferralPage() {
               Training Company Referral
             </p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(24px,4.2vw,46px)", color: "#ffffff", fontWeight: 700, lineHeight: 1.25, marginBottom: "28px" }}>
-              リスキリング研修会社の紹介相談
+              <Phrase>リスキリング研修会社の紹介相談</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.95", color: "rgba(255,255,255,0.78)", maxWidth: "640px", marginBottom: "36px" }}>
               AI研修・DX研修・Webマーケティング研修に対応する、実績ある提携研修会社をご紹介します。「どの研修会社を選べばよいか分からない」という段階からご相談いただけます。
@@ -216,7 +217,7 @@ export default function ReskillingTrainingCompanyReferralPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Background</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              研修会社を探す企業が増えている理由
+              <Phrase>研修会社を探す企業が増えている理由</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-5" style={{ maxWidth: "880px" }}>
               {whyIncreasing.map((item) => (
@@ -234,7 +235,7 @@ export default function ReskillingTrainingCompanyReferralPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Check Points</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              研修会社選びで確認すべきこと
+              <Phrase>研修会社選びで確認すべきこと</Phrase>
             </h2>
             <div style={{ maxWidth: "780px" }}>
               {checkPoints.map((item) => (
@@ -253,7 +254,7 @@ export default function ReskillingTrainingCompanyReferralPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Themes</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, marginBottom: "18px" }}>
-              提携研修会社を紹介できるテーマ
+              <Phrase>提携研修会社を紹介できるテーマ</Phrase>
             </h2>
             <p style={{ fontSize: "14.5px", lineHeight: "2.0", color: "#374151", maxWidth: "720px", marginBottom: "40px" }}>
               以下のテーマについて、提携研修会社と相談できます。これらのテーマが必ず助成金の対象になるという意味ではありません。
@@ -274,7 +275,7 @@ export default function ReskillingTrainingCompanyReferralPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Partner Training Companies</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              提携研修会社の特徴
+              <Phrase>提携研修会社の特徴</Phrase>
             </h2>
             <div style={{ maxWidth: "780px" }}>
               {PARTNER_TRAINING_FEATURES.map((item) => (
@@ -293,7 +294,7 @@ export default function ReskillingTrainingCompanyReferralPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              紹介までの流れ
+              <Phrase>紹介までの流れ</Phrase>
             </h2>
             <div style={{ maxWidth: "760px" }}>
               {REFERRAL_FLOW.map((item) => (
@@ -316,7 +317,7 @@ export default function ReskillingTrainingCompanyReferralPage() {
             <div style={{ maxWidth: "760px" }}>
               <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "rgba(255,255,255,0.3)", fontSize: "11px", marginBottom: "14px" }}>Consent</p>
               <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#ffffff", fontWeight: 700, lineHeight: 1.35, marginBottom: "26px" }}>
-                個人情報の共有に関する同意について
+                <Phrase>個人情報の共有に関する同意について</Phrase>
               </h2>
               <p style={{ fontSize: "15px", lineHeight: "2.05", color: "rgba(255,255,255,0.75)", marginBottom: "18px" }}>
                 提携研修会社をご紹介するにあたり、お問い合わせいただいた内容の一部を提携研修会社へ共有する必要があります。共有する情報は、会社名・ご担当者名・連絡先・お問い合わせ内容です。

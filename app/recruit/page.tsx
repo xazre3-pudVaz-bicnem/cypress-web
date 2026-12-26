@@ -6,6 +6,7 @@ import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "採用情報｜Webマーケティング営業の正社員募集｜株式会社サイプレス",
@@ -189,7 +190,7 @@ export default function RecruitPage() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "rgba(255,255,255,0.35)", fontSize: "11px", marginBottom: "16px" }}>Careers</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(30px,4.5vw,52px)", color: "#ffffff", fontWeight: 700, lineHeight: 1.2, marginBottom: "24px" }}>
-              採用情報
+              <Phrase>採用情報</Phrase>
             </h1>
             <p style={{ fontSize: "17px", lineHeight: "1.9", color: "rgba(255,255,255,0.75)", maxWidth: "560px", marginBottom: "12px" }}>
               現在募集しているのは<strong style={{ color: "#ffffff" }}>Webマーケティング営業（正社員）</strong>のみです。
@@ -234,7 +235,7 @@ export default function RecruitPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Open Positions</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              現在の募集職種
+              <Phrase>現在の募集職種</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", marginBottom: "40px" }}>
               現在募集しているのは営業職のみです。マーケティング職・ライター・AIオペレーターは現在募集していません。
@@ -271,7 +272,7 @@ export default function RecruitPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Why We Recruit</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              サイプレスで営業職を募集する理由
+              <Phrase>サイプレスで営業職を募集する理由</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               私たちは「稼げて・休めて・成長できる」環境を本気でつくろうとしています。スタートアップとして成長途上にあるからこそ、
@@ -316,7 +317,7 @@ export default function RecruitPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "rgba(255,255,255,0.3)", fontSize: "11px", marginBottom: "14px" }}>Compensation</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#ffffff", fontWeight: 700, marginBottom: "48px" }}>
-              基本給＋インセンティブ・年間休日130日の考え方
+              <Phrase>基本給＋インセンティブ・年間休日130日の考え方</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-8">
               <div style={{ padding: "36px", border: "1px solid rgba(255,255,255,0.12)" }}>
@@ -369,7 +370,7 @@ export default function RecruitPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Career Path</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              未経験からWebマーケティング営業になる流れ
+              <Phrase>未経験からWebマーケティング営業になる流れ</Phrase>
             </h2>
             <div style={{ display: "flex", flexDirection: "column", gap: "0" }}>
               {[
@@ -433,7 +434,7 @@ export default function RecruitPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Products</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              扱う商材
+              <Phrase>扱う商材</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "600px", marginBottom: "48px" }}>
               中小企業のWeb集客に特化した4つの商材を扱います。どれも経営者にとって「今すぐ必要な課題解決策」として提案しやすい商材です。
@@ -481,7 +482,7 @@ export default function RecruitPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Work Style</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "48px" }}>
-              働き方
+              <Phrase>働き方</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-8">
               <div>
@@ -536,7 +537,7 @@ export default function RecruitPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>More Details</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.5vw,28px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              営業職の詳細を確認する
+              <Phrase>営業職の詳細を確認する</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.8", maxWidth: "540px", marginBottom: "32px" }}>
               1日の流れ・よくある提案パターン・向いている人・選考で見るポイントなど、さらに詳細な情報は営業職の専用ページでご確認いただけます。
@@ -566,7 +567,7 @@ export default function RecruitPage() {
         <section style={{ background: "#f0f1f2", padding: "80px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Company Info</p>
-            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.5vw,28px)", color: "#333333", fontWeight: 700, marginBottom: "32px" }}>会社基本情報</h2>
+            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.5vw,28px)", color: "#333333", fontWeight: 700, marginBottom: "32px" }}><Phrase>会社基本情報</Phrase></h2>
             <div style={{ maxWidth: "680px" }}>
               {[
                 { label: "会社名", value: "株式会社サイプレス" },

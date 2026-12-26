@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "サポートポリシー・支援方針｜株式会社サイプレス",
   description:
@@ -174,7 +175,7 @@ export default function SupportPolicyPage() {
                 marginBottom: "24px",
               }}
             >
-              サポートポリシー・支援方針
+              <Phrase>サポートポリシー・支援方針</Phrase>
             </h1>
             <p
               style={{
@@ -216,7 +217,7 @@ export default function SupportPolicyPage() {
                 marginBottom: "40px",
               }}
             >
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -299,7 +300,7 @@ export default function SupportPolicyPage() {
                 marginBottom: "16px",
               }}
             >
-              私たちのサポート方針
+              <Phrase>私たちのサポート方針</Phrase>
             </h2>
             <p
               style={{
@@ -390,7 +391,7 @@ export default function SupportPolicyPage() {
                 marginBottom: "40px",
               }}
             >
-              連絡・対応体制
+              <Phrase>連絡・対応体制</Phrase>
             </h2>
             <div
               style={{
@@ -490,7 +491,7 @@ export default function SupportPolicyPage() {
                 marginBottom: "16px",
               }}
             >
-              ご支援の流れ（契約後）
+              <Phrase>ご支援の流れ（契約後）</Phrase>
             </h2>
             <p
               style={{
@@ -589,7 +590,7 @@ export default function SupportPolicyPage() {
                 color: "#FFFFFF",
               }}
             >
-              月次レポートに含まれる内容
+              <Phrase>月次レポートに含まれる内容</Phrase>
             </h2>
             <p
               style={{
@@ -679,7 +680,7 @@ export default function SupportPolicyPage() {
                 marginBottom: "16px",
               }}
             >
-              私たちがしないこと
+              <Phrase>私たちがしないこと</Phrase>
             </h2>
             <p
               style={{
@@ -779,7 +780,7 @@ export default function SupportPolicyPage() {
                 marginBottom: "16px",
               }}
             >
-              サポートに関するよくある質問
+              <Phrase>サポートに関するよくある質問</Phrase>
             </h2>
             <p
               style={{

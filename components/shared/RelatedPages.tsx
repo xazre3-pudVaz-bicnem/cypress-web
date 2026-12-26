@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Phrase } from "@/components/ui/Phrase";
 
 interface RelatedLink {
   href: string;
@@ -20,7 +21,9 @@ export default function RelatedPages({ links, heading = "関連ページ" }: Pro
           <span className="v2-display text-[clamp(32px,3.2vw,44px)]" aria-hidden>
             Related
           </span>
-          <span className="mt-2 text-[14px] font-bold tracking-[0.04em]">{heading}</span>
+          <span className="mt-2 text-[14px] font-bold tracking-[0.04em]">
+            <Phrase>{heading}</Phrase>
+          </span>
         </h2>
         <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {links.map((l) => (
@@ -30,7 +33,9 @@ export default function RelatedPages({ links, heading = "関連ページ" }: Pro
                 className="group flex h-full items-start justify-between gap-4 rounded-[10px] bg-white px-5 py-4 transition-shadow duration-300 hover:shadow-[0_10px_30px_rgba(41,53,64,0.1)]"
               >
                 <span>
-                  <span className="block text-[14px] font-bold leading-[1.6] transition-colors group-hover:text-[var(--v2-blue)]">{l.label}</span>
+                  <span className="block text-[14px] font-bold leading-[1.6] transition-colors group-hover:text-[var(--v2-blue)]">
+                    <Phrase>{l.label}</Phrase>
+                  </span>
                   {l.desc && <span className="mt-1 block text-[12px] font-medium leading-[1.7] text-[var(--v2-ink-sub)]">{l.desc}</span>}
                 </span>
                 <span aria-hidden className="mt-1 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-[var(--v2-blue)] text-white transition-transform duration-500 group-hover:translate-x-1">

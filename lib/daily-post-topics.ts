@@ -50,6 +50,7 @@ import {
   type ModelFallback,
   type StepRequest,
 } from "./daily-post-claude";
+import { currentPath } from "./data/consolidatedPages";
 import { PRIORITY_PAGES } from "./data/priorityPages";
 import { SEO_KEYWORD_MAP } from "./data/seoKeywordMap";
 import { SEARCH_CONSOLE_PRIORITY_PAGES } from "./data/seoPriorityPages";
@@ -172,9 +173,10 @@ export type TopicContext = {
 
 /** コラム（/column）の題名と主キーワード。データが大きい（約 4MB）ので、補充するときだけ読む */
 async function loadColumns(): Promise<{ slug: string; title: string; keyword?: string }[]> {
-  const [{ ALL_COLUMN_TOPICS }, { COLUMNS }] = await Promise.all([import("./data/column"), import("./data/columns")]);
+  const [{ ALL_COLUMN_TOPICS, MERGED_COLUMN_TOPICS }, { COLUMNS }] = await Promise.all([import("./data/column"), import("./data/columns")]);
   const out = new Map<string, { slug: string; title: string; keyword?: string }>();
-  for (const c of ALL_COLUMN_TOPICS) out.set(c.slug, { slug: c.slug, title: c.title, keyword: c.primaryKeyword });
+  // ほかのページへまとめたコラムの題材も、受け持ちは決まっている（まとめ先のページ）。同じ題材を書かないように、題名と検索語を残す
+  for (const c of [...ALL_COLUMN_TOPICS, ...MERGED_COLUMN_TOPICS]) if (!out.has(c.slug)) out.set(c.slug, { slug: c.slug, title: c.title, keyword: c.primaryKeyword });
   for (const c of COLUMNS) if (!out.has(c.slug)) out.set(c.slug, { slug: c.slug, title: c.title });
   return [...out.values()];
 }
@@ -193,7 +195,7 @@ export async function buildTopicContext(existing: ExistingPost[], pool: AutoTopi
   for (const p of PRIORITY_PAGES) for (const kw of [p.primaryKeyword, ...p.secondaryKeywords, ...p.searchConsoleQueries]) own(kw, p.url, true);
   for (const p of SEARCH_CONSOLE_PRIORITY_PAGES) for (const kw of p.targetQueries) own(kw, p.url.replace(SITE.url, "") || "/", true);
   // コラムの主キーワードとここのテーマの検索語も受け持ち（コラムは題名をプロンプトに載せるので、語は載せない）
-  for (const c of columns) if (c.keyword) own(c.keyword, `/column/${c.slug}`, false);
+  for (const c of columns) if (c.keyword) own(c.keyword, currentPath(`/column/${c.slug}`), false);
   for (const t of pool) if (t.keyword) own(t.keyword, `テーマ「${t.title}」`, false);
   return { today: todayStr(), existing, pool, recentFailed, columns, owned, ownedForPrompt };
 }

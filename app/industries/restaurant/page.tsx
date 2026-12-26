@@ -7,6 +7,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
 import IndustryServiceLinks from "@/components/shared/IndustryServiceLinks";
 import RelatedPages from "@/components/shared/RelatedPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "飲食店のMEO・Web集客｜口コミとSNS活用｜株式会社サイプレス",
@@ -115,7 +116,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/cases/industry/restaurant", label: "飲食店の成功事例", desc: "飲食店のWeb集客成功事例一覧" },
+  { href: "/cases/restaurant-gbp", label: "飲食店の支援事例", desc: "Googleビジネスプロフィールの整え方" },
   { href: "/meo", label: "MEO対策とは", desc: "Googleマップ上位表示の基礎知識" },
   { href: "/sns/instagram", label: "Instagram運用代行", desc: "飲食店向けInstagram戦略" },
   { href: "/services/meo", label: "MEO対策サービス", desc: "サービス内容と進め方" },
@@ -127,8 +128,7 @@ const relatedLinks = [
   { href: "/area/adachi", label: "足立区の集客支援", desc: "北千住・綾瀬エリアの集客施策" },
   { href: "/area/edogawa", label: "江戸川区の集客支援", desc: "葛西・小岩エリアの集客施策" },
   { href: "/industries/local-store", label: "地域密着店舗の集客", desc: "個人店・小規模店舗向け戦略" },
-  { href: "/knowledge/local-seo-guide", label: "ローカルSEO完全ガイド", desc: "地域密着SEOの進め方" },
-  { href: "/knowledge/review-strategy", label: "口コミ獲得の戦略ガイド", desc: "Googleレビューを自然に集める方法" },
+  { href: "/column/review-acquisition-guide", label: "口コミを増やす方法", desc: "お願いする時機とQRコードの使い方" },
   { href: "/knowledge/instagram-tips", label: "Instagram集客のコツ", desc: "飲食店Instagramの投稿戦略" },
   { href: "/meo/restaurant-meo", label: "飲食店のMEO対策", desc: "飲食店特化のGoogleマップ戦略" },
   { href: "/meo/photo-posting", label: "GBP写真投稿の戦略", desc: "写真更新頻度と掲載効果の高め方" },
@@ -186,7 +186,7 @@ export default function RestaurantIndustryPage() {
               Restaurant Marketing
             </p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(32px,5vw,56px)", color: "#333333", fontWeight: 900, lineHeight: 1.2, marginBottom: "24px" }}>
-              飲食店のMEO対策・<br />Web集客戦略
+              <Phrase>飲食店のMEO対策・</Phrase><br /><Phrase>Web集客戦略</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "16px" }}>
               飲食店の集客は「Googleマップ」「Instagram」「口コミ」の三位一体で成立します。スマートフォンで「近くのランチ」「今夜の居酒屋」と検索したユーザーが最初に目にするのはGoogleマップのローカルパック（上位3件）です。ここに表示されているかどうかが、来店数の差に直結しています。
@@ -227,7 +227,7 @@ export default function RestaurantIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Challenges</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "40px" }}>
-              飲食店が抱える集客課題
+              <Phrase>飲食店が抱える集客課題</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -255,7 +255,7 @@ export default function RestaurantIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>SEO Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              飲食店のSEO・MEO戦略
+              <Phrase>飲食店のSEO・MEO戦略</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -279,7 +279,7 @@ export default function RestaurantIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>MEO Tips</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              飲食店のGoogleマップ活用術（MEO）
+              <Phrase>飲食店のGoogleマップ活用術（MEO）</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -300,7 +300,7 @@ export default function RestaurantIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>SNS Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              飲食店のSNS・コンテンツ戦略
+              <Phrase>飲食店のSNS・コンテンツ戦略</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -321,7 +321,7 @@ export default function RestaurantIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>What We Do</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#FFFFFF", fontWeight: 800, marginBottom: "40px" }}>
-              飲食店向けにサイプレスができること
+              <Phrase>飲食店向けにサイプレスができること</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", maxWidth: "900px" }}>
               {[
@@ -344,7 +344,7 @@ export default function RestaurantIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Web Design</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              飲食店の選ばれるWebサイトの作り方
+              <Phrase>飲食店の選ばれるWebサイトの作り方</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -365,7 +365,7 @@ export default function RestaurantIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Implementation</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "12px" }}>
-              集客フロー・実装ステップ
+              <Phrase>集客フロー・実装ステップ</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               GBP整備から安定した集客が続く状態まで、段階的に施策を積み上げていきます。各ステップを順序よく実施することで、無駄な投資を避けながら継続的な来店増加につながる仕組みを構築できます。
@@ -430,7 +430,7 @@ export default function RestaurantIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>KPI</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "12px" }}>
-              成果を測るKPI
+              <Phrase>成果を測るKPI</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               飲食店のWebマーケティングでは、「感覚」ではなく数値で施策の効果を判断することが重要です。以下のKPIを定期的にモニタリングすることで、何が機能しているか・何を改善すべきかが明確になります。
@@ -488,7 +488,7 @@ export default function RestaurantIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Why Choose Us</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#FFFFFF", fontWeight: 800, marginBottom: "48px" }}>
-              サイプレスに依頼するメリット
+              <Phrase>サイプレスに依頼するメリット</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", gap: "32px", maxWidth: "900px" }}>
               {[

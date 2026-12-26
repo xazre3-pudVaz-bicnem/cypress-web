@@ -9,6 +9,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import { checklistPages } from "@/lib/data/checklistPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export async function generateStaticParams() {
   return checklistPages.map((p) => ({ slug: p.slug }));
 }
@@ -72,7 +73,7 @@ export default async function ChecklistSlugPage({ params }: { params: Promise<{ 
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>{page.titleEn}</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(24px,3.5vw,42px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              {page.title}
+              <Phrase>{page.title}</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "680px" }}>
               {page.intro}
@@ -90,7 +91,7 @@ export default async function ChecklistSlugPage({ params }: { params: Promise<{ 
               {page.sections.map((section, si) => (
                 <div key={si} style={{ marginBottom: "48px" }}>
                   <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(16px,2vw,20px)", color: "#333333", fontWeight: 700, marginBottom: "16px", paddingBottom: "12px", borderBottom: "2px solid #333333" }}>
-                    {section.heading}
+                    <Phrase>{section.heading}</Phrase>
                   </h2>
                   <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
                     {section.items.map((item, ii) => (

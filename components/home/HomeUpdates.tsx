@@ -3,6 +3,7 @@ import Image from "next/image";
 import Logo from "@/components/brand/Logo";
 import ArrowLink from "@/components/ui/ArrowLink";
 import FadeUp from "@/components/motion/FadeUp";
+import { Phrase } from "@/components/ui/Phrase";
 
 export interface UpdateItem {
   href: string;
@@ -60,7 +61,7 @@ export default function HomeUpdates({ groups }: { groups: Group[] }) {
                         </time>
                       </span>
                       <span className="mt-3 line-clamp-3 block text-[clamp(16px,1.3vw,19px)] font-bold leading-[1.55] tracking-[0.02em] transition-colors duration-300 group-hover:text-[var(--v2-blue)]">
-                        {item.title}
+                        <Phrase>{item.title}</Phrase>
                       </span>
                     </Link>
                   </FadeUp>

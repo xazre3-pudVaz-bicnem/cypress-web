@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "MEO対策サービス｜Googleマップ上位表示で集客｜株式会社サイプレス",
   description:
@@ -170,7 +171,7 @@ export default function ServicesMeoPage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>MEO Service</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              MEO対策サービス
+              <Phrase>MEO対策サービス</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               株式会社サイプレスのMEO対策サービスは、Googleビジネスプロフィールの最適化・口コミ管理・写真戦略・投稿活用によって、Googleマップ上での上位表示と地域集客の強化を実現します。
@@ -200,7 +201,7 @@ export default function ServicesMeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Overview</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-4">
               {[
@@ -225,7 +226,7 @@ export default function ServicesMeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Service Details</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              MEO対策サービスの内容
+              <Phrase>MEO対策サービスの内容</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -255,7 +256,7 @@ export default function ServicesMeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Google Ranking Factors</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              Googleが評価する3つの基準×サイプレスの施策
+              <Phrase>Googleが評価する3つの基準×サイプレスの施策</Phrase>
             </h2>
             <div className="grid md:grid-cols-3 gap-6 max-w-5xl">
               {[
@@ -277,7 +278,7 @@ export default function ServicesMeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "var(--v2-accent)" }}>Why It Matters</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#FFFFFF", fontFamily: "var(--font-serif)" }}>
-              MEO対策をしないと機会損失が続く理由
+              <Phrase>MEO対策をしないと機会損失が続く理由</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-6 max-w-5xl">
               {[
@@ -300,7 +301,7 @@ export default function ServicesMeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Issues</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] mb-10 max-w-2xl" style={{ color: "#374151" }}>
               MEO支援のご依頼前によくお聞きする課題とその背景をまとめました。当てはまる項目が多い場合は、まず現状のGBP診断からご相談ください。
@@ -336,7 +337,7 @@ export default function ServicesMeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の支援ポイント
+              <Phrase>業種別の支援ポイント</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] mb-10 max-w-2xl" style={{ color: "#374151" }}>
               業種によって重視するGBP項目・口コミ傾向・競合環境は大きく異なります。各業種に特有のMEO戦略を以下にまとめました。
@@ -370,7 +371,7 @@ export default function ServicesMeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Process</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              ご支援の流れ
+              <Phrase>ご支援の流れ</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] mb-10 max-w-2xl" style={{ color: "#374151" }}>
               無料相談から継続的なGBP運用まで、10ステップで進めます。各ステップの目的と成果物を明確にしながら進行します。
@@ -406,7 +407,7 @@ export default function ServicesMeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] mb-10 max-w-2xl" style={{ color: "#374151" }}>
               MEO対策の効果を正しく評価するために、以下のKPIをGBPインサイトで月次にモニタリングします。数値の変化を継続的に追うことで施策の精度を高めます。
@@ -440,7 +441,7 @@ export default function ServicesMeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Monthly Report</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              月次MEO対策レポートの内容
+              <Phrase>月次MEO対策レポートの内容</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] mb-10" style={{ color: "#374151", maxWidth: "600px" }}>
               毎月の施策結果を可視化し、次月の改善方針を明確にするレポートをご提供します。
@@ -471,7 +472,7 @@ export default function ServicesMeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Target Industries</p>
             <h2 className="font-black text-[26px] mb-8" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              MEO対策が特に効果的な業種
+              <Phrase>MEO対策が特に効果的な業種</Phrase>
             </h2>
             <div className="flex flex-wrap gap-3">
               {["飲食店・カフェ・居酒屋", "美容室・ヘアサロン", "ネイルサロン", "エステ・マッサージ", "整体院・接骨院", "クリニック・歯医者", "リフォーム・工務店", "不動産会社", "学習塾・スクール", "ペットショップ", "クリーニング店", "弁護士・税理士事務所"].map((ind) => (

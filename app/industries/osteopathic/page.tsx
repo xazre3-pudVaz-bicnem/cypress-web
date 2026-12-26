@@ -9,6 +9,7 @@ import IndustryServiceLinks from "@/components/shared/IndustryServiceLinks";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "整体院・接骨院・整骨院のWeb集客とMEO対策｜株式会社サイプレス",
   description: "整体院・接骨院・整骨院向けのWeb集客支援。Googleマップ上位表示（MEO）・SNS運用・ホームページ制作で新規患者来院とリピーター定着を実現します。医療広告ガイドライン対応。",
@@ -132,7 +133,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/cases/industry/relaxation", label: "整体・整骨院の成功事例", desc: "リラクゼーション・整体のWeb集客成功事例" },
+  { href: "/cases/relaxation-salon-meo", label: "リラクゼーションサロンの支援事例", desc: "地図・検索・SNSの整え方" },
   { href: "/industries/osteopathic/meo", label: "整体院のMEO対策", desc: "Googleマップ上位表示で新規患者獲得" },
   { href: "/industries/osteopathic/sns", label: "整体院のSNS運用", desc: "体の悩み解決コンテンツで集客" },
   { href: "/meo", label: "MEO対策とは", desc: "MEOの基礎知識" },
@@ -145,10 +146,8 @@ const relatedLinks = [
   { href: "/area/katsushika", label: "葛飾区の集客支援", desc: "葛飾区エリアの対応" },
   { href: "/industries/clinic", label: "クリニック・医療機関", desc: "医療施設のWeb集客" },
   { href: "/industries/pet-shop", label: "ペットショップ向けサービス", desc: "ペット業種の集客事例" },
-  { href: "/knowledge/local-seo-guide", label: "ローカルSEOガイド", desc: "地域密着型集客の考え方" },
-  { href: "/knowledge/content-seo", label: "コンテンツSEOの基礎", desc: "検索で選ばれるコンテンツ設計" },
   { href: "/knowledge/eeat", label: "E-E-A-Tとは", desc: "専門性・権威性・信頼性のWeb活用" },
-  { href: "/knowledge/review-strategy", label: "口コミ獲得戦略", desc: "口コミを増やす方法" },
+  { href: "/column/review-acquisition-guide", label: "口コミを増やす方法", desc: "お願いする時機とQRコードの使い方" },
   { href: "/services/sns", label: "SNS運用サービス", desc: "SNS運用代行の詳細" },
   { href: "/services/web-design", label: "ホームページ制作サービス", desc: "整体院向けサイト制作" },
   { href: "/sns", label: "LINE公式アカウント活用", desc: "患者リピート促進・リマインド配信" },
@@ -186,7 +185,7 @@ export default function OsteopathicPage() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Osteopathic Clinic</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              整体院・接骨院・整骨院のWeb集客
+              <Phrase>整体院・接骨院・整骨院のWeb集客</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "640px" }}>
               整体院・接骨院は「腰痛」「肩こり」「〇〇駅 整体」などの症状・地域名でGoogleマップ検索されることが多く、MEO対策が特に有効です。新規患者獲得からリピーター定着まで、医療広告ガイドラインに配慮しながら総合的に支援します。
@@ -206,7 +205,7 @@ export default function OsteopathicPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Key Services</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              整体院・接骨院向けサービス
+              <Phrase>整体院・接骨院向けサービス</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", maxWidth: "900px" }}>
               {[
@@ -235,7 +234,7 @@ export default function OsteopathicPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Why MEO Matters</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              整体院・接骨院にMEO対策が特に有効な理由
+              <Phrase>整体院・接骨院にMEO対策が特に有効な理由</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -277,7 +276,7 @@ export default function OsteopathicPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Common Issues</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              整体院・接骨院が抱えるよくある集客課題
+              <Phrase>整体院・接骨院が抱えるよくある集客課題</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -303,7 +302,7 @@ export default function OsteopathicPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Our Support</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              サイプレスの整体院・接骨院向け支援
+              <Phrase>サイプレスの整体院・接骨院向け支援</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(240px,100%), 1fr))", gap: "1px", background: "rgba(9,111,200,0.2)" }}>
               {[
@@ -326,7 +325,7 @@ export default function OsteopathicPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Implementation Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              集客フロー・実装ステップ
+              <Phrase>集客フロー・実装ステップ</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.9", marginBottom: "40px", maxWidth: "640px" }}>
               整体院・接骨院のWeb集客は「信頼の土台づくり → 検索露出の拡大 → 患者関係の維持」の3フェーズで進めます。各ステップを順番に整えることで、紹介に頼らない自走型の集客体制が完成します。
@@ -391,7 +390,7 @@ export default function OsteopathicPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>KPI Metrics</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              成果を測るKPI
+              <Phrase>成果を測るKPI</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.9", marginBottom: "40px", maxWidth: "640px" }}>
               整体院・接骨院のWeb集客では、施策ごとに異なる指標を追うことが重要です。以下のKPIを定期的に確認することで、改善ポイントを明確にし、投資対効果を可視化します。
@@ -449,7 +448,7 @@ export default function OsteopathicPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Why Cypress</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              サイプレスに依頼するメリット
+              <Phrase>サイプレスに依頼するメリット</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", gap: "24px" }}>
               {[
@@ -489,7 +488,7 @@ export default function OsteopathicPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Menu & Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              支援メニューと相談の流れ
+              <Phrase>支援メニューと相談の流れ</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.9", marginBottom: "40px", maxWidth: "640px" }}>
               サイプレスの整体院・接骨院向け支援は、集客課題・院の規模・予算に合わせてプランをカスタマイズしています。医療広告ガイドラインへの配慮も含めてご提案します。まずは無料相談からお気軽にご連絡ください。

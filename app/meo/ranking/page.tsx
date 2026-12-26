@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "MEO順位改善｜Googleマップ上位3位を獲得する方法｜株式会社サイプレス",
   description:
@@ -181,7 +182,7 @@ export default function MeoRankingPage() {
               MEO Ranking
             </p>
             <h1 className="font-black text-[40px] md:text-[52px] leading-tight tracking-tight mb-6" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              MEO順位改善
+              <Phrase>MEO順位改善</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl" style={{ color: "#374151" }}>
               Googleマップの「ローカルパック」（上位3件の地図表示）への表示は、
@@ -205,7 +206,7 @@ export default function MeoRankingPage() {
               What You Will Learn
             </p>
             <h2 className="font-black text-[28px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-4">
               {[
@@ -232,7 +233,7 @@ export default function MeoRankingPage() {
               Google&apos;s 3 Factors
             </p>
             <h2 className="font-black text-[28px] mb-8" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              MEOの順位を決める3要素
+              <Phrase>MEOの順位を決める3要素</Phrase>
             </h2>
             <div className="max-w-3xl space-y-5">
               <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
@@ -249,7 +250,7 @@ export default function MeoRankingPage() {
                 <div key={i} className="flex gap-6 py-6" style={{ borderTop: "1px solid #dde0e4" }}>
                   <span className="text-[12px] font-mono shrink-0 mt-1" style={{ color: "#9CA3AF" }}>{item.num}</span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.title}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.title}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
                 </div>
@@ -266,7 +267,7 @@ export default function MeoRankingPage() {
               Improvement Measures
             </p>
             <h2 className="font-black text-[28px] mb-12" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              順位改善の施策
+              <Phrase>順位改善の施策</Phrase>
             </h2>
             <div className="max-w-3xl">
               {rankingMeasures.map((item, i) => (
@@ -275,7 +276,7 @@ export default function MeoRankingPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.title}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.title}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
                 </div>
@@ -292,11 +293,11 @@ export default function MeoRankingPage() {
               Timeline Expectations
             </p>
             <h2 className="font-black text-[28px] mb-8" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              短期で改善できること vs 長期で必要なこと
+              <Phrase>短期で改善できること vs 長期で必要なこと</Phrase>
             </h2>
             <div className="max-w-3xl grid md:grid-cols-2 gap-8">
               <div>
-                <h3 className="font-bold text-[15px] mb-4" style={{ color: "#333333" }}>1〜2ヶ月で効果が出やすい施策</h3>
+                <h3 className="font-bold text-[15px] mb-4" style={{ color: "#333333" }}><Phrase>1〜2ヶ月で効果が出やすい施策</Phrase></h3>
                 <ul className="space-y-3">
                   {[
                     "GBP情報の完全入力（カテゴリ・説明文・属性）",
@@ -314,7 +315,7 @@ export default function MeoRankingPage() {
                 </ul>
               </div>
               <div>
-                <h3 className="font-bold text-[15px] mb-4" style={{ color: "#333333" }}>3〜6ヶ月以上必要な施策</h3>
+                <h3 className="font-bold text-[15px] mb-4" style={{ color: "#333333" }}><Phrase>3〜6ヶ月以上必要な施策</Phrase></h3>
                 <ul className="space-y-3">
                   {[
                     "口コミの継続的な獲得（月5件以上）",
@@ -342,7 +343,7 @@ export default function MeoRankingPage() {
               Common Problems
             </p>
             <h2 className="font-black text-[28px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               MEO順位が思うように上がらないビジネスに共通して見られる課題と、その背景にある原因を整理します。
@@ -396,7 +397,7 @@ export default function MeoRankingPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.title}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.title}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
                 </div>
@@ -413,7 +414,7 @@ export default function MeoRankingPage() {
               By Industry
             </p>
             <h2 className="font-black text-[28px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               MEO順位改善の基本は共通していますが、業種によって優先すべき施策・注意点が異なります。
@@ -459,7 +460,7 @@ export default function MeoRankingPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.industry}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.industry}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.point}</p>
                   </div>
                 </div>
@@ -476,7 +477,7 @@ export default function MeoRankingPage() {
               Implementation Flow
             </p>
             <h2 className="font-black text-[28px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              実装・改善フロー
+              <Phrase>実装・改善フロー</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               MEO順位改善を体系的に進めるための10ステップです。
@@ -530,7 +531,7 @@ export default function MeoRankingPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.step}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.step}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.detail}</p>
                   </div>
                 </div>
@@ -547,7 +548,7 @@ export default function MeoRankingPage() {
               KPI Metrics
             </p>
             <h2 className="font-black text-[28px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               MEO対策の効果を正確に把握するために、定期的に確認すべきKPIを整理しました。
@@ -589,7 +590,7 @@ export default function MeoRankingPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.kpi}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.kpi}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.detail}</p>
                   </div>
                 </div>
@@ -608,7 +609,7 @@ export default function MeoRankingPage() {
                   3 Ranking Factors
                 </p>
                 <h2 className="font-black text-[26px] mb-6" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-                  順位を決める3要素
+                  <Phrase>順位を決める3要素</Phrase>
                 </h2>
                 <div className="space-y-4">
                   <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
@@ -644,7 +645,7 @@ export default function MeoRankingPage() {
 
         <PageContactCTA
           heading="MEO順位改善のご相談はサイプレスへ"
-          body="競合分析から始め、現在の順位と改善余地を明確にしたうえで施策をご提案します。ローカルパック上位表示を目指した戦略的なMEO対策を専門チームが支援します。"
+          body="競合分析から始め、現在の順位と改善余地を明確にしたうえで施策をご提案します。ローカルパック上位表示を目指したMEO対策をお手伝いします。"
         />
       </main>
       <Footer />

@@ -85,7 +85,7 @@ export const NEW_HOWTO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo/blog-strategy", label: "ブログSEO戦略", desc: "コンテンツSEOの詳細" },
       { href: "/seo/content-seo", label: "コンテンツSEO対策", desc: "コンテンツ戦略の全体像" },
-      { href: "/column/keyword-research-beginner-guide", label: "初心者のためのキーワードリサーチ", desc: "キーワード選定方法" },
+      { href: "/seo/keyword-research", label: "キーワード調査のやり方", desc: "選び方・道具・優先順位" },
       { href: "/contact", label: "SEOブログ記事の相談", desc: "無料相談はこちら" },
     ],
   },
@@ -128,7 +128,7 @@ export const NEW_HOWTO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo/keyword-research", label: "キーワードリサーチサービス", desc: "専門的なキーワード分析" },
-      { href: "/column/seo-blog-writing-complete-guide", label: "SEOブログ記事の書き方", desc: "記事作成の実践ガイド" },
+      { href: "/seo/seo-writing", label: "SEOライティング", desc: "検索意図に沿った書き方" },
       { href: "/seo", label: "SEO対策完全ガイド", desc: "SEO全体像" },
       { href: "/contact", label: "キーワードリサーチの相談", desc: "無料相談はこちら" },
     ],
@@ -173,7 +173,7 @@ export const NEW_HOWTO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo/internal-seo", label: "内部SEO対策サービス", desc: "内部SEO改善の支援" },
       { href: "/seo/site-structure", label: "サイト構造の最適化", desc: "サイト設計の詳細" },
-      { href: "/column/seo-blog-writing-complete-guide", label: "SEOブログ記事の書き方", desc: "コンテンツSEOとの連動" },
+      { href: "/seo/seo-writing", label: "SEOライティング", desc: "検索意図に沿った書き方" },
       { href: "/contact", label: "内部リンク設計の相談", desc: "無料相談はこちら" },
     ],
   },

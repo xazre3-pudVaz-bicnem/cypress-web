@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "テクニカルSEOとは｜サイト診断と改善の基本｜株式会社サイプレス",
   description:
@@ -117,20 +118,14 @@ const relatedLinks = [
   { href: "/seo/search-console", label: "サーチコンソール活用", desc: "クロール・インデックス管理" },
   { href: "/web-design/page-speed", label: "Web制作のパフォーマンス", desc: "表示速度を考慮したサイト設計" },
   { href: "/web-design/nextjs", label: "Next.jsでのサイト制作", desc: "SEOに強いSSR/SSGサイト" },
-  { href: "/knowledge/technical-seo", label: "テクニカルSEO基礎", desc: "技術的SEOの入門ガイド" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "サイプレスのSEO支援" },
   { href: "/seo/technical-seo", label: "テクニカルSEOチェックリスト", desc: "技術的な確認項目一覧" },
   { href: "/seo/content-seo", label: "コンテンツSEO", desc: "E-E-A-Tを高めるコンテンツ設計" },
   { href: "/seo/local-seo", label: "ローカルSEO", desc: "地域ビジネスの技術的対応" },
   { href: "/seo/site-structure", label: "サイト構造設計", desc: "URL設計・内部リンク構造" },
-  { href: "/knowledge/technical-seo", label: "HTTPS移行ガイド", desc: "SSL証明書と301リダイレクトの設定" },
-  { href: "/knowledge/technical-seo", label: "robots.txt解説", desc: "正しいrobots.txtの書き方" },
-  { href: "/knowledge/technical-seo", label: "canonicalタグ解説", desc: "重複URLの正規化方法" },
   { href: "/glossary/sitemap-xml", label: "XMLサイトマップ解説", desc: "サイトマップの作成と登録" },
-  { href: "/column/page-speed-improvement-guide", label: "Core Web Vitalsコラム", desc: "表示速度の改善方法" },
   { href: "/knowledge/eeat", label: "E-E-A-T対策", desc: "専門性・権威性の技術的実装" },
   { href: "/checklist/website-launch", label: "サイト公開前チェックリスト", desc: "テクニカルSEO確認項目" },
-  { href: "/seo/technical-seo", label: "リダイレクト設定コラム", desc: "301/302の使い分けと注意点" },
   { href: "/services/web-design", label: "Web制作サービス", desc: "テクニカルSEOを考慮したサイト制作" },
 ];
 
@@ -152,7 +147,7 @@ export default function TechnicalSeoPage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280", fontFamily: "var(--font-display)" }}>Technical SEO</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              テクニカルSEO
+              <Phrase>テクニカルSEO</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               テクニカルSEOとは、Webサイトの技術的な側面を改善することで、検索エンジンがサイトを正しくクロール・インデックスできるようにする施策です。HTTPS・クロール最適化・インデックス管理・リダイレクト・robots.txt・hreflang・Core Web Vitalsなどが主な対象です。
@@ -174,7 +169,7 @@ export default function TechnicalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl flex flex-col gap-0">
               {[
@@ -200,7 +195,7 @@ export default function TechnicalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Issues</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある技術的課題と原因
+              <Phrase>よくある技術的課題と原因</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] mb-10 max-w-2xl" style={{ color: "#374151" }}>
               テクニカルSEOの問題は、表面上は分かりにくく長期間気づかれないまま放置されるケースがあります。以下は診断で頻繁に発見される課題です。
@@ -236,7 +231,7 @@ export default function TechnicalSeoPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Technical SEO Risks</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              テクニカルSEO未対応が引き起こす4つの問題
+              <Phrase>テクニカルSEO未対応が引き起こす4つの問題</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "24px", maxWidth: "900px" }}>
               {[
@@ -259,7 +254,7 @@ export default function TechnicalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Technical Reference</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              技術的な問題タイプ別解説
+              <Phrase>技術的な問題タイプ別解説</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] mb-10 max-w-2xl" style={{ color: "#374151" }}>
               テクニカルSEOの各要素は独立した技術知識が必要です。問題の種類ごとに原因・確認ツール・修正方法を整理します。
@@ -321,7 +316,7 @@ export default function TechnicalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Key Areas</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              テクニカルSEOの主要領域
+              <Phrase>テクニカルSEOの主要領域</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-x-16 gap-y-8 max-w-5xl">
               {[
@@ -372,7 +367,7 @@ export default function TechnicalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Diagnostic Flow</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              テクニカルSEO診断・改善フロー
+              <Phrase>テクニカルSEO診断・改善フロー</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] mb-10 max-w-2xl" style={{ color: "#374151" }}>
               テクニカルSEOの改善は「問題の発見→優先順位付け→修正→検証」のサイクルを繰り返します。以下のフローを参考に体系的に進めてください。
@@ -408,7 +403,7 @@ export default function TechnicalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] mb-10 max-w-2xl" style={{ color: "#374151" }}>
               テクニカルSEOの改善効果は複数のツールで定量的に追跡できます。以下のKPIを月次で定点観測することで、改善の成果と残課題を継続的に把握できます。
@@ -441,7 +436,7 @@ export default function TechnicalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Our Support</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サイプレスのテクニカルSEO支援
+              <Phrase>サイプレスのテクニカルSEO支援</Phrase>
             </h2>
             <div className="max-w-4xl">
               {[

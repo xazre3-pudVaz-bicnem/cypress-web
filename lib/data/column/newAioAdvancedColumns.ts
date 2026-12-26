@@ -41,7 +41,7 @@ export const NEW_AIO_ADVANCED_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/aio", label: "AIO対策完全ガイド", desc: "AI検索最適化の全体像" },
       { href: "/aio/llms-txt", label: "llms.txt設置サービス", desc: "AIクローラー対応" },
-      { href: "/column/eeat-improvement-practical-guide", label: "E-E-A-T強化の具体策", desc: "信頼性向上の方法" },
+      { href: "/knowledge/eeat", label: "E-E-A-Tを高める方法", desc: "著者・会社情報・実例の示し方" },
       { href: "/contact", label: "AIO対策の無料相談", desc: "AI検索対策のご相談" },
     ],
   },
@@ -84,7 +84,7 @@ export const NEW_AIO_ADVANCED_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/aio", label: "AIO対策完全ガイド", desc: "AI検索最適化" },
-      { href: "/column/chatgpt-citation-optimization-guide", label: "ChatGPTに引用される方法", desc: "AIO実践ガイド" },
+      { href: "/aio/chatgpt", label: "ChatGPTに引用されるサイト", desc: "情報設計と会社情報の整え方" },
       { href: "/seo", label: "SEO対策完全ガイド", desc: "SEO全体像" },
       { href: "/contact", label: "E-E-A-T改善の無料相談", desc: "現状診断・ご相談" },
     ],
@@ -128,8 +128,7 @@ export const NEW_AIO_ADVANCED_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/aio/ai-overview", label: "AI Overview対策サービス", desc: "サービス詳細" },
-      { href: "/aio/generative-search", label: "生成AI検索の最適化", desc: "AI検索対策の詳細" },
-      { href: "/column/chatgpt-citation-optimization-guide", label: "ChatGPT引用最適化", desc: "AIO実践ガイド" },
+      { href: "/aio/chatgpt", label: "ChatGPTに引用されるサイト", desc: "情報設計と会社情報の整え方" },
       { href: "/contact", label: "AI Overview対策の相談", desc: "無料相談はこちら" },
     ],
   },
@@ -171,9 +170,9 @@ export const NEW_AIO_ADVANCED_COLUMNS: ColumnTopicPage[] = [
       { q: "構造化データの実装を依頼できますか？", a: "はい、株式会社サイプレスでは構造化データ（FAQPage・HowTo・Organization・LocalBusiness等）の設計・実装・検証を提供しています。初回相談は無料です。" },
     ],
     related: [
-      { href: "/aio/structured-data", label: "構造化データ実装サービス", desc: "Schema.org実装支援" },
+      { href: "/seo/structured-data", label: "構造化データの種類と書き方", desc: "いま検索の表示に使われるもの" },
       { href: "/aio/faq-optimization", label: "FAQ最適化サービス", desc: "FAQコンテンツ設計" },
-      { href: "/column/chatgpt-citation-optimization-guide", label: "ChatGPT引用最適化", desc: "AIO全体戦略" },
+      { href: "/aio/chatgpt", label: "ChatGPTに引用されるサイト", desc: "情報設計と会社情報の整え方" },
       { href: "/contact", label: "構造化データ実装の相談", desc: "無料相談はこちら" },
     ],
   },
@@ -217,7 +216,7 @@ export const NEW_AIO_ADVANCED_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/aio", label: "AIO対策完全ガイド", desc: "AI検索最適化の全体像" },
       { href: "/aio/answer-engine-optimization", label: "AEO（回答エンジン最適化）", desc: "AEO対策の詳細" },
-      { href: "/column/chatgpt-citation-optimization-guide", label: "ChatGPT引用最適化", desc: "AI引用対策" },
+      { href: "/aio/chatgpt", label: "ChatGPTに引用されるサイト", desc: "情報設計と会社情報の整え方" },
       { href: "/contact", label: "Perplexity対策の相談", desc: "無料相談はこちら" },
     ],
   },

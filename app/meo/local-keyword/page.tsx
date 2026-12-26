@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "地域キーワード調査・設計｜MEOの競合分析｜株式会社サイプレス",
   description:
@@ -339,7 +340,7 @@ export default function LocalKeywordPage() {
               className="font-black text-[40px] md:text-[52px] leading-tight tracking-tight mb-6"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              地域キーワード調査・設計
+              <Phrase>地域キーワード調査・設計</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl" style={{ color: "#374151" }}>
               地域キーワードとは「渋谷 美容室」「新宿 歯科」のように地域名と業種・サービスを
@@ -362,7 +363,7 @@ export default function LocalKeywordPage() {
               What You Will Learn
             </p>
             <h2 className="font-black text-[28px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <ul className="max-w-3xl space-y-4">
               {[
@@ -389,7 +390,7 @@ export default function LocalKeywordPage() {
               About Local Keywords
             </p>
             <h2 className="font-black text-[28px] mb-8" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              地域キーワードとは
+              <Phrase>地域キーワードとは</Phrase>
             </h2>
             <div className="max-w-3xl space-y-5">
               <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
@@ -423,7 +424,7 @@ export default function LocalKeywordPage() {
               Common Issues
             </p>
             <h2 className="font-black text-[28px] mb-12" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div className="max-w-3xl">
               {commonIssues.map((item, i) => (
@@ -432,7 +433,7 @@ export default function LocalKeywordPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[15px] mb-2" style={{ color: "#333333" }}>{item.title}</h3>
+                    <h3 className="font-bold text-[15px] mb-2" style={{ color: "#333333" }}><Phrase>{item.title}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
                 </div>
@@ -449,7 +450,7 @@ export default function LocalKeywordPage() {
               Design Method
             </p>
             <h2 className="font-black text-[28px] mb-12" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              地域キーワードの設計方法
+              <Phrase>地域キーワードの設計方法</Phrase>
             </h2>
             <div className="max-w-3xl">
               {keywordMethods.map((item, i) => (
@@ -458,7 +459,7 @@ export default function LocalKeywordPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.title}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.title}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
                 </div>
@@ -475,7 +476,7 @@ export default function LocalKeywordPage() {
               By Industry
             </p>
             <h2 className="font-black text-[28px] mb-12" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-0 max-w-4xl">
               {industryPoints.map((item, i) => (
@@ -485,7 +486,7 @@ export default function LocalKeywordPage() {
                       {String(i + 1).padStart(2, "0")}
                     </span>
                     <div>
-                      <h3 className="font-bold text-[15px] mb-2" style={{ color: "#333333" }}>{item.industry}</h3>
+                      <h3 className="font-bold text-[15px] mb-2" style={{ color: "#333333" }}><Phrase>{item.industry}</Phrase></h3>
                       <p className="text-[13px] leading-[1.9]" style={{ color: "#374151" }}>{item.detail}</p>
                     </div>
                   </div>
@@ -502,7 +503,7 @@ export default function LocalKeywordPage() {
               MEO Optimization
             </p>
             <h2 className="font-black text-[28px] mb-8" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              MEOでの地域キーワード最適化
+              <Phrase>MEOでの地域キーワード最適化</Phrase>
             </h2>
             <div className="max-w-3xl space-y-5">
               <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
@@ -522,7 +523,7 @@ export default function LocalKeywordPage() {
                       {String(i + 1).padStart(2, "0")}
                     </span>
                     <div>
-                      <h3 className="font-bold text-[14px] mb-1.5" style={{ color: "#333333" }}>{item.label}</h3>
+                      <h3 className="font-bold text-[14px] mb-1.5" style={{ color: "#333333" }}><Phrase>{item.label}</Phrase></h3>
                       <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.content}</p>
                     </div>
                   </div>
@@ -540,7 +541,7 @@ export default function LocalKeywordPage() {
               Implementation Flow
             </p>
             <h2 className="font-black text-[28px] mb-12" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              実装・改善フロー
+              <Phrase>実装・改善フロー</Phrase>
             </h2>
             <div className="max-w-3xl">
               {implementationFlow.map((item, i) => (
@@ -549,7 +550,7 @@ export default function LocalKeywordPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[15px] mb-2" style={{ color: "#333333" }}>{item.step}</h3>
+                    <h3 className="font-bold text-[15px] mb-2" style={{ color: "#333333" }}><Phrase>{item.step}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.desc}</p>
                   </div>
                 </div>
@@ -568,7 +569,7 @@ export default function LocalKeywordPage() {
                   Keyword Design Process
                 </p>
                 <h2 className="font-black text-[26px] mb-6" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-                  キーワード設計手順
+                  <Phrase>キーワード設計手順</Phrase>
                 </h2>
                 <div className="space-y-4">
                   <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
@@ -602,7 +603,7 @@ export default function LocalKeywordPage() {
               KPIs &amp; Metrics
             </p>
             <h2 className="font-black text-[28px] mb-12" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <div className="max-w-3xl">
               {kpis.map((item, i) => (
@@ -611,7 +612,7 @@ export default function LocalKeywordPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[15px] mb-1" style={{ color: "#333333" }}>{item.name}</h3>
+                    <h3 className="font-bold text-[15px] mb-1" style={{ color: "#333333" }}><Phrase>{item.name}</Phrase></h3>
                     <p className="text-[12px] mb-2 font-medium" style={{ color: "var(--v2-accent)" }}>確認場所: {item.where}</p>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.desc}</p>
                   </div>

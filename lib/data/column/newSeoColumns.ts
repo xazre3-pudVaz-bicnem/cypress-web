@@ -54,9 +54,9 @@ export const NEW_SEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスの内容を見る", desc: "サイプレスのSEO支援サービス" },
-      { href: "/column/keyword-research-guide", label: "キーワード調査の完全ガイドを読む", desc: "SEO設計の出発点となるキーワード選定" },
+      { href: "/seo/keyword-research", label: "キーワード調査のやり方", desc: "選び方・道具・優先順位" },
       { href: "/column/search-intent-basics", label: "検索意図の基礎を理解する", desc: "SEOコンテンツ設計の核心" },
-      { href: "/column/seo-internal-link-design", label: "内部リンク設計でSEO評価を高める方法を読む", desc: "内部リンクのSEO活用法" },
+      { href: "/knowledge/internal-linking", label: "内部リンクの設計", desc: "評価が伝わるつなぎ方" },
       { href: "/web-design", label: "SEOに強いホームページ制作を見る", desc: "制作から集客まで" },
       { href: "/contact", label: "SEO対策の無料相談をする", desc: "内部設計の現状診断" },
     ],
@@ -160,7 +160,7 @@ export const NEW_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "title改善からコンテンツSEOまで" },
       { href: "/column/sme-seo-internal-design", label: "中小企業の内部SEO設計コラムを読む", desc: "SEO対策の土台" },
-      { href: "/column/search-console-seo-metrics", label: "Search ConsoleでSEO指標を確認する方法を読む", desc: "改善効果の測定" },
+      { href: "/seo/search-console", label: "サーチコンソールの使い方", desc: "見るところと改善の手順" },
       { href: "/contact", label: "SEO対策の無料相談をする", desc: "title・description改善の診断" },
     ],
   },
@@ -261,7 +261,7 @@ export const NEW_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/meo", label: "MEO対策サービスを見る", desc: "Googleマップ集客との連動" },
       { href: "/area/katsushika", label: "葛飾区のSEO・MEO対策ページを見る", desc: "地域ページの実例" },
-      { href: "/column/meo-homepage-link", label: "MEOとホームページを連動させる方法を読む", desc: "MEOとSEOの相乗効果" },
+      { href: "/column/meo-homepage-integration", label: "MEOとホームページの連携", desc: "両方をつなげて集客する" },
       { href: "/contact", label: "地域SEOの無料相談をする", desc: "ローカルSEO戦略の相談" },
     ],
   },
@@ -456,7 +456,7 @@ export const NEW_SEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "課題診断から改善まで" },
-      { href: "/column/search-console-seo-metrics", label: "Search ConsoleでSEO指標を確認する方法を読む", desc: "効果測定の方法" },
+      { href: "/seo/search-console", label: "サーチコンソールの使い方", desc: "見るところと改善の手順" },
       { href: "/column/content-seo-mass-production-pitfalls", label: "コンテンツSEO失敗パターンを読む", desc: "量産コンテンツの問題" },
       { href: "/contact", label: "SEO診断の無料相談をする", desc: "成果が出ない原因を特定" },
     ],

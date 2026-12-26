@@ -9,6 +9,7 @@ import RelatedPages from "@/components/shared/RelatedPages";
 import { solutionPages } from "@/lib/data/solutionPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "Web集客ソリューション一覧｜MEO×SEO×SNS統合戦略｜株式会社サイプレス",
   description:
@@ -60,7 +61,7 @@ export default function SolutionsPage() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Solutions</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3, marginBottom: "20px" }}>
-              統合Webマーケティング<br />ソリューション
+              <Phrase>統合Webマーケティング</Phrase><br /><Phrase>ソリューション</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "12px" }}>
               MEO・SEO・SNS・Web制作・AIOを単体で実施するより、組み合わせることで相乗効果が生まれます。
@@ -97,7 +98,7 @@ export default function SolutionsPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>All Solutions</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              ソリューション一覧
+              <Phrase>ソリューション一覧</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", gap: "1px", background: "#dde0e4" }}>
               {solutionPages.map((page) => (
@@ -135,7 +136,7 @@ export default function SolutionsPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Synergy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              施策を組み合わせると相乗効果が生まれる理由
+              <Phrase>施策を組み合わせると相乗効果が生まれる理由</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[

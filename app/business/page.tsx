@@ -7,6 +7,7 @@ import { BUSINESSES } from "@/lib/company";
 import { ScrollReveal } from "@/components/ui/ScrollReveal";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "事業内容｜中小企業のWeb集客・AI活用支援｜株式会社サイプレス",
   description:
@@ -140,7 +141,7 @@ export default function BusinessPage() {
               className="font-black text-[#333333] leading-tight tracking-tight mb-5"
               style={{ fontSize: "clamp(28px, 4vw, 52px)" }}
             >
-              事業内容
+              <Phrase>事業内容</Phrase>
             </h1>
             <p className="text-[#374151] text-base leading-relaxed max-w-2xl">
               MEO・SEO・AIO・ホームページ制作・SNS運用・AI活用支援の6事業で、
@@ -195,7 +196,7 @@ export default function BusinessPage() {
                         className="font-black text-[#333333] leading-tight mb-5"
                         style={{ fontSize: "clamp(20px, 2.5vw, 28px)" }}
                       >
-                        {s.title}
+                        <Phrase>{s.title}</Phrase>
                       </h2>
                       <p className="text-[#374151] text-sm leading-relaxed mb-5">
                         {s.description}
@@ -269,7 +270,7 @@ export default function BusinessPage() {
               className="font-black text-[#333333] leading-tight mb-4"
               style={{ fontSize: "clamp(22px, 2.8vw, 32px)" }}
             >
-              そのほかの事業
+              <Phrase>そのほかの事業</Phrase>
             </h2>
             <p className="text-[#374151] text-sm leading-relaxed max-w-2xl mb-10">
               Webマーケティングに加えて、軽貨物配送、住宅用太陽光発電の導入サポート、葛飾区の給湯器交換、畳と和室の工事を、それぞれ専用サイトで運営しています。
@@ -303,7 +304,7 @@ export default function BusinessPage() {
                       className="font-black text-[#333333] leading-tight mt-3 mb-3"
                       style={{ fontSize: "clamp(18px, 2vw, 22px)" }}
                     >
-                      {b.name}
+                      <Phrase>{b.name}</Phrase>
                     </h3>
                     <p className="text-[#374151] text-sm leading-relaxed mb-5">{b.description}</p>
                     <ul className="flex flex-wrap gap-2 mb-6">
@@ -337,7 +338,7 @@ export default function BusinessPage() {
               <h2
                 className="font-bold text-[#333333] text-xl mb-6"
               >
-                総合的な支援体制
+                <Phrase>総合的な支援体制</Phrase>
               </h2>
               <p className="text-[#374151] text-sm leading-relaxed max-w-2xl mb-8">
                 6つのサービスは独立した施策としてではなく、相互に連携することでより大きな効果を発揮します。

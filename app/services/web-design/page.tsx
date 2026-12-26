@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "ホームページ制作サービス｜SEOに強いNext.js制作｜株式会社サイプレス",
   description:
@@ -79,7 +80,7 @@ const faqItems = [
   },
   {
     q: "多言語対応（英語・中国語等）のサイトは制作できますか？",
-    a: "はい、Next.jsのi18n機能を活用した多言語対応サイトの制作が可能です。日英・日中など複数言語での対応実績があります。hreflangタグの設定・言語別SEO設計も含めて対応します。",
+    a: "はい、Next.jsのi18n機能を活用した多言語対応サイトの制作が可能です。日英・日中など複数言語のご相談を承っています。hreflangタグの設定・言語別SEO設計も含めて対応します。",
   },
   {
     q: "ECサイト（オンラインショップ）の制作も対応していますか？",
@@ -178,7 +179,7 @@ export default function ServicesWebDesignPage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Web Design Service</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              Web制作サービス
+              <Phrase>Web制作サービス</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               株式会社サイプレスのWeb制作サービスは、デザインの美しさだけでなく、SEO・パフォーマンス・コンバージョン設計を同時に満たす本番品質のWebサイトを制作します。Next.js・TypeScript・Tailwind CSSを中心とした最新技術スタックに対応しています。
@@ -208,7 +209,7 @@ export default function ServicesWebDesignPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-0">
               {[
@@ -234,7 +235,7 @@ export default function ServicesWebDesignPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Site Types</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              対応サイトタイプ
+              <Phrase>対応サイトタイプ</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {siteTypes.map((item, i) => (
@@ -259,7 +260,7 @@ export default function ServicesWebDesignPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "var(--v2-accent)" }}>Why Your Website Matters</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#ffffff", fontFamily: "var(--font-serif)" }}>
-              優れたWebサイトが集客・採用・信頼を変える理由
+              <Phrase>優れたWebサイトが集客・採用・信頼を変える理由</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-8 max-w-5xl">
               {[
@@ -283,7 +284,7 @@ export default function ServicesWebDesignPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Issues</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -346,7 +347,7 @@ export default function ServicesWebDesignPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の支援ポイント
+              <Phrase>業種別の支援ポイント</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-x-16 gap-y-0 max-w-5xl">
               {[
@@ -397,7 +398,7 @@ export default function ServicesWebDesignPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Production Flow</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              ご支援の流れ
+              <Phrase>ご支援の流れ</Phrase>
             </h2>
             <div className="max-w-4xl">
               {[
@@ -430,7 +431,7 @@ export default function ServicesWebDesignPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -489,7 +490,7 @@ export default function ServicesWebDesignPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Our Approach</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サイプレスのWeb制作の特徴
+              <Phrase>サイプレスのWeb制作の特徴</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-x-16 gap-y-8 max-w-5xl">
               {[

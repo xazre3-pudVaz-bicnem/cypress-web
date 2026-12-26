@@ -6,6 +6,7 @@ import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "コンテンツSEOとは｜検索意図に合ったコンテンツ制作の方法｜株式会社サイプレス",
@@ -153,17 +154,9 @@ const relatedLinks = [
   { href: "/seo/technical-seo", label: "テクニカルSEO", desc: "表示速度・Core Web Vitals" },
   { href: "/aio", label: "AIO対策", desc: "AI検索でのコンテンツ引用" },
   { href: "/knowledge/eeat", label: "E-E-A-T強化", desc: "AI検索・SEOの信頼性向上" },
-  { href: "/knowledge/content-seo", label: "コンテンツSEO基礎", desc: "初心者向けガイド" },
-  { href: "/knowledge/eeat", label: "E-E-A-T強化ガイド", desc: "専門性・権威性の高め方" },
-  { href: "/knowledge/seo-basics", label: "SEOランキング要因", desc: "Googleが評価するコンテンツの要素" },
-  { href: "/knowledge/content-seo", label: "トピッククラスターとは", desc: "コンテンツ設計の基本手法" },
-  { href: "/guide/keyword-research-basics", label: "キーワード調査の基本", desc: "検索意図別のキーワード選定法" },
-  { href: "/guide/content-seo-basics", label: "コンテンツ構成案の作り方", desc: "SEO記事の設計手順" },
-  { href: "/column/seo", label: "SEOコラム", desc: "SEOの最新情報・基礎解説" },
   { href: "/checklist/seo-basics", label: "SEO基本チェックリスト", desc: "コンテンツSEO確認項目" },
   { href: "/faq/seo-basics", label: "SEOよくある質問", desc: "コンテンツSEOの疑問集" },
   { href: "/glossary/e-e-a-t", label: "E-E-A-T用語解説", desc: "経験・専門性・権威性・信頼性の定義" },
-  { href: "/knowledge/keyword-research", label: "検索意図とは", desc: "4分類の詳細解説" },
   { href: "/solutions/seo-content", label: "SEOコンテンツ制作", desc: "記事制作からリライトまで一括支援" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "サイプレスのSEO支援" },
   { href: "/services/web-design", label: "Web制作サービス", desc: "SEO対応サイト制作" },
@@ -187,7 +180,7 @@ export default function ContentSeoPage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280", fontFamily: "var(--font-display)" }}>Content SEO</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              コンテンツSEO
+              <Phrase>コンテンツSEO</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               コンテンツSEOとは、ユーザーの検索意図に合致した質の高いコンテンツを継続的に制作・拡充することで、検索流入を増やす施策です。単に記事を書くのではなく、誰のどんな疑問・課題に答えるかを明確にした上でコンテンツを設計することが重要です。
@@ -209,7 +202,7 @@ export default function ContentSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 className="font-black text-[26px] mb-8" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <ul className="max-w-3xl space-y-0">
               {[
@@ -236,7 +229,7 @@ export default function ContentSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Process</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              コンテンツSEOの進め方
+              <Phrase>コンテンツSEOの進め方</Phrase>
             </h2>
             <div className="max-w-4xl">
               {[
@@ -291,7 +284,7 @@ export default function ContentSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Search Intent</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              検索意図の4分類とコンテンツ設計
+              <Phrase>検索意図の4分類とコンテンツ設計</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               すべてのキーワードには「なぜ検索したか」という意図があります。コンテンツSEOでは、この検索意図を正確に把握し、意図に合ったコンテンツを設計することが成果の分かれ目になります。
@@ -335,7 +328,7 @@ export default function ContentSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>E-E-A-T</p>
             <h2 className="font-black text-[26px] mb-8" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              E-E-A-Tを高めるコンテンツ設計
+              <Phrase>E-E-A-Tを高めるコンテンツ設計</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               Googleは「経験（Experience）・専門性（Expertise）・権威性（Authoritativeness）・信頼性（Trustworthiness）」をコンテンツ品質の評価軸としています。特にAI検索（AIO）で引用されるには、E-E-A-Tが高いコンテンツであることが重要です。
@@ -363,7 +356,7 @@ export default function ContentSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Problems</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               コンテンツSEOに取り組む企業が直面しやすい課題を整理しました。自社の状況と照らし合わせて、優先的に対処すべき問題を特定してください。
@@ -425,7 +418,7 @@ export default function ContentSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別のコンテンツSEO活用ポイント
+              <Phrase>業種別のコンテンツSEO活用ポイント</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               業種によって狙うべきキーワードとコンテンツの形式が大きく異なります。自社の業種に合ったアプローチから着手することで、コンテンツSEOの成果が早まります。
@@ -480,7 +473,7 @@ export default function ContentSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Implementation Flow</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              コンテンツSEO 実装・改善フロー
+              <Phrase>コンテンツSEO 実装・改善フロー</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               コンテンツSEOは戦略→制作→計測→改善のサイクルを継続することで成果が積み上がります。初回実施から継続管理まで、具体的な手順を示します。
@@ -556,7 +549,7 @@ export default function ContentSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標（KPI）
+              <Phrase>成果を見るための指標（KPI）</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               コンテンツSEOの効果を正しく評価するために、以下のKPIをSearch ConsoleとGA4で継続的に計測します。指標を複合的に見ることで、改善施策の方向性を正確に判断できます。
@@ -620,7 +613,7 @@ export default function ContentSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Our Support</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サイプレスのコンテンツSEO支援
+              <Phrase>サイプレスのコンテンツSEO支援</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[

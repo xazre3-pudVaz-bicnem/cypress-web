@@ -9,6 +9,7 @@ import IndustryServiceLinks from "@/components/shared/IndustryServiceLinks";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "水道工事・水漏れ修理のWeb集客とMEO対策｜株式会社サイプレス",
   description: "水道工事・水漏れ修理・排水管詰まり対応業者向けWeb集客支援。Googleマップ上位表示（MEO）・地域SEO・ホームページ制作で緊急依頼の問い合わせを増やします。",
@@ -144,7 +145,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/cases/industry/construction", label: "建設・設備工事の成功事例", desc: "建設・工事業のWeb集客成功事例" },
+  { href: "/cases/water-heater-seo", label: "給湯器・設備工事の制作事例", desc: "サービスごとのページの分け方" },
   { href: "/meo", label: "MEO対策とは", desc: "MEOの基礎知識" },
   { href: "/services/meo", label: "MEO対策サービス詳細", desc: "Googleビジネスプロフィール最適化" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示で集客" },
@@ -155,13 +156,11 @@ const relatedLinks = [
   { href: "/area/katsushika", label: "葛飾区の集客支援", desc: "葛飾区エリアの集客サポート" },
   { href: "/industries/construction", label: "建設業・工務店の集客", desc: "工事系ビジネスの集客参考事例" },
   { href: "/industries/renovation", label: "リフォーム・工務店", desc: "リフォーム集客の支援" },
-  { href: "/knowledge/local-seo-guide", label: "ローカルSEOガイド", desc: "地域密着業種のSEO入門" },
-  { href: "/knowledge/content-seo", label: "コンテンツSEOガイド", desc: "症状別・作業別コンテンツ設計の方法" },
   { href: "/knowledge/eeat", label: "E-E-ATとは", desc: "専門性・信頼性でSEO評価を高める方法" },
   { href: "/industries/plumbing/meo", label: "水道・設備工事業のMEO対策", desc: "緊急依頼をGoogleマップで獲得" },
   { href: "/services/web-design", label: "ホームページ制作サービス", desc: "水道業向けサイト制作" },
   { href: "/web-design/landing-page", label: "緊急対応LP制作", desc: "即電話・即問い合わせに特化したページ" },
-  { href: "/knowledge/review-strategy", label: "口コミ獲得戦略", desc: "口コミを増やす方法" },
+  { href: "/column/review-acquisition-guide", label: "口コミを増やす方法", desc: "お願いする時機とQRコードの使い方" },
   { href: "/industries", label: "業種別Web集客一覧", desc: "全業種の集客支援" },
   { href: "/contact", label: "無料相談", desc: "水道・設備工事業のWeb集客相談" },
 ];
@@ -194,7 +193,7 @@ export default function PlumbingPage() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Plumbing & Emergency Repair</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              水道工事・水漏れ修理のWeb集客
+              <Phrase>水道工事・水漏れ修理のWeb集客</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "640px" }}>
               水漏れ・詰まり・給湯器交換などの緊急依頼はGoogleマップ検索が圧倒的に多く、MEO対策が最も直接的に問い合わせを増やします。「〇〇区 水道修理」「近くの水道業者」での上位表示を実現して、地域の緊急依頼を確実に獲得します。
@@ -214,7 +213,7 @@ export default function PlumbingPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Key Services</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              水道工事・水漏れ修理業者向けサービス
+              <Phrase>水道工事・水漏れ修理業者向けサービス</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", maxWidth: "900px" }}>
               {[
@@ -243,7 +242,7 @@ export default function PlumbingPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Why MEO Wins</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              水道工事・水漏れ修理業にMEO対策が特に効果的な理由
+              <Phrase>水道工事・水漏れ修理業にMEO対策が特に効果的な理由</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -285,7 +284,7 @@ export default function PlumbingPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Common Issues</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              水道工事・水漏れ修理業が抱えるよくある集客課題
+              <Phrase>水道工事・水漏れ修理業が抱えるよくある集客課題</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -311,7 +310,7 @@ export default function PlumbingPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Our Support</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              サイプレスの水道工事・水漏れ修理業向け支援
+              <Phrase>サイプレスの水道工事・水漏れ修理業向け支援</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(240px,100%), 1fr))", gap: "1px", background: "rgba(9,111,200,0.2)" }}>
               {[
@@ -334,7 +333,7 @@ export default function PlumbingPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Implementation Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              集客フロー・実装ステップ
+              <Phrase>集客フロー・実装ステップ</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.9", maxWidth: "640px", marginBottom: "48px" }}>
               初回ヒアリングから継続的な問い合わせ獲得まで、水道工事・水漏れ修理業に特化した実装の流れをご説明します。
@@ -399,7 +398,7 @@ export default function PlumbingPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>KPI Metrics</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>
-              成果を測るKPI
+              <Phrase>成果を測るKPI</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.9", maxWidth: "640px", marginBottom: "48px" }}>
               水道工事・水漏れ修理業のWeb集客では、以下のKPIを定期的に確認することで施策の効果と改善の方向性を把握します。
@@ -454,7 +453,7 @@ export default function PlumbingPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Why Cypress</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "48px" }}>
-              サイプレスに依頼するメリット
+              <Phrase>サイプレスに依頼するメリット</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", gap: "32px" }}>
               {[
@@ -493,7 +492,7 @@ export default function PlumbingPage() {
         <section style={{ background: "#f0f1f2", padding: "48px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Service Area</p>
-            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(18px,2.4vw,26px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}>対応エリア</h2>
+            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(18px,2.4vw,26px)", color: "#333333", fontWeight: 700, marginBottom: "16px" }}><Phrase>対応エリア</Phrase></h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.9", maxWidth: "680px" }}>
               葛飾区・足立区・江戸川区・墨田区・荒川区・台東区をはじめ、東京都内全域および埼玉・千葉・神奈川の一部エリアに対応しています。水道工事・水漏れ修理業者のWeb集客・MEO対策について、まずはお気軽にご相談ください。
             </p>

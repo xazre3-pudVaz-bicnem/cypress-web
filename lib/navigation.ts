@@ -70,7 +70,7 @@ export const PRIMARY_NAV: NavGroup[] = [
       links: [
         { href: "/seo", label: "SEO対策の基礎", en: "SEO" },
         { href: "/meo", label: "MEO対策の基礎", en: "MEO" },
-        { href: "/aio", label: "AIO対策の基礎", en: "AIO" },
+        { href: "/aio", label: "AIの検索（AIO）の基礎", en: "AIO" },
         { href: "/ai", label: "AI活用", en: "AI" },
         { href: "/web-design", label: "Web制作", en: "Web Design" },
         { href: "/sns", label: "SNS運用", en: "Social Media" },

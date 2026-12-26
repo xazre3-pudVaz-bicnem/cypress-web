@@ -9,6 +9,7 @@ import RelatedPages from "@/components/shared/RelatedPages";
 import { CONTACT_EMAIL, CONTACT_HOURS, CONTACT_MAILTO } from "@/lib/contact";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "株式会社サイプレス 会社概要｜Web集客・SEO・MEO・AIO支援",
   description:
@@ -280,7 +281,7 @@ export default function ProfilePage() {
               className="font-black leading-tight tracking-tight mb-8"
               style={{ fontSize: "clamp(28px, 4vw, 52px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              株式会社サイプレス 会社概要
+              <Phrase>株式会社サイプレス 会社概要</Phrase>
             </h1>
             <p className="text-[15px] leading-[1.9] max-w-2xl" style={{ color: "#374151" }}>
               株式会社サイプレスの基本情報一覧です。東京都葛飾区を拠点に、SEO・MEO・AIO対策・ホームページ制作・SNS運用・AI活用支援を通じて、地域中小企業のWeb集客を支援しています。
@@ -309,7 +310,7 @@ export default function ProfilePage() {
               className="font-black leading-tight tracking-tight mb-10"
               style={{ fontSize: "clamp(22px, 2.8vw, 36px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-0">
               {[
@@ -344,7 +345,7 @@ export default function ProfilePage() {
               className="font-black leading-tight tracking-tight mb-12"
               style={{ fontSize: "clamp(24px, 3vw, 40px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              基本情報
+              <Phrase>基本情報</Phrase>
             </h2>
             <div className="max-w-3xl">
               <dl>
@@ -420,7 +421,7 @@ export default function ProfilePage() {
               className="font-black leading-tight tracking-tight mb-4"
               style={{ fontSize: "clamp(24px, 3vw, 40px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              事業内容
+              <Phrase>事業内容</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-14" style={{ color: "#374151" }}>
               サイプレスでは、Web集客に必要な6つの領域を統合的に提供しています。個別のご依頼から複数サービスの組み合わせまで、貴社の課題に合わせて柔軟に対応します。
@@ -477,7 +478,7 @@ export default function ProfilePage() {
               className="font-black leading-tight tracking-tight mb-4"
               style={{ fontSize: "clamp(24px, 3vw, 40px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              対応エリア
+              <Phrase>対応エリア</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-14" style={{ color: "#374151" }}>
               東京都葛飾区を拠点として、首都圏を中心に対応しています。オンライン（Zoom / Google Meet）を活用することで全国のお客様にもご支援可能です。
@@ -542,7 +543,7 @@ export default function ProfilePage() {
               className="font-black leading-tight tracking-tight mb-10"
               style={{ fontSize: "clamp(24px, 3vw, 40px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              所在地・アクセス
+              <Phrase>所在地・アクセス</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-12 max-w-4xl items-start">
               <div>

@@ -5,8 +5,10 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
+import CasePicks from "@/components/cases/CasePicks";
 import RelatedPages from "@/components/shared/RelatedPages";
 import ServiceIndustryLinks from "@/components/shared/ServiceIndustryLinks";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "ホームページ制作とは｜SEO・CVに強いサイト設計の基本｜株式会社サイプレス",
@@ -207,8 +209,7 @@ const relatedLinks = [
   { href: "/area/tokyo", label: "東京のWeb制作", desc: "東京エリアの制作対応" },
   { href: "/area/katsushika", label: "葛飾区のWeb制作", desc: "葛飾区エリアの制作対応" },
   { href: "/company", label: "サイプレスについて", desc: "会社概要・代表者情報" },
-  { href: "/cases/service/web-design", label: "ホームページ制作の成功事例", desc: "業種別の制作成功事例一覧" },
-  { href: "/cases", label: "成功事例一覧", desc: "Web集客の成功事例" },
+  { href: "/cases", label: "制作事例", desc: "自社とお客様のサイトの事例" },
 ];
 
 export default function WebDesignPage() {
@@ -230,7 +231,7 @@ export default function WebDesignPage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280", fontFamily: "var(--font-display)" }}>Web Design</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              Webサイト制作
+              <Phrase>Webサイト制作</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               Webサイト制作は「デザインを作ること」ではなく「ビジネス目標を達成するための手段を設計すること」です。美しいデザイン・検索でのトップ表示・問い合わせへのコンバージョン・保守のしやすさ・高速表示を同時に満たすサイト制作を行います。
@@ -259,7 +260,7 @@ export default function WebDesignPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Site Types</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              目的に合わせたWebサイト制作
+              <Phrase>目的に合わせたWebサイト制作</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-12" style={{ color: "#374151" }}>
               「何のためのサイトか」を明確にすることが、効果的なWebサイト制作の出発点です。
@@ -286,7 +287,7 @@ export default function WebDesignPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Process</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              Webサイト制作の全プロセス
+              <Phrase>Webサイト制作の全プロセス</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-12" style={{ color: "#374151" }}>
               ヒアリングから公開まで、SEO設計・CV設計を含む一貫した制作プロセスで進行します。
@@ -314,7 +315,7 @@ export default function WebDesignPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "var(--v2-accent)", fontFamily: "var(--font-display)" }}>Site Types</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#ffffff", fontFamily: "var(--font-serif)" }}>
-              種類別 制作内容の目安
+              <Phrase>種類別 制作内容の目安</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-12" style={{ color: "rgba(255,255,255,0.7)" }}>
               制作費用はサイト規模・機能・コンテンツ量・デザインの複雑さによって変わります。ご要件をお聞きしたうえで、無料で個別にお見積りします。
@@ -338,7 +339,7 @@ export default function WebDesignPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Our Approach</p>
             <h2 className="font-black text-[26px] mb-12" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サイプレスのWeb制作の5つのこだわり
+              <Phrase>サイプレスのWeb制作の5つのこだわり</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -366,7 +367,7 @@ export default function WebDesignPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別Web制作のポイント
+              <Phrase>業種別Web制作のポイント</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-12" style={{ color: "#374151" }}>
               業種によってWebサイトに求められる機能・コンテンツ・SEO設計が異なります。業種特性を踏まえた設計が成果を左右します。
@@ -387,7 +388,7 @@ export default function WebDesignPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Mistakes</p>
             <h2 className="font-black text-[26px] mb-12" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              Web制作でよくある失敗パターン
+              <Phrase>Web制作でよくある失敗パターン</Phrase>
             </h2>
             <div className="max-w-4xl">
               {failurePatterns.map((item, i) => (
@@ -407,37 +408,12 @@ export default function WebDesignPage() {
         <ServiceIndustryLinks service="web-design" serviceName="ホームページ制作" />
         <FaqSection items={faqItems} heading="Webサイト制作についてよくある質問" bgColor="#FFFFFF" />
 
-        {/* ホームページ制作の成功事例 */}
-        <section style={{ background: "#f0f1f2", padding: "clamp(48px, 7vh, 80px) 0", borderTop: "1px solid #dde0e4" }}>
-          <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Success Cases</p>
-            <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              ホームページ制作の成功事例
-            </h2>
-            <p className="text-[14px] leading-[1.9] max-w-2xl mb-8" style={{ color: "#6B7280" }}>
-              クリニック・建設業・不動産・学習塾・士業など、業種別のホームページ制作成功事例を公開しています。
-            </p>
-            <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
-              {[
-                { label: "ホームページ制作の成功事例一覧", href: "/cases/service/web-design" },
-                { label: "クリニックのホームページ制作事例", href: "/cases/industry/clinic" },
-                { label: "建設・リフォームのホームページ制作事例", href: "/cases/industry/construction" },
-                { label: "不動産会社のホームページ制作事例", href: "/cases/industry/real-estate" },
-                { label: "学習塾のホームページ制作事例", href: "/cases/industry/school" },
-                { label: "士業のホームページ制作事例", href: "/cases/industry/professional" },
-                { label: "軽貨物・物流のホームページ制作事例", href: "/cases/industry/logistics" },
-              ].map((l) => (
-                <Link key={l.href} href={l.href} style={{
-                  fontSize: "13px", color: "#374151", textDecoration: "none",
-                  padding: "8px 16px", border: "1px solid #dde0e4", background: "#FFFFFF",
-                  letterSpacing: "0.02em",
-                }}>
-                  {l.label} →
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
+        <CasePicks
+          heading="ホームページ制作の事例"
+          lead="自社で運営しているサイトは、公開中の画面と数字で見ていただけます。何に困っていて、どう作り直したかを書いています。"
+          slugs={["katsushika-kyuto","solar-shift","cypress-transport"]}
+          bgColor="#ffffff"
+        />
 
         <RelatedPages links={relatedLinks} />
         <PageContactCTA

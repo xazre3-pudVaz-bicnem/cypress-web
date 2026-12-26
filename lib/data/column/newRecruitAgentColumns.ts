@@ -173,8 +173,8 @@ export const NEW_RECRUIT_AGENT_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/agent", label: "販売代理店募集 トップ", desc: "代理店プログラム概要" },
       { href: "/agent/meo", label: "MEO代理店募集", desc: "MEO対策の代理店詳細" },
-      { href: "/column/meo-agent-benefits-how-to-start", label: "MEO対策代理店のメリットと始め方", desc: "MEO代理店の詳細" },
-      { href: "/column/homepage-agent-no-technical-knowledge", label: "ホームページ制作代理店は技術知識不要", desc: "HP制作代理店の解説" },
+      { href: "/column/meo-sales-partner-local-business", label: "MEO対策の販売パートナー", desc: "地域の事業者への提案" },
+      { href: "/column/web-production-sales-agent", label: "ホームページ制作の販売代理店", desc: "商材としての考え方" },
     ],
   },
   {
@@ -262,7 +262,7 @@ export const NEW_RECRUIT_AGENT_COLUMNS: ColumnTopicPage[] = [
       { href: "/agent/web-design", label: "ホームページ制作 代理店募集", desc: "制作代理店の詳細条件" },
       { href: "/agent", label: "販売代理店募集 トップ", desc: "全代理店プログラム" },
       { href: "/column/web-marketing-agent-business-model", label: "Webマーケティング代理店の仕組み", desc: "代理店ビジネス概要" },
-      { href: "/column/meo-agent-benefits-how-to-start", label: "MEO対策代理店のメリットと始め方", desc: "MEO代理店ガイド" },
+      { href: "/column/meo-sales-partner-local-business", label: "MEO対策の販売パートナー", desc: "地域の事業者への提案" },
     ],
   },
   {

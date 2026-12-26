@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "Googleビジネスプロフィール カテゴリ設定｜MEO対策｜株式会社サイプレス",
   description:
@@ -308,7 +309,7 @@ export default function CategorySettingPage() {
               className="text-[40px] md:text-[52px] font-black leading-tight tracking-tight mb-6"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              Googleビジネスプロフィール<br />カテゴリ設定
+              <Phrase>Googleビジネスプロフィール</Phrase><br /><Phrase>カテゴリ設定</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl" style={{ color: "#374151" }}>
               カテゴリ設定はGoogleが検索クエリとビジネスをマッチングさせる際の
@@ -340,7 +341,7 @@ export default function CategorySettingPage() {
               className="font-black text-[28px] mb-10"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-4">
               {[
@@ -375,7 +376,7 @@ export default function CategorySettingPage() {
               className="font-black text-[28px] mb-8"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              カテゴリ設定がMEOに与える影響
+              <Phrase>カテゴリ設定がMEOに与える影響</Phrase>
             </h2>
             <div className="max-w-3xl space-y-5">
               <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
@@ -408,7 +409,7 @@ export default function CategorySettingPage() {
               className="font-black text-[28px] mb-8"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              プライマリカテゴリとセカンダリカテゴリ
+              <Phrase>プライマリカテゴリとセカンダリカテゴリ</Phrase>
             </h2>
             <div className="max-w-3xl space-y-5">
               <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
@@ -436,7 +437,7 @@ export default function CategorySettingPage() {
               className="font-black text-[28px] mb-12"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              カテゴリ選定のポイント
+              <Phrase>カテゴリ選定のポイント</Phrase>
             </h2>
             <div className="max-w-3xl">
               {categoryPoints.map((item) => (
@@ -449,7 +450,7 @@ export default function CategorySettingPage() {
                       className="font-semibold text-[15px] mb-1.5"
                       style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
                     >
-                      {item.title}
+                      <Phrase>{item.title}</Phrase>
                     </h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
@@ -470,7 +471,7 @@ export default function CategorySettingPage() {
               className="font-black text-[28px] mb-12"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div className="max-w-3xl">
               {commonIssues.map((item) => (
@@ -483,7 +484,7 @@ export default function CategorySettingPage() {
                       className="font-semibold text-[15px] mb-1.5"
                       style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
                     >
-                      {item.title}
+                      <Phrase>{item.title}</Phrase>
                     </h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
@@ -504,7 +505,7 @@ export default function CategorySettingPage() {
               className="font-black text-[28px] mb-12"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <div className="max-w-3xl">
               {industryPoints.map((item) => (
@@ -517,7 +518,7 @@ export default function CategorySettingPage() {
                       className="font-semibold text-[15px] mb-1.5"
                       style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
                     >
-                      {item.industry}
+                      <Phrase>{item.industry}</Phrase>
                     </h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.notes}</p>
                   </div>
@@ -538,7 +539,7 @@ export default function CategorySettingPage() {
               className="font-black text-[28px] mb-12"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              実装・改善フロー
+              <Phrase>実装・改善フロー</Phrase>
             </h2>
             <div className="max-w-3xl">
               {implementationFlow.map((item) => (
@@ -551,7 +552,7 @@ export default function CategorySettingPage() {
                       className="font-semibold text-[15px] mb-1.5"
                       style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
                     >
-                      {item.step}
+                      <Phrase>{item.step}</Phrase>
                     </h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.detail}</p>
                   </div>
@@ -572,7 +573,7 @@ export default function CategorySettingPage() {
               className="font-black text-[28px] mb-12"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <div className="max-w-3xl">
               {kpis.map((item) => (
@@ -585,7 +586,7 @@ export default function CategorySettingPage() {
                       className="font-semibold text-[15px] mb-1.5"
                       style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
                     >
-                      {item.kpi}
+                      <Phrase>{item.kpi}</Phrase>
                     </h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.where}</p>
                   </div>
@@ -602,7 +603,7 @@ export default function CategorySettingPage() {
 
         <PageContactCTA
           heading="カテゴリ設定・GBP最適化のご相談はサイプレスへ"
-          body="カテゴリ設定はMEO順位改善の最初の一手です。競合分析を踏まえた最適なカテゴリ選定と、GBP全体の最適化をサイプレスのMEO専門チームがサポートします。"
+          body="カテゴリ設定はMEO順位改善の最初の一手です。競合分析を踏まえた最適なカテゴリ選定と、GBP全体の最適化をサイプレスがお手伝いします。"
         />
       </main>
       <Footer />

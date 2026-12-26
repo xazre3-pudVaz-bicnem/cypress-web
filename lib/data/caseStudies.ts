@@ -1,3 +1,7 @@
+/**
+ * 2026-12-26 まで /cases に載せていた事例のもとのデータ。いまはどこにも表示していない（lib/data/retiredCases.ts の説明を参照）。
+ * 表示しているのは lib/data/ownCases.ts（自社のサイト）と lib/data/cases.ts（お客様のサイト）。
+ */
 export interface CaseStudy {
   slug: string;
   title: string;

@@ -15,6 +15,8 @@ import {
   lastUpdated,
   CATEGORY_NAMES,
 } from "@/lib/blog";
+import { Phrase } from "@/components/ui/Phrase";
+import { currentPath } from "@/lib/data/consolidatedPages";
 
 // ─── Related pages by category ───────────────────────────────────────────────
 
@@ -27,21 +29,19 @@ const RELATED_PAGES: Record<
     { href: "/services/meo", label: "MEO対策サービス", desc: "サイプレスのMEO支援" },
     { href: "/meo/google-business-profile", label: "GBP最適化", desc: "Googleビジネスプロフィール活用" },
     { href: "/meo/review-management", label: "口コミ対策", desc: "口コミ増加・返信管理" },
-    { href: "/knowledge/meo-vs-seo", label: "MEO vs SEO", desc: "違いと使い分け方" },
+    { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらから始めるか" },
   ],
   seo: [
     { href: "/seo", label: "SEO対策とは", desc: "検索エンジン最適化の基礎" },
     { href: "/services/seo", label: "SEO対策サービス", desc: "サイプレスのSEO支援" },
     { href: "/seo/content-seo", label: "コンテンツSEO", desc: "コンテンツで上位表示" },
     { href: "/seo/local-seo", label: "ローカルSEO", desc: "地域ビジネスのSEO対策" },
-    { href: "/knowledge/seo-basics", label: "SEO基礎知識", desc: "初心者向け解説" },
   ],
   aio: [
     { href: "/aio", label: "AIO対策とは", desc: "AI検索最適化の基礎" },
     { href: "/services/aio", label: "AIO対策サービス", desc: "サイプレスのAIO支援" },
     { href: "/aio/chatgpt", label: "ChatGPT対策", desc: "AIに引用される方法" },
     { href: "/aio/faq-optimization", label: "FAQ最適化", desc: "AI引用されやすい構成" },
-    { href: "/knowledge/aio-basics", label: "AIO基礎知識", desc: "AI検索対策の入門" },
     { href: "/knowledge/eeat", label: "E-E-A-T強化", desc: "信頼性・専門性の向上" },
   ],
   "web-design": [
@@ -49,13 +49,11 @@ const RELATED_PAGES: Record<
     { href: "/services/web-design", label: "Web制作サービス", desc: "サイプレスの制作実績" },
     { href: "/web-design/corporate-site", label: "コーポレートサイト", desc: "企業サイト制作" },
     { href: "/web-design/seo-site", label: "SEO対応サイト", desc: "集客できるサイト設計" },
-    { href: "/knowledge/web-design-guide", label: "Web制作ガイド", desc: "制作の流れと要点" },
   ],
   sns: [
     { href: "/sns", label: "SNS運用代行", desc: "SNS運用サービス概要" },
     { href: "/services/sns", label: "SNS運用サービス", desc: "サイプレスのSNS支援" },
     { href: "/sns/instagram", label: "Instagram運用", desc: "Instagram活用法" },
-    { href: "/knowledge/sns-marketing-basics", label: "SNSマーケティング入門", desc: "基礎から実践まで" },
     { href: "/knowledge/instagram-tips", label: "Instagram運用のコツ", desc: "フォロワー獲得法" },
   ],
   ai: [
@@ -302,7 +300,7 @@ export default async function BlogPostPage({
                 maxWidth: "800px",
               }}
             >
-              {post.title}
+              <Phrase>{post.title}</Phrase>
             </h1>
           </div>
         </section>
@@ -317,8 +315,12 @@ export default async function BlogPostPage({
               <div className="blog-content">
                 <ReactMarkdown
                   remarkPlugins={[remarkGfm]}
-                  // ページの h1 は見出し帯の記事タイトルだけにする
-                  components={{ h1: ({ children }) => <h2>{children}</h2> }}
+                  components={{
+                    // ページの h1 は見出し帯の記事タイトルだけにする
+                    h1: ({ children }) => <h2><Phrase>{children}</Phrase></h2>,
+                    // 記事を書いたあとに、ほかのページへまとめたページへのリンクも、転送を通さずにつなぐ
+                    a: ({ href, children }) => <a href={href ? currentPath(href) : undefined}>{children}</a>,
+                  }}
                 >
                   {body}
                 </ReactMarkdown>

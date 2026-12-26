@@ -7,6 +7,7 @@ import { NEWS, getNewsArticle, type NewsArticle } from "@/lib/data/news";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import { withSiteName } from "@/lib/pageTitle";
+import { Phrase } from "@/components/ui/Phrase";
 export async function generateStaticParams() {
   return NEWS.map((n) => ({ slug: n.slug }));
 }
@@ -103,7 +104,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
               className="font-black text-[#333333] leading-tight"
               style={{ fontSize: "clamp(20px, 3vw, 34px)" }}
             >
-              {article.title}
+              <Phrase>{article.title}</Phrase>
             </h1>
           </div>
         </section>
@@ -154,7 +155,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
                 className="font-bold text-[#333333] text-lg mb-8 pb-6"
                 style={{ borderBottom: "1px solid #dde0e4" }}
               >
-                関連ニュース
+                <Phrase>関連ニュース</Phrase>
               </h2>
               <div style={{ borderTop: "1px solid #dde0e4" }}>
                 {related.map((rel) => (

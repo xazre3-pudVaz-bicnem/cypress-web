@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "SNS運用代行サービス｜Instagram・LINEで集客｜株式会社サイプレス",
   description:
@@ -124,10 +125,7 @@ const relatedLinks = [
   { href: "/industries", label: "フィットネス・スポーツのSNS活用", desc: "トレーニング動画・会員の声" },
   { href: "/knowledge/instagram-tips", label: "Instagram運用ガイド", desc: "フォロワー増加と集客の方法" },
   { href: "/knowledge/line-official", label: "LINE公式アカウント活用", desc: "既存顧客へのリテンション施策" },
-  { href: "/knowledge/sns-marketing-basics", label: "TikTokビジネス活用ガイド", desc: "短尺動画で認知拡大" },
-  { href: "/knowledge/sns-marketing-basics", label: "Meta広告（Instagram・Facebook広告）", desc: "SNS広告の基礎と運用" },
   { href: "/checklist/sns-monthly", label: "SNS運用チェックリスト", desc: "運用改善の確認項目" },
-  { href: "/column/sns", label: "SNSコラム", desc: "SNSマーケティングの最新情報" },
   { href: "/area/tokyo", label: "東京のSNS運用支援", desc: "東京エリアの対応" },
   { href: "/area/katsushika", label: "葛飾区のSNS支援", desc: "地元密着の対応" },
   { href: "/company", label: "サイプレスについて", desc: "会社概要・代表者情報" },
@@ -171,7 +169,7 @@ export default function ServicesSnsPage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>SNS Marketing Service</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              SNS運用サービス
+              <Phrase>SNS運用サービス</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               株式会社サイプレスのSNS運用サービスは、Instagram・X（Twitter）・LINE・TikTokの運用代行・コンテンツ制作・広告支援を通じて、集客とブランディングを強化します。
@@ -201,7 +199,7 @@ export default function ServicesSnsPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-4">
               {[
@@ -226,7 +224,7 @@ export default function ServicesSnsPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Service Details</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              SNS運用サービスの内容
+              <Phrase>SNS運用サービスの内容</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -255,7 +253,7 @@ export default function ServicesSnsPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "var(--v2-accent)" }}>Why SNS Matters</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#FFFFFF", fontFamily: "var(--font-serif)" }}>
-              SNS集客が重要な理由｜今の検索行動の変化
+              <Phrase>SNS集客が重要な理由｜今の検索行動の変化</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
               {[
@@ -278,7 +276,7 @@ export default function ServicesSnsPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Challenges</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -311,7 +309,7 @@ export default function ServicesSnsPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Platform Guide</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              プラットフォーム別 活用ガイド
+              <Phrase>プラットフォーム別 活用ガイド</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -341,7 +339,7 @@ export default function ServicesSnsPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Industry Focus</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の支援ポイント
+              <Phrase>業種別の支援ポイント</Phrase>
             </h2>
             <div className="grid gap-5" style={{ gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))" }}>
               {[
@@ -368,7 +366,7 @@ export default function ServicesSnsPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Our Process</p>
             <h2 className="font-black text-[26px] mb-12" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              ご支援の流れ
+              <Phrase>ご支援の流れ</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -401,7 +399,7 @@ export default function ServicesSnsPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Mistakes</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              SNS運用で避けるべき5つの失敗
+              <Phrase>SNS運用で避けるべき5つの失敗</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -431,7 +429,7 @@ export default function ServicesSnsPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPI Metrics</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[

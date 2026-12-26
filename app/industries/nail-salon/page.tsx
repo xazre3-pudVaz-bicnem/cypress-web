@@ -9,6 +9,7 @@ import IndustryServiceLinks from "@/components/shared/IndustryServiceLinks";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "ネイルサロンのWeb集客｜MEO・SNS運用｜株式会社サイプレス",
   description: "ネイルサロン向けWeb集客支援。Googleマップ上位表示（MEO）・Instagram運用・ホームページ制作で新規顧客来店と定期予約を増やします。東京都内・全国対応。",
@@ -132,7 +133,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/cases/industry/beauty-salon", label: "美容室・サロンの成功事例", desc: "サロンのWeb集客成功事例" },
+  { href: "/cases/relaxation-salon-meo", label: "サロンの支援事例", desc: "開業の時期に整えた地図・検索・SNS" },
   { href: "/industries/nail-salon/meo", label: "ネイルサロンのMEO対策", desc: "Googleマップ上位表示で来店増加" },
   { href: "/industries/nail-salon/sns", label: "ネイルサロンのSNS運用", desc: "Instagram運用でファンを増やす" },
   { href: "/meo", label: "MEO対策とは", desc: "MEOの基礎知識" },
@@ -145,13 +146,11 @@ const relatedLinks = [
   { href: "/area/katsushika", label: "葛飾区の集客支援", desc: "葛飾区エリアの対応" },
   { href: "/industries/hair-salon", label: "ヘアサロン向けサービス", desc: "美容院・ヘアサロンの集客" },
   { href: "/industries/beauty", label: "美容業向けサービス", desc: "エステ・脱毛サロンの集客" },
-  { href: "/knowledge/review-strategy", label: "口コミ獲得戦略", desc: "口コミを増やす方法" },
-  { href: "/knowledge/sns-marketing-basics", label: "SNSマーケティング基礎", desc: "SNS集客の基礎知識" },
+  { href: "/column/review-acquisition-guide", label: "口コミを増やす方法", desc: "お願いする時機とQRコードの使い方" },
+  { href: "/sns", label: "SNS集客の始め方", desc: "媒体の選び方と続け方" },
   { href: "/knowledge/instagram-tips", label: "Instagram活用のコツ", desc: "フォロワーを増やす投稿術" },
-  { href: "/knowledge/local-seo-guide", label: "ローカルSEOガイド", desc: "地域密着型集客の考え方" },
   { href: "/services/web-design", label: "ホームページ制作サービス", desc: "ネイルサロン向けサイト制作" },
-  { href: "/sns", label: "LINE公式アカウント活用", desc: "リピーター育成・予約リマインド" },
-  { href: "/knowledge/google-business-profile-setup", label: "Googleビジネスプロフィール活用", desc: "GBP設定・運用ガイド" },
+  { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの最適化", desc: "登録・カテゴリ・写真・投稿の整え方" },
   { href: "/sns/hashtag", label: "ハッシュタグ戦略", desc: "地域・業種ハッシュタグの使い方" },
   { href: "/meo/beauty-salon-meo", label: "美容サロンのMEO対策", desc: "サロン業界のGBP最適化" },
   { href: "/industries", label: "業種別Web集客一覧", desc: "全業種の集客支援" },
@@ -186,7 +185,7 @@ export default function NailSalonPage() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Nail Salon</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              ネイルサロンのWeb集客
+              <Phrase>ネイルサロンのWeb集客</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "640px" }}>
               ネイルサロンの集客はビジュアル重視のInstagramとGoogleマップ（MEO）の組み合わせが最も効果的です。「〇〇駅 ネイルサロン」の検索からの来店と、Instagramのデザイン投稿からのファン獲得の両方を同時に強化します。
@@ -206,7 +205,7 @@ export default function NailSalonPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Key Services</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              ネイルサロン向けサービス
+              <Phrase>ネイルサロン向けサービス</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", maxWidth: "900px" }}>
               {[
@@ -235,7 +234,7 @@ export default function NailSalonPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Strategy Points</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              ネイルサロン集客の4つの柱
+              <Phrase>ネイルサロン集客の4つの柱</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -277,7 +276,7 @@ export default function NailSalonPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Common Issues</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              ネイルサロンが抱えるよくある集客課題
+              <Phrase>ネイルサロンが抱えるよくある集客課題</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -303,7 +302,7 @@ export default function NailSalonPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Our Support</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              サイプレスのネイルサロン向け支援
+              <Phrase>サイプレスのネイルサロン向け支援</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(240px,100%), 1fr))", gap: "1px", background: "rgba(9,111,200,0.2)" }}>
               {[
@@ -326,7 +325,7 @@ export default function NailSalonPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Implementation Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              集客フロー・実装ステップ
+              <Phrase>集客フロー・実装ステップ</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.9", marginBottom: "40px", maxWidth: "640px" }}>
               ネイルサロンのWeb集客は「土台整備 → 露出拡大 → 顧客関係構築」の3フェーズで進めます。各ステップを順番に積み上げることで、持続的な集客の仕組みが完成します。
@@ -391,7 +390,7 @@ export default function NailSalonPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>KPI Metrics</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              成果を測るKPI
+              <Phrase>成果を測るKPI</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.9", marginBottom: "40px", maxWidth: "640px" }}>
               ネイルサロンのWeb集客では、施策ごとに異なる指標を追うことが重要です。以下のKPIを定期的に確認することで、改善ポイントを明確にし、投資対効果を可視化します。
@@ -444,7 +443,7 @@ export default function NailSalonPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Why Cypress</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              サイプレスに依頼するメリット
+              <Phrase>サイプレスに依頼するメリット</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", gap: "24px" }}>
               {[
@@ -484,7 +483,7 @@ export default function NailSalonPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Menu & Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              支援メニューと相談の流れ
+              <Phrase>支援メニューと相談の流れ</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.9", marginBottom: "40px", maxWidth: "640px" }}>
               サイプレスのネイルサロン向け支援は、現状の集客課題・予算・優先順位に合わせてプランをカスタマイズしています。まずは無料相談で現状をお聞かせください。

@@ -45,7 +45,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/meo", label: "MEO対策サービスを見る", desc: "飲食店のMEO対策" },
       { href: "/column/meo-not-improving-reasons", label: "MEOが改善しない理由を読む", desc: "MEO対策の改善ポイント" },
-      { href: "/column/review-reply-meo-importance", label: "口コミ返信の重要性を読む", desc: "口コミ対策の実践" },
+      { href: "/meo/review-management", label: "口コミの返信と管理", desc: "返信文の書き方と低評価への対応" },
       { href: "/contact", label: "飲食店のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -88,8 +88,8 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策サービスを見る", desc: "美容室のMEO対策支援" },
-      { href: "/column/beauty-salon-meo-photo-review", label: "美容院MEO写真・口コミを読む", desc: "MEO写真戦略の実践" },
-      { href: "/column/instagram-local-business-strategy", label: "Instagram地域ビジネス戦略を読む", desc: "Instagram集客の実践" },
+      { href: "/meo/beauty-salon-meo", label: "美容室のMEO対策", desc: "写真・口コミ・予約の整え方" },
+      { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
       { href: "/contact", label: "美容室のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -132,8 +132,8 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策サービスを見る", desc: "整骨院のMEO対策" },
-      { href: "/column/osteopathic-meo-search-intent", label: "整骨院MEO検索意図を読む", desc: "整骨院特有の検索ニーズ" },
-      { href: "/column/local-seo-what-is-it", label: "地域SEO基礎を読む", desc: "地域ビジネスのSEO基礎" },
+      { href: "/industries/osteopathic", label: "整体院・整骨院の集客", desc: "マップ・ホームページ・口コミ" },
+      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
       { href: "/contact", label: "整骨院のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -221,7 +221,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/meo", label: "MEO対策サービスを見る", desc: "クリニックのMEO対策" },
       { href: "/aio", label: "AIO対策サービスを見る", desc: "医療機関のAI検索対策" },
-      { href: "/column/ai-overview-faq-design", label: "AI OverviewのFAQ設計を読む", desc: "FAQ設計の実践" },
+      { href: "/aio/faq-optimization", label: "AIに引用されるFAQ", desc: "質問の選び方と答えの書き方" },
       { href: "/contact", label: "クリニックのWeb集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -353,7 +353,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "法律事務所のコンテンツSEO" },
       { href: "/aio", label: "AIO対策サービスを見る", desc: "専門家のAI検索対策" },
-      { href: "/column/ai-correct-company-name-recognition", label: "AI検索での正確な情報認識を読む", desc: "AI検索での事務所情報管理" },
+      { href: "/aio/entity-optimization", label: "会社情報のそろえ方", desc: "AIと検索に正しく紹介されるために" },
       { href: "/contact", label: "法律事務所のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -484,8 +484,8 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策サービスを見る", desc: "小売店のMEO対策" },
-      { href: "/column/instagram-local-business-strategy", label: "Instagram地域ビジネス戦略を読む", desc: "Instagram集客の実践" },
-      { href: "/column/local-seo-what-is-it", label: "地域SEO基礎を読む", desc: "地域ビジネスのSEO基礎" },
+      { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
+      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
       { href: "/contact", label: "小売店のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -616,7 +616,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策サービスを見る", desc: "子育て施設のMEO対策" },
-      { href: "/column/local-seo-what-is-it", label: "地域SEO基礎を読む", desc: "地域ビジネスのSEO基礎" },
+      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
       { href: "/column/sns-strategy-for-sme", label: "中小企業SNS戦略を読む", desc: "SNS運用の実践" },
       { href: "/contact", label: "保育施設のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
@@ -660,7 +660,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策サービスを見る", desc: "フィットネスジムのMEO対策" },
-      { href: "/column/instagram-local-business-strategy", label: "Instagram地域ビジネス戦略を読む", desc: "Instagram集客の実践" },
+      { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
       { href: "/column/conversion-homepage-design", label: "CV改善のHP設計を読む", desc: "無料体験申込CVRの改善" },
       { href: "/contact", label: "フィットネスジムのWeb集客を相談する", desc: "無料相談はこちら" },
     ],
@@ -705,7 +705,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services/meo", label: "MEO対策サービスを見る", desc: "スクールのMEO対策" },
       { href: "/services/seo", label: "SEO対策サービスを見る", desc: "コンテンツSEO戦略" },
-      { href: "/column/instagram-local-business-strategy", label: "Instagram地域ビジネス戦略を読む", desc: "SNS集客の実践" },
+      { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
       { href: "/contact", label: "スクール集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -749,7 +749,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services/meo", label: "MEO対策サービスを見る", desc: "ペットサロンのMEO対策" },
       { href: "/services/sns", label: "SNS運用サービスを見る", desc: "Instagram運用代行" },
-      { href: "/column/instagram-local-business-strategy", label: "Instagram地域ビジネス戦略を読む", desc: "Instagram活用の実践" },
+      { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
       { href: "/contact", label: "ペットサロン集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -881,7 +881,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services/seo", label: "SEO対策サービスを見る", desc: "コンテンツSEO戦略" },
       { href: "/services/aio", label: "AIO対策サービスを見る", desc: "AI検索最適化" },
-      { href: "/column/content-strategy-faq-aio", label: "FAQ強化によるAIO戦略", desc: "AI検索への対応方法" },
+      { href: "/aio/faq-optimization", label: "よくある質問ページの作り方", desc: "質問の集め方と答え方" },
       { href: "/contact", label: "IT企業のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
   },

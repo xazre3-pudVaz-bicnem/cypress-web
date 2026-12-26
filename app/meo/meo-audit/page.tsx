@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "MEO診断・監査サービス｜Googleマップ対策の現状診断｜株式会社サイプレス",
   description: "GBP全項目・競合状況・順位・口コミを体系的に診断するMEO監査。Googleマップ集客の課題を特定し、優先度の高い改善アクションをご提案します。",
@@ -153,7 +154,7 @@ export default function Page() {
               MEO Audit
             </p>
             <h1 className="font-black text-[40px] md:text-[52px] leading-tight tracking-tight mb-6" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              MEO診断・監査
+              <Phrase>MEO診断・監査</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl" style={{ color: "#374151" }}>
               MEO対策を始める前に、現状のGoogleビジネスプロフィール・競合状況・検索順位を体系的に診断します。
@@ -184,7 +185,7 @@ export default function Page() {
               What You Will Learn
             </p>
             <h2 className="font-black text-[28px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-4">
               {[
@@ -211,7 +212,7 @@ export default function Page() {
               Without Audit
             </p>
             <h2 className="font-black text-[28px] mb-10" style={{ color: "#FFFFFF", fontFamily: "var(--font-serif)" }}>
-              MEO診断なしで施策を打つと起きる4つのムダ
+              <Phrase>MEO診断なしで施策を打つと起きる4つのムダ</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-6 max-w-4xl">
               {[
@@ -236,7 +237,7 @@ export default function Page() {
               Audit Items
             </p>
             <h2 className="font-black text-[28px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              MEO診断の対象項目
+              <Phrase>MEO診断の対象項目</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               サイプレスのMEO監査では、以下の項目を体系的にチェックします。
@@ -257,7 +258,7 @@ export default function Page() {
                 <div key={item.n} className="flex gap-6 py-6" style={{ borderTop: "1px solid #dde0e4" }}>
                   <span className="text-[12px] font-mono shrink-0 mt-1" style={{ color: "#9CA3AF" }}>{item.n}</span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.t}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.t}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.b}</p>
                   </div>
                 </div>
@@ -274,7 +275,7 @@ export default function Page() {
               Common Problems
             </p>
             <h2 className="font-black text-[28px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               MEO監査を行う前のビジネスに共通して見られる課題パターンです。
@@ -328,7 +329,7 @@ export default function Page() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.title}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.title}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
                 </div>
@@ -345,7 +346,7 @@ export default function Page() {
               By Industry
             </p>
             <h2 className="font-black text-[28px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               MEO監査は業種によって重点的に確認する項目が異なります。
@@ -391,7 +392,7 @@ export default function Page() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.industry}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.industry}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.point}</p>
                   </div>
                 </div>
@@ -408,7 +409,7 @@ export default function Page() {
               Audit Flow
             </p>
             <h2 className="font-black text-[28px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              実装・改善フロー
+              <Phrase>実装・改善フロー</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               MEO監査から改善ロードマップ作成までの10ステップです。
@@ -462,7 +463,7 @@ export default function Page() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.step}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.step}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.detail}</p>
                   </div>
                 </div>
@@ -479,7 +480,7 @@ export default function Page() {
               KPI Metrics
             </p>
             <h2 className="font-black text-[28px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               MEO監査の効果を定量的に評価するために、診断時点と改善後の比較に使うKPIを整理しました。
@@ -521,7 +522,7 @@ export default function Page() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}>{item.kpi}</h3>
+                    <h3 className="font-bold text-[16px] mb-2" style={{ color: "#333333" }}><Phrase>{item.kpi}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.detail}</p>
                   </div>
                 </div>
@@ -540,7 +541,7 @@ export default function Page() {
                   Why It Matters
                 </p>
                 <h2 className="font-black text-[26px] mb-6" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-                  診断から始めることが重要な理由
+                  <Phrase>診断から始めることが重要な理由</Phrase>
                 </h2>
                 <div className="space-y-4">
                   {[

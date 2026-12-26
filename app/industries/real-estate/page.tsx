@@ -7,6 +7,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
 import IndustryServiceLinks from "@/components/shared/IndustryServiceLinks";
 import RelatedPages from "@/components/shared/RelatedPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "不動産会社のSEO・MEO対策｜自社サイト集客｜株式会社サイプレス",
@@ -103,7 +104,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/cases/industry/real-estate", label: "不動産会社の成功事例", desc: "不動産業のWeb集客成功事例" },
+  { href: "/cases", label: "支援事例", desc: "自社とお客様のサイトの事例" },
   { href: "/seo", label: "SEO対策とは", desc: "SEOの基礎知識と手法" },
   { href: "/meo", label: "MEO対策とは", desc: "Googleマップ上位表示の基礎知識" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示で問い合わせ獲得" },
@@ -115,14 +116,12 @@ const relatedLinks = [
   { href: "/area/katsushika", label: "葛飾区の集客支援", desc: "葛飾区エリア対応" },
   { href: "/industries/professional-service", label: "士業・専門サービスの集客", desc: "士業・専門職のWebマーケティング" },
   { href: "/industries/renovation", label: "リフォーム・リノベーションの集客", desc: "住宅リフォーム業のWeb集客" },
-  { href: "/knowledge/local-seo-guide", label: "ローカルSEO完全ガイド", desc: "地域SEOの考え方と実践手順" },
-  { href: "/knowledge/content-seo", label: "コンテンツSEOの基礎", desc: "ブログ・コラムで集客する方法" },
   { href: "/web-design", label: "ホームページ制作", desc: "不動産会社向けサイト制作" },
   { href: "/industries/construction", label: "建設・リフォームの集客", desc: "建設業のWebマーケティング" },
   { href: "/industries", label: "業種別Web集客一覧", desc: "全業種の集客支援" },
   { href: "/sns/instagram", label: "Instagram運用代行", desc: "物件・地域情報のSNS発信" },
   { href: "/services/web-design", label: "ホームページ制作サービス", desc: "不動産会社向けサイト制作の詳細" },
-  { href: "/knowledge/google-business-profile-setup", label: "GBP最適化ガイド", desc: "Googleビジネスプロフィールの設定と運用" },
+  { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの最適化", desc: "登録・カテゴリ・写真・投稿の整え方" },
   { href: "/industries/real-estate", label: "不動産会社のMEO対策", desc: "不動産特化のGoogleマップ対策" },
 ];
 
@@ -171,7 +170,7 @@ export default function RealEstateIndustryPage() {
               Real Estate Marketing
             </p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(32px,5vw,56px)", color: "#333333", fontWeight: 900, lineHeight: 1.2, marginBottom: "24px" }}>
-              不動産会社のSEO・MEO・<br />ホームページ集客
+              <Phrase>不動産会社のSEO・MEO・</Phrase><br /><Phrase>ホームページ集客</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "16px" }}>
               不動産会社のWeb集客は、SUUMO・HOME&apos;Sなどポータルサイトへの依存から脱却し、自社サイトとGoogleマップを軸にした独自集客体制を構築することが長期的な事業成長の鍵です。地域名×物件種別の地域SEOとMEOを組み合わせることで、ポータルサイトに頼らない問い合わせ獲得が実現します。
@@ -183,7 +182,7 @@ export default function RealEstateIndustryPage() {
               賃貸仲介・売買仲介・不動産管理・土地活用相談など、不動産業全般のWeb集客に対応しています。地域密着型の小規模不動産会社から複数店舗を持つ中規模業者まで、規模に応じた集客設計をご提案します。
             </p>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "32px" }}>
-              葛飾区・亀有・金町・柴又・綾瀬・青砥エリアなど東京東部の地域密着型不動産会社への対応実績があります。地域の競合状況・検索需要・住民の特性を踏まえた集客戦略で、地域に根ざした不動産会社の強みを最大化します。
+              葛飾区・亀有・金町・柴又・綾瀬・青砥エリアなど東京東部の地域密着型の不動産会社のご相談を承っています。地域の競合状況・検索需要・住民の特性を踏まえた集客戦略で、地域に根ざした不動産会社の強みを最大化します。
             </p>
             <Link href="/contact" style={{ display: "inline-block", background: "#293540", color: "#FFFFFF", padding: "14px 32px", fontSize: "14px", fontFamily: "var(--font-display)", letterSpacing: "0.1em", textDecoration: "none" }}>
               無料相談はこちら
@@ -209,7 +208,7 @@ export default function RealEstateIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Challenges</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "40px" }}>
-              不動産会社が抱える集客課題
+              <Phrase>不動産会社が抱える集客課題</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -236,7 +235,7 @@ export default function RealEstateIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>SEO Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              不動産会社のSEO・MEO戦略
+              <Phrase>不動産会社のSEO・MEO戦略</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -257,7 +256,7 @@ export default function RealEstateIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>MEO Tips</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              不動産会社のGoogleマップ活用術（MEO）
+              <Phrase>不動産会社のGoogleマップ活用術（MEO）</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -278,7 +277,7 @@ export default function RealEstateIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Content Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              不動産会社のSNS・コンテンツ戦略
+              <Phrase>不動産会社のSNS・コンテンツ戦略</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -299,7 +298,7 @@ export default function RealEstateIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Web Design</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              不動産会社の選ばれるWebサイトの作り方
+              <Phrase>不動産会社の選ばれるWebサイトの作り方</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -320,7 +319,7 @@ export default function RealEstateIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Implementation Steps</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "12px" }}>
-              集客フロー・実装ステップ
+              <Phrase>集客フロー・実装ステップ</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               不動産会社のWeb集客は、Googleビジネスプロフィールの整備を起点に、地域SEO・物件ページSEO・コンテンツ強化・SNSと段階的に構築します。各ステップを順に実施することで、ポータルサイトに依存しない集客の仕組みが完成します。
@@ -353,7 +352,7 @@ export default function RealEstateIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>KPI</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "12px" }}>
-              成果を測るKPI
+              <Phrase>成果を測るKPI</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               不動産会社のWeb集客の効果を正しく把握するために、以下のKPIを定期的に計測します。数値の変化を追うことで、どの施策が成果につながっているかを可視化し、費用対効果の高い施策に集中できます。
@@ -384,7 +383,7 @@ export default function RealEstateIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Why Cypress</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#FFFFFF", fontWeight: 800, marginBottom: "40px" }}>
-              サイプレスに依頼するメリット
+              <Phrase>サイプレスに依頼するメリット</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", maxWidth: "900px" }}>
               {[
@@ -407,7 +406,7 @@ export default function RealEstateIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>What We Do</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "40px" }}>
-              不動産会社向けにサイプレスができること
+              <Phrase>不動産会社向けにサイプレスができること</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", maxWidth: "900px" }}>
               {[
@@ -430,7 +429,7 @@ export default function RealEstateIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Common Mistakes</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "12px" }}>
-              不動産会社のWebマーケティングでよくある失敗と改善策
+              <Phrase>不動産会社のWebマーケティングでよくある失敗と改善策</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               不動産会社のWeb集客でありがちな失敗パターンと、その具体的な改善策をまとめました。これらを事前に把握することで、無駄なコストと時間を省いた効率的な集客が実現できます。
@@ -459,7 +458,7 @@ export default function RealEstateIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Conversion Design</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              不動産会社のコンバージョン設計
+              <Phrase>不動産会社のコンバージョン設計</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -480,7 +479,7 @@ export default function RealEstateIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>By Business Type</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "12px" }}>
-              業態別・物件種別のWeb集客アドバイス
+              <Phrase>業態別・物件種別のWeb集客アドバイス</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               不動産会社の事業モデル・取扱物件によって、Webマーケティングの優先施策は異なります。自社の業態に合った施策から実施することで、費用対効果の高い集客が実現します。
@@ -509,7 +508,7 @@ export default function RealEstateIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>E-E-A-T / AIO</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              不動産会社のE-E-A-T強化とAI検索対策
+              <Phrase>不動産会社のE-E-A-T強化とAI検索対策</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -530,13 +529,13 @@ export default function RealEstateIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Service Area</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(18px,2.5vw,26px)", color: "#333333", fontWeight: 800, marginBottom: "16px" }}>
-              対応エリア
+              <Phrase>対応エリア</Phrase>
             </h2>
             <p style={{ fontSize: "14px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "12px" }}>
               葛飾区・江戸川区・墨田区・荒川区・足立区・北区など東京東部エリアを中心に、東京都全域・近隣県にも対応しています。地域の競合状況・検索需要の特性を踏まえたローカルSEO・MEO戦略をご提案します。オンライン相談にも対応しているため、全国どこからでもご相談いただけます。
             </p>
             <p style={{ fontSize: "14px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "12px" }}>
-              葛飾区内では亀有・金町・柴又・新小岩・青砥・高砂・綾瀬・水元・奥戸エリアの不動産会社への対応実績があります。地域名を含むキーワードでのSEO・MEO設計をご支援します。
+              葛飾区内では亀有・金町・柴又・新小岩・青砥・高砂・綾瀬・水元・奥戸エリアの不動産会社のご相談を承っています。地域名を含むキーワードでのSEO・MEO設計をご支援します。
             </p>
             <p style={{ fontSize: "14px", lineHeight: "1.9", color: "#374151", maxWidth: "640px" }}>
               ご相談はすべてオンラインで完結します。初回ご相談は無料です。お気軽にお問い合わせください。

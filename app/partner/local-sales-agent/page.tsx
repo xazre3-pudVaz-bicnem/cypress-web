@@ -4,6 +4,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "Web集客サービスの販売代理店・取次店募集｜株式会社サイプレス",
@@ -65,7 +66,7 @@ const faqItems = [
   },
   {
     q: "活動地域に制限はありますか？",
-    a: "全国対応可能です。サイプレスはオンライン対応のため、地域を問わず紹介いただけます。葛飾区・東京都内は特に対応実績が豊富です。",
+    a: "全国対応可能です。サイプレスはオンライン対応のため、地域を問わず紹介いただけます。葛飾区・東京都内は、訪問での打ち合わせにも対応しています。",
   },
   {
     q: "紹介先が成約しなかった場合はどうなりますか？",
@@ -149,7 +150,7 @@ export default function Page() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px", textTransform: "uppercase" }}>Sales Partner</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(26px,4vw,44px)", color: "#FFFFFF", fontWeight: 700, lineHeight: 1.3, marginBottom: "24px" }}>
-              Web集客サービスの<br />販売代理店・取次店募集
+              <Phrase>Web集客サービスの</Phrase><br /><Phrase>販売代理店・取次店募集</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#9CA3AF", maxWidth: "640px", marginBottom: "16px" }}>
               株式会社サイプレスでは、ホームページ制作、SEO対策、MEO対策、AIO対策などのWeb集客サービスを地域の事業者へ紹介できる販売代理店・取次店を募集しています。
@@ -172,7 +173,7 @@ export default function Page() {
         <section style={{ background: "#f0f1f2", padding: "96px 0" }}>
           <div style={S.container}>
             <p style={S.label}>Products</p>
-            <h2 style={S.h2}>紹介できるサービス</h2>
+            <h2 style={S.h2}><Phrase>紹介できるサービス</Phrase></h2>
             <p style={S.body}>中小企業・店舗向けに設計された、提案しやすいWeb集客サービスが揃っています。</p>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", gap: "20px", maxWidth: "900px" }}>
               {[
@@ -196,7 +197,7 @@ export default function Page() {
         <section style={{ background: "#ffffff", padding: "96px 0" }}>
           <div style={S.container}>
             <p style={S.label}>For Whom</p>
-            <h2 style={S.h2}>向いている方</h2>
+            <h2 style={S.h2}><Phrase>向いている方</Phrase></h2>
             <p style={S.body}>特定の資格・業種は問いません。地域事業者とのつながりや営業経験を持つ方が活動しやすい制度です。</p>
             <div style={{ maxWidth: "800px" }}>
               {[
@@ -223,7 +224,7 @@ export default function Page() {
         <section style={{ background: "#f0f1f2", padding: "96px 0" }}>
           <div style={S.container}>
             <p style={S.label}>Program Types</p>
-            <h2 style={S.h2}>販売代理店と取次店（紹介パートナー）の違い</h2>
+            <h2 style={S.h2}><Phrase>販売代理店と取次店（紹介パートナー）の違い</Phrase></h2>
             <p style={S.body}>関与の深さに応じて、取次店・販売代理店の2種類の関わり方を選択できます。</p>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(280px,100%), 1fr))", gap: "24px", maxWidth: "860px" }}>
               {[
@@ -258,14 +259,14 @@ export default function Page() {
         <section style={{ background: "#ffffff", padding: "96px 0" }}>
           <div style={S.container}>
             <p style={S.label}>Strengths</p>
-            <h2 style={S.h2}>商材の強み</h2>
+            <h2 style={S.h2}><Phrase>商材の強み</Phrase></h2>
             <div style={{ maxWidth: "800px" }}>
               {[
                 { n: "01", t: "制作から運用まで一貫対応できる", b: "ホームページ制作・SEO・MEO・SNS運用まで、ワンストップで提供できるため、顧客の「全部まとめてお願いしたい」というニーズに応えやすいです。" },
                 { n: "02", t: "中小企業・店舗向けに提案しやすい", b: "飲食・美容・整体・士業・建設など、地域密着型の事業者に向けた商材が豊富です。「Googleで上位に出たい」「ホームページから問い合わせを増やしたい」という課題に直接対応できます。" },
                 { n: "03", t: "高単価商材がある", b: "ホームページ制作は単価の高い商材です。MEO・SEOの継続運用も、月次固定費として安定しやすいサービスです。成約1件あたりの報酬規模が大きいです。" },
                 { n: "04", t: "継続運用につながりやすい", b: "SEO・MEO・SNS運用は1回の成約で月次継続収益につながります。顧客が続けている間、定期的な報酬が発生する可能性があります（条件は個別にご相談ください）。" },
-                { n: "05", t: "葛飾区・東京東部での実績・地域密着", b: "株式会社サイプレスは葛飾区亀有に拠点を持ち、地域事業者との取引実績があります。地元での信頼性を活かした紹介が可能です。" },
+                { n: "05", t: "葛飾区・東京東部での実績・地域密着", b: "株式会社サイプレスは葛飾区亀有に拠点を持ち、葛飾区・足立区・江戸川区などへは訪問で伺えます。地元の会社として紹介していただけます。" },
               ].map((item) => (
                 <div key={item.n} style={S.divider}>
                   <span style={S.num}>{item.n}</span>
@@ -283,7 +284,7 @@ export default function Page() {
         <section style={{ background: "#f0f1f2", padding: "72px 0" }}>
           <div style={S.container}>
             <p style={S.label}>Important Notice</p>
-            <h2 style={S.h2}>活動にあたっての注意事項</h2>
+            <h2 style={S.h2}><Phrase>活動にあたっての注意事項</Phrase></h2>
             <div style={{ background: "#FEF9E7", border: "1px solid #F0C060", borderRadius: "8px", padding: "24px 28px", maxWidth: "800px" }}>
               <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "14px" }}>
                 {[
@@ -310,15 +311,14 @@ export default function Page() {
         <section style={{ background: "#ffffff", padding: "72px 0" }}>
           <div style={S.container}>
             <p style={S.label}>Coverage & Related</p>
-            <h2 style={S.h2}>対応エリアと関連ページ</h2>
+            <h2 style={S.h2}><Phrase>対応エリアと関連ページ</Phrase></h2>
             <p style={S.body}>
               全国対応の販売代理店・取次店制度を提供しています。葛飾区での起業者向けには、専用の詳細ページもご用意しています。
             </p>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(220px,100%), 1fr))", gap: "14px", maxWidth: "900px" }}>
               {[
                 { href: "/partner/katsushika-startup", label: "葛飾区で起業する方向けパートナー制度", desc: "創業初期の収益柱として検討できる葛飾区特化ページ" },
-                { href: "/area/tokyo/katsushika/startup-revenue-streams", label: "葛飾区創業初期の収益柱づくり", desc: "収益柱の考え方・パートナー制度の活用方法" },
-                { href: "/area/tokyo/katsushika/start-business", label: "葛飾区で起業する方へ（ハブページ）", desc: "開業準備・Web集客・パートナー制度の総合ガイド" },
+                { href: "/area/katsushika/start-business", label: "葛飾区で起業・開業する人の手引き", desc: "創業塾・融資・届出の順番" },
                 { href: "/partner", label: "販売パートナー制度一覧", desc: "すべてのパートナー制度を確認する" },
                 { href: "/services", label: "サービス一覧", desc: "支援メニューを一覧で見る" },
                 { href: "/web-design", label: "ホームページ制作", desc: "制作サービス詳細・実績" },

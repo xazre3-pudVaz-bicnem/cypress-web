@@ -130,7 +130,6 @@ export const SNS_COLUMNS: ColumnTopicPage[] = [
       { href: "/sns/instagram", label: "Instagram運用", desc: "Instagram専門支援" },
       { href: "/column/instagram-local-strategy", label: "地域Instagram戦略", desc: "地域集客のInstagram活用" },
       { href: "/column/instagram-content-ideas-guide", label: "Instagram投稿ネタ", desc: "コンテンツアイデア" },
-      { href: "/knowledge/sns-marketing-basics", label: "SNSマーケティング基礎", desc: "SNS活用の基本知識" },
       { href: "/contact", label: "無料相談", desc: "SNS運用のご相談" },
     ],
   },

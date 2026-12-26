@@ -40,7 +40,7 @@ export const NEW_COMPARISON_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策完全ガイド", desc: "Googleマップ集客の詳細" },
-      { href: "/column/meo-company-selection-guide", label: "MEO会社の選び方", desc: "依頼先選定のコツ" },
+      { href: "/column/how-to-choose-meo-agency-guide", label: "MEO対策会社の選び方", desc: "比べ方と契約前の確認" },
       { href: "/contact", label: "MEO・広告の無料相談", desc: "最適な施策をご提案" },
     ],
   },
@@ -212,7 +212,7 @@ export const NEW_COMPARISON_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策完全ガイド", desc: "Googleマップ集客の全体像" },
-      { href: "/column/meo-company-selection-guide", label: "MEO会社の選び方", desc: "業者選定ガイド" },
+      { href: "/column/how-to-choose-meo-agency-guide", label: "MEO対策会社の選び方", desc: "比べ方と契約前の確認" },
       { href: "/contact", label: "MEO対策の無料相談", desc: "自社に最適な方法を確認" },
     ],
   },

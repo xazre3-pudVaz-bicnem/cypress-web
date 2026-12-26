@@ -43,7 +43,7 @@ export const NEW_SEARCH_CONSOLE_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "サーチコンソールを活用したSEO支援" },
-      { href: "/column/search-console-seo-metrics", label: "サーチコンソールのSEO指標を読む", desc: "より詳細な指標の活用" },
+      { href: "/seo/search-console", label: "サーチコンソールの使い方", desc: "見るところと改善の手順" },
       { href: "/column/seo-no-result-common-issues", label: "SEOで成果が出ない共通問題を読む", desc: "サーチコンソールで問題発見" },
       { href: "/contact", label: "サーチコンソールを活用したSEO相談をする", desc: "SEO現状診断・改善提案" },
     ],
@@ -90,8 +90,8 @@ export const NEW_SEARCH_CONSOLE_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "CTR改善を含むSEO支援" },
-      { href: "/column/search-console-beginner-guide", label: "サーチコンソール入門を読む", desc: "基本的な使い方" },
-      { href: "/column/seo-title-description-improvement", label: "SEOのタイトル・ディスクリプション改善を読む", desc: "メタデータ最適化の詳細" },
+      { href: "/seo/search-console", label: "サーチコンソールの使い方", desc: "見るところと改善の手順" },
+      { href: "/knowledge/meta-tags", label: "タイトルと説明文の書き方", desc: "検索結果で選ばれる書き方" },
       { href: "/contact", label: "CTR改善・SEO相談をする", desc: "無料診断・改善提案" },
     ],
   },
@@ -137,7 +137,7 @@ export const NEW_SEARCH_CONSOLE_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "インデックス最適化の支援" },
-      { href: "/column/search-console-beginner-guide", label: "サーチコンソール入門を読む", desc: "基本的な使い方から" },
+      { href: "/seo/search-console", label: "サーチコンソールの使い方", desc: "見るところと改善の手順" },
       { href: "/column/search-console-ctr-improvement", label: "サーチコンソールのCTR改善を読む", desc: "流入増加のための改善" },
       { href: "/contact", label: "SEO診断・インデックス問題の相談をする", desc: "技術的なSEO問題の解決" },
     ],
@@ -185,7 +185,7 @@ export const NEW_SEARCH_CONSOLE_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "Core Web Vitals改善支援" },
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "パフォーマンス最適化した制作" },
-      { href: "/column/search-console-beginner-guide", label: "サーチコンソール入門を読む", desc: "基本からの理解" },
+      { href: "/seo/search-console", label: "サーチコンソールの使い方", desc: "見るところと改善の手順" },
       { href: "/contact", label: "Core Web Vitals改善の相談をする", desc: "ページ速度・SEO改善" },
     ],
   },
@@ -231,7 +231,7 @@ export const NEW_SEARCH_CONSOLE_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "月次レビューを含むSEO支援" },
-      { href: "/column/search-console-beginner-guide", label: "サーチコンソール入門を読む", desc: "基本的な使い方から" },
+      { href: "/seo/search-console", label: "サーチコンソールの使い方", desc: "見るところと改善の手順" },
       { href: "/column/search-console-ctr-improvement", label: "CTR改善方法を読む", desc: "月次レビューの改善アクション" },
       { href: "/contact", label: "SEO月次レビュー・改善支援を相談する", desc: "継続的なSEO改善の体制構築" },
     ],

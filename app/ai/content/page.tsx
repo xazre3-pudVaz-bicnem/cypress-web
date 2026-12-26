@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "AIコンテンツ制作とは｜記事生成と品質管理｜株式会社サイプレス",
   description:
@@ -113,23 +114,20 @@ const relatedLinks = [
   { href: "/ai/chatbot", label: "AIチャットボット", desc: "FAQコンテンツとチャットボットの連携" },
   { href: "/ai/workflow", label: "AIワークフロー設計", desc: "コンテンツ制作フローの設計" },
   { href: "/ai/content", label: "AI×SEO", desc: "AI生成コンテンツのSEO最適化" },
-  { href: "/ai", label: "AIデータ分析", desc: "コンテンツ効果測定のAI活用" },
   { href: "/ai/prompt-design", label: "プロンプト設計", desc: "コンテンツ制作プロンプトの設計" },
   { href: "/ai/automation", label: "AIメール自動化", desc: "メルマガ・ステップメールのAI活用" },
   { href: "/seo/content-seo", label: "コンテンツSEO", desc: "SEOに強いコンテンツ制作" },
   { href: "/seo/blog-strategy", label: "ブログ戦略", desc: "AI活用のコンテンツカレンダー" },
   { href: "/knowledge/eeat", label: "E-E-A-T強化", desc: "AIコンテンツのE-E-A-T向上策" },
   { href: "/aio", label: "AIO対策", desc: "AI検索での引用獲得" },
-  { href: "/aio/ai-search", label: "Gemini対策", desc: "Gemini AIでの引用獲得" },
+  { href: "/aio/ai-overview", label: "GoogleのAIに載る条件", desc: "AIによる概要・AIモード" },
   { href: "/aio/chatgpt", label: "ChatGPT対策", desc: "ChatGPTサーチでの引用獲得" },
   { href: "/services/ai", label: "AI活用支援サービス", desc: "コンテンツ制作体制の構築支援" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "AIとSEOの統合支援" },
   { href: "/services/sns", label: "SNS運用サービス", desc: "SNSコンテンツのAI活用" },
   { href: "/knowledge/ai-business", label: "ChatGPTビジネス活用", desc: "コンテンツ制作での活用事例" },
-  { href: "/knowledge/eeat", label: "E-E-A-T強化ガイド", desc: "AIコンテンツのE-E-A-T向上" },
   { href: "/ai/prompt-design", label: "プロンプト設計ガイド", desc: "コンテンツ制作プロンプトの実践" },
-  { href: "/column/seo", label: "SEOコラム", desc: "AI×コンテンツの最新情報" },
-  { href: "/column/ai", label: "AIコラム", desc: "コンテンツ制作AI最新事例" },
+  { href: "/seo", label: "SEO対策とは", desc: "検索で見つけてもらう基本" },
   { href: "/contact", label: "無料相談", desc: "AIコンテンツ制作体制のご相談" },
   { href: "/company", label: "サイプレスについて", desc: "会社概要・代表者情報" },
 ];
@@ -152,7 +150,7 @@ export default function AiContentPage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>AI Content</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              AIコンテンツ制作支援
+              <Phrase>AIコンテンツ制作支援</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               AIコンテンツ制作とは、ChatGPT・Claude等の生成AIを活用してSEO記事・LP文章・メルマガ・プレゼン資料などのコンテンツ制作を効率化する取り組みです。「AIに全部任せる」のではなく「AIで効率化・人間で品質向上」が正しいアプローチです。
@@ -174,7 +172,7 @@ export default function AiContentPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>On This Page</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-4">
               {[
@@ -199,7 +197,7 @@ export default function AiContentPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Workflow</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              AI×人間協働のコンテンツ制作フロー
+              <Phrase>AI×人間協働のコンテンツ制作フロー</Phrase>
             </h2>
             <div className="max-w-4xl">
               {[
@@ -230,7 +228,7 @@ export default function AiContentPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Challenges</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div className="max-w-4xl">
               {[
@@ -293,7 +291,7 @@ export default function AiContentPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <div className="max-w-4xl grid grid-cols-1 md:grid-cols-2 gap-0">
               {[
@@ -349,7 +347,7 @@ export default function AiContentPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Implementation Flow</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              導入・実装フロー
+              <Phrase>導入・実装フロー</Phrase>
             </h2>
             <div className="max-w-4xl">
               {[
@@ -424,7 +422,7 @@ export default function AiContentPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPI Metrics</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <div className="max-w-4xl">
               {[

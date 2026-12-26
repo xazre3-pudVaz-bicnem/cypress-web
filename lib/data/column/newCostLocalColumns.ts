@@ -42,10 +42,8 @@ export const NEW_COST_LOCAL_COLUMNS: ColumnTopicPage[] = [
       { href: "/area/katsushika", label: "葛飾区の対応エリアページ", desc: "葛飾区のサービス詳細" },
       { href: "/area/katsushika/meo", label: "葛飾区のMEO対策", desc: "葛飾区MEO対策の詳細" },
       { href: "/area/katsushika/seo", label: "葛飾区のSEO対策", desc: "葛飾区SEO対策の詳細" },
-      { href: "/column/katsushika-adachi-edogawa-web-marketing", label: "葛飾区・足立区・江戸川区のWeb集客", desc: "東京東部エリアの集客戦略" },
       { href: "/contact", label: "葛飾区の無料相談", desc: "訪問対応での相談" },
-      { href: "/column/katsushika-local-business-web-needs", label: "地域事業者のWeb集客ニーズ", desc: "関連するWeb集客の考え方" },
-      { href: "/column/katsushika-web-marketing", label: "葛飾区のWeb集客戦略", desc: "関連するWeb集客の考え方" },
+      { href: "/partner/katsushika-startup", label: "葛飾区の販売パートナー制度", desc: "開業したばかりの方の、もう1つの収入" },
     ],
   },
   {
@@ -87,7 +85,7 @@ export const NEW_COST_LOCAL_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/company/about-cypress", label: "株式会社サイプレスについて", desc: "会社情報・サービス体系" },
-      { href: "/column/tokyo-seo-company-selection-guide", label: "東京のSEO会社を選ぶ7ポイント", desc: "SEO特化の選定ガイド" },
+      { href: "/column/how-to-choose-seo-company-guide", label: "SEO会社の選び方", desc: "比べるときに見るところ" },
       { href: "/column/cypress-web-marketing-company-tokyo", label: "株式会社サイプレスとは", desc: "サイプレスの詳細紹介" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "まずはご相談から" },
     ],
@@ -132,7 +130,7 @@ export const NEW_COST_LOCAL_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services/aio", label: "AIO対策サービスを見る", desc: "AIOサービス詳細" },
       { href: "/aio", label: "AIO対策 完全ガイド", desc: "AIOの基礎から応用まで" },
-      { href: "/column/tokyo-aio-ai-search-strategy", label: "東京AIO対策・AI検索戦略", desc: "東京のAIO戦略詳細" },
+      { href: "/area/tokyo/aio", label: "東京都のAI検索対策", desc: "AIに紹介されるために" },
       { href: "/contact", label: "AIO対策の無料相談", desc: "AI検索対策のご相談" },
     ],
   },

@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "外部SEO（被リンク対策）とは｜ドメイン評価を高める方法｜株式会社サイプレス",
   description:
@@ -125,12 +126,10 @@ const relatedLinks = [
   { href: "/checklist/seo-basics", label: "SEOチェックリスト", desc: "被リンク状況の確認項目" },
   { href: "/faq/seo-basics", label: "SEO FAQ", desc: "外部SEOのよくある質問集" },
   { href: "/seo/external-seo", label: "被リンク用語集", desc: "DA・DR・Disavowなどを解説" },
-  { href: "/column/seo", label: "SEOコラム", desc: "外部SEOの最新情報" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "サイプレスのSEO支援" },
   { href: "/services", label: "PRサービス", desc: "メディア掲載・被リンク獲得支援" },
-  { href: "/cases/service/seo", label: "SEO支援事例", desc: "被リンク獲得の成功事例" },
+  { href: "/cases", label: "支援事例", desc: "自社とお客様のサイトの事例" },
   { href: "/seo/blog-strategy", label: "ブログ戦略", desc: "被リンクを生むコンテンツ設計" },
-  { href: "/seo/content-seo", label: "コンテンツSEO詳細", desc: "引用されるコンテンツの作り方" },
 ];
 
 export default function ExternalSeoPage() {
@@ -151,7 +150,7 @@ export default function ExternalSeoPage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280", fontFamily: "var(--font-display)" }}>External SEO</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              外部SEO（被リンク対策）
+              <Phrase>外部SEO（被リンク対策）</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               外部SEOとは、他のサイトから自サイトへの被リンク（バックリンク）を獲得したり、ブランド名の引用（サイテーション）を増やしたりすることで、サイトのドメイン評価と検索順位を高める施策です。
@@ -176,7 +175,7 @@ export default function ExternalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -205,7 +204,7 @@ export default function ExternalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Key Tactics</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              外部SEOの主要施策
+              <Phrase>外部SEOの主要施策</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -236,7 +235,7 @@ export default function ExternalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Problems</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              外部SEOでよくある課題と原因
+              <Phrase>外部SEOでよくある課題と原因</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -268,7 +267,7 @@ export default function ExternalSeoPage() {
         <section data-tone="dark" className="py-16" style={{ background: "#293540" }}>
           <div className="max-w-6xl mx-auto px-6">
             <h2 className="font-black text-[22px] mb-6" style={{ color: "#FFFFFF", fontFamily: "var(--font-serif)" }}>
-              外部SEOで絶対にやってはいけないこと
+              <Phrase>外部SEOで絶対にやってはいけないこと</Phrase>
             </h2>
             <div className="grid md:grid-cols-3 gap-6">
               {[
@@ -293,7 +292,7 @@ export default function ExternalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の外部SEO活用ポイント
+              <Phrase>業種別の外部SEO活用ポイント</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               被リンク獲得の難易度と主要な獲得源は業種によって大きく異なります。自社業種に合ったアプローチを選ぶことが外部SEO成功の近道です。
@@ -347,7 +346,7 @@ export default function ExternalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Step by Step</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              外部SEOの具体的な作業手順
+              <Phrase>外部SEOの具体的な作業手順</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -380,7 +379,7 @@ export default function ExternalSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs & Metrics</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標（KPI）
+              <Phrase>成果を見るための指標（KPI）</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               外部SEOは施策の効果が出るまでに時間がかかります。適切な指標を設定して定点観測することで、施策の方向性を正しく評価できます。

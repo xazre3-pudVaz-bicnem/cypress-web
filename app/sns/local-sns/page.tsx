@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "地域密着SNS運用｜地元顧客に刺さる地域SNS戦略｜株式会社サイプレス",
   description: "地域名・地元感を活かして近隣ユーザーに届くSNS戦略。地域ハッシュタグ・位置情報タグ・MEO連携・地域インフルエンサー活用で来店を増やす地域密着SNS運用の全手法を解説。",
@@ -44,7 +45,7 @@ const faqItems = [
   { q: "地域SNS運用を外注する場合の費用はどのように決まりますか？", a: "投稿代行のみか、戦略設計込みか、広告運用込みかによって大きく異なります。サイプレスでは、無料相談で運用の現状とご要望をお聞きしたうえで個別にお見積りします。地域密着型の運用代行は担当者が地域を理解していることが重要で、実績・事例で選ぶことをおすすめします。" },
   { q: "地域SNS運用で避けるべきことは何ですか？", a: "過度な宣伝投稿（毎回セール・割引の告知）・地域と無関係なコンテンツの乱用・お客様の許可なしでの写真投稿・ネガティブなコメントへの放置などは信頼を損ないます。「地域の仲間」として自然なコミュニケーションを心がけることが大切です。" },
   { q: "Googleビジネスプロフィールの投稿とInstagramは連携できますか？", a: "直接の自動連携はありませんが、同じコンテンツをGBP投稿・Instagram・Facebook等に手動で展開するマルチポスティングが効率的です。GBP投稿はマップ検索からの来店意欲が高いユーザーへのリーチになるため、特に重要です。" },
-  { q: "地域SNS集客の成功事例を教えてください。", a: "飲食店では地域ハッシュタグ+位置情報設定のみで月間リーチが3倍になった事例があります。美容室では地元インフルエンサーとのコラボで新規予約が月20件増加した事例も。まずは基本設定の徹底から始めることが最も費用対効果が高いアプローチです。" },
+  { q: "地域のSNS集客は、何から始めるのがよいですか？", a: "まず、プロフィールに業種・地域名・営業時間・予約の方法を入れ、投稿に位置情報を付けるところから始めます。費用がかからず、その日のうちにできるためです。そのうえで、来店のきっかけを「何を見て来られましたか」と聞いて記録し、反応のあった内容を増やします。成果はお店の立地・業種・投稿の頻度で変わるため、最初から数字を約束することはしていません。" },
 ];
 
 const relatedLinks = [
@@ -101,7 +102,7 @@ export default function Page() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Local SNS Strategy</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              地域密着SNS運用｜地元顧客に刺さる地域SNS戦略
+              <Phrase>地域密着SNS運用｜地元顧客に刺さる地域SNS戦略</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "640px" }}>
               地域の店舗・中小企業にとってSNS集客は「遠くの人」ではなく「近くの人」に届けることが重要です。地域ハッシュタグ・位置情報・MEOとの連携で来店につながるSNS戦略を設計します。
@@ -127,7 +128,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "36px" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div style={{ display: "flex", flexDirection: "column", gap: "0" }}>
               {[
@@ -152,7 +153,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "var(--v2-accent)" }}>Why Local SNS Fails</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              地域SNS集客で成果が出ない4つの理由
+              <Phrase>地域SNS集客で成果が出ない4つの理由</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "24px", maxWidth: "900px" }}>
               {[
@@ -175,7 +176,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Issues</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.8", marginBottom: "40px", maxWidth: "640px" }}>
               地域密着SNS運用が思うように機能しない場合、多くは以下の課題が根本原因です。自店舗の状況と照らし合わせてご確認ください。
@@ -210,13 +211,13 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280", textAlign: "center" }}>Local Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, textAlign: "center", marginBottom: "48px" }}>
-              地域集客を強化する6つの施策
+              <Phrase>地域集客を強化する6つの施策</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(280px,100%), 1fr))", gap: "32px" }}>
               {contentItems.map((item, i) => (
                 <div key={i} style={{ padding: "32px", background: "#f0f1f2", borderRadius: "4px", borderTop: "3px solid var(--v2-accent)" }}>
                   <p style={{ color: "var(--v2-accent)", fontSize: "11px", letterSpacing: "0.2em", marginBottom: "10px", fontFamily: "var(--font-serif)" }}>{String(i + 1).padStart(2, "0")}</p>
-                  <h3 style={{ fontFamily: "var(--font-serif)", fontSize: "17px", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>{item.title}</h3>
+                  <h3 style={{ fontFamily: "var(--font-serif)", fontSize: "17px", color: "#333333", fontWeight: 700, marginBottom: "12px" }}><Phrase>{item.title}</Phrase></h3>
                   <p style={{ fontSize: "14px", lineHeight: "1.85", color: "#374151" }}>{item.body}</p>
                 </div>
               ))}
@@ -229,7 +230,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.8", marginBottom: "40px", maxWidth: "640px" }}>
               業種によって地域SNSで伝えるべきコンテンツテーマ・訴求ポイントは異なります。自業種の特性に合わせた戦略設計が重要です。
@@ -262,7 +263,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Implementation Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              実装・運用フロー
+              <Phrase>実装・運用フロー</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.8", marginBottom: "40px", maxWidth: "640px" }}>
               地域密着SNS運用は「何となく地域ネタを投稿する」ではなく、以下のステップで体系的に設計・実装することで再現性のある集客が生まれます。
@@ -297,7 +298,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs & Metrics</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.8", marginBottom: "40px", maxWidth: "640px" }}>
               地域密着SNS運用の成果は「フォロワー数」ではなく「来店につながる指標」で判断します。以下のKPIを月次でモニタリングすることで改善サイクルが機能します。

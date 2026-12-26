@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "Next.js制作｜高速・SEOに強いWebサイト制作｜株式会社サイプレス",
   description:
@@ -131,7 +132,7 @@ const relatedLinks = [
   { href: "/industries/construction", label: "建設業向けWeb制作", desc: "建設業の制作事例" },
   { href: "/industries/professional-service", label: "BtoB向けWeb制作", desc: "法人向けサイト" },
   { href: "/industries/local-store", label: "ECサイト制作", desc: "ECサイト構築" },
-  { href: "/cases", label: "制作実績", desc: "実績・ポートフォリオ" },
+  { href: "/cases", label: "制作事例", desc: "Next.jsで作った自社サイトなど" },
   { href: "/contact", label: "お問い合わせ", desc: "ご相談はこちら" },
 ];
 
@@ -173,7 +174,7 @@ export default function Page() {
                 lineHeight: 1.3,
               }}
             >
-              Next.js制作｜高速・SEOに強いWebサイト
+              <Phrase>Next.js制作｜高速・SEOに強いWebサイト</Phrase>
             </h1>
             <p
               style={{
@@ -242,7 +243,7 @@ export default function Page() {
                 marginBottom: "36px",
               }}
             >
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div style={{ maxWidth: "680px", display: "flex", flexDirection: "column" }}>
               {[
@@ -288,7 +289,7 @@ export default function Page() {
                 marginBottom: "40px",
               }}
             >
-              WordPressとNext.jsを比較する4つの観点
+              <Phrase>WordPressとNext.jsを比較する4つの観点</Phrase>
             </h2>
             <div
               style={{
@@ -350,7 +351,7 @@ export default function Page() {
                 marginBottom: "40px",
               }}
             >
-              Next.jsがSEO・パフォーマンスに強い理由
+              <Phrase>Next.jsがSEO・パフォーマンスに強い理由</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -427,7 +428,7 @@ export default function Page() {
                 marginBottom: "40px",
               }}
             >
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -524,7 +525,7 @@ export default function Page() {
                 marginBottom: "40px",
               }}
             >
-              業種別のNext.js活用ポイント
+              <Phrase>業種別のNext.js活用ポイント</Phrase>
             </h2>
             <div
               style={{
@@ -621,7 +622,7 @@ export default function Page() {
                 marginBottom: "40px",
               }}
             >
-              技術選定・実装フロー
+              <Phrase>技術選定・実装フロー</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -718,7 +719,7 @@ export default function Page() {
                 marginBottom: "40px",
               }}
             >
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -810,7 +811,7 @@ export default function Page() {
                 marginBottom: "16px",
               }}
             >
-              Next.jsサイト制作の第一歩を踏み出す
+              <Phrase>Next.jsサイト制作の第一歩を踏み出す</Phrase>
             </h2>
             <p
               style={{

@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "AIチャットボット構築とは｜設計と導入の流れ｜株式会社サイプレス",
   description:
@@ -113,7 +114,6 @@ const relatedLinks = [
   { href: "/ai/content", label: "AIコンテンツ制作", desc: "コンテンツ制作の効率化" },
   { href: "/ai/workflow", label: "AIワークフロー設計", desc: "チャットボットを含む自動化設計" },
   { href: "/ai/content", label: "AI×SEO", desc: "AI活用のSEO戦略" },
-  { href: "/ai", label: "AIデータ分析", desc: "チャットボットログ分析の活用" },
   { href: "/ai/chatbot", label: "LINE AI連携", desc: "LINE公式アカウントとAI" },
   { href: "/ai/internal-tools", label: "RAG構成ガイド", desc: "自社データ学習の仕組み" },
   { href: "/services/ai", label: "AI活用支援サービス", desc: "チャットボット構築支援" },
@@ -126,8 +126,6 @@ const relatedLinks = [
   { href: "/knowledge/line-official", label: "LINEボット開発", desc: "LINE Messaging API活用" },
   { href: "/seo", label: "SEO対策とは", desc: "チャットボット×SEOの連携" },
   { href: "/aio", label: "AIO対策", desc: "AI検索でのチャットボット活用" },
-  { href: "/column/seo", label: "SEOコラム", desc: "AIチャットボットの最新情報" },
-  { href: "/column/ai", label: "AIコラム", desc: "チャットボット最新事例" },
   { href: "/industries/local-store", label: "EC・通販業界", desc: "ECサイトのチャットボット活用" },
   { href: "/industries/clinic", label: "クリニック・医療", desc: "医療機関でのチャットボット導入" },
   { href: "/contact", label: "無料相談", desc: "チャットボット構築のご相談" },
@@ -152,7 +150,7 @@ export default function ChatbotPage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>AI Chatbot</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              AIチャットボット構築
+              <Phrase>AIチャットボット構築</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               AIチャットボットとは、ChatGPT API・Claude APIなどの大規模言語モデルを活用し、ユーザーの問い合わせに自然言語で回答するシステムです。Webサイト組み込み・LINE連携・社内Q&Aボットなど、様々な用途に対応できます。
@@ -174,7 +172,7 @@ export default function ChatbotPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>On This Page</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-4">
               {[
@@ -199,7 +197,7 @@ export default function ChatbotPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Bot Types</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              AIチャットボットの主な種類
+              <Phrase>AIチャットボットの主な種類</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -226,7 +224,7 @@ export default function ChatbotPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Challenges</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div className="max-w-4xl">
               {[
@@ -289,7 +287,7 @@ export default function ChatbotPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <div className="max-w-4xl grid grid-cols-1 md:grid-cols-2 gap-0">
               {[
@@ -345,7 +343,7 @@ export default function ChatbotPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Implementation Flow</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              導入・実装フロー
+              <Phrase>導入・実装フロー</Phrase>
             </h2>
             <div className="max-w-4xl">
               {[
@@ -420,7 +418,7 @@ export default function ChatbotPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPI Metrics</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <div className="max-w-4xl">
               {[

@@ -5,6 +5,7 @@ import Footer from "@/components/layout/Footer";
 import { getAllPosts, getCategories, formatDate, lastUpdated, CATEGORY_NAMES } from "@/lib/blog";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "ブログ｜MEO・SEO・Web集客の最新情報｜株式会社サイプレス",
   description:
@@ -80,7 +81,7 @@ export default async function BlogPage() {
                 lineHeight: 1.3,
               }}
             >
-              ブログ
+              <Phrase>ブログ</Phrase>
             </h1>
             <p
               style={{
@@ -255,7 +256,7 @@ export default async function BlogPage() {
                     marginBottom: "12px",
                   }}
                 >
-                  カテゴリ
+                  <Phrase>カテゴリ</Phrase>
                 </h3>
                 {categories.length > 0 ? (
                   categories.map((cat) => (

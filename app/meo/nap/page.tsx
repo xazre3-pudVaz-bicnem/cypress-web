@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "NAP情報の統一｜MEO対策の基本｜株式会社サイプレス",
   description:
@@ -309,7 +310,7 @@ export default function NapPage() {
               className="text-[40px] md:text-[52px] font-black leading-tight tracking-tight mb-6"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              NAP情報の統一
+              <Phrase>NAP情報の統一</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl" style={{ color: "#374151" }}>
               NAP（Name・Address・Phone）とは店舗名・住所・電話番号の3情報を指します。
@@ -341,7 +342,7 @@ export default function NapPage() {
               className="font-black text-[28px] mb-10"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-4">
               {[
@@ -376,7 +377,7 @@ export default function NapPage() {
               className="font-black text-[28px] mb-8"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              NAPとは
+              <Phrase>NAPとは</Phrase>
             </h2>
             <div className="max-w-3xl space-y-5">
               <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
@@ -411,7 +412,7 @@ export default function NapPage() {
               className="font-black text-[28px] mb-12"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              NAP統一の対象
+              <Phrase>NAP統一の対象</Phrase>
             </h2>
             <div className="max-w-3xl">
               {napTargets.map((item) => (
@@ -424,7 +425,7 @@ export default function NapPage() {
                       className="font-semibold text-[15px] mb-1.5"
                       style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
                     >
-                      {item.title}
+                      <Phrase>{item.title}</Phrase>
                     </h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
@@ -445,7 +446,7 @@ export default function NapPage() {
               className="font-black text-[28px] mb-12"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div className="max-w-3xl">
               {commonIssues.map((item) => (
@@ -458,7 +459,7 @@ export default function NapPage() {
                       className="font-semibold text-[15px] mb-1.5"
                       style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
                     >
-                      {item.title}
+                      <Phrase>{item.title}</Phrase>
                     </h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
@@ -479,7 +480,7 @@ export default function NapPage() {
               className="font-black text-[28px] mb-12"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <div className="max-w-3xl">
               {industryPoints.map((item) => (
@@ -492,7 +493,7 @@ export default function NapPage() {
                       className="font-semibold text-[15px] mb-1.5"
                       style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
                     >
-                      {item.industry}
+                      <Phrase>{item.industry}</Phrase>
                     </h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.notes}</p>
                   </div>
@@ -513,7 +514,7 @@ export default function NapPage() {
               className="font-black text-[28px] mb-12"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              実装・改善フロー
+              <Phrase>実装・改善フロー</Phrase>
             </h2>
             <div className="max-w-3xl">
               {implementationFlow.map((item) => (
@@ -526,7 +527,7 @@ export default function NapPage() {
                       className="font-semibold text-[15px] mb-1.5"
                       style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
                     >
-                      {item.step}
+                      <Phrase>{item.step}</Phrase>
                     </h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.detail}</p>
                   </div>
@@ -547,7 +548,7 @@ export default function NapPage() {
               className="font-black text-[28px] mb-12"
               style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
             >
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <div className="max-w-3xl">
               {kpis.map((item) => (
@@ -560,7 +561,7 @@ export default function NapPage() {
                       className="font-semibold text-[15px] mb-1.5"
                       style={{ fontFamily: "var(--font-serif)", color: "#333333" }}
                     >
-                      {item.kpi}
+                      <Phrase>{item.kpi}</Phrase>
                     </h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.where}</p>
                   </div>
@@ -577,7 +578,7 @@ export default function NapPage() {
 
         <PageContactCTA
           heading="NAP統一・MEO基盤整備のご相談はサイプレスへ"
-          body="NAP統一状況の調査・修正から、GBP・自社サイト・外部媒体の情報管理まで、サイプレスのMEO専門チームがトータルで対応します。まずは現状のNAP監査からお気軽にご相談ください。"
+          body="NAP統一状況の調査・修正から、GBP・自社サイト・外部媒体の情報管理まで、サイプレスがまとめて対応します。まずは現状のNAP監査からお気軽にご相談ください。"
         />
       </main>
       <Footer />

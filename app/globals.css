@@ -21,6 +21,15 @@
   --font-display: var(--font-gsf), var(--font-sans), sans-serif;
 }
 
+/* スマホでは、日本語は端末に入っている書体で出す（iPhone はヒラギノ、Android は Noto Sans CJK）。
+   Noto Sans JP の配信は1ページ約1MBあり、表示を大きく遅らせるため。layout.tsx の説明も参照。
+   next/font のクラスより強くするため html:root と書く */
+@media (max-width: 767px) {
+  html:root {
+    --font-sans: "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
+  }
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -74,6 +83,12 @@ p, li, td, th, span, a {
 *::before,
 *::after {
   box-sizing: border-box;
+}
+
+/* 文節の塊（components/ui/Phrase.tsx・Chunks.tsx）。この途中では折り返さない */
+.ib {
+  display: inline-block;
+  max-width: 100%;
 }
 
 /* Image handling utilities */
@@ -661,6 +676,26 @@ main:not(.v2) p:is([class*="tracking-"], [style*="letter-spacing"]):has(+ h2):no
 }
 main:not(.v2) [data-tone="dark"] p:is([class*="tracking-"], [style*="letter-spacing"]):has(+ h2) {
   color: var(--v2-accent) !important;
+}
+
+/* 濃い帯の中の見出しは白にする（見出しの既定の色 #333 が、濃い青・濃紺の上で読めなくなるため）。
+   帯の中の白い枠など、見出しごとに style で色を決めているものは、そのまま */
+[data-tone="dark"] :where(h1, h2, h3, h4, h5, h6) {
+  color: #ffffff;
+}
+/* フッターは .v2（濃い文字が既定）だが、濃紺の地なので白い文字にする */
+footer.v2 {
+  color: #ffffff;
+}
+/* 旧デザインの薄い灰色（#9CA3AF）は、明るい地の上の小さな文字では読みにくいので濃くする（濃い帯と冒頭の帯の中は元のまま） */
+main:not(.v2) :is([style*="color:#9ca3af" i], [style*="color: rgb(156, 163, 175)"], [class*="text-[#9CA3AF]" i]):not([data-tone="dark"] *, [data-page-hero] *) {
+  color: var(--v2-ink-sub) !important;
+}
+
+/* 見出しは、語の途中で折り返さず（Chrome）、2行目に1字だけ残らないようにする。Safari は Phrase（.ib）で包んだ見出しだけ */
+main :where(h1, h2, h3) {
+  word-break: auto-phrase;
+  text-wrap: balance;
 }
 
 /* 冒頭のすぐ後ろの写真の帯は、角丸のパネルにして濃紺の帯に少し重ねる */

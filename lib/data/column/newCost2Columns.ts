@@ -172,7 +172,7 @@ export const NEW_COST2_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策完全ガイド", desc: "SEO全体の正しい知識" },
-      { href: "/column/seo-vs-listing-ads-comparison", label: "SEOとリスティング広告の比較", desc: "集客施策の選択" },
+      { href: "/knowledge/google-ads-vs-seo", label: "Google広告とSEOの違い", desc: "使い分けと組み合わせ方" },
       { href: "/contact", label: "SEO業者の評価・相談", desc: "無料セカンドオピニオン" },
     ],
   },

@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "対応エリア｜東京・神奈川・埼玉・千葉＋全国オンライン対応｜株式会社サイプレス",
   description:
@@ -255,7 +256,7 @@ export default function Page() {
                 marginBottom: "24px",
               }}
             >
-              対応エリア
+              <Phrase>対応エリア</Phrase>
             </h1>
             <p
               style={{
@@ -330,7 +331,7 @@ export default function Page() {
                 marginBottom: "12px",
               }}
             >
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.8", maxWidth: "600px", marginBottom: "48px" }}>
               サービスエリアの全体像から、各エリアの特性・オンライン対応の仕組みまで。対応エリアに関する疑問をここで解消してください。
@@ -390,7 +391,7 @@ export default function Page() {
                 marginBottom: "12px",
               }}
             >
-              主な対応エリア
+              <Phrase>主な対応エリア</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.8", maxWidth: "600px", marginBottom: "48px" }}>
               首都圏4都県への訪問対応に加え、全国からのオンライン相談・依頼を受け付けています。
@@ -407,7 +408,7 @@ export default function Page() {
                     fontWeight: 700,
                   }}
                 >
-                  東京都
+                  <Phrase>東京都</Phrase>
                 </h3>
                 <span style={{ fontSize: "12px", color: "#9CA3AF" }}>23区全域 + 多摩地区</span>
               </div>
@@ -450,7 +451,7 @@ export default function Page() {
                         fontWeight: 700,
                       }}
                     >
-                      {block.prefecture}
+                      <Phrase>{block.prefecture}</Phrase>
                     </h3>
                     <span style={{ fontSize: "11px", color: "#9CA3AF", letterSpacing: "0.08em" }}>{block.en}</span>
                   </div>
@@ -476,7 +477,7 @@ export default function Page() {
                 marginBottom: "12px",
               }}
             >
-              エリア別のサービス対応
+              <Phrase>エリア別のサービス対応</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.8", maxWidth: "600px", marginBottom: "48px" }}>
               対面対応とオンライン対応それぞれの対応範囲を確認できます。エリア外のお客様もオンラインで同品質のサービスをご利用いただけます。
@@ -559,7 +560,7 @@ export default function Page() {
                 marginBottom: "12px",
               }}
             >
-              地元・葛飾区周辺を<br />特に深く知っています
+              <Phrase>地元・葛飾区周辺を</Phrase><br /><Phrase>特に深く知っています</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.8", maxWidth: "640px", marginBottom: "48px" }}>
               拠点である葛飾区をはじめ、隣接する城東・北東エリアは商圏・競合環境・地域性を肌感覚で把握しています。データだけでなく地域を知るパートナーとして、より深い施策設計が可能です。
@@ -613,7 +614,7 @@ export default function Page() {
                 marginBottom: "12px",
               }}
             >
-              オンライン対応の流れ
+              <Phrase>オンライン対応の流れ</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.8", maxWidth: "600px", marginBottom: "48px" }}>
               ビデオ通話・画面共有を活用し、対面と変わらない密度のコミュニケーションを実現します。全国どこにいても、スムーズに施策をスタートできます。

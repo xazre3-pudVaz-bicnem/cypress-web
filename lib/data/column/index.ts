@@ -152,6 +152,9 @@ export const ALL_COLUMN_TOPICS: ColumnTopicPage[] = ALL_COLUMN_TOPICS_RAW.filter
     !CONSOLIDATED_COLUMN_SLUGS.has(topic.slug)
 );
 
+/** ほかのページへまとめたコラム（公開していない）。自動投稿が、同じ題材・同じ検索語の記事をもう一度書かないための見比べに使う */
+export const MERGED_COLUMN_TOPICS: ColumnTopicPage[] = ALL_COLUMN_TOPICS_RAW.filter((topic) => CONSOLIDATED_COLUMN_SLUGS.has(topic.slug));
+
 /** 新しい順に、カテゴリが重ならないように選ぶ（トップページの「Insights」で使う） */
 export function getLatestColumnTopics(limit: number): ColumnTopicPage[] {
   const dated = ALL_COLUMN_TOPICS.filter((t) => t.publishedAt).sort((a, b) =>

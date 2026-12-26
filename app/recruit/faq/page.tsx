@@ -1,12 +1,11 @@
-"use client";
 import Link from "next/link";
-import { useState } from "react";
-import { motion } from "framer-motion";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { ScrollReveal } from "@/components/ui/ScrollReveal";
+import FaqSection from "@/components/shared/FaqSection";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 const FAQS = [
   {
     q: "業界・職種未経験でも応募できますか？",
@@ -41,51 +40,6 @@ const FAQS = [
     a: "入社後2週間は研修期間です。MEO・SEO・AIO・AIツール活用の基礎を体系的に学んだあと、OJTで先輩と一緒に実案件を経験します。わからないことはSlackでいつでも質問でき、丁寧なフォロー体制があります。",
   },
 ];
-
-function FAQItem({ q, a }: { q: string; a: string }) {
-  const [open, setOpen] = useState(false);
-  return (
-    <div
-      className="border-b cursor-pointer"
-      style={{ borderColor: "#E2E8F0" }}
-      onClick={() => setOpen(!open)}
-    >
-      <div className="flex items-center justify-between py-5 gap-4">
-        <div className="flex items-start gap-3">
-          <span className="font-mono text-xs mt-0.5 shrink-0" style={{ color: "#8B5CF6" }}>Q</span>
-          <span className="text-[#333333] text-sm font-medium leading-relaxed">{q}</span>
-        </div>
-        <div
-          className="w-6 h-6 rounded-full flex items-center justify-center shrink-0 transition-transform"
-          style={{
-            background: "rgba(139,92,246,0.1)",
-            border: "1px solid rgba(139,92,246,0.2)",
-            transform: open ? "rotate(45deg)" : "rotate(0deg)",
-          }}
-        >
-          <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
-            <path d="M5 1v8M1 5h8" stroke="#8B5CF6" strokeWidth="1.5" strokeLinecap="round" />
-          </svg>
-        </div>
-      </div>
-      {/* 回答は閉じていても HTML に入れておく（検索エンジンが回答を読めるように）。高さ 0 で隠して開閉だけ動かす */}
-      <motion.div
-        initial={false}
-        animate={open ? { height: "auto", opacity: 1 } : { height: 0, opacity: 0 }}
-        transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
-        className="overflow-hidden"
-        aria-hidden={!open}
-      >
-        <div className="pb-5 pl-6 pr-4">
-          <div className="flex gap-3">
-            <span className="font-mono text-xs mt-0.5 shrink-0" style={{ color: "#10B981" }}>A</span>
-            <p className="text-[#64748B] text-sm leading-relaxed">{a}</p>
-          </div>
-        </div>
-      </motion.div>
-    </div>
-  );
-}
 
 const FAQ_JSON_LD = {
   "@context": "https://schema.org",
@@ -127,7 +81,7 @@ export default function RecruitFaqPage() {
               className="font-black text-[#333333] leading-tight tracking-tight mb-6"
               style={{ fontSize: "clamp(28px, 4vw, 56px)" }}
             >
-              採用よくある質問
+              <Phrase>採用よくある質問</Phrase>
             </h1>
             <p className="text-[#334155] text-base max-w-xl leading-relaxed">
               応募前によく聞かれる質問をまとめました。
@@ -136,30 +90,22 @@ export default function RecruitFaqPage() {
           </div>
         </section>
 
-        {/* FAQ List */}
-        <section className="pb-24 max-w-4xl mx-auto px-6">
-          <ScrollReveal>
-            <div className="border-t" style={{ borderColor: "#E2E8F0" }}>
-              {FAQS.map((faq) => (
-                <FAQItem key={faq.q} q={faq.q} a={faq.a} />
-              ))}
-            </div>
-          </ScrollReveal>
-        </section>
+        <FaqSection items={FAQS} heading="応募の前に、よくある質問" />
 
         {/* CTA */}
         <section
+          data-tone="dark"
           className="py-20"
           style={{ background: "#096fc8", borderTop: "1px solid rgba(255,255,255,0.15)" }}
         >
           <div className="max-w-4xl mx-auto px-6 text-center">
             <ScrollReveal>
-              <h2 className="font-black text-white text-2xl mb-4">まだ疑問がある方へ</h2>
+              <h2 className="font-black text-white text-2xl mb-4"><Phrase>まだ疑問がある方へ</Phrase></h2>
               <p className="text-white/80 mb-8">
                 カジュアル面談では、なんでもお気軽にご質問いただけます。選考ではありませんので安心してご参加ください。
               </p>
               <Link
-                href="/contact"
+                href="/contact?type=recruit"
                 className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-semibold text-[#096fc8] bg-white text-sm transition-all hover:scale-105"
               >
                 カジュアル面談を申し込む →

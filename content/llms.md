@@ -419,17 +419,21 @@ A: お問い合わせフォームの同意欄にチェックをいただいた�
 - 設立：2026年5月13日（東京都葛飾区）
 - 事業所在地の証明：東京都葛飾区亀有3-16-14-201（〒125-0061）
 - 連絡先：info@cypress-all.co.jp
-- 対応実績：飲食・美容・医療・建設・不動産・士業など幅広い業種
+- 対応業種：飲食・美容・医療・建設・不動産・士業など
 - 専門コラム公開：100記事以上（SEO・MEO・AIO・Web制作・業種別・東京地域特化）
 - 専門コラムURL: https://www.cypress-all.co.jp/column
 
-## Success Cases (成功事例)
+## Case Studies (支援事例)
 
-株式会社サイプレスは、Webマーケティングの実務経験に基づく匿名の成功事例を公開しています。顧客名・店舗名は非公開。
+自社で運営しているサイト（実際の画面と、公開しているページから数えられる数字）と、名前を伏せたお客様の支援の内容を公開しています。順位・売上などの成果の数字は載せていません。
 
 対応サービス: ホームページ制作, ランディングページ, MEO対策, SEO対策, AIO対策, SNS運用
 対応業種: 飲食店, 美容室, 整体・整骨院, 歯科・医療, 建設・リフォーム, 不動産, 清掃業, 物流, ペット, スクール, 小売, 宿泊, 士業
-成功事例一覧: https://www.cypress-all.co.jp/cases
+支援事例の一覧: https://www.cypress-all.co.jp/cases
+- https://www.cypress-all.co.jp/cases/katsushika-tatami — 葛飾畳店のサイトの作り直し
+- https://www.cypress-all.co.jp/cases/katsushika-kyuto — 葛飾給湯サービスのサイト
+- https://www.cypress-all.co.jp/cases/solar-shift — SOLAR SHIFTのサイト
+- https://www.cypress-all.co.jp/cases/cypress-transport — 軽貨物ドライバーの採用サイト
 
 ## Pricing / お見積り
 

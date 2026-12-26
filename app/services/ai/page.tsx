@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "AI活用支援サービス｜ChatGPTで業務自動化・AI導入｜株式会社サイプレス",
   description:
@@ -122,13 +123,12 @@ const relatedLinks = [
   { href: "/services/meo", label: "MEO対策サービス", desc: "Googleビジネスプロフィール最適化" },
   { href: "/seo/content-seo", label: "コンテンツマーケティング", desc: "SEO記事・ブログ運用" },
   { href: "/knowledge/ai-business", label: "ChatGPTビジネス活用", desc: "具体的な活用事例" },
-  { href: "/ai", label: "Claude API活用ガイド", desc: "Claude APIの使い方と事例" },
   { href: "/ai/prompt-design", label: "プロンプト設計ガイド", desc: "効果的なプロンプトの書き方" },
   { href: "/ai/workflow", label: "n8n自動化ガイド", desc: "n8nでのワークフロー構築" },
   { href: "/industries/clinic", label: "医療・クリニックのAI活用", desc: "医療現場でのAI支援" },
   { href: "/industries/local-store", label: "ECサイトのAI活用", desc: "EC業界でのAI自動化" },
   { href: "/industries/professional-service", label: "士業のAI活用", desc: "弁護士・税理士事務所のAI導入" },
-  { href: "/column/seo", label: "SEOコラム", desc: "AI×マーケティングの最新情報" },
+  { href: "/seo", label: "SEO対策とは", desc: "検索で見つけてもらう基本" },
   { href: "/company", label: "サイプレスについて", desc: "会社概要・代表者情報" },
   { href: "/contact", label: "無料相談・お問い合わせ", desc: "AI活用支援のご相談はこちら" },
 ];
@@ -171,7 +171,7 @@ export default function ServicesAiPage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>AI Utilization Service</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              AI活用支援サービス
+              <Phrase>AI活用支援サービス</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               株式会社サイプレスのAI活用支援サービスは、ChatGPT・Claudeなどの生成AIを活用した業務効率化・チャットボット構築・コンテンツ制作支援・ワークフロー自動化をご支援します。
@@ -201,7 +201,7 @@ export default function ServicesAiPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-0">
               {[
@@ -227,7 +227,7 @@ export default function ServicesAiPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Service Details</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              AI活用支援サービスの内容
+              <Phrase>AI活用支援サービスの内容</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-x-16 gap-y-8 max-w-5xl">
               {[
@@ -252,7 +252,7 @@ export default function ServicesAiPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "var(--v2-accent)" }}>Why Act Now</p>
             <h2 className="font-black text-[26px] mb-12" style={{ color: "#FFFFFF", fontFamily: "var(--font-serif)" }}>
-              AIを活用しないリスク｜なぜ今取り組むべきか
+              <Phrase>AIを活用しないリスク｜なぜ今取り組むべきか</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -300,7 +300,7 @@ export default function ServicesAiPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Issues</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -363,7 +363,7 @@ export default function ServicesAiPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の支援ポイント
+              <Phrase>業種別の支援ポイント</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-x-16 gap-y-0 max-w-5xl">
               {[
@@ -414,7 +414,7 @@ export default function ServicesAiPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Support Flow</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              ご支援の流れ
+              <Phrase>ご支援の流れ</Phrase>
             </h2>
             <div className="max-w-4xl">
               {[
@@ -447,7 +447,7 @@ export default function ServicesAiPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -506,7 +506,7 @@ export default function ServicesAiPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Why Choose Us</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サイプレスのAI活用支援が選ばれる4つの理由
+              <Phrase>サイプレスのAI活用支援の4つの特徴</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[

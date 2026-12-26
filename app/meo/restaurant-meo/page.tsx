@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "飲食店のMEO対策｜写真・口コミ・予約の整備｜株式会社サイプレス",
   description: "飲食店・カフェ・居酒屋のGoogleマップ集客。GBP写真・メニュー・口コミ対応・定期投稿・業態別ポイントなど飲食店特有のMEO対策を徹底解説します。",
@@ -117,7 +118,6 @@ const relatedLinks = [
   { href: "/meo/meo-audit", label: "MEO診断", desc: "現状診断サービス" },
   { href: "/meo/beauty-salon-meo", label: "美容室のMEO対策", desc: "美容業界向けMEO" },
   { href: "/meo/clinic-meo", label: "クリニックのMEO対策", desc: "医療機関向けMEO" },
-  { href: "/meo/beauty-salon-meo", label: "ネイルサロンのMEO対策", desc: "ネイル業界向けMEO" },
   { href: "/meo/clinic-meo", label: "歯科医院のMEO対策", desc: "歯科向けMEO" },
   { href: "/seo", label: "SEO対策とは", desc: "検索エンジン最適化" },
   { href: "/seo/local-seo", label: "ローカルSEO", desc: "地域検索対策" },
@@ -129,7 +129,6 @@ const relatedLinks = [
   { href: "/area/nationwide", label: "大阪のMEO対策", desc: "大阪エリア対応" },
   { href: "/area/nationwide", label: "名古屋のMEO対策", desc: "名古屋エリア対応" },
   { href: "/area/nationwide", label: "福岡のMEO対策", desc: "福岡エリア対応" },
-  { href: "/blog/restaurant-meo-tactics", label: "飲食店MEOブログ", desc: "実践的なノウハウ" },
   { href: "/contact", label: "無料相談・お問い合わせ", desc: "まずはご相談ください" },
 ];
 
@@ -151,7 +150,7 @@ export default function Page() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Restaurant MEO</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              飲食店のMEO対策｜<br />Googleマップで予約・来店を増やす
+              <Phrase>飲食店のMEO対策｜</Phrase><br /><Phrase>Googleマップで予約・来店を増やす</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "640px" }}>
               「渋谷 ランチ」「池袋 居酒屋 個室」——飲食店を探す人の多くはGoogleマップで検索しています。MEO対策でGoogleマップの上位に表示されることが、飲食店の来客数向上への最短経路です。
@@ -177,7 +176,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "36px" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div style={{ maxWidth: "680px", display: "flex", flexDirection: "column", gap: "16px" }}>
               {[
@@ -202,7 +201,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "var(--v2-accent)" }}>Restaurant MEO Challenges</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#FFFFFF", fontWeight: 700, marginBottom: "40px" }}>
-              飲食店がGoogleマップ対策を怠ると失う4つの機会
+              <Phrase>飲食店がGoogleマップ対策を怠ると失う4つの機会</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "24px", maxWidth: "900px" }}>
               {[
@@ -225,7 +224,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Issues</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.8", marginBottom: "40px", maxWidth: "600px" }}>
               飲食店のGBP運用でよく見られる課題をまとめました。それぞれの原因と影響を把握し、優先度の高いものから改善に取り組んでください。
@@ -290,7 +289,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Restaurant Type</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              業態別の活用ポイント
+              <Phrase>業態別の活用ポイント</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.8", marginBottom: "40px", maxWidth: "600px" }}>
               飲食店のMEO対策は業態によって重要なポイントが異なります。自店舗の業態に合った最適化を行うことで、ターゲットユーザーへの訴求力が高まります。
@@ -344,7 +343,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Implementation Flow</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              実装・改善フロー
+              <Phrase>実装・改善フロー</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.8", marginBottom: "40px", maxWidth: "600px" }}>
               初期設定から継続運用まで、飲食店のMEO対策を段階的に進めるための10ステップです。優先度順に整理しているため、上から順番に実施してください。
@@ -409,7 +408,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPI & Metrics</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.8", marginBottom: "40px", maxWidth: "600px" }}>
               MEO対策の効果は感覚ではなく数値で確認します。以下の7つのKPIをGBPインサイトで定期的に計測し、施策の方向性を判断してください。
@@ -442,7 +441,7 @@ export default function Page() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Why MEO Matters</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              飲食店にMEO対策が特に重要な理由
+              <Phrase>飲食店にMEO対策が特に重要な理由</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", gap: "32px", maxWidth: "900px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151" }}>

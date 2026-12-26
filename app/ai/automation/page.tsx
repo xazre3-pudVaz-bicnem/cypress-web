@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "AI業務自動化｜繰り返し作業の効率化と導入手順｜株式会社サイプレス",
   description:
@@ -51,7 +52,7 @@ const faqItems = [
   },
   {
     q: "既に使っているCRM・MA・チャットツールと連携できますか？",
-    a: "Zapier・Make・n8nは数百〜数千のアプリ連携に対応しています。Salesforce・HubSpot・Notion・Slack・Google Workspace・LINE・kintone等との連携実績があります。まずは現在お使いのツールをお聞かせいただき、連携可能性をご確認します。",
+    a: "Zapier・Make・n8nは数百〜数千のアプリ連携に対応しています。Salesforce・HubSpot・Notion・Slack・Google Workspace・LINE・kintone等との連携をご相談いただけます。まずは現在お使いのツールをお聞かせいただき、連携可能性をご確認します。",
   },
   {
     q: "自動化のリスクや注意点はありますか？",
@@ -129,7 +130,6 @@ const relatedLinks = [
   { href: "/knowledge/ai-business", label: "ChatGPTビジネス活用", desc: "具体的な活用事例" },
   { href: "/ai/prompt-design", label: "プロンプト設計ガイド", desc: "効果的なプロンプトの書き方" },
   { href: "/ai/automation", label: "Make活用ガイド", desc: "Makeの使い方と設計のコツ" },
-  { href: "/column/seo", label: "SEOコラム", desc: "AI×マーケティングの最新情報" },
   { href: "/contact", label: "無料相談", desc: "業務自動化のご相談" },
   { href: "/company", label: "サイプレスについて", desc: "会社概要・代表者情報" },
 ];
@@ -152,7 +152,7 @@ export default function AutomationPage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>AI Automation</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              AI業務自動化<br />Make・Zapier×ChatGPT APIで繰り返し業務を自動化
+              <Phrase>AI業務自動化</Phrase><br /><Phrase>Make・Zapier×ChatGPT APIで繰り返し業務を自動化</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               AI業務自動化とは、ChatGPT・Claude等の生成AIとMake・Zapier・n8nなどのノーコード自動化ツールを組み合わせ、繰り返し業務を自動化する取り組みです。コンテンツ制作・レポート作成・問い合わせ対応・データ入力などを効率化できます。
@@ -174,7 +174,7 @@ export default function AutomationPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 className="font-black mb-10" style={{ fontSize: "clamp(20px,2.8vw,32px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div style={{ maxWidth: "680px", display: "flex", flexDirection: "column" }}>
               {[
@@ -199,7 +199,7 @@ export default function AutomationPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Automation Areas</p>
             <h2 className="font-black mb-10" style={{ fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              AIで自動化できるマーケティング業務
+              <Phrase>AIで自動化できるマーケティング業務</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", gap: "0 48px" }}>
               {[
@@ -224,7 +224,7 @@ export default function AutomationPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Challenges</p>
             <h2 className="font-black mb-10" style={{ fontSize: "clamp(20px,2.8vw,32px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div style={{ maxWidth: "760px" }}>
               {[
@@ -288,7 +288,7 @@ export default function AutomationPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black mb-10" style={{ fontSize: "clamp(20px,2.8vw,32px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", gap: "0" }}>
               {[
@@ -351,7 +351,7 @@ export default function AutomationPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Implementation Flow</p>
             <h2 className="font-black mb-10" style={{ fontSize: "clamp(20px,2.8vw,32px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              導入・実装フロー
+              <Phrase>導入・実装フロー</Phrase>
             </h2>
             <div style={{ maxWidth: "760px" }}>
               {[
@@ -423,7 +423,7 @@ export default function AutomationPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs & Metrics</p>
             <h2 className="font-black mb-10" style={{ fontSize: "clamp(20px,2.8vw,32px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <div style={{ maxWidth: "760px" }}>
               {[

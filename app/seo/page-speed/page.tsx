@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "ページ速度最適化とは｜表示指標と改善の手順｜株式会社サイプレス",
   description:
@@ -133,15 +134,11 @@ const relatedLinks = [
   { href: "/web-design", label: "Webサイト制作", desc: "高速サイト設計と制作" },
   { href: "/web-design/nextjs", label: "Next.jsでのサイト制作", desc: "パフォーマンスに優れたサイト" },
   { href: "/web-design/wordpress", label: "WordPress制作", desc: "WordPress高速化の方法" },
-  { href: "/guide/core-web-vitals-guide", label: "Core Web Vitals解説", desc: "LCP・CLS・INP改善入門" },
   { href: "/glossary/core-web-vitals", label: "Core Web Vitals用語集", desc: "LCP・CLS・INP・TTFBの定義" },
   { href: "/glossary/core-web-vitals", label: "LCPとは", desc: "Largest Contentful Paintの解説" },
   { href: "/glossary/core-web-vitals", label: "CLSとは", desc: "Cumulative Layout Shiftの解説" },
   { href: "/glossary/core-web-vitals", label: "INPとは", desc: "Interaction to Next Paintの解説" },
-  { href: "/guide/google-analytics-basics", label: "Google Analytics基礎ガイド", desc: "速度データの確認方法" },
-  { href: "/guide/core-web-vitals-guide", label: "Lighthouse完全ガイド", desc: "スコアの読み方と改善手順" },
-  { href: "/seo/technical-seo", label: "テクニカルSEOチェックリスト", desc: "ページ速度の確認項目" },
-  { href: "/column/seo", label: "SEOコラム", desc: "ページ速度・Core Web Vitals最新情報" },
+  { href: "/column/google-analytics-ga4-setup-guide", label: "GA4の設定と使い方", desc: "計測の始め方と見る数字" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "ページ速度改善込みのSEO支援" },
 ];
 
@@ -477,7 +474,7 @@ export default function PageSpeedPage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Page Speed Optimization</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              ページ速度最適化
+              <Phrase>ページ速度最適化</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               ページ速度最適化とは、Webページの表示速度を改善することでユーザー体験を向上させ、Core Web VitalsのスコアとLighthouseパフォーマンス評価を高める施策です。2021年以降、Core Web VitalsはGoogleのランキング要因として正式に採用されています。
@@ -514,7 +511,7 @@ export default function PageSpeedPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>SEO Impact</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              ページ速度が遅いとSEOに起きる4つの問題
+              <Phrase>ページ速度が遅いとSEOに起きる4つの問題</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "24px", maxWidth: "900px" }}>
               {[
@@ -549,7 +546,7 @@ export default function PageSpeedPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Core Web Vitals</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              Core Web Vitalsの3指標と目標値
+              <Phrase>Core Web Vitalsの3指標と目標値</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.8] max-w-2xl mb-10" style={{ color: "#374151" }}>
               GoogleはCore Web Vitalsを2021年よりPageExperienceシグナルとしてランキングに組み込んでいます。LCP・CLS・INPの3指標すべてで「良好」を達成することが速度最適化のゴールです。
@@ -601,7 +598,7 @@ export default function PageSpeedPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You&apos;ll Learn</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl">
               {[
@@ -626,7 +623,7 @@ export default function PageSpeedPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Issues</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              ページ速度が遅い：よくある課題と原因
+              <Phrase>ページ速度が遅い：よくある課題と原因</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.8] max-w-2xl mb-10" style={{ color: "#374151" }}>
               速度改善の第一歩は原因の特定です。サイトに応じて複数の問題が重なっているケースがほとんどです。以下の項目で当てはまるものがあれば優先的に対処します。
@@ -650,7 +647,7 @@ export default function PageSpeedPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Optimization Checklist</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              ページ速度最適化の主要施策
+              <Phrase>ページ速度最適化の主要施策</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.8] max-w-2xl mb-10" style={{ color: "#374151" }}>
               速度最適化は「画像だけ直せばいい」という単純なものではありません。カテゴリごとに体系的に実施し、PageSpeed Insightsのスコアを段階的に引き上げます。
@@ -678,7 +675,7 @@ export default function PageSpeedPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別のページ速度最適化ポイント
+              <Phrase>業種別のページ速度最適化ポイント</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.8] max-w-2xl mb-10" style={{ color: "#374151" }}>
               速度問題の原因と優先すべき施策は業種によって異なります。自社のカテゴリに合った優先順位で改善を進めることが効率的です。
@@ -709,7 +706,7 @@ export default function PageSpeedPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Step-by-Step</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              ページ速度改善の具体的な手順
+              <Phrase>ページ速度改善の具体的な手順</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.8] max-w-2xl mb-10" style={{ color: "#374151" }}>
               PageSpeed InsightsとChrome DevToolsを使って診断し、優先度の高い施策から順に実施します。計測→改善→再計測のサイクルを繰り返すことが重要です。
@@ -733,7 +730,7 @@ export default function PageSpeedPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs to Track</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標（KPI）
+              <Phrase>成果を見るための指標（KPI）</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.8] max-w-2xl mb-10" style={{ color: "#374151" }}>
               速度改善の成果は複数の指標で確認します。Lighthouseスコアは目安ですが、実ユーザーのデータ（フィールドデータ）と事業指標（直帰率・CVR）も必ず追います。

@@ -5,10 +5,12 @@ import Link from "next/link";
 import Image from "next/image";
 import { motion, useScroll, useTransform } from "framer-motion";
 import ArrowLink from "@/components/ui/ArrowLink";
+import { Chunks } from "@/components/ui/Chunks";
 
 export interface InsightCard {
   href: string;
-  title: string;
+  /** 文節に区切った題名（サーバー側の phrases() で作る） */
+  title: readonly string[];
   date: string;
   tags: string[];
   image: string;
@@ -81,7 +83,7 @@ export default function HomeInsights({ items }: { items: InsightCard[] }) {
                   {item.date.replace(/-/g, ".")}
                 </time>
                 <h3 className="mt-2 line-clamp-3 text-[clamp(18px,1.55vw,22px)] font-bold leading-[1.45] tracking-[0.02em] transition-opacity duration-300 group-hover:opacity-75">
-                  {item.title}
+                  <Chunks parts={item.title} />
                 </h3>
                 <p className="mt-3 flex flex-wrap gap-x-3 gap-y-1 text-[12px] font-semibold opacity-70">
                   {item.tags.slice(0, 4).map((t) => (

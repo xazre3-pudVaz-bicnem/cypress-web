@@ -9,6 +9,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import { problemPages } from "@/lib/data/problemPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export async function generateStaticParams() {
   return problemPages.map((p) => ({ slug: p.slug }));
 }
@@ -70,7 +71,7 @@ export default async function ProblemSlugPage({ params }: { params: Promise<{ sl
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>{page.titleEn}</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              {page.title}
+              <Phrase>{page.title}</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "640px" }}>
               {page.intro}
@@ -83,7 +84,7 @@ export default async function ProblemSlugPage({ params }: { params: Promise<{ sl
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Causes</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              よくある原因
+              <Phrase>よくある原因</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {page.causes.map((item) => (
@@ -104,7 +105,7 @@ export default async function ProblemSlugPage({ params }: { params: Promise<{ sl
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Risks</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              放置するとどうなるか
+              <Phrase>放置するとどうなるか</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {page.impacts.map((item) => (
@@ -125,7 +126,7 @@ export default async function ProblemSlugPage({ params }: { params: Promise<{ sl
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "rgba(255,255,255,0.4)", fontSize: "11px", marginBottom: "12px" }}>Solutions</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              サイプレスの解決アプローチ
+              <Phrase>サイプレスの解決アプローチ</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {page.solutions.map((item) => (

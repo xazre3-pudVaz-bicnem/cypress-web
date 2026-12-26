@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "ブログSEO戦略とは｜記事設計とリライト改善｜株式会社サイプレス",
   description:
@@ -120,15 +121,11 @@ const relatedLinks = [
   { href: "/seo/seo-audit", label: "SEO診断", desc: "既存記事の課題を把握する" },
   { href: "/aio", label: "AIO対策", desc: "AI検索で記事が引用されるには" },
   { href: "/blog", label: "サイプレスのブログ", desc: "最新SEO情報を毎月更新" },
-  { href: "/knowledge/content-seo", label: "コンテンツSEO基礎", desc: "初心者向けガイド" },
   { href: "/knowledge/eeat", label: "E-E-A-T強化ガイド", desc: "専門性・権威性の高め方" },
-  { href: "/knowledge/content-seo", label: "リライトガイド", desc: "記事改善の判断基準と手順" },
-  { href: "/knowledge/content-seo", label: "トピッククラスター設計", desc: "ピラーとクラスターの作り方" },
-  { href: "/column/seo", label: "SEOコラム", desc: "SEOの最新情報・基礎解説" },
   { href: "/column/content-marketing", label: "コンテンツマーケティングコラム", desc: "記事設計の実践知識" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "サイプレスのSEO支援" },
   { href: "/checklist/seo-basics", label: "SEOチェックリスト", desc: "記事公開前の確認項目" },
-  { href: "/cases/service/seo", label: "SEO改善事例", desc: "ブログ運用による流入増加の事例" },
+  { href: "/cases/solar-shift", label: "太陽光サイトの事例", desc: "出典のある記事を続ける仕組み" },
   { href: "/services/seo", label: "無料SEO診断", desc: "記事の課題を無料で確認" },
   { href: "/web-design/seo-site", label: "SEOに強いサイト制作", desc: "ブログを活かせるサイト設計" },
   { href: "/ai/content", label: "AIライティング活用ガイド", desc: "ChatGPT・AIツールとSEOの関係" },
@@ -154,7 +151,7 @@ export default function BlogStrategyPage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280", fontFamily: "var(--font-display)" }}>Blog & Content Strategy</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              ブログ・コンテンツ戦略
+              <Phrase>ブログ・コンテンツ戦略</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               ブログ・コンテンツ戦略とは、どのキーワードに対してどのような記事を、いつ・どのくらいの深さで公開するかを設計する戦略です。場当たり的な記事制作ではなく、トピッククラスターを意識した計画的なコンテンツ投資が重要です。
@@ -183,7 +180,7 @@ export default function BlogStrategyPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-0">
               {[
@@ -209,7 +206,7 @@ export default function BlogStrategyPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>Strategy Risks</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              コンテンツ戦略なしのSEOで失う4つの機会
+              <Phrase>コンテンツ戦略なしのSEOで失う4つの機会</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "24px", maxWidth: "900px" }}>
               {[
@@ -232,7 +229,7 @@ export default function BlogStrategyPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Issues</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               「記事を書いているのに成果が出ない」という相談の多くは、記事の質ではなく戦略の設計に問題があります。以下の状態に心当たりがある場合は、戦略の見直しが必要です。
@@ -267,7 +264,7 @@ export default function BlogStrategyPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Content Strategy</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を出すコンテンツ戦略の設計
+              <Phrase>成果を出すコンテンツ戦略の設計</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-x-16 gap-y-8 max-w-5xl">
               {[
@@ -292,7 +289,7 @@ export default function BlogStrategyPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別のブログ戦略パターン
+              <Phrase>業種別のブログ戦略パターン</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               業種によって「ユーザーが何を検索するか」「どのコンテンツが購買に近いか」が異なります。自社の業種に合わせたテーマ設計がコンテンツ投資の効率を高めます。
@@ -358,7 +355,7 @@ export default function BlogStrategyPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Implementation Flow</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              ブログ戦略の設計から成果計測までのフロー
+              <Phrase>ブログ戦略の設計から成果計測までのフロー</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               コンテンツ制作は「思いついたら書く」ではなく、以下のフローで計画的に進めることで成果が安定します。各ステップを省略すると、後の工程の品質が落ちます。
@@ -394,7 +391,7 @@ export default function BlogStrategyPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               ブログSEO戦略の効果は複数の指標で多角的に評価します。単一の指標だけを見ると誤った判断につながるため、以下のKPIを組み合わせてモニタリングします。
@@ -430,7 +427,7 @@ export default function BlogStrategyPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Our Support</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サイプレスのブログ・コンテンツ戦略支援
+              <Phrase>サイプレスのブログ・コンテンツ戦略支援</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[

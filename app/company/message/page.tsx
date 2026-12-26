@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "代表挨拶｜代表取締役 織田 春樹｜株式会社サイプレス",
   description: "株式会社サイプレス代表取締役・織田春樹からのメッセージ。創業の経緯、デジタルマーケティングへの想い、中小企業支援へのコミットメント、今後のビジョンについて。",
@@ -173,7 +174,7 @@ export default function MessagePage() {
               className="font-black leading-tight tracking-tight mb-8"
               style={{ fontSize: "clamp(32px, 4.5vw, 56px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              私たちが目指す、<br />デジタルの未来。
+              <Phrase>私たちが目指す、</Phrase><br /><Phrase>デジタルの未来。</Phrase>
             </h1>
             <p className="text-[15px] leading-[1.9] max-w-2xl" style={{ color: "#374151" }}>
               株式会社サイプレス代表取締役・織田春樹より、創業の経緯、私たちが大切にしている価値観、そしてお客様へのメッセージをお伝えします。
@@ -191,7 +192,7 @@ export default function MessagePage() {
               className="font-black leading-tight tracking-tight mb-10"
               style={{ fontSize: "clamp(22px, 2.8vw, 34px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-0">
               {[
@@ -229,7 +230,7 @@ export default function MessagePage() {
                   className="font-black leading-tight tracking-tight mb-10"
                   style={{ fontSize: "clamp(22px, 2.8vw, 34px)", color: "#333333", fontFamily: "var(--font-serif)" }}
                 >
-                  正しい会社が、<br />正しく選ばれる世界をつくりたい。
+                  <Phrase>正しい会社が、</Phrase><br /><Phrase>正しく選ばれる世界をつくりたい。</Phrase>
                 </h2>
 
                 <div className="space-y-0 text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
@@ -436,7 +437,7 @@ export default function MessagePage() {
               className="font-black leading-tight tracking-tight mb-10"
               style={{ fontSize: "clamp(22px, 2.8vw, 34px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              代表プロフィールと、仕事への姿勢
+              <Phrase>代表プロフィールと、仕事への姿勢</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-12 max-w-4xl">
               <div className="space-y-0">
@@ -498,7 +499,7 @@ export default function MessagePage() {
               className="font-black leading-tight tracking-tight mb-12"
               style={{ fontSize: "clamp(22px, 2.8vw, 34px)", color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              5つのお約束
+              <Phrase>5つのお約束</Phrase>
             </h2>
             <div className="max-w-3xl space-y-0">
               {PROMISES.map((p) => (
@@ -509,7 +510,7 @@ export default function MessagePage() {
                 >
                   <span className="text-[12px] font-mono shrink-0 mt-1" style={{ color: "#9CA3AF" }}>{p.num}</span>
                   <div>
-                    <h3 className="font-black text-[17px] mb-3" style={{ color: "#333333" }}>{p.title}</h3>
+                    <h3 className="font-black text-[17px] mb-3" style={{ color: "#333333" }}><Phrase>{p.title}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{p.body}</p>
                   </div>
                 </div>
@@ -530,7 +531,7 @@ export default function MessagePage() {
                 className="font-black leading-tight tracking-tight mb-8"
                 style={{ fontSize: "clamp(22px, 2.8vw, 34px)", color: "#333333", fontFamily: "var(--font-serif)" }}
               >
-                お客様へのメッセージ
+                <Phrase>お客様へのメッセージ</Phrase>
               </h2>
               <div className="space-y-5 text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
                 <p>

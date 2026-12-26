@@ -85,7 +85,7 @@ export const NEW_HIGH_VALUE_COLUMNS: ColumnTopicPage[] = [
       { href: "/area/adachi", label: "足立区の対応エリアページ", desc: "足立区のサービス詳細" },
       { href: "/area/edogawa", label: "江戸川区の対応エリアページ", desc: "江戸川区のサービス詳細" },
       { href: "/area/sumida", label: "墨田区の対応エリアページ", desc: "墨田区のサービス詳細" },
-      { href: "/column/katsushika-meo-seo-guide", label: "葛飾区のMEO・SEOガイド", desc: "葛飾区の集客戦略" },
+      { href: "/area/katsushika", label: "葛飾区の集客支援", desc: "SEO・MEO・ホームページ制作" },
       { href: "/contact", label: "東京東部エリアの無料相談", desc: "訪問対応でのご相談" },
     ],
   },
@@ -129,7 +129,7 @@ export const NEW_HIGH_VALUE_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services/sns", label: "SNS運用サービスを見る", desc: "SNS運用代行の詳細" },
       { href: "/sns", label: "SNS運用 完全ガイド", desc: "SNS戦略の全体像" },
-      { href: "/column/meo-agent-benefits-how-to-start", label: "MEO代理店のメリット", desc: "SNS×MEOの連動" },
+      { href: "/column/meo-sales-partner-local-business", label: "MEO対策の販売パートナー", desc: "地域の事業者への提案" },
       { href: "/contact", label: "SNS運用の無料相談", desc: "現状診断・ご相談" },
     ],
   },

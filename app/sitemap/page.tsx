@@ -4,6 +4,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "サイトマップ｜株式会社サイプレス",
   alternates: { canonical: "https://www.cypress-all.co.jp/sitemap" },
@@ -80,7 +81,6 @@ const sections: SitemapSection[] = [
       { href: "/meo/meo-audit", label: "競合MEO分析" },
       { href: "/meo/store-marketing", label: "多店舗MEO管理" },
       { href: "/meo/google-post", label: "GBP投稿運用" },
-      { href: "/meo/google-business-profile", label: "Q&A管理" },
     ],
   },
   {
@@ -90,13 +90,11 @@ const sections: SitemapSection[] = [
       { href: "/aio", label: "AIO対策とは" },
       { href: "/aio/chatgpt", label: "ChatGPT対策" },
       { href: "/aio/ai-overview", label: "AI Overview" },
-      { href: "/aio/structured-data", label: "構造化データ" },
+      { href: "/seo/structured-data", label: "構造化データの種類と書き方" },
       { href: "/aio/llms-txt", label: "LLMS.txt" },
       { href: "/aio/faq-optimization", label: "FAQ最適化" },
       { href: "/knowledge/eeat", label: "E-E-A-T" },
-      { href: "/aio/organization-data", label: "著者情報最適化" },
-      { href: "/aio/ai-search", label: "Perplexity対策" },
-      { href: "/aio/ai-search", label: "Gemini対策" },
+      { href: "/aio/entity-optimization", label: "会社情報のそろえ方" },
     ],
   },
   {
@@ -214,11 +212,11 @@ const sections: SitemapSection[] = [
     headingEn: "Guide",
     links: [
       { href: "/guide", label: "ガイド一覧" },
-      { href: "/guide/how-to-choose-meo-company", label: "MEO会社の選び方" },
-      { href: "/guide/meo-vs-seo", label: "MEO vs SEO比較" },
-      { href: "/guide/google-business-profile-setup", label: "GBP初期設定" },
-      { href: "/guide/review-collection", label: "口コミ獲得ガイド" },
-      { href: "/guide/aio-basics", label: "AIO対策入門" },
+      { href: "/column/how-to-choose-meo-agency-guide", label: "MEO対策会社の選び方" },
+      { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い" },
+      { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの最適化" },
+      { href: "/column/review-acquisition-guide", label: "口コミを増やす方法" },
+      { href: "/aio", label: "AIO対策とは" },
     ],
   },
   {
@@ -244,7 +242,6 @@ const sections: SitemapSection[] = [
       { href: "/checklist/seo-basics", label: "SEOチェックリスト" },
       { href: "/checklist/meo-setup", label: "GBPチェックリスト" },
       { href: "/checklist/website-launch", label: "HPチェックリスト" },
-      { href: "/checklist/website-launch", label: "新規公開前チェック" },
     ],
   },
   {
@@ -285,9 +282,9 @@ const sections: SitemapSection[] = [
     headingEn: "Column",
     links: [
       { href: "/column", label: "専門コラム一覧" },
-      { href: "/column/meo", label: "MEO対策とは" },
-      { href: "/column/chatgpt-citation-optimization-guide", label: "ChatGPTに引用されるには" },
-      { href: "/column/seo-blog-writing-complete-guide", label: "SEOに強い記事の書き方" },
+      { href: "/meo", label: "MEO対策とは" },
+      { href: "/aio/chatgpt", label: "ChatGPTに引用されるサイト" },
+      { href: "/seo/seo-writing", label: "SEOライティング" },
     ],
   },
   {
@@ -338,7 +335,7 @@ export default function SitemapPage() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Sitemap</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              サイトマップ
+              <Phrase>サイトマップ</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "16px" }}>
               株式会社サイプレスの全ページ一覧です。
@@ -356,7 +353,7 @@ export default function SitemapPage() {
                     {section.headingEn}
                   </p>
                   <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "15px", color: "#333333", fontWeight: 700, marginBottom: "16px", paddingBottom: "8px", borderBottom: "1px solid #dde0e4" }}>
-                    {section.heading}
+                    <Phrase>{section.heading}</Phrase>
                   </h2>
                   <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
                     {section.links.map((link) => (

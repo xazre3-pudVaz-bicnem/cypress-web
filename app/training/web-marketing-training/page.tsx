@@ -7,6 +7,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 import SubsidyDisclaimer from "@/components/shared/SubsidyDisclaimer";
+import { Phrase } from "@/components/ui/Phrase";
 
 const BASE = "https://www.cypress-all.co.jp";
 const URL = `${BASE}/training/web-marketing-training`;
@@ -217,7 +218,7 @@ export default function WebMarketingTrainingPage() {
               Web Marketing Training
             </p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(24px,4.2vw,46px)", color: "#ffffff", fontWeight: 700, lineHeight: 1.25, marginBottom: "28px" }}>
-              Webマーケティング研修の導入相談
+              <Phrase>Webマーケティング研修の導入相談</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.95", color: "rgba(255,255,255,0.78)", maxWidth: "640px", marginBottom: "36px" }}>
               SEO・MEO・SNS運用・AI活用を、社内で判断できる人材を育てる。外注に任せきりの状態から抜け出すための法人研修を、実績ある提携研修会社へおつなぎします。
@@ -240,7 +241,7 @@ export default function WebMarketingTrainingPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Who Needs It</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              Webマーケティング研修が必要な企業
+              <Phrase>Webマーケティング研修が必要な企業</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-5" style={{ maxWidth: "880px" }}>
               {targetCompanies.map((item) => (
@@ -258,7 +259,7 @@ export default function WebMarketingTrainingPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Themes</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, marginBottom: "18px" }}>
-              研修テーマ例
+              <Phrase>研修テーマ例</Phrase>
             </h2>
             <p style={{ fontSize: "14.5px", lineHeight: "2.0", color: "#374151", maxWidth: "720px", marginBottom: "44px" }}>
               以下は提携研修会社と相談できるテーマの例です。これらのテーマが必ず助成金の対象になるという意味ではありません。
@@ -279,13 +280,13 @@ export default function WebMarketingTrainingPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Details</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, marginBottom: "44px" }}>
-              研修内容の詳細
+              <Phrase>研修内容の詳細</Phrase>
             </h2>
             <div style={{ maxWidth: "780px" }}>
               {detailBlocks.map((block) => (
                 <div key={block.heading} style={{ padding: "28px 0", borderTop: "1px solid #dde0e4" }}>
                   <h3 style={{ fontFamily: "var(--font-serif)", fontSize: "18px", fontWeight: 700, color: "#333333", marginBottom: "12px" }}>
-                    {block.heading}
+                    <Phrase>{block.heading}</Phrase>
                   </h3>
                   <p style={{ fontSize: "14px", color: "#374151", lineHeight: "2.0", marginBottom: "14px" }}>{block.body}</p>
                   <Link href={block.href} style={{ fontSize: "13px", color: "#333333", textDecoration: "underline" }}>
@@ -304,7 +305,7 @@ export default function WebMarketingTrainingPage() {
             <div style={{ maxWidth: "760px" }}>
               <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Before You Apply</p>
               <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#333333", fontWeight: 700, lineHeight: 1.35, marginBottom: "28px" }}>
-                助成金活用を検討する場合の注意点
+                <Phrase>助成金活用を検討する場合の注意点</Phrase>
               </h2>
               <p style={{ fontSize: "15px", lineHeight: "2.05", color: "#374151", marginBottom: "18px" }}>
                 Webマーケティングをテーマとする研修についても、研修テーマだけで助成の対象が決まるわけではありません。訓練計画の内容、対象となる労働者、研修の実施形態、申請のタイミングなどが個別に確認されます。
@@ -325,7 +326,7 @@ export default function WebMarketingTrainingPage() {
             <div style={{ maxWidth: "760px" }}>
               <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "rgba(255,255,255,0.3)", fontSize: "11px", marginBottom: "14px" }}>Referral</p>
               <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(21px,3vw,33px)", color: "#ffffff", fontWeight: 700, lineHeight: 1.35, marginBottom: "26px" }}>
-                提携研修会社の紹介
+                <Phrase>提携研修会社の紹介</Phrase>
               </h2>
               <p style={{ fontSize: "15px", lineHeight: "2.05", color: "rgba(255,255,255,0.75)", marginBottom: "18px" }}>
                 株式会社サイプレスは研修会社ではありません。ご相談内容をお伺いしたうえで、Webマーケティングのテーマに対応できる実績ある提携研修会社をご紹介します。研修の実施・契約・カリキュラム詳細の説明・受講証明等の発行は、提携研修会社が対応します。

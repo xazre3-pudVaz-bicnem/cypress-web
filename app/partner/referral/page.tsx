@@ -5,6 +5,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "取次店募集｜Web制作・SEO・MEOの紹介｜株式会社サイプレス",
@@ -199,7 +200,7 @@ export default function ReferralPartnerPage() {
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "rgba(255,255,255,0.35)", fontSize: "11px", marginBottom: "16px" }}>Referral Partner</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(26px,4.5vw,50px)", color: "#ffffff", fontWeight: 700, lineHeight: 1.2, marginBottom: "28px" }}>
-              取次店・紹介パートナー募集
+              <Phrase>取次店・紹介パートナー募集</Phrase>
             </h1>
             <p style={{ fontSize: "18px", lineHeight: "1.9", color: "#ffffff", fontWeight: 700, maxWidth: "600px", marginBottom: "16px" }}>
               紹介するだけ。その後の提案・制作・運用は<br />
@@ -217,7 +218,7 @@ export default function ReferralPartnerPage() {
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Why Referral</p>
               <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, lineHeight: 1.3, marginBottom: "28px" }}>
-                取次店は「紹介するだけ」の<br />最もシンプルな仕組み
+                <Phrase>取次店は「紹介するだけ」の</Phrase><br /><Phrase>最もシンプルな仕組み</Phrase>
               </h2>
               <p style={{ fontSize: "15px", lineHeight: "2.0", color: "#374151", marginBottom: "18px" }}>
                 販売代理店と違い、取次店はWeb集客の知識・提案スキル・継続的な活動義務が不要です。「この経営者、ホームページ困ってそうだな」「Googleマップ対策を知らなさそうだ」と感じたらサイプレスにつなぐだけ。
@@ -234,7 +235,7 @@ export default function ReferralPartnerPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>How It Works</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,34px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              取次店の仕組みはシンプルです
+              <Phrase>取次店の仕組みはシンプルです</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -261,7 +262,7 @@ export default function ReferralPartnerPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Comparison</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              取次店と販売代理店の違い
+              <Phrase>取次店と販売代理店の違い</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-8" style={{ maxWidth: "720px" }}>
               <div style={{ background: "#ffffff", border: "2px solid #333333", padding: "28px" }}>
@@ -298,7 +299,7 @@ export default function ReferralPartnerPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Referral Moments</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              こんな場面で紹介できます
+              <Phrase>こんな場面で紹介できます</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-5" style={{ maxWidth: "820px" }}>
               {[
@@ -321,7 +322,7 @@ export default function ReferralPartnerPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "rgba(255,255,255,0.3)", fontSize: "11px", marginBottom: "14px" }}>Who It&apos;s For</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              こんな方に向いています
+              <Phrase>こんな方に向いています</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
               {[
@@ -344,7 +345,7 @@ export default function ReferralPartnerPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Services</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "12px" }}>
-              紹介できるサービス
+              <Phrase>紹介できるサービス</Phrase>
             </h2>
             <p style={{ fontSize: "14px", color: "#374151", marginBottom: "32px" }}>「こういうサービスが必要そう」という経営者をご紹介ください。詳しい説明はサイプレスが行います。</p>
             <div className="grid md:grid-cols-3 gap-5">
@@ -370,7 +371,7 @@ export default function ReferralPartnerPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Support</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              取次店様へのサポート
+              <Phrase>取次店様へのサポート</Phrase>
             </h2>
             <div className="grid md:grid-cols-3 gap-6">
               {[
@@ -392,7 +393,7 @@ export default function ReferralPartnerPage() {
         <section style={{ background: "#ffffff", padding: "80px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 32px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "14px" }}>Company Info</p>
-            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.5vw,28px)", color: "#333333", fontWeight: 700, marginBottom: "32px" }}>運営会社</h2>
+            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.5vw,28px)", color: "#333333", fontWeight: 700, marginBottom: "32px" }}><Phrase>運営会社</Phrase></h2>
             <div style={{ maxWidth: "680px" }}>
               {[
                 { label: "会社名", value: "株式会社サイプレス" },

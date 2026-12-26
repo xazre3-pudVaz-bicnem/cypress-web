@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection"
 import RelatedPages from "@/components/shared/RelatedPages"
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "業種別Webマーケティング支援｜株式会社サイプレス",
   description: "飲食・美容・医療・建設・不動産・士業など業種ごとに最適化されたWebマーケティング・MEO・SEO対策を提供。業種の特性に合わせた集客戦略で成果を最大化します。",
@@ -82,7 +83,7 @@ export default function IndustriesPage() {
               Industries
             </p>
             <h1 className="font-black text-[40px] md:text-[56px] leading-tight tracking-tight mb-6" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別Webマーケティング支援
+              <Phrase>業種別Webマーケティング支援</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl" style={{ color: "#374151" }}>
               業種によって最適な集客方法は異なります。飲食・美容・医療・建設など、業種ごとに顧客の検索行動・利用するプラットフォーム・意思決定プロセスが違います。サイプレスは各業種の特性を深く理解した上で、成果につながるWebマーケティング戦略を設計します。
@@ -103,7 +104,7 @@ export default function IndustriesPage() {
               Why Industry-Specific
             </p>
             <h2 className="font-black text-[28px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種ごとに集客戦略が変わる理由
+              <Phrase>業種ごとに集客戦略が変わる理由</Phrase>
             </h2>
             <div className="max-w-3xl space-y-6">
               <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
@@ -126,7 +127,7 @@ export default function IndustriesPage() {
               Supported Industries
             </p>
             <h2 className="font-black text-[28px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              対応業種一覧
+              <Phrase>対応業種一覧</Phrase>
             </h2>
             <div className="max-w-3xl">
               {INDUSTRIES.map((industry, i) => (
@@ -139,7 +140,7 @@ export default function IndustriesPage() {
                       {String(i + 1).padStart(2, "0")}
                     </span>
                     <div>
-                      <h3 className="font-bold text-[16px] mb-2 hover:underline" style={{ color: "#333333" }}>{industry.label}</h3>
+                      <h3 className="font-bold text-[16px] mb-2 hover:underline" style={{ color: "#333333" }}><Phrase>{industry.label}</Phrase></h3>
                       <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{industry.desc}</p>
                     </div>
                   </div>
@@ -156,7 +157,7 @@ export default function IndustriesPage() {
               Our Approach
             </p>
             <h2 className="font-black text-[28px] mb-8" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サイプレスの業種別支援アプローチ
+              <Phrase>サイプレスの業種別支援アプローチ</Phrase>
             </h2>
             <div className="max-w-3xl space-y-5">
               <p className="text-[15px] leading-[1.9]" style={{ color: "#374151" }}>

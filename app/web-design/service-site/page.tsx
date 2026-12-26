@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "サービスサイト・LP制作｜問い合わせ導線の設計｜株式会社サイプレス",
   description:
@@ -151,7 +152,7 @@ export default function ServiceSitePage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Service Site / LP</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サービスサイト・LP制作
+              <Phrase>サービスサイト・LP制作</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               サービスサイト・ランディングページ（LP）は、問い合わせ・申し込み・資料請求などのコンバージョン（CV）を最大化するための設計が最重要です。美しいデザインだけでなく、ユーザーの行動を促す心理設計・コピーライティング・CTA配置が成果を左右します。
@@ -176,7 +177,7 @@ export default function ServiceSitePage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>CV Blockers</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              CVが取れないサービスサイト・LPの4つの共通問題
+              <Phrase>CVが取れないサービスサイト・LPの4つの共通問題</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "24px", maxWidth: "900px" }}>
               {[
@@ -199,7 +200,7 @@ export default function ServiceSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-0">
               {[
@@ -225,7 +226,7 @@ export default function ServiceSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Problems</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サービスサイト・LPでよくある課題と原因
+              <Phrase>サービスサイト・LPでよくある課題と原因</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -288,7 +289,7 @@ export default function ServiceSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別のサービスサイト・LP設計ポイント
+              <Phrase>業種別のサービスサイト・LP設計ポイント</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-x-16 gap-y-0 max-w-5xl">
               {[
@@ -320,7 +321,7 @@ export default function ServiceSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Implementation Flow</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サービスサイト・LP制作・実装フロー
+              <Phrase>サービスサイト・LP制作・実装フロー</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -353,7 +354,7 @@ export default function ServiceSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための7つのKPI
+              <Phrase>成果を見るための7つのKPI</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -384,7 +385,7 @@ export default function ServiceSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Conversion Design</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              コンバージョンを高めるサービスサイト設計
+              <Phrase>コンバージョンを高めるサービスサイト設計</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-x-16 gap-y-8 max-w-5xl">
               {[
@@ -409,14 +410,14 @@ export default function ServiceSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Why Cypress</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サイプレスのサービスサイト・LP制作が選ばれる理由
+              <Phrase>サイプレスのサービスサイト・LP制作の特徴</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-x-16 gap-y-0 max-w-5xl">
               {[
                 { title: "戦略設計からデザイン・実装まで一貫対応", body: "サービス定義・競合分析・CVシナリオ設計・コピーライティング・デザイン・実装・計測設定まで、サービスサイト制作のすべてのプロセスを一社で担当します。複数の業者に分割発注するよりも意図が一貫し、コスト・品質・スピードのすべてで優位です。" },
                 { title: "コピーライティングが強い", body: "デザイン会社の多くがコピーライティングを苦手としています。サイプレスではサービスの強み・ターゲットの課題・競合との差別化を深くヒアリングし、SEO・ブランド・CVを同時に考慮した言語化を行います。刺さるコピーがCVRを根本的に変えます。" },
                 { title: "GA4・GTM・ヒートマップの計測設計", body: "CVRの改善はデータがなければできません。公開時点でGA4のコンバージョンイベント設定・GTMタグ管理・Microsoft Clarityのヒートマップ設置まで対応します。公開後すぐに改善サイクルを回せる計測体制を構築します。" },
-                { title: "広告着地LPの設計実績", body: "Google広告・Meta広告・LINE広告の着地先LPは、広告クリエイティブとのメッセージマッチが最重要です。広告運用の観点を持ったLPデザインと、コンバージョントラッキングの正確な設定により、広告のROAS改善に直結するLP制作を提供します。" },
+                { title: "広告の着地先にするLPの設計", body: "Google広告・Meta広告・LINE広告の着地先LPは、広告クリエイティブとのメッセージマッチが最重要です。広告運用の観点を持ったLPデザインと、コンバージョントラッキングの正確な設定により、広告のROAS改善に直結するLP制作を提供します。" },
                 { title: "公開後のA/Bテスト・継続改善", body: "サービスサイトは公開が終点ではなくスタートです。ヒートマップ・GA4データを毎月分析し、CTAボタン文言・ファーストビュー・FAQ内容の改善を継続して行う月次改善サポートに対応します。CVRは継続的な改善によって積み上がります。" },
                 { title: "モバイルファーストの完全最適化", body: "スマートフォンでの表示・操作性を最優先した設計を採用します。タップしやすいCTAボタンサイズ・入力しやすいフォーム・高速なページ表示・モバイルでの視線誘導設計により、スマートフォンユーザーのCV機会を最大化します。" },
               ].map((item, i) => (
@@ -438,7 +439,7 @@ export default function ServiceSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Plans</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サービスサイト・LP制作の3つのプラン
+              <Phrase>サービスサイト・LP制作の3つのプラン</Phrase>
             </h2>
             <div className="grid md:grid-cols-3 gap-6 max-w-5xl mb-8">
               {[
@@ -467,7 +468,7 @@ export default function ServiceSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>CV Design Checklist</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サービスサイトのCV設計チェックポイント
+              <Phrase>サービスサイトのCV設計チェックポイント</Phrase>
             </h2>
             <div className="max-w-3xl space-y-0">
               {[

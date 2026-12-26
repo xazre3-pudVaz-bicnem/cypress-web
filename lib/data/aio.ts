@@ -54,8 +54,8 @@ export const AIO_PAGES: AioSubPageData[] = [
       { q: "ChatGPT対策とSEO対策は別物ですか？", a: "重なる部分が多いです。E-E-A-T対応・コンテンツ品質向上・権威性構築はSEOにもAIOにも有効です。同時に進めることで相乗効果が生まれます。" },
     ],
     relatedPages: [
-      { title: "生成AI検索対策", description: "生成AI全般の対策戦略", href: "/aio/generative-search" },
-      { title: "LLM最適化", description: "大規模言語モデルへの最適化", href: "/aio/llm-optimization" },
+      { title: "生成AI検索対策", description: "生成AI全般の対策戦略", href: "/aio/ai-overview" },
+      { title: "LLM最適化", description: "大規模言語モデルへの最適化", href: "/aio/answer-engine-optimization" },
       { title: "AIO対策サービス", description: "AIO対策の全体戦略", href: "/services/aio" },
     ],
     seoMeta: {
@@ -105,7 +105,7 @@ export const AIO_PAGES: AioSubPageData[] = [
     ],
     relatedPages: [
       { title: "ChatGPT対策", description: "ChatGPTでの引用戦略", href: "/aio/chatgpt" },
-      { title: "LLM最適化", description: "大規模言語モデルへの最適化", href: "/aio/llm-optimization" },
+      { title: "LLM最適化", description: "大規模言語モデルへの最適化", href: "/aio/answer-engine-optimization" },
       { title: "コンテンツSEO", description: "高品質コンテンツで集客", href: "/seo/content-seo" },
     ],
     seoMeta: {
@@ -143,7 +143,7 @@ export const AIO_PAGES: AioSubPageData[] = [
     ],
     relatedPages: [
       { title: "ChatGPT対策", description: "ChatGPTでの引用戦略", href: "/aio/chatgpt" },
-      { title: "AI検索最適化", description: "AI検索エンジンへの対応", href: "/aio/ai-search" },
+      { title: "AI検索最適化", description: "AI検索エンジンへの対応", href: "/aio/ai-overview" },
       { title: "AIO対策サービス", description: "AIO対策の全体戦略", href: "/services/aio" },
     ],
     seoMeta: {
@@ -192,7 +192,7 @@ export const AIO_PAGES: AioSubPageData[] = [
       { q: "従来のSEOとAI検索最適化を同時に行えますか？", a: "はい、多くの施策（コンテンツ品質向上・構造化データ・権威性強化）は両方に有効です。まず共通施策を実施し、その後各プラットフォーム固有の最適化を追加します。" },
     ],
     relatedPages: [
-      { title: "生成AI検索対策", description: "Google AI Overview等への対策", href: "/aio/generative-search" },
+      { title: "生成AI検索対策", description: "Google AI Overview等への対策", href: "/aio/ai-overview" },
       { title: "ChatGPT対策", description: "ChatGPTでの引用戦略", href: "/aio/chatgpt" },
       { title: "コンテンツSEO", description: "AI・SEO両対応コンテンツ制作", href: "/seo/content-seo" },
     ],

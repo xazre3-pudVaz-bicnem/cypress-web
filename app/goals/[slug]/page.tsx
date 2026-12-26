@@ -9,6 +9,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import { goalPages } from "@/lib/data/goalPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export async function generateStaticParams() {
   return goalPages.map((p) => ({ slug: p.slug }));
 }
@@ -69,7 +70,7 @@ export default async function GoalSlugPage({ params }: { params: Promise<{ slug:
             </nav>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>{page.titleEn}</p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(28px,4vw,44px)", color: "#333333", fontWeight: 700, lineHeight: 1.3 }}>
-              {page.title}
+              <Phrase>{page.title}</Phrase>
             </h1>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginTop: "20px", maxWidth: "640px" }}>
               {page.intro}
@@ -82,7 +83,7 @@ export default async function GoalSlugPage({ params }: { params: Promise<{ slug:
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Recommended Services</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              おすすめの施策・サービス
+              <Phrase>おすすめの施策・サービス</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {page.services.map((item) => (
@@ -111,7 +112,7 @@ export default async function GoalSlugPage({ params }: { params: Promise<{ slug:
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9ca3af", fontSize: "11px", marginBottom: "12px" }}>Steps</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#333333", fontWeight: 700, marginBottom: "40px" }}>
-              実現までのステップ
+              <Phrase>実現までのステップ</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {page.steps.map((item) => (

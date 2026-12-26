@@ -22,12 +22,18 @@ const TO_EMAIL = process.env.CONTACT_TO_EMAIL || CONTACT_EMAIL;
 const FROM_EMAIL =
   process.env.CONTACT_FROM_EMAIL || "株式会社サイプレス <onboarding@resend.dev>";
 
-const MAX = { name: 100, company: 120, email: 254, message: 5000 };
+const MAX = { name: 100, company: 120, email: 254, phone: 30, url: 500, page: 300, message: 5000 };
 
 type Payload = {
   name: string;
   company: string;
   email: string;
+  /** 任意。お電話での返信をご希望のとき */
+  phone: string;
+  /** 任意。ホームページ・Googleマップなどの URL */
+  url: string;
+  /** お問い合わせの前に見ていたページ（サイトの中のパスだけ） */
+  page: string;
   type: string;
   message: string;
   shareConsent: boolean;
@@ -55,6 +61,21 @@ function isValidEmail(value: string): boolean {
   return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value);
 }
 
+/** 全角の数字・記号を半角にそろえる（「０９０－１２３４－５６７８」のまま送られても、受け付ける） */
+function normalizePhone(value: string): string {
+  return value
+    .replace(/[０-９（）＋]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xfee0))
+    .replace(/[－−―‐ー–—]/g, "-")
+    .replace(/　/g, " ")
+    .trim();
+}
+
+function isValidPhone(value: string): boolean {
+  if (!/^\+?[0-9()\- ]+$/.test(value)) return false;
+  const digits = value.replace(/[^0-9]/g, "").length;
+  return value.startsWith("+") ? digits >= 9 && digits <= 15 : digits === 10 || digits === 11;
+}
+
 function parse(body: unknown): { data: Payload } | { error: string } {
   if (typeof body !== "object" || body === null) {
     return { error: "リクエストの形式が正しくありません。" };
@@ -71,6 +92,10 @@ function parse(body: unknown): { data: Payload } | { error: string } {
   const name = str("name");
   const company = str("company");
   const email = str("email");
+  const phone = normalizePhone(str("phone"));
+  const url = str("url").replace(/\s+/g, " ");
+  // サイトの中のパスの形のときだけ受け取る（それ以外は、受付を止めずに捨てる）
+  const page = /^\/[A-Za-z0-9/_-]*$/.test(str("page")) ? str("page").slice(0, MAX.page) : "";
   const type = str("type");
   const message = str("message");
 
@@ -81,8 +106,11 @@ function parse(body: unknown): { data: Payload } | { error: string } {
   if (email.length > MAX.email || !isValidEmail(email)) {
     return { error: "メールアドレスの形式が正しくありません。" };
   }
-  if (!isInquiryType(type)) return { error: "お問い合わせ種別を選択してください。" };
-  if (!message) return { error: "お問い合わせ内容を入力してください。" };
+  if (phone && (phone.length > MAX.phone || !isValidPhone(phone))) {
+    return { error: "電話番号の形式をご確認ください（市外局番からの10桁か11桁）。" };
+  }
+  if (url.length > MAX.url) return { error: "URLが長すぎます。" };
+  if (!isInquiryType(type)) return { error: "相談したいことを選んでください。" };
   if (message.length > MAX.message) {
     return { error: `お問い合わせ内容は${MAX.message}文字以内で入力してください。` };
   }
@@ -90,7 +118,7 @@ function parse(body: unknown): { data: Payload } | { error: string } {
   // 研修以外の種別で同意フラグが立っていても、共有対象ではないため常にfalseに倒す。
   const shareConsent = TRAINING_TYPES.has(type) && raw.shareConsent === true;
 
-  return { data: { name, company, email, type, message, shareConsent } };
+  return { data: { name, company, email, phone, url, page, type, message, shareConsent } };
 }
 
 // ─── Rate limit ──────────────────────────────────────────────────────────────
@@ -126,14 +154,20 @@ function clientIp(request: NextRequest): string {
 
 // ─── Mail bodies ─────────────────────────────────────────────────────────────
 
+/** ご相談の内容は任意。空のまま届いたときに、書き忘れではないと分かるようにする */
+const NO_MESSAGE = "（内容は書かずに送られました。こちらからお聞きしてください）";
+
 function buildNotification(data: Payload) {
   const typeLabel = INQUIRY_TYPE_LABELS[data.type] ?? data.type;
   const rows: [string, string][] = [
     ["お名前", data.name],
-    ["会社名", data.company || "（未入力）"],
+    ["会社・お店の名前", data.company || "（未入力）"],
     ["メールアドレス", data.email],
-    ["お問い合わせ種別", typeLabel],
+    ["電話番号", data.phone ? `${data.phone}（お電話での返信をご希望）` : "（未入力）"],
+    ["相談したいこと", typeLabel],
+    ["ホームページなどのURL", data.url || "（未入力）"],
   ];
+  if (data.page) rows.push(["直前に見ていたページ", `https://www.cypress-all.co.jp${data.page}`]);
   if (TRAINING_TYPES.has(data.type)) {
     rows.push([
       "提携研修会社への情報共有",
@@ -144,8 +178,8 @@ function buildNotification(data: Payload) {
   const text = [
     ...rows.map(([label, value]) => `${label}: ${value}`),
     "",
-    "【お問い合わせ内容】",
-    data.message,
+    "【ご相談の内容】",
+    data.message || NO_MESSAGE,
   ].join("\n");
 
   const html = `
@@ -161,8 +195,8 @@ function buildNotification(data: Payload) {
       )
       .join("")}
   </table>
-  <p style="font-size:13px;color:#6B7280;margin:24px 0 8px;">お問い合わせ内容</p>
-  <div style="padding:16px;border:1px solid #E8E4DC;background:#FFFFFF;font-size:14px;white-space:pre-wrap;">${escapeHtml(data.message)}</div>
+  <p style="font-size:13px;color:#6B7280;margin:24px 0 8px;">ご相談の内容</p>
+  <div style="padding:16px;border:1px solid #E8E4DC;background:#FFFFFF;font-size:14px;white-space:pre-wrap;">${escapeHtml(data.message || NO_MESSAGE)}</div>
   <p style="font-size:12px;color:#9CA3AF;margin-top:24px;">このメールにそのまま返信すると、お客様（${escapeHtml(data.email)}）宛に届きます。</p>
 </div>`.trim();
 
@@ -175,15 +209,18 @@ function buildNotification(data: Payload) {
 
 function buildAutoReply(data: Payload) {
   const typeLabel = INQUIRY_TYPE_LABELS[data.type] ?? data.type;
+  // 控えには、書いていただいた項目だけを載せる
+  const lines: [string, string][] = [["相談したいこと", typeLabel]];
+  if (data.company) lines.push(["会社・お店の名前", data.company]);
+  if (data.phone) lines.push(["電話番号", data.phone]);
+  if (data.url) lines.push(["ホームページなどのURL", data.url]);
+  if (data.message) lines.push(["ご相談の内容", data.message]);
   const text = `${data.name} 様
 
 このたびは株式会社サイプレスへお問い合わせいただき、誠にありがとうございます。
-以下の内容で受け付けいたしました。担当者より2営業日以内にご連絡いたします。
+以下の内容で受け付けいたしました。担当者より2営業日以内に、${data.phone ? "お電話かメール" : "メール"}でご連絡いたします。
 
-お問い合わせ種別: ${typeLabel}
-
-【お問い合わせ内容】
-${data.message}
+${lines.map(([label, value]) => `${label}: ${value}`).join("\n")}
 
 ――――――――――――――――――――
 株式会社サイプレス
@@ -196,11 +233,13 @@ https://www.cypress-all.co.jp
   const html = `
 <div style="font-family:'Helvetica Neue',Arial,'Hiragino Sans','Noto Sans JP',sans-serif;color:#0F172A;line-height:1.9;font-size:14px;">
   <p style="margin:0 0 16px;">${escapeHtml(data.name)} 様</p>
-  <p style="margin:0 0 16px;">このたびは株式会社サイプレスへお問い合わせいただき、誠にありがとうございます。<br>以下の内容で受け付けいたしました。担当者より<strong>2営業日以内</strong>にご連絡いたします。</p>
-  <p style="font-size:13px;color:#6B7280;margin:24px 0 8px;">お問い合わせ種別</p>
-  <p style="margin:0 0 16px;">${escapeHtml(typeLabel)}</p>
-  <p style="font-size:13px;color:#6B7280;margin:24px 0 8px;">お問い合わせ内容</p>
-  <div style="padding:16px;border:1px solid #E8E4DC;background:#F9F8F5;white-space:pre-wrap;">${escapeHtml(data.message)}</div>
+  <p style="margin:0 0 16px;">このたびは株式会社サイプレスへお問い合わせいただき、誠にありがとうございます。<br>以下の内容で受け付けいたしました。担当者より<strong>2営業日以内</strong>に、${data.phone ? "お電話かメール" : "メール"}でご連絡いたします。</p>
+  ${lines
+    .map(
+      ([label, value]) => `<p style="font-size:13px;color:#6B7280;margin:20px 0 6px;">${escapeHtml(label)}</p>
+  <div style="padding:12px 16px;border:1px solid #E8E4DC;background:#F9F8F5;white-space:pre-wrap;">${escapeHtml(value)}</div>`
+    )
+    .join("\n  ")}
   <div style="margin-top:32px;padding-top:20px;border-top:1px solid #E8E4DC;font-size:13px;color:#6B7280;">
     <p style="margin:0 0 4px;color:#0F172A;font-weight:600;">株式会社サイプレス</p>
     <p style="margin:0;">〒125-0061 東京都葛飾区亀有3-16-14-201</p>

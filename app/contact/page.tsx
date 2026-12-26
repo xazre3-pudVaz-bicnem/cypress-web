@@ -13,13 +13,13 @@ import {
 import ContactForm from "./ContactForm";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
-  title: "お問い合わせ｜株式会社サイプレス",
+  title: "お問い合わせ・無料相談｜株式会社サイプレス",
   description:
-    "株式会社サイプレスへのお問い合わせフォーム。MEO対策・SEO対策・AIO対策・AI活用支援のご相談をお受けしています。2営業日以内に返信します。",
+    "ホームページ制作・Googleマップ（MEO）・SEO・AIO・SNSのご相談は、こちらのフォームからどうぞ。用件を選んで、お名前とメールアドレスだけで送れます。相談とお見積りは無料、2営業日以内にお返事します。",
   keywords: ["お問い合わせ", "MEO相談", "SEO相談", "AI活用相談", "株式会社サイプレス"],
   alternates: { canonical: "https://www.cypress-all.co.jp/contact" },
-  robots: { index: false, follow: true },
 };
 
 const INFO: { label: string; value: string; href?: string }[] = [
@@ -29,7 +29,21 @@ const INFO: { label: string; value: string; href?: string }[] = [
   { label: "返信目安", value: CONTACT_REPLY_TIME },
 ];
 
+const STEPS = [
+  { title: "フォームを送る", body: "受け付けた内容の控えが、メールで届きます。" },
+  { title: "担当者がお返事する", body: "2営業日以内に、メールでお返事します。お電話をご希望のときは、番号をご記入ください。" },
+  { title: "ご提案とお見積り", body: "いまの状況をお聞きして、必要なことだけをご提案します。合わなければ、お断りいただいて大丈夫です。" },
+];
+
 const FAQS = [
+  {
+    q: "何を書けばよいか分かりません。",
+    a: "用件で「まだ決まっていない」を選び、内容は空のままで送っていただいて大丈夫です。業種・地域・いま困っていることは、こちらからお聞きします。",
+  },
+  {
+    q: "ホームページをまだ持っていません。",
+    a: "お持ちでない段階のご相談もお受けしています。URLの欄は空のままで送ってください。",
+  },
   {
     q: "相談は有料ですか？",
     a: "いいえ、初回のご相談は無料です。費用が発生するのはサービスをご契約いただいた場合のみです。",
@@ -74,29 +88,24 @@ export default async function ContactPage({
               className="font-black text-[#333333] leading-tight tracking-tight mb-5"
               style={{ fontSize: "clamp(28px, 4vw, 52px)" }}
             >
-              お問い合わせ
+              <Phrase>お問い合わせ</Phrase>
             </h1>
             <p className="text-[#374151] text-base leading-relaxed max-w-xl">
-              お問い合わせ・ご相談はこちらよりお気軽にどうぞ。2営業日以内に返信いたします。
+              用件を選んで、お名前とメールアドレスだけで送れます。相談とお見積りは無料です。2営業日以内にお返事します。
             </p>
           </div>
         </section>
 
         {/* Main Content */}
-        <section className="pb-24 max-w-6xl mx-auto px-6">
+        <section className="pt-8 pb-24 md:pt-14 max-w-6xl mx-auto px-6">
           <div className="grid lg:grid-cols-[1fr_320px] gap-10">
             {/* Form */}
             <ScrollReveal>
               <div
-                className="p-8"
-                style={{
-                  background: "#FFFFFF",
-                  border: "1px solid #dde0e4",
-                }}
+                id="form"
+                className="scroll-mt-24 rounded-[20px] border border-[var(--v2-line)] bg-white p-5 sm:p-8 md:p-10"
               >
-                <h2 className="font-bold text-[#333333] text-lg mb-8">
-                  お問い合わせフォーム
-                </h2>
+                <h2 className="mb-7 text-[20px] font-bold text-[#333333] md:text-[22px]"><Phrase>お問い合わせフォーム</Phrase></h2>
                 <ContactForm initialType={typeParam} />
               </div>
             </ScrollReveal>
@@ -104,7 +113,7 @@ export default async function ContactPage({
             {/* Sidebar */}
             <div className="space-y-6">
               {/* Handshake image — trust visual */}
-              <div className="relative overflow-hidden" style={{ height: "240px" }}>
+              <div className="relative hidden overflow-hidden rounded-[16px] lg:block" style={{ height: "240px" }}>
                 <Image
                   src="/images/v2/b-support.jpg"
                   alt="ヘッドセットと吹き出しの立体イラスト（サポートのイメージ）"
@@ -117,17 +126,16 @@ export default async function ContactPage({
               {/* Contact Info */}
               <ScrollReveal delay={0.1}>
                 <div
-                  className="p-6"
+                  className="rounded-[16px] p-6"
                   style={{
                     background: "#f0f1f2",
-                    border: "1px solid #dde0e4",
                   }}
                 >
                   <h3
                     className="font-bold text-[#333333] text-sm mb-5 pb-4"
                     style={{ borderBottom: "1px solid #dde0e4" }}
                   >
-                    連絡先情報
+                    <Phrase>連絡先情報</Phrase>
                   </h3>
                   <div className="space-y-4">
                     {INFO.map((item) => (
@@ -162,58 +170,23 @@ export default async function ContactPage({
                 </div>
               </ScrollReveal>
 
-              {/* Inquiry Types */}
+              {/* お返事までの流れ */}
               <ScrollReveal delay={0.15}>
-                <div
-                  className="p-6"
-                  style={{
-                    background: "#f0f1f2",
-                    border: "1px solid #dde0e4",
-                  }}
-                >
-                  <h3
-                    className="font-bold text-[#333333] text-sm mb-4 pb-4"
-                    style={{ borderBottom: "1px solid #dde0e4" }}
-                  >
-                    お問い合わせ種別
-                  </h3>
-                  <ul className="space-y-3">
-                    <li>
-                      <p className="text-[#374151] text-xs leading-relaxed font-medium mb-0.5">
-                        サービスに関するご相談
-                      </p>
-                      <p className="text-[#6B7280] text-xs leading-relaxed">
-                        MEO・SEO・AIO・制作・SNS・AI支援のご相談
-                      </p>
-                    </li>
-                    <li>
-                      <p className="text-[#374151] text-xs leading-relaxed font-medium mb-0.5">
-                        研修導入・研修会社の紹介
-                      </p>
-                      <p className="text-[#6B7280] text-xs leading-relaxed">
-                        リスキリング・AI・DX・Webマーケティング研修のご相談。実績ある提携研修会社をご紹介します
-                      </p>
-                    </li>
-                    <li>
-                      <p className="text-[#374151] text-xs leading-relaxed font-medium mb-0.5">
-                        採用に関するお問い合わせ
-                      </p>
-                      <p className="text-[#6B7280] text-xs leading-relaxed">
-                        求人・採用条件・選考プロセスのご質問
-                      </p>
-                    </li>
-                    <li>
-                      <p className="text-[#374151] text-xs leading-relaxed font-medium mb-0.5">
-                        その他
-                      </p>
-                      <p className="text-[#6B7280] text-xs leading-relaxed">
-                        上記以外の一般的なお問い合わせ
-                      </p>
-                    </li>
-                  </ul>
-                  <p className="text-[#9CA3AF] text-[11px] leading-[1.85] mt-4 pt-4" style={{ borderTop: "1px solid #dde0e4" }}>
-                    株式会社サイプレスは研修会社への紹介窓口です。助成金の申請代行は行っておらず、採択・支給を保証するものではありません。
-                  </p>
+                <div className="rounded-[16px] bg-[var(--v2-bg)] p-6">
+                  <h3 className="mb-4 border-b border-[var(--v2-line)] pb-4 text-[14px] font-bold text-[#333333]"><Phrase>お返事までの流れ</Phrase></h3>
+                  <ol className="space-y-4">
+                    {STEPS.map((s, i) => (
+                      <li key={s.title} className="flex gap-3">
+                        <span aria-hidden className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-[var(--v2-blue)] text-[12px] font-bold text-white">
+                          {i + 1}
+                        </span>
+                        <span>
+                          <span className="block text-[14px] font-bold leading-[1.7] text-[#333333]">{s.title}</span>
+                          <span className="mt-0.5 block text-[13px] leading-[1.8] text-[#374151]">{s.body}</span>
+                        </span>
+                      </li>
+                    ))}
+                  </ol>
                 </div>
               </ScrollReveal>
             </div>
@@ -230,7 +203,7 @@ export default async function ContactPage({
               className="font-bold text-[#333333] text-lg mb-10 pb-6"
               style={{ borderBottom: "1px solid #dde0e4" }}
             >
-              よくある質問
+              <Phrase>よくある質問</Phrase>
             </h2>
             <div className="space-y-0">
               {FAQS.map((faq, i) => (

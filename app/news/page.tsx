@@ -5,6 +5,7 @@ import Footer from "@/components/layout/Footer";
 import { NEWS, type NewsArticle } from "@/lib/data/news";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "お知らせ｜株式会社サイプレス",
   alternates: { canonical: "https://www.cypress-all.co.jp/news" },
@@ -47,7 +48,7 @@ export default function NewsPage() {
               className="font-black text-[#333333] leading-tight tracking-tight mb-5"
               style={{ fontSize: "clamp(28px, 4vw, 52px)" }}
             >
-              お知らせ
+              <Phrase>お知らせ</Phrase>
             </h1>
             <p className="text-[#374151] text-base leading-relaxed">
               株式会社サイプレスの最新情報をお届けします。

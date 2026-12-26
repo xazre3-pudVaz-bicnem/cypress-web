@@ -7,6 +7,7 @@ import PageContactCTA from "@/components/shared/PageContactCTA";
 import FaqSection from "@/components/shared/FaqSection";
 import IndustryServiceLinks from "@/components/shared/IndustryServiceLinks";
 import RelatedPages from "@/components/shared/RelatedPages";
+import { Phrase } from "@/components/ui/Phrase";
 
 export const metadata: Metadata = {
   title: "建設・リフォームのSEO・MEO集客｜施工事例活用｜株式会社サイプレス",
@@ -99,7 +100,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/cases/industry/construction", label: "建設・リフォームの成功事例", desc: "建設業のWeb集客成功事例" },
+  { href: "/cases/interior-corporate-site", label: "内装・施工会社の制作事例", desc: "施工事例を自社で足せるサイト" },
   { href: "/seo", label: "SEO対策とは", desc: "検索上位表示の基礎知識" },
   { href: "/meo", label: "MEO対策とは", desc: "Googleマップ上位表示の基礎知識" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示で見積もり獲得" },
@@ -112,7 +113,6 @@ const relatedLinks = [
   { href: "/industries/renovation", label: "リフォーム会社の集客", desc: "リフォーム業のWebマーケティング" },
   { href: "/industries/plumbing", label: "水道・設備工事の集客", desc: "水回りリフォームの集客支援" },
   { href: "/glossary/content-marketing", label: "コンテンツマーケティング", desc: "施工事例で見込み客を集める方法" },
-  { href: "/knowledge/local-seo-guide", label: "ローカルSEOガイド", desc: "地域密着集客の完全ガイド" },
   { href: "/area/chiba", label: "千葉県の集客支援", desc: "千葉エリア対応" },
   { href: "/industries/real-estate", label: "不動産会社の集客", desc: "不動産業のWebマーケティング" },
   { href: "/web-design", label: "ホームページ制作", desc: "建設業向けサイト制作" },
@@ -167,7 +167,7 @@ export default function ConstructionIndustryPage() {
               Construction &amp; Reform
             </p>
             <h1 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(32px,5vw,56px)", color: "#333333", fontWeight: 900, lineHeight: 1.2, marginBottom: "24px" }}>
-              建設・リフォーム業の<br />SEO・MEO集客戦略
+              <Phrase>建設・リフォーム業の</Phrase><br /><Phrase>SEO・MEO集客戦略</Phrase>
             </h1>
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "16px" }}>
               建設業・リフォーム会社・外壁塗装業者のWeb集客は「施工事例の充実」「地域検索での上位表示」「信頼構築」が三大要素です。チラシ配布・紹介頼みの集客から脱却し、Webから継続的に見積もり依頼を獲得する仕組みを構築することが事業成長の鍵です。
@@ -199,7 +199,7 @@ export default function ConstructionIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Challenges</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "40px" }}>
-              建設・リフォーム業が抱える集客課題
+              <Phrase>建設・リフォーム業が抱える集客課題</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               {[
@@ -226,7 +226,7 @@ export default function ConstructionIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>SEO Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              建設・リフォーム業のSEO・MEO戦略
+              <Phrase>建設・リフォーム業のSEO・MEO戦略</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -247,7 +247,7 @@ export default function ConstructionIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>MEO Tips</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              建設・リフォーム業のGoogleマップ活用術（MEO）
+              <Phrase>建設・リフォーム業のGoogleマップ活用術（MEO）</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -268,7 +268,7 @@ export default function ConstructionIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Content Strategy</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              建設・リフォーム業のSNS・コンテンツ戦略
+              <Phrase>建設・リフォーム業のSNS・コンテンツ戦略</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -289,7 +289,7 @@ export default function ConstructionIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>What We Do</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#FFFFFF", fontWeight: 800, marginBottom: "40px" }}>
-              建設・リフォーム業向けにサイプレスができること
+              <Phrase>建設・リフォーム業向けにサイプレスができること</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "24px", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", maxWidth: "900px" }}>
               {[
@@ -312,7 +312,7 @@ export default function ConstructionIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Web Design</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              建設・リフォーム業の選ばれるWebサイトの作り方
+              <Phrase>建設・リフォーム業の選ばれるWebサイトの作り方</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "24px" }}>
@@ -333,7 +333,7 @@ export default function ConstructionIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Implementation Steps</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "12px" }}>
-              建設・工務店の集客フロー・実装ステップ
+              <Phrase>建設・工務店の集客フロー・実装ステップ</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               建設業のWeb集客は、GBP整備と施工事例ページの構築を起点に、SEOキーワード設計・LP作成・見積もり導線最適化・口コミ設計・YouTube展開へと段階的に積み上げます。各ステップを確実に実施することで、見積もり依頼が継続的に入り続ける仕組みが完成します。
@@ -366,7 +366,7 @@ export default function ConstructionIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>KPI Metrics</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "12px" }}>
-              成果を測るKPI
+              <Phrase>成果を測るKPI</Phrase>
             </h2>
             <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "48px" }}>
               建設・リフォーム業のWeb集客では、以下のKPIを月次でモニタリングし施策の効果を定量的に確認することで、見積もり依頼獲得の仕組みを継続的に改善できます。
@@ -397,7 +397,7 @@ export default function ConstructionIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Why Cypress</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#FFFFFF", fontWeight: 800, marginBottom: "48px" }}>
-              サイプレスに依頼するメリット
+              <Phrase>サイプレスに依頼するメリット</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "32px", gridTemplateColumns: "repeat(auto-fill, minmax(min(300px,100%), 1fr))", maxWidth: "960px" }}>
               {[
@@ -437,7 +437,7 @@ export default function ConstructionIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>By Service Type</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "40px" }}>
-              施工種別ごとの集客SEO設計
+              <Phrase>施工種別ごとの集客SEO設計</Phrase>
             </h2>
             <div style={{ display: "grid", gap: "20px", gridTemplateColumns: "repeat(auto-fill, minmax(min(280px,100%), 1fr))", maxWidth: "960px" }}>
               {[
@@ -476,7 +476,7 @@ export default function ConstructionIndustryPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Trust Building</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(22px,3vw,32px)", color: "#333333", fontWeight: 800, marginBottom: "24px" }}>
-              顧客の不安を解消する信頼構築の7要素
+              <Phrase>顧客の不安を解消する信頼構築の7要素</Phrase>
             </h2>
             <div style={{ maxWidth: "720px" }}>
               <p style={{ fontSize: "15px", lineHeight: "1.9", color: "#374151", marginBottom: "32px" }}>
@@ -509,9 +509,9 @@ export default function ConstructionIndustryPage() {
         <section style={{ background: "#f0f1f2", padding: "56px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "#9CA3AF", fontSize: "11px", textTransform: "uppercase", marginBottom: "12px" }}>Service Area</p>
-            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(18px,2.4vw,26px)", color: "#333333", fontWeight: 800, marginBottom: "16px" }}>主な対応エリア</h2>
+            <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(18px,2.4vw,26px)", color: "#333333", fontWeight: 800, marginBottom: "16px" }}><Phrase>主な対応エリア</Phrase></h2>
             <p style={{ fontSize: "14px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "24px" }}>
-              東京都・千葉県・埼玉県・神奈川県を中心に全国対応しています。オンラインでのご相談も承りますので、まずはお気軽にご連絡ください。葛飾区・足立区・江戸川区など東京東部エリアの建設業・リフォーム業は特に対応実績が豊富です。
+              東京都・千葉県・埼玉県・神奈川県を中心に全国対応しています。オンラインでのご相談も承りますので、まずはお気軽にご連絡ください。葛飾区・足立区・江戸川区など東京東部エリアは、訪問での打ち合わせにも対応しています。
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
               {["葛飾区", "足立区", "江戸川区", "墨田区", "荒川区", "北区", "板橋区", "練馬区", "品川区", "大田区", "千葉市", "船橋市", "市川市", "さいたま市", "川口市"].map((area) => (

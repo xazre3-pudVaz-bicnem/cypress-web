@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "モバイルSEO｜スマートフォン対応と表示速度改善｜株式会社サイプレス",
   description:
@@ -137,7 +138,6 @@ const relatedLinks = [
   { href: "/area/katsushika", label: "葛飾区のSEO対策", desc: "葛飾区エリアのSEO支援" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "サイプレスのSEO支援" },
   { href: "/web-design", label: "Webデザイン制作", desc: "モバイルファースト設計の制作" },
-  { href: "/guide/core-web-vitals-guide", label: "Core Web Vitals入門", desc: "LCP・CLS・INPの基礎知識" },
   { href: "/seo/keyword-research", label: "キーワード調査", desc: "モバイル検索キーワードの選定" },
   { href: "/seo/mobile-seo", label: "モバイルSEO", desc: "（このページ）" },
   { href: "/meo", label: "MEO対策とは", desc: "Googleマップと地域モバイル集客" },
@@ -162,7 +162,7 @@ export default function MobileSeoPage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Mobile SEO</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              モバイルSEO・スマートフォン対応
+              <Phrase>モバイルSEO・スマートフォン対応</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               Googleの検索トラフィックの大半がスマートフォンから発生しています。モバイルファーストインデックス時代において、スマートフォンでの表示品質・速度・操作性はSEO評価の根幹となります。LCP・CLS・INPの3指標（Core Web Vitals）はGoogleの公式ランキング要因です。
@@ -197,7 +197,7 @@ export default function MobileSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -226,7 +226,7 @@ export default function MobileSeoPage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ fontFamily: "var(--font-display)", letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px" }}>SEO Risks</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              スマートフォン未最適化がSEOに与える4つのダメージ
+              <Phrase>スマートフォン未最適化がSEOに与える4つのダメージ</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "24px", maxWidth: "900px" }}>
               {[
@@ -249,7 +249,7 @@ export default function MobileSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Problems</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] mb-10 max-w-2xl" style={{ color: "#374151" }}>
               モバイルSEOが機能していないサイトに共通する問題パターンを整理しました。自社サイトを確認するチェックリストとしてもご活用ください。
@@ -317,7 +317,7 @@ export default function MobileSeoPage() {
               <div>
                 <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Mobile First</p>
                 <h2 className="font-black text-[24px] mb-6" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-                  モバイルファーストインデックスとは
+                  <Phrase>モバイルファーストインデックスとは</Phrase>
                 </h2>
                 <p className="text-[15px] leading-[1.9] mb-4" style={{ color: "#374151" }}>
                   2019年以降、Googleはモバイル版のウェブページを優先的にクロール・インデックスする「モバイルファーストインデックス」を採用しています。PC版のコンテンツがどれほど優れていても、モバイル版の品質が低ければSEO評価は下がります。
@@ -329,7 +329,7 @@ export default function MobileSeoPage() {
               <div>
                 <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Core Web Vitals</p>
                 <h2 className="font-black text-[24px] mb-6" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-                  3つの指標と目標値
+                  <Phrase>3つの指標と目標値</Phrase>
                 </h2>
                 <div className="space-y-4">
                   {[
@@ -357,7 +357,7 @@ export default function MobileSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] mb-10 max-w-2xl" style={{ color: "#374151" }}>
               スマートフォンユーザーの行動パターンは業種によって大きく異なります。「どのような操作を求めているか」を軸に最適化の方向性を整理しました。
@@ -458,7 +458,7 @@ export default function MobileSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Checklist</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              モバイルSEO対応の実装項目
+              <Phrase>モバイルSEO対応の実装項目</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -490,7 +490,7 @@ export default function MobileSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Implementation Flow</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              実装フロー
+              <Phrase>実装フロー</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] mb-10 max-w-2xl" style={{ color: "#374151" }}>
               モバイルSEO改善は「現状把握→問題特定→優先度付け→修正→検証」のサイクルで進めます。いきなり全施策に着手せず、影響の大きい項目から対処します。
@@ -566,7 +566,7 @@ export default function MobileSeoPage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] mb-10 max-w-2xl" style={{ color: "#374151" }}>
               モバイルSEOの効果は技術指標とビジネス指標の両方で評価します。Core Web Vitalsスコアが改善しても、ユーザー行動・コンバージョンへの影響を確認するまで施策の成果は判断できません。

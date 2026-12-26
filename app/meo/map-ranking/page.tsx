@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "Googleマップ上位表示｜地域検索の改善手順｜株式会社サイプレス",
   description:
@@ -316,7 +317,7 @@ export default function MapRankingPage() {
               className="font-black text-[40px] md:text-[52px] leading-tight tracking-tight mb-6"
               style={{ color: "#333333", fontFamily: "var(--font-serif)" }}
             >
-              Googleマップ上位表示<br />ローカルパック対策
+              <Phrase>Googleマップ上位表示</Phrase><br /><Phrase>ローカルパック対策</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl" style={{ color: "#374151" }}>
               地域検索で表示される「ローカルパック（上位3枠）」への掲載はMEO対策の核心です。
@@ -359,7 +360,7 @@ export default function MapRankingPage() {
               What You Will Learn
             </p>
             <h2 className="font-black text-[28px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <ul className="max-w-3xl space-y-4">
               {[
@@ -389,7 +390,7 @@ export default function MapRankingPage() {
               className="font-black text-[28px] mb-10"
               style={{ color: "#FFFFFF", fontFamily: "var(--font-serif)" }}
             >
-              ローカルパック上位を逃すと失う4つのビジネス機会
+              <Phrase>ローカルパック上位を逃すと失う4つのビジネス機会</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-6 max-w-4xl">
               {[
@@ -414,7 +415,7 @@ export default function MapRankingPage() {
               3 Key Factors
             </p>
             <h2 className="font-black text-[28px] mb-12" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              ローカルパック表示を決める3要素
+              <Phrase>ローカルパック表示を決める3要素</Phrase>
             </h2>
             <div className="grid md:grid-cols-3 gap-8 mb-16">
               {[
@@ -424,7 +425,7 @@ export default function MapRankingPage() {
               ].map((item) => (
                 <div key={item.label} className="p-7" style={{ background: "#f0f1f2", border: "1px solid #dde0e4" }}>
                   <p className="text-[10px] font-semibold tracking-[0.2em] uppercase mb-2" style={{ color: "#9CA3AF" }}>{item.label}</p>
-                  <h3 className="font-bold text-[18px] mb-3" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>{item.title}</h3>
+                  <h3 className="font-bold text-[18px] mb-3" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}><Phrase>{item.title}</Phrase></h3>
                   <p className="text-[13px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                 </div>
               ))}
@@ -434,7 +435,7 @@ export default function MapRankingPage() {
               Actions
             </p>
             <h2 className="font-black text-[28px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              上位表示のための具体的施策
+              <Phrase>上位表示のための具体的施策</Phrase>
             </h2>
             <div className="max-w-3xl">
               {[
@@ -465,7 +466,7 @@ export default function MapRankingPage() {
               Common Issues
             </p>
             <h2 className="font-black text-[28px] mb-12" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div className="max-w-3xl">
               {commonIssues.map((item, i) => (
@@ -474,7 +475,7 @@ export default function MapRankingPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[15px] mb-2" style={{ color: "#333333" }}>{item.title}</h3>
+                    <h3 className="font-bold text-[15px] mb-2" style={{ color: "#333333" }}><Phrase>{item.title}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.body}</p>
                   </div>
                 </div>
@@ -491,7 +492,7 @@ export default function MapRankingPage() {
               By Industry
             </p>
             <h2 className="font-black text-[28px] mb-12" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-0 max-w-4xl">
               {industryPoints.map((item, i) => (
@@ -508,7 +509,7 @@ export default function MapRankingPage() {
                       {String(i + 1).padStart(2, "0")}
                     </span>
                     <div>
-                      <h3 className="font-bold text-[15px] mb-2" style={{ color: "#333333" }}>{item.industry}</h3>
+                      <h3 className="font-bold text-[15px] mb-2" style={{ color: "#333333" }}><Phrase>{item.industry}</Phrase></h3>
                       <p className="text-[13px] leading-[1.9]" style={{ color: "#374151" }}>{item.detail}</p>
                     </div>
                   </div>
@@ -525,7 +526,7 @@ export default function MapRankingPage() {
               Why It Matters
             </p>
             <h2 className="font-black text-[28px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              ローカルパック掲載がビジネスに与える影響
+              <Phrase>ローカルパック掲載がビジネスに与える影響</Phrase>
             </h2>
             <div className="max-w-3xl">
               {[
@@ -555,7 +556,7 @@ export default function MapRankingPage() {
               Implementation Flow
             </p>
             <h2 className="font-black text-[28px] mb-12" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              実装・改善フロー
+              <Phrase>実装・改善フロー</Phrase>
             </h2>
             <div className="max-w-3xl">
               {implementationFlow.map((item, i) => (
@@ -564,7 +565,7 @@ export default function MapRankingPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[15px] mb-2" style={{ color: "#333333" }}>{item.step}</h3>
+                    <h3 className="font-bold text-[15px] mb-2" style={{ color: "#333333" }}><Phrase>{item.step}</Phrase></h3>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.desc}</p>
                   </div>
                 </div>
@@ -581,7 +582,7 @@ export default function MapRankingPage() {
               KPIs &amp; Metrics
             </p>
             <h2 className="font-black text-[28px] mb-12" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <div className="max-w-3xl">
               {kpis.map((item, i) => (
@@ -590,7 +591,7 @@ export default function MapRankingPage() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[15px] mb-1" style={{ color: "#333333" }}>{item.name}</h3>
+                    <h3 className="font-bold text-[15px] mb-1" style={{ color: "#333333" }}><Phrase>{item.name}</Phrase></h3>
                     <p className="text-[12px] mb-2 font-medium" style={{ color: "var(--v2-accent)" }}>確認場所: {item.where}</p>
                     <p className="text-[14px] leading-[1.9]" style={{ color: "#374151" }}>{item.desc}</p>
                   </div>

@@ -1,20 +1,18 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import Link from "next/link";
 import Image from "next/image";
+import Link from "next/link";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import PageContactCTA from "@/components/shared/PageContactCTA";
-import {
-  getCaseStudyBySlug,
-  getAllCaseSlugs,
-  getRelatedCases,
-  SERVICE_BADGE_COLORS,
-  SERVICE_HREFS,
-  SERVICE_LABELS,
-  INDUSTRY_LABELS,
-  CaseStudy,
-} from "@/lib/data/caseStudies";
+import FaqSection from "@/components/shared/FaqSection";
+import RelatedPages from "@/components/shared/RelatedPages";
+import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import ArrowLink from "@/components/ui/ArrowLink";
+import { Phrase } from "@/components/ui/Phrase";
+import { CaseHeading, ServicePills, SiteScreens } from "@/components/cases/CaseParts";
+import { CASES, getCaseBySlug, type CaseStudy } from "@/lib/data/cases";
+import { OWN_CASES, SPEED_CONDITION, getOwnCase, type OwnCase } from "@/lib/data/ownCases";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -22,970 +20,321 @@ interface Props {
 
 const BASE = "https://www.cypress-all.co.jp";
 
-export async function generateStaticParams() {
-  return getAllCaseSlugs().map((slug) => ({ slug }));
+/** ここに無い slug は 404（一覧から外した事例は next.config.ts で転送する。lib/data/retiredCases.ts） */
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return [...OWN_CASES, ...CASES].map((c) => ({ slug: c.slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const c = getCaseStudyBySlug(slug);
-  if (!c) return {};
-  const title = `${c.title}｜${INDUSTRY_LABELS[c.industrySlug]}の成功事例｜株式会社サイプレス`;
+  const own = getOwnCase(slug);
+  const client = getCaseBySlug(slug);
+  if (!own && !client) return {};
+  const title = `${own?.metaTitle ?? client!.metaTitle}｜株式会社サイプレス`;
+  const description = own?.description ?? client!.metaDescription;
+  const image = own
+    ? { url: own.imageDesktop, width: 1440, height: 900, alt: `${own.siteName}のトップページ` }
+    : { url: ogImage(client!), width: 1200, height: 630, alt: `${client!.industry}のイメージのイラスト` };
   return {
     title,
-    description: c.description,
-    keywords: [
-      ...c.services.map((s) => `${s} 事例`),
-      `${INDUSTRY_LABELS[c.industrySlug]} Web集客`,
-      `${c.region} ${c.services[0]}`,
-    ],
-    openGraph: {
-      title,
-      description: c.description,
-      images: [{ url: c.image, width: 1200, height: 630 }],
-      locale: "ja_JP",
-      type: "article",
-    },
+    description,
+    openGraph: { title, description, url: `${BASE}/cases/${slug}`, images: [image], locale: "ja_JP", type: "article" },
     twitter: { card: "summary_large_image" },
     alternates: { canonical: `${BASE}/cases/${slug}` },
-    // 事例ページは共通の型から作っていて、地域名・業種名以外の本文がほぼ同じ（近いもので9割以上一致）。
-    // 似たページが大量にあるとサイト全体の評価を下げかねないため、検索結果には出さない（閲覧・リンクはそのまま）。
-    // 実際の成果や取り組みを個別に書き足した事例から、この指定を外して検索に出していく
-    robots: { index: false, follow: true },
   };
 }
 
-// ─── Generated-content helpers (template-side, not stored in data) ──────────────
-
-const SERVICE_VERB: Record<string, string> = {
-  meo: "MEO対策",
-  seo: "SEO対策",
-  "web-design": "ホームページ制作",
-  aio: "AIO対策",
-  sns: "SNS運用",
-  lp: "ランディングページ制作",
-};
-
-// 1) Issue analysis points based on service + industry combination
-function getAnalysisPoints(c: CaseStudy): string[] {
-  const where = c.city ? `${c.region}${c.city}` : c.region;
-  const points: string[] = [];
-  if (c.serviceSlugs.includes("meo")) {
-    points.push(
-      `Googleビジネスプロフィールの情報整備が不十分で、「${where}の${c.industry}」というキーワードで検索されても表示機会を逃していた`
-    );
-    points.push(
-      `写真や投稿の更新頻度が低く、Googleマップ上での評価スコアと閲覧数が最大化されていなかった`
-    );
-  }
-  if (c.serviceSlugs.includes("seo")) {
-    points.push(
-      `ページのtitleやH1にターゲットキーワードが含まれておらず、検索エンジンがページの主題を正確に把握できていなかった`
-    );
-    points.push(`内部リンク設計が不十分で、関連ページ間の評価が分散していた`);
-    points.push(`地域名を含む下層ページが不足しており、エリア特化の検索流入を取り切れていなかった`);
-  }
-  if (c.serviceSlugs.includes("web-design")) {
-    points.push(
-      `スマートフォンからの問い合わせ・予約導線が弱く、サービス詳細を確認した後にアクションへ進みにくい構成だった`
-    );
-    points.push(`ページの読み込み速度に改善余地があり、離脱につながる可能性があった`);
-  }
-  if (c.serviceSlugs.includes("aio")) {
-    points.push(`AI検索エンジンが情報を構造化して読み取れるFAQや構造化データが不足していた`);
-    points.push(
-      `E-E-A-T（経験・専門性・権威性・信頼性）の観点から、会社やサービスの専門性・実績が明示されていなかった`
-    );
-  }
-  if (c.serviceSlugs.includes("sns")) {
-    points.push(`SNS投稿の内容がサービスや来店の訴求と結びついておらず、集客への導線が弱かった`);
-  }
-  if (c.serviceSlugs.includes("lp")) {
-    points.push(`受け皿となるランディングページが整っておらず、流入後の行動を一つの目的に集約できていなかった`);
-  }
-  return points.slice(0, 8);
-}
-
-// 2) What Cypress can offer for this service/industry combination
-function getCypressOfferings(c: CaseStudy): { title: string; body: string }[] {
-  const out: { title: string; body: string }[] = [];
-  const seen = new Set<string>();
-  const push = (title: string, body: string) => {
-    if (seen.has(title)) return;
-    seen.add(title);
-    out.push({ title, body });
-  };
-  if (c.serviceSlugs.includes("meo")) {
-    push(
-      "MEO対策・Googleビジネスプロフィール運用",
-      `Googleビジネスプロフィールのカテゴリ・説明文・写真・営業時間を整え、「${c.region}の${c.industry}」のような地域名＋業種の検索で見つけてもらえる状態を整備します。口コミ獲得の導線づくりや定期投稿の運用設計まで一貫して支援します。`
-    );
-  }
-  if (c.serviceSlugs.includes("seo")) {
-    push(
-      "SEO対策・検索流入の設計",
-      `検索意図に沿ったページ構成、title・見出しの最適化、内部リンク設計、地域特化ページの整備を行い、${c.industry}の検索ニーズに継続的に応えられるサイト構造を整えます。`
-    );
-  }
-  if (c.serviceSlugs.includes("web-design")) {
-    push(
-      "ホームページ制作・導線改善",
-      `モバイルファーストの設計と高速表示を前提に、サービス内容が伝わり、問い合わせ・予約まで迷わず進めるホームページを制作します。公開後の更新運用まで考えた構造で設計します。`
-    );
-  }
-  if (c.serviceSlugs.includes("aio")) {
-    push(
-      "AIO対策・AI検索への最適化",
-      `FAQや構造化データを整備し、ChatGPTやGeminiなどのAI検索が情報を正確に読み取り、引用・推薦しやすい状態をつくります。E-E-A-Tの観点で専門性と信頼性を明示します。`
-    );
-  }
-  if (c.serviceSlugs.includes("sns")) {
-    push(
-      "SNS運用・コンテンツ設計",
-      `${c.industry}の魅力が伝わる投稿の方向性を設計し、来店・問い合わせへの導線とMEOやサイトとの連携を整えます。継続できる運用体制づくりを重視します。`
-    );
-  }
-  if (c.serviceSlugs.includes("lp")) {
-    push(
-      "ランディングページ制作",
-      `一つの目的に絞ったランディングページを設計し、訴求・証拠・行動喚起の流れを整理して、流入後のアクション率を高めます。`
-    );
-  }
-  // Always add an integrated-support offering
-  push(
-    "課題整理から運用までの一気通貫支援",
-    `現状の課題整理から施策の設計・実装・運用・改善までを一貫して支援します。顧客名・店舗名を伏せた形での事例公開のように、無理のない範囲で継続できる進め方を前提にご提案します。`
-  );
-  return out;
-}
-
-// 3) Supplementary FAQs if the case has fewer than the target count
-const SERVICE_FAQ_BANK: Record<string, { question: string; answer: string }[]> = {
-  meo: [
-    {
-      question: "MEO対策とSEO対策の違いは何ですか？",
-      answer:
-        "MEO対策はGoogleマップ（ローカル検索）での表示最適化、SEO対策は通常の検索結果での上位表示を目的とします。来店型ビジネスでは両方を組み合わせることで、地域の検索ニーズに幅広く応えられます。",
-    },
-    {
-      question: "Googleビジネスプロフィールの運用は自社でもできますか？",
-      answer:
-        "可能です。カテゴリ設定・写真の追加・投稿の更新は自社運用しやすい部分です。運用の型や更新ルールを設計したうえでお渡しすることで、無理なく続けられる体制を整えます。",
-    },
-  ],
-  seo: [
-    {
-      question: "SEO対策で最初に着手すべきことは何ですか？",
-      answer:
-        "現状のページ構成・キーワード・内部リンクの確認から始めます。title・見出しの整理や検索意図に沿ったページ設計など、土台の整備を優先することで、その後の施策が積み上がりやすくなります。",
-    },
-    {
-      question: "コンテンツはどのくらいの頻度で追加すべきですか？",
-      answer:
-        "本数よりも検索意図に沿った質を重視します。狙うキーワードと読者の課題を整理したうえで、無理なく継続できるペースで関連ページを増やしていく進め方を推奨します。",
-    },
-  ],
-  "web-design": [
-    {
-      question: "ホームページ制作の費用はどのくらいですか？",
-      answer:
-        "ページ数・機能・運用範囲によって変わります。目的と必要な機能を整理したうえで、過不足のない構成をご提案します。詳細は無料相談でお伝えしています。",
-    },
-    {
-      question: "公開後の更新や運用も依頼できますか？",
-      answer:
-        "可能です。お知らせや事例などを自社で更新できる構造に設計したうえで、必要に応じて更新・改善の運用も継続して支援します。",
-    },
-  ],
-  aio: [
-    {
-      question: "AIO対策はSEO対策と何が違いますか？",
-      answer:
-        "SEO対策が検索結果での順位を主な対象とするのに対し、AIO対策はAIが回答を生成する際に自社情報を正確に読み取り、引用・推薦されやすくすることを目的とします。FAQや構造化データ、E-E-A-Tの整備が中心になります。",
-    },
-    {
-      question: "AIに引用されているか確認できますか？",
-      answer:
-        "主要なAI検索で実際に質問し、自社情報がどのように扱われるかを確認します。現状を把握したうえで、引用されやすい情報設計へと改善していきます。",
-    },
-  ],
-  sns: [
-    {
-      question: "SNS運用は集客にどうつながりますか？",
-      answer:
-        "SNSは認知と接点づくりに強みがあります。投稿からプロフィール・サイト・予約への導線を設計し、MEOやホームページと連携させることで、集客の流れに組み込めます。",
-    },
-  ],
-  lp: [
-    {
-      question: "ランディングページは何のために作るのですか？",
-      answer:
-        "問い合わせや予約など一つの目的に絞り、流入したユーザーが迷わず行動できるようにするためです。広告やSNSからの受け皿として効果を発揮します。",
-    },
-  ],
-};
-
-function getSupplementaryFaqs(c: CaseStudy): { question: string; answer: string }[] {
-  const TARGET = 10;
-  if (c.faqs.length >= TARGET) return [];
-  const existing = new Set(c.faqs.map((f) => f.question));
-  const supp: { question: string; answer: string }[] = [];
-  for (const s of c.serviceSlugs) {
-    for (const f of SERVICE_FAQ_BANK[s] || []) {
-      if (existing.has(f.question) || supp.some((x) => x.question === f.question)) continue;
-      supp.push(f);
-      if (c.faqs.length + supp.length >= TARGET) return supp;
-    }
-  }
-  // Generic supplements
-  const generic = [
-    {
-      question: "顧客名や具体的な数値が掲載されていないのはなぜですか？",
-      answer:
-        "本事例では守秘の観点から顧客名・店舗名を非公開とし、誇大な印象を与えないよう具体的な数値表現も用いていません。実施した施策の内容と進め方を中心にご紹介しています。",
-    },
-    {
-      question: "同じ業種・地域でも同様の進め方は可能ですか？",
-      answer:
-        "可能です。事例の進め方は他の事業者にも応用できますが、競合状況や現状によって最適な施策は異なります。まずは現状を伺ったうえで、必要な施策を整理してご提案します。",
-    },
-    {
-      question: "相談だけでも対応してもらえますか？",
-      answer:
-        "はい。初回相談は無料です。現状の課題を伺ったうえで、優先順位や進め方の考え方をお伝えします。無理な提案は行いません。",
-    },
-  ];
-  for (const f of generic) {
-    if (existing.has(f.question)) continue;
-    supp.push(f);
-    if (c.faqs.length + supp.length >= TARGET) break;
-  }
-  return supp;
-}
-
-// 4) Per-issue explanatory text
-function explainIssue(issue: string, c: CaseStudy): string {
-  const primary = SERVICE_VERB[c.serviceSlugs[0]] || c.services[0];
-  return `${issue}という状況は、${c.industry}が日々の業務に追われるなかで後回しになりやすいポイントです。${primary}の視点で見ると、見込み客が情報を探す段階で接点を失っている可能性があり、改善の余地が大きい部分でした。まずは現状を整理し、優先度の高い箇所から手を入れていきました。`;
-}
-
-// 5) Per-action explanatory text
-function explainAction(action: string, c: CaseStudy): string {
-  const primary = SERVICE_VERB[c.serviceSlugs[0]] || c.services[0];
-  return `${action}を実施しました。これは${primary}における基本的かつ重要な工程で、${c.industry}の見込み客が情報を見つけ、内容を理解し、行動に移すまでの流れを滑らかにする狙いがあります。表面的な対応にとどめず、運用として継続できる形に落とし込んだうえで進めました。`;
-}
-
-// 6) Related internal links
-const INDUSTRY_TO_ROUTE: Record<string, string> = {
-  restaurant: "/industries/restaurant",
-  "beauty-salon": "/industries/beauty",
-  relaxation: "/industries/osteopathic",
-  clinic: "/industries/clinic",
-  dental: "/industries/clinic",
-  construction: "/industries/construction",
-  cleaning: "/industries/cleaning",
-  logistics: "/industries/local-store",
-  pet: "/industries/pet-shop",
-  school: "/industries/school",
-  retail: "/industries/local-store",
-  "real-estate": "/industries/real-estate",
-  professional: "/industries/professional-service",
-  accommodation: "/industries/local-store",
-  other: "/industries",
-};
-
-const REGION_TO_AREA: Record<string, string> = {
-  東京都: "/area/tokyo",
-  千葉県: "/area/chiba",
-  埼玉県: "/area/saitama",
-  神奈川県: "/area/kanagawa",
-};
-
-const SERVICE_TO_PROBLEMS: Record<string, { href: string; label: string }[]> = {
-  meo: [
-    { href: "/problems/google-not-showing", label: "Googleマップに表示されない" },
-    { href: "/problems/map-ranking-low", label: "マップの順位が上がらない" },
-    { href: "/problems/no-reviews", label: "口コミが集まらない" },
-  ],
-  seo: [
-    { href: "/problems/poor-seo-ranking", label: "検索順位が上がらない" },
-    { href: "/problems/website-not-found-local", label: "地域名で検索されても出てこない" },
-    { href: "/problems/losing-to-competitors", label: "競合に負けている" },
-  ],
-  "web-design": [
-    { href: "/problems/website-old", label: "サイトが古い・使いにくい" },
-    { href: "/problems/no-inquiries", label: "問い合わせが来ない" },
-    { href: "/problems/content-not-converting", label: "見られても問い合わせにつながらない" },
-  ],
-  aio: [
-    { href: "/problems/chatgpt-not-mentioned", label: "ChatGPTで紹介されない" },
-    { href: "/problems/losing-to-competitors", label: "競合に負けている" },
-  ],
-  sns: [
-    { href: "/problems/sns-no-results", label: "SNSが成果につながらない" },
-    { href: "/problems/no-online-presence", label: "ネット上の存在感がない" },
-  ],
-  lp: [
-    { href: "/problems/content-not-converting", label: "見られても問い合わせにつながらない" },
-    { href: "/problems/expensive-ads", label: "広告費が高い" },
-  ],
-};
-
-function getRelatedProblems(c: CaseStudy): { href: string; label: string }[] {
-  const out: { href: string; label: string }[] = [];
-  const seen = new Set<string>();
-  for (const s of c.serviceSlugs) {
-    for (const p of SERVICE_TO_PROBLEMS[s] || []) {
-      if (seen.has(p.href)) continue;
-      seen.add(p.href);
-      out.push(p);
-    }
-  }
-  return out.slice(0, 4);
-}
-
-export default async function CaseDetailPage({ params }: Props) {
+export default async function CasePage({ params }: Props) {
   const { slug } = await params;
-  const c = getCaseStudyBySlug(slug);
-  if (!c) notFound();
+  const own = getOwnCase(slug);
+  if (own) return <OwnCasePage c={own} />;
+  const client = getCaseBySlug(slug);
+  if (client) return <ClientCasePage c={client} />;
+  notFound();
+}
 
-  const regLabel = c.city ? `${c.region}${c.city}` : c.region;
-  const relatedCases = getRelatedCases(c, 6);
-  const imageAlt = `${c.region}の${c.industry}の${c.services[0]}支援事例のイメージ`;
+/** 共有したときの画像（業種の横長のイラスト） */
+function ogImage(c: CaseStudy): string {
+  const slug = c.industryHref.split("/").pop();
+  return `/images/v2/og/i-${slug === "local-store" ? "local" : slug}.jpg`;
+}
 
-  const analysisPoints = getAnalysisPoints(c);
-  const offerings = getCypressOfferings(c);
-  const supplementaryFaqs = getSupplementaryFaqs(c);
-  const allFaqs = [...c.faqs, ...supplementaryFaqs];
-  const relatedProblems = getRelatedProblems(c);
-  const industryRoute = INDUSTRY_TO_ROUTE[c.industrySlug];
-  const areaRoute = REGION_TO_AREA[c.region];
+/** お問い合わせの種別。行った施策に合わせて選んでおく */
+function contactType(services: string[]): string {
+  if (services[0] === "MEO対策") return "meo";
+  return "homepage";
+}
 
-  const breadcrumbJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: "ホーム", item: BASE },
-      { "@type": "ListItem", position: 2, name: "成功事例", item: `${BASE}/cases` },
-      { "@type": "ListItem", position: 3, name: c.title, item: `${BASE}/cases/${c.slug}` },
-    ],
-  };
-
-  const articleJsonLd = {
+function articleJsonLd(o: { slug: string; title: string; description: string; image: string; published: string; modified: string }) {
+  return {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: c.title,
-    description: c.description,
-    image: `${BASE}${encodeURI(c.image)}`,
-    datePublished: c.publishedAt,
-    dateModified: c.updatedAt,
-    author: { "@type": "Organization", name: "株式会社サイプレス", url: BASE },
-    publisher: {
-      "@type": "Organization",
-      name: "株式会社サイプレス",
-      url: BASE,
-      logo: { "@type": "ImageObject", url: `${BASE}/logo.png` },
-    },
-    mainEntityOfPage: { "@type": "WebPage", "@id": `${BASE}/cases/${c.slug}` },
+    headline: o.title,
+    description: o.description,
+    image: `${BASE}${o.image}`,
+    datePublished: o.published,
+    dateModified: o.modified,
+    mainEntityOfPage: `${BASE}/cases/${o.slug}`,
+    author: { "@id": `${BASE}/#organization` },
+    publisher: { "@id": `${BASE}/#organization` },
   };
+}
 
-  const faqJsonLd =
-    allFaqs.length > 0
-      ? {
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: allFaqs.map((item) => ({
-            "@type": "Question",
-            name: item.question,
-            acceptedAnswer: { "@type": "Answer", text: item.answer },
-          })),
-        }
-      : null;
+function CaseHero({ title, meta, label }: { title: string; meta: string; label: string }) {
+  return (
+    <section data-page-hero="article">
+      <div className="mx-auto max-w-[1180px] px-6">
+        <nav aria-label="パンくず" className="mb-8 flex flex-wrap items-center gap-2 text-[12px]">
+          <Link href="/">ホーム</Link>
+          <span aria-hidden>/</span>
+          <Link href="/cases">支援事例</Link>
+          <span aria-hidden>/</span>
+          <span>{label}</span>
+        </nav>
+        <h1>
+          <Phrase>{title}</Phrase>
+        </h1>
+        <p className="mt-5 text-[14px] font-semibold">{meta}</p>
+      </div>
+    </section>
+  );
+}
 
+/** ほかの会社でも使える考え方（自社・お客様の事例で共通） */
+function Takeaways({ items }: { items: { heading: string; body: string }[] }) {
+  return (
+    <section aria-labelledby="case-takeaways" className="py-20 md:py-28" style={{ background: "var(--v2-bg)" }}>
+      <div className="mx-auto max-w-[1180px] px-6">
+        <CaseHeading en="Takeaways" id="case-takeaways">
+          ほかの会社でも使える考え方
+        </CaseHeading>
+        <ul className="mt-10 grid gap-5 md:grid-cols-3">
+          {items.map((t) => (
+            <li key={t.heading} className="rounded-[12px] bg-white p-7">
+              <h3 className="text-[17px] font-bold leading-[1.6]">
+                <Phrase>{t.heading}</Phrase>
+              </h3>
+              <p className="mt-3 text-[14px] leading-[2] text-[var(--v2-ink-sub)]">{t.body}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
+function OwnCasePage({ c }: { c: OwnCase }) {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }} />
-      {faqJsonLd && (
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      )}
+      <BreadcrumbJsonLd items={[{ name: "ホーム", href: "/" }, { name: "支援事例", href: "/cases" }, { name: c.siteName }]} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            articleJsonLd({ slug: c.slug, title: c.title, description: c.description, image: c.imageDesktop, published: c.checkedAt, modified: c.checkedAt }),
+          ),
+        }}
+      />
       <Header />
       <main>
-        {/* Hero */}
-        <section data-page-hero="article"
-          style={{
-            background: "#f0f1f2",
-            padding: "clamp(80px, 12vh, 120px) 0 clamp(40px, 6vh, 64px)",
-            borderBottom: "1px solid #dde0e4",
-          }}
-        >
-          <div style={{ maxWidth: "1152px", margin: "0 auto", padding: "0 clamp(24px, 5vw, 60px)" }}>
-            <nav aria-label="パンくず" style={{ marginBottom: "28px" }}>
-              <ol style={{ display: "flex", gap: "8px", listStyle: "none", padding: 0, margin: 0, flexWrap: "wrap" }}>
-                <li><Link href="/" style={crumbLink}>ホーム</Link></li>
-                <li style={{ fontSize: "11px", color: "#c6cbd1" }}>›</li>
-                <li><Link href="/cases" style={crumbLink}>成功事例</Link></li>
-                <li style={{ fontSize: "11px", color: "#c6cbd1" }}>›</li>
-                <li style={{ ...crumbLink, color: "#6B7280" }}>{c.title}</li>
-              </ol>
-            </nav>
+        <CaseHero title={c.title} meta={`${c.region}｜${c.industry}｜自社で運営しているサイト`} label={c.siteName} />
 
-            <div style={{ display: "flex", flexWrap: "wrap", gap: "8px", marginBottom: "18px", alignItems: "center" }}>
-              <Link href={`/cases/industry/${c.industrySlug}`} style={{ ...metaBadge, textDecoration: "none" }}>
-                {c.industry}
-              </Link>
-              <span style={{ ...metaBadge, background: "#e4e7eb" }}>{regLabel}</span>
-              {c.serviceSlugs.map((s) => (
-                <Link
-                  key={s}
-                  href={`/cases/service/${s}`}
-                  style={{
-                    fontSize: "10px",
-                    padding: "3px 12px",
-                    border: `1px solid ${SERVICE_BADGE_COLORS[SERVICE_LABELS[s]] || "#c6cbd1"}`,
-                    color: SERVICE_BADGE_COLORS[SERVICE_LABELS[s]] || "#6B7280",
-                    letterSpacing: "0.05em",
-                    fontFamily: "var(--font-display)",
-                    textDecoration: "none",
-                  }}
-                >
-                  {SERVICE_LABELS[s]}
-                </Link>
-              ))}
-            </div>
-
-            <h1
-              style={{
-                fontFamily: "var(--font-serif)",
-                fontSize: "clamp(22px, 3.5vw, 38px)",
-                color: "#333333",
-                fontWeight: 700,
-                lineHeight: 1.4,
-                marginBottom: "20px",
-              }}
-            >
-              {c.title}
-            </h1>
-
-            <p style={{ fontSize: "14px", color: "#374151", lineHeight: "1.95", maxWidth: "720px", marginBottom: "16px" }}>
-              {c.challenge}そこで本事例では、{c.solution}
-            </p>
-
-            <p style={{ fontSize: "11px", color: "#9CA3AF", fontFamily: "var(--font-display)", letterSpacing: "0.05em" }}>
-              公開日 {c.publishedAt.replace(/-/g, ".")} ／ 更新日 {c.updatedAt.replace(/-/g, ".")}
-            </p>
-          </div>
-        </section>
-
-        {/* Main content */}
-        <section style={{ background: "#FFFFFF", padding: "clamp(40px, 7vh, 72px) 0" }}>
-          <div
-            className="case-detail-grid"
-            style={{
-              maxWidth: "1152px",
-              margin: "0 auto",
-              padding: "0 clamp(24px, 5vw, 60px)",
-              display: "grid",
-              gridTemplateColumns: "1fr min(320px, 30%)",
-              gap: "clamp(32px, 5vw, 64px)",
-              alignItems: "start",
-            }}
-          >
-            {/* Left */}
+        <section className="bg-white py-16 md:py-24">
+          <div className="mx-auto grid max-w-[1180px] gap-10 px-6 md:grid-cols-2 md:items-center md:gap-14">
+            <figure>
+              <SiteScreens siteName={c.siteName} desktop={c.imageDesktop} phone={c.imagePhone} priority />
+              <figcaption className="mt-3 text-[12px] text-[var(--v2-ink-sub)]">画面は2026年12月26日のものです。価格や補助金の金額は、その後に変わっていることがあります。</figcaption>
+            </figure>
             <div>
-              {/* Hero image */}
-              <div style={{ position: "relative", width: "100%", aspectRatio: "16 / 9", overflow: "hidden", marginBottom: "40px", border: "1px solid #dde0e4" }}>
-                <Image src={c.image} alt={imageAlt} fill sizes="(max-width: 1152px) 100vw, 760px" style={{ objectFit: "cover" }} priority />
+              <p className="text-[15px] font-medium leading-[2.1] md:text-[16px]">{c.lead}</p>
+              <div className="mt-6">
+                <ServicePills services={c.services} />
               </div>
-
-              {/* Summary */}
-              <div style={{ marginBottom: "48px" }}>
-                <SectionLabel label="Summary" />
-                <h2 style={h2Style}>事例概要</h2>
-                <p style={bodyStyle}>{c.summary}</p>
-                <p style={bodyStyle}>
-                  本ページでは、{regLabel}の{c.industry}が抱えていた課題の背景から、実施した{c.services.join("・")}の具体的な施策、
-                  成功につながったポイント、施策後の変化、そして同じ業種で応用できる考え方までを順を追って解説します。
-                  顧客名・店舗名は非公開とし、誇大な数値表現は用いていません。
-                </p>
+              <div className="mt-7">
+                <ArrowLink href={c.siteUrl} external aria-label={`${c.siteName}のサイトを新しいタブで開く`}>
+                  公開中のサイトを見る
+                </ArrowLink>
               </div>
-
-              {/* Pre-consultation issues — each as its own section */}
-              <div style={{ marginBottom: "48px" }}>
-                <SectionLabel label="Challenge" />
-                <h2 style={h2Style}>相談前の課題</h2>
-                <p style={bodyStyle}>{c.challenge}</p>
-                <div style={{ display: "grid", gap: "20px", marginTop: "8px" }}>
-                  {c.beforeIssues.map((issue, i) => (
-                    <section key={i} style={{ borderLeft: "2px solid #dde0e4", paddingLeft: "18px" }}>
-                      <h3 style={h3Style}>
-                        <span style={{ color: "#C46A6A", fontFamily: "var(--font-display)", marginRight: "8px" }}>
-                          課題 {String(i + 1).padStart(2, "0")}
-                        </span>
-                        — {issue}
-                      </h3>
-                      <p style={bodyStyle}>{explainIssue(issue, c)}</p>
-                      <p style={noteStyle}>
-                        このような状況は{c.industry}のWeb集客では一般的な課題です。
-                      </p>
-                    </section>
-                  ))}
-                </div>
-              </div>
-
-              {/* Issue analysis */}
-              {analysisPoints.length > 0 && (
-                <div style={{ marginBottom: "48px" }}>
-                  <SectionLabel label="Analysis" />
-                  <h2 style={h2Style}>課題分析</h2>
-                  <p style={bodyStyle}>
-                    課題の表面的な事象だけでなく、その背景にある構造を分析しました。{c.services.join("・")}の観点から、
-                    集客の流れのどこで機会を失っているのかを次のように整理しました。
-                  </p>
-                  <ul style={listReset}>
-                    {analysisPoints.map((p, i) => (
-                      <li key={i} style={checkItem}>
-                        <span style={{ color: "#9C6AC4", flexShrink: 0, marginTop: "2px" }}>◆</span>
-                        {p}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
-
-              {/* Solution overview */}
-              <div style={{ marginBottom: "48px" }}>
-                <SectionLabel label="Solution" />
-                <h2 style={h2Style}>解決アプローチ</h2>
-                <p style={bodyStyle}>{c.solution}</p>
-              </div>
-
-              {/* Implemented actions — each as subsection */}
-              <div style={{ marginBottom: "48px" }}>
-                <SectionLabel label="Implementation" />
-                <h2 style={h2Style}>実施した施策</h2>
-                <div style={{ display: "grid", gap: "20px" }}>
-                  {c.implementedActions.map((action, i) => (
-                    <section key={i}>
-                      <h3 style={h3Style}>
-                        <span style={{ color: "var(--v2-accent)", fontFamily: "var(--font-display)", marginRight: "8px" }}>
-                          施策 {String(i + 1).padStart(2, "0")}
-                        </span>
-                        {action}
-                      </h3>
-                      <p style={bodyStyle}>{explainAction(action, c)}</p>
-                    </section>
-                  ))}
-                </div>
-              </div>
-
-              {/* Success points */}
-              <div style={{ marginBottom: "48px" }}>
-                <SectionLabel label="Key Points" />
-                <h2 style={h2Style}>成功につながったポイント</h2>
-                <div style={{ display: "grid", gap: "16px" }}>
-                  {c.successPoints.map((item, i) => (
-                    <section key={i} style={{ border: "1px solid #dde0e4", padding: "20px 22px" }}>
-                      <div style={{ display: "flex", gap: "14px", alignItems: "flex-start", marginBottom: "8px" }}>
-                        <span style={{ fontFamily: "var(--font-display)", fontSize: "18px", color: "var(--v2-accent)", lineHeight: 1, flexShrink: 0 }}>
-                          {String(i + 1).padStart(2, "0")}
-                        </span>
-                        <h3 style={{ ...h3Style, margin: 0, paddingBottom: 0, borderBottom: "none" }}>{item}</h3>
-                      </div>
-                      <p style={{ fontSize: "13px", color: "#374151", lineHeight: "1.85", margin: 0 }}>
-                        この点は、{c.industry}の集客で再現性を高めるうえで重要でした。一度きりの対応ではなく、
-                        日々の運用に組み込める形にしたことで、施策の効果が継続しやすい状態を整えています。
-                      </p>
-                    </section>
-                  ))}
-                </div>
-              </div>
-
-              {/* After state */}
-              <div style={{ marginBottom: "48px" }}>
-                <SectionLabel label="Results" />
-                <h2 style={h2Style}>改善後の状態</h2>
-                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 260px), 1fr))", gap: "12px" }}>
-                  {c.afterState.map((item, i) => (
-                    <div
-                      key={i}
-                      style={{
-                        fontSize: "13px",
-                        color: "#374151",
-                        lineHeight: "1.75",
-                        padding: "16px 18px",
-                        background: "#f0f1f2",
-                        border: "1px solid #e4e7eb",
-                        display: "flex",
-                        gap: "12px",
-                        alignItems: "flex-start",
-                      }}
-                    >
-                      <span style={{ color: "#6A9CC4", flexShrink: 0, fontSize: "16px" }}>→</span>
-                      <span>{item}</span>
-                    </div>
-                  ))}
-                </div>
-                <p style={{ fontSize: "11px", color: "#9CA3AF", marginTop: "16px", lineHeight: "1.7" }}>
-                  ※ 本事例の変化は当該案件の状況下における内容です。すべての事業者に同様の結果を保証するものではありません。顧客名・店舗名は非公開とし、具体的な数値は掲載していません。
-                </p>
-              </div>
-
-              {/* What Cypress can do */}
-              <div style={{ marginBottom: "48px" }}>
-                <SectionLabel label="Our Support" />
-                <h2 style={h2Style}>サイプレスが支援できること</h2>
-                <p style={bodyStyle}>
-                  株式会社サイプレスでは、{c.industry}のWeb集客に対して次のような支援を行っています。
-                </p>
-                <div style={{ display: "grid", gap: "12px" }}>
-                  {offerings.map((o, i) => (
-                    <section key={i} style={{ border: "1px solid #dde0e4", padding: "18px 20px", background: "#f0f1f2" }}>
-                      <h3 style={{ ...h3Style, paddingBottom: "8px", marginBottom: "8px" }}>{o.title}</h3>
-                      <p style={{ fontSize: "13px", color: "#374151", lineHeight: "1.85", margin: 0 }}>{o.body}</p>
-                    </section>
-                  ))}
-                </div>
-              </div>
-
-              {/* Transferable tips */}
-              <div style={{ marginBottom: "48px" }}>
-                <SectionLabel label="Tips" />
-                <h2 style={h2Style}>同じ業種で応用できるポイント</h2>
-                <div style={{ display: "grid", gap: "16px" }}>
-                  {c.transferableTips.map((tip, i) => (
-                    <section key={i} style={{ borderLeft: "2px solid #6AC48B", paddingLeft: "18px" }}>
-                      <h3 style={{ ...h3Style, paddingBottom: "6px", marginBottom: "6px" }}>
-                        <span style={{ color: "#6AC48B", marginRight: "8px" }}>＋</span>
-                        {tip}
-                      </h3>
-                      <p style={{ fontSize: "13px", color: "#374151", lineHeight: "1.85", margin: 0 }}>
-                        同じ{c.industry}でも応用しやすい考え方です。自社の状況に合わせて取り入れることで、
-                        無理なく集客の土台を整えられます。
-                      </p>
-                    </section>
-                  ))}
-                </div>
-              </div>
-
-              {/* Related pages */}
-              <div style={{ marginBottom: "48px" }}>
-                <SectionLabel label="Related" />
-                <h2 style={h2Style}>関連する業種・地域・お悩みページ</h2>
-                <div style={{ display: "grid", gap: "10px" }}>
-                  {industryRoute && (
-                    <RelatedLink href={industryRoute} label={`${c.industry}のWeb集客について`} />
-                  )}
-                  {areaRoute && (
-                    <RelatedLink href={areaRoute} label={`${c.region}の対応エリア・支援内容`} />
-                  )}
-                  {relatedProblems.map((p) => (
-                    <RelatedLink key={p.href} label={p.label} href={p.href} />
-                  ))}
-                </div>
-              </div>
-
-              {/* FAQ */}
-              {allFaqs.length > 0 && (
-                <div style={{ marginBottom: "12px" }}>
-                  <SectionLabel label="FAQ" />
-                  <h2 style={h2Style}>よくある質問</h2>
-                  <div>
-                    {allFaqs.map((item, i) => (
-                      <details key={i} style={{ borderBottom: "1px solid #dde0e4", paddingBottom: "4px", marginBottom: "4px" }}>
-                        <summary
-                          style={{
-                            fontFamily: "var(--font-serif)",
-                            fontSize: "14px",
-                            color: "#333333",
-                            fontWeight: 600,
-                            lineHeight: 1.5,
-                            padding: "16px 0",
-                            cursor: "pointer",
-                            listStyle: "none",
-                            display: "flex",
-                            justifyContent: "space-between",
-                            gap: "16px",
-                          }}
-                        >
-                          <span>Q. {item.question}</span>
-                          <span style={{ color: "var(--v2-accent)", fontSize: "16px", flexShrink: 0 }}>+</span>
-                        </summary>
-                        <p style={{ fontSize: "13px", color: "#374151", lineHeight: "1.85", padding: "4px 0 16px" }}>
-                          {item.answer}
-                        </p>
-                      </details>
-                    ))}
-                  </div>
-                </div>
-              )}
             </div>
-
-            {/* Sidebar */}
-            <aside className="case-detail-sidebar" style={{ position: "sticky", top: "104px" }}>
-              {/* Summary card */}
-              <div style={{ border: "1px solid #dde0e4", padding: "24px", marginBottom: "20px", background: "#f0f1f2" }}>
-                <p style={sideLabel}>Case Info</p>
-                <dl style={{ margin: 0 }}>
-                  <SideRow label="業種" value={c.industry} href={`/cases/industry/${c.industrySlug}`} />
-                  <SideRow label="エリア" value={regLabel} />
-                </dl>
-                <p style={{ ...sideLabel, marginTop: "20px", marginBottom: "12px" }}>Services Used</p>
-                <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
-                  {c.serviceSlugs.map((s) => (
-                    <Link
-                      key={s}
-                      href={SERVICE_HREFS[s]}
-                      style={{
-                        fontSize: "13px",
-                        color: "#333333",
-                        textDecoration: "none",
-                        fontFamily: "var(--font-serif)",
-                        padding: "8px 12px",
-                        background: "#FFFFFF",
-                        border: "1px solid #dde0e4",
-                        display: "flex",
-                        justifyContent: "space-between",
-                        alignItems: "center",
-                      }}
-                    >
-                      {SERVICE_LABELS[s]}
-                      <span style={{ color: "#c6cbd1", fontSize: "12px" }}>→</span>
-                    </Link>
-                  ))}
+          </div>
+          <div className="mx-auto mt-16 max-w-[1180px] px-6 md:mt-20">
+            <dl className="grid gap-px overflow-hidden rounded-[12px] sm:grid-cols-3" style={{ background: "var(--v2-line)" }}>
+              {c.figures.map((f) => (
+                <div key={f.label} className="flex flex-col-reverse justify-end bg-white px-6 py-7">
+                  <dt className="mt-2 text-[13px] font-medium leading-[1.7] text-[var(--v2-ink-sub)]">{f.label}</dt>
+                  <dd className="text-[clamp(24px,3vw,38px)] font-bold leading-[1.3] text-[var(--v2-blue)]">
+                    <Phrase>{f.value}</Phrase>
+                  </dd>
                 </div>
-              </div>
-
-              {/* CTA */}
-              <div data-tone="dark" style={{ border: "1px solid #dde0e4", padding: "24px", background: "#293540" }}>
-                <p style={{ fontFamily: "var(--font-serif)", fontSize: "14px", color: "#FFFFFF", fontWeight: 700, lineHeight: 1.5, marginBottom: "12px" }}>
-                  同様の施策について<br />ご相談ください
-                </p>
-                <p style={{ fontSize: "11px", color: "rgba(255,255,255,0.55)", lineHeight: "1.75", marginBottom: "20px" }}>
-                  初回相談は無料です。現状をお聞きした上で適切な施策をご提案します。
-                </p>
-                <Link
-                  href="/contact"
-                  style={{
-                    display: "block",
-                    textAlign: "center",
-                    padding: "12px 20px",
-                    background: "var(--v2-accent)",
-                    color: "#FFFFFF",
-                    fontSize: "13px",
-                    fontWeight: 600,
-                    letterSpacing: "0.05em",
-                    textDecoration: "none",
-                    fontFamily: "var(--font-serif)",
-                  }}
-                >
-                  無料相談・お問い合わせ
-                </Link>
-              </div>
-            </aside>
+              ))}
+            </dl>
+            <p className="mt-4 text-[12px] leading-[1.9] text-[var(--v2-ink-sub)]">
+              数字は2026年12月26日に確かめたものです。{SPEED_CONDITION}検索の順位や問い合わせの件数の変化は、比べられる記録がたまってから載せます。
+            </p>
           </div>
         </section>
 
-        {/* Related cases */}
-        {relatedCases.length > 0 && (
-          <section style={{ background: "#f0f1f2", padding: "clamp(40px, 7vh, 72px) 0", borderTop: "1px solid #dde0e4" }}>
-            <div style={{ maxWidth: "1152px", margin: "0 auto", padding: "0 clamp(24px, 5vw, 60px)" }}>
-              <p style={{ ...eyebrow, marginBottom: "8px" }}>Related Cases</p>
-              <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "18px", color: "#333333", fontWeight: 700, marginBottom: "28px" }}>
-                関連する成功事例
-              </h2>
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 280px), 1fr))", gap: "20px" }}>
-                {relatedCases.map((rc: CaseStudy) => (
-                  <Link
-                    key={rc.slug}
-                    href={`/cases/${rc.slug}`}
-                    className="related-card"
-                    style={{ display: "block", border: "1px solid #dde0e4", background: "#FFFFFF", padding: "20px", textDecoration: "none" }}
-                  >
-                    <p style={{ fontSize: "10px", color: "#9CA3AF", fontFamily: "var(--font-display)", letterSpacing: "0.05em", marginBottom: "8px" }}>
-                      {rc.industry} · {rc.region}
-                    </p>
-                    <p style={{ fontFamily: "var(--font-serif)", fontSize: "14px", color: "#333333", fontWeight: 600, lineHeight: 1.5, marginBottom: "10px" }}>
-                      {rc.title}
-                    </p>
-                    <div style={{ display: "flex", flexWrap: "wrap", gap: "6px" }}>
-                      {rc.services.map((s) => (
-                        <span
-                          key={s}
-                          style={{
-                            fontSize: "10px",
-                            padding: "2px 8px",
-                            border: `1px solid ${SERVICE_BADGE_COLORS[s] || "#c6cbd1"}`,
-                            color: SERVICE_BADGE_COLORS[s] || "#6B7280",
-                          }}
-                        >
-                          {s}
-                        </span>
-                      ))}
-                    </div>
-                  </Link>
-                ))}
-              </div>
-              <div style={{ marginTop: "24px" }}>
-                <Link
-                  href="/cases"
-                  style={{
-                    fontSize: "13px",
-                    color: "#6B7280",
-                    textDecoration: "none",
-                    fontFamily: "var(--font-display)",
-                    letterSpacing: "0.05em",
-                    borderBottom: "1px solid #c6cbd1",
-                    paddingBottom: "2px",
-                  }}
-                >
-                  すべての成功事例を見る →
-                </Link>
-              </div>
-            </div>
-          </section>
-        )}
+        <section aria-labelledby="case-before" className="py-20 md:py-28" style={{ background: "var(--v2-bg)" }}>
+          <div className="mx-auto grid max-w-[1180px] gap-10 px-6 md:grid-cols-[1fr_1.6fr] md:gap-16">
+            <CaseHeading en="Before" id="case-before">
+              取り組む前に困っていたこと
+            </CaseHeading>
+            <ul className="border-t" style={{ borderColor: "var(--v2-line)" }}>
+              {c.before.map((b) => (
+                <li key={b.heading} className="border-b py-6" style={{ borderColor: "var(--v2-line)" }}>
+                  <h3 className="text-[17px] font-bold leading-[1.6]">
+                    <Phrase>{b.heading}</Phrase>
+                  </h3>
+                  <p className="mt-2 text-[14px] leading-[2] md:text-[15px]">{b.body}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
 
-        <PageContactCTA />
+        <section aria-labelledby="case-work" className="bg-white py-20 md:py-28">
+          <div className="mx-auto max-w-[1180px] px-6">
+            <CaseHeading en="What We Did" id="case-work">
+              行ったこと
+            </CaseHeading>
+            <div className="mt-10 grid gap-12 md:mt-14 md:grid-cols-2 md:gap-14">
+              <ul className="space-y-9">
+                {c.work.map((w) => (
+                  <li key={w.heading}>
+                    <h3 className="text-[18px] font-bold leading-[1.6]">
+                      <Phrase>{w.heading}</Phrase>
+                    </h3>
+                    <p className="mt-2 text-[14px] leading-[2] md:text-[15px]">{w.body}</p>
+                  </li>
+                ))}
+              </ul>
+              <figure className="md:sticky md:top-[110px] md:self-start">
+                <div className="rounded-[14px] p-[5%]" style={{ background: "var(--v2-blue-pale)" }}>
+                  <Image
+                    src={c.imageInner}
+                    alt={`${c.siteName}の中のページの画面`}
+                    width={1440}
+                    height={900}
+                    sizes="(min-width: 768px) 520px, 92vw"
+                    className="h-auto w-full rounded-[8px] shadow-[0_18px_44px_rgba(41,53,64,0.18)]"
+                  />
+                </div>
+                <figcaption className="mt-3 text-[13px] leading-[1.9] text-[var(--v2-ink-sub)]">{c.innerCaption}</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <Takeaways items={c.takeaways} />
+        <RelatedPages links={c.related} heading="この事例に関係するページ" />
+        <PageContactCTA
+          heading="同じように困っていることがあれば"
+          body="いまのサイトを見て、残すもの・直すもの・足すものをお伝えします。サイトのURLだけでもご相談いただけます。"
+          href={`/contact?type=${contactType(c.services)}`}
+          ctaLabel="無料で相談する"
+        />
       </main>
       <Footer />
-
-      <style>{`
-        .related-card { transition: box-shadow 0.2s, transform 0.2s; }
-        .related-card:hover { box-shadow: 0 4px 16px rgba(11,22,40,0.08); transform: translateY(-1px); }
-        .related-internal:hover { border-color: var(--v2-accent) !important; }
-        @media (max-width: 768px) {
-          .case-detail-grid { grid-template-columns: 1fr !important; }
-          .case-detail-sidebar { position: static !important; }
-        }
-      `}</style>
     </>
   );
 }
 
-function SectionLabel({ label }: { label: string }) {
-  return <p style={eyebrow}>{label}</p>;
-}
-
-function RelatedLink({ label, href }: { label: string; href: string }) {
+function ClientCasePage({ c }: { c: CaseStudy }) {
   return (
-    <Link
-      href={href}
-      className="related-internal"
-      style={{
-        display: "flex",
-        justifyContent: "space-between",
-        alignItems: "center",
-        gap: "12px",
-        border: "1px solid #dde0e4",
-        background: "#FFFFFF",
-        padding: "12px 16px",
-        fontSize: "13px",
-        color: "#333333",
-        textDecoration: "none",
-        fontFamily: "var(--font-serif)",
-        transition: "border-color 0.18s",
-      }}
-    >
-      <span>{label}</span>
-      <span style={{ color: "var(--v2-accent)", fontSize: "12px" }}>→</span>
-    </Link>
+    <>
+      <BreadcrumbJsonLd items={[{ name: "ホーム", href: "/" }, { name: "支援事例", href: "/cases" }, { name: c.industry }]} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            articleJsonLd({ slug: c.slug, title: c.title, description: c.metaDescription, image: c.image, published: c.publishedAt, modified: c.updatedAt }),
+          ),
+        }}
+      />
+      <Header />
+      <main>
+        <CaseHero title={c.title} meta={`${c.region}｜${c.industry}`} label={c.industry} />
+
+        <section className="bg-white py-16 md:py-24">
+          <div className="mx-auto grid max-w-[1180px] gap-10 px-6 md:grid-cols-2 md:items-center md:gap-14">
+            <figure>
+              <Image
+                src={c.image}
+                alt={`${c.industry}のイメージのイラスト`}
+                width={900}
+                height={1125}
+                priority
+                sizes="(min-width: 768px) 560px, 92vw"
+                className="aspect-[4/3] h-auto w-full rounded-[14px] object-cover"
+              />
+              <figcaption className="mt-3 text-[12px] text-[var(--v2-ink-sub)]">イラストは業種のイメージです。お客様の会社名・店舗名は伏せています。</figcaption>
+            </figure>
+            <div>
+              <h2 className="text-[20px] font-bold leading-[1.6] md:text-[24px]"><Phrase>相談前の状態</Phrase></h2>
+              <p className="mt-3 text-[14px] leading-[2.1] md:text-[15px]">{c.challenge}</p>
+              <h2 className="mt-8 text-[20px] font-bold leading-[1.6] md:text-[24px]"><Phrase>取り組んだこと</Phrase></h2>
+              <p className="mt-3 text-[14px] leading-[2.1] md:text-[15px]">{c.overview}</p>
+              <div className="mt-6">
+                <ServicePills services={c.services} />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="case-work" className="py-20 md:py-28" style={{ background: "var(--v2-bg)" }}>
+          <div className="mx-auto max-w-[1180px] px-6">
+            <CaseHeading en="What We Did" id="case-work">
+              行ったことの内訳
+            </CaseHeading>
+            <div className={`mt-10 grid gap-5 ${c.implementation.length > 2 ? "lg:grid-cols-3" : "md:grid-cols-2"}`}>
+              {c.implementation.map((w) => (
+                <div key={w.heading} className="rounded-[12px] bg-white p-7">
+                  <h3 className="border-b pb-4 text-[17px] font-bold leading-[1.6]" style={{ borderColor: "var(--v2-line)" }}>
+                    <Phrase>{w.heading}</Phrase>
+                  </h3>
+                  <ul className="mt-5 space-y-3.5">
+                    {w.items.map((item) => (
+                      <li key={item} className="relative pl-5 text-[14px] leading-[1.95] before:absolute before:left-0 before:top-[0.85em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-[var(--v2-blue)] before:content-['']">
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="case-takeaways" className="bg-white py-20 md:py-28">
+          <div className="mx-auto grid max-w-[1180px] gap-10 px-6 md:grid-cols-[1fr_1.6fr] md:gap-16">
+            <CaseHeading en="Takeaways" id="case-takeaways">
+              ほかの会社でも使える考え方
+            </CaseHeading>
+            <ul className="border-t" style={{ borderColor: "var(--v2-line)" }}>
+              {c.takeaways.map((t) => (
+                <li key={t.heading} className="border-b py-6" style={{ borderColor: "var(--v2-line)" }}>
+                  <h3 className="text-[17px] font-bold leading-[1.6]">
+                    <Phrase>{t.heading}</Phrase>
+                  </h3>
+                  <p className="mt-2 text-[14px] leading-[2] md:text-[15px]">{t.body}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <FaqSection items={c.faq} bgColor="var(--v2-bg)" structuredData />
+        <RelatedPages links={c.related} heading="この事例に関係するページ" />
+        <PageContactCTA
+          heading="同じように困っていることがあれば"
+          body="いまのサイトやGoogleマップの状況を見て、何から始めるとよいかをお伝えします。お店の名前だけでもご相談いただけます。"
+          href={`/contact?type=${contactType(c.services)}`}
+          ctaLabel="無料で相談する"
+        />
+      </main>
+      <Footer />
+    </>
   );
 }
-
-function SideRow({ label, value, href }: { label: string; value: string; href?: string }) {
-  return (
-    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "8px 0", borderBottom: "1px solid #e4e7eb" }}>
-      <dt style={{ fontSize: "11px", color: "#9CA3AF", fontFamily: "var(--font-display)", letterSpacing: "0.05em" }}>{label}</dt>
-      <dd style={{ margin: 0, fontSize: "13px", color: "#333333", fontFamily: "var(--font-serif)" }}>
-        {href ? (
-          <Link href={href} style={{ color: "#333333", textDecoration: "none", borderBottom: "1px solid #c6cbd1" }}>
-            {value}
-          </Link>
-        ) : (
-          value
-        )}
-      </dd>
-    </div>
-  );
-}
-
-const crumbLink: React.CSSProperties = {
-  fontSize: "11px",
-  color: "#9CA3AF",
-  textDecoration: "none",
-  fontFamily: "var(--font-display)",
-  letterSpacing: "0.05em",
-};
-
-const eyebrow: React.CSSProperties = {
-  fontFamily: "var(--font-display)",
-  letterSpacing: "0.25em",
-  color: "rgba(9,111,200,0.65)",
-  fontSize: "10px",
-  marginBottom: "8px",
-  textTransform: "uppercase",
-};
-
-const metaBadge: React.CSSProperties = {
-  fontSize: "10px",
-  fontFamily: "var(--font-display)",
-  letterSpacing: "0.08em",
-  color: "#6B7280",
-  background: "#dde0e4",
-  padding: "3px 12px",
-};
-
-const h2Style: React.CSSProperties = {
-  fontFamily: "var(--font-serif)",
-  fontSize: "clamp(18px, 2vw, 22px)",
-  color: "#333333",
-  fontWeight: 700,
-  marginBottom: "20px",
-  paddingBottom: "12px",
-  borderBottom: "1px solid #dde0e4",
-};
-
-const h3Style: React.CSSProperties = {
-  fontFamily: "var(--font-serif)",
-  fontSize: "15px",
-  color: "#333333",
-  fontWeight: 700,
-  lineHeight: 1.6,
-  marginBottom: "10px",
-};
-
-const bodyStyle: React.CSSProperties = {
-  fontSize: "14px",
-  color: "#374151",
-  lineHeight: "1.9",
-  marginBottom: "16px",
-};
-
-const noteStyle: React.CSSProperties = {
-  fontSize: "12px",
-  color: "#9CA3AF",
-  lineHeight: "1.7",
-  margin: 0,
-};
-
-const listReset: React.CSSProperties = { listStyle: "none", padding: 0, margin: 0 };
-
-const checkItem: React.CSSProperties = {
-  fontSize: "13px",
-  color: "#374151",
-  lineHeight: "1.75",
-  padding: "8px 0",
-  borderBottom: "1px solid #F0ECE6",
-  display: "flex",
-  gap: "12px",
-};
-
-const sideLabel: React.CSSProperties = {
-  fontFamily: "var(--font-display)",
-  fontSize: "10px",
-  letterSpacing: "0.2em",
-  color: "#9CA3AF",
-  marginBottom: "12px",
-  textTransform: "uppercase",
-};

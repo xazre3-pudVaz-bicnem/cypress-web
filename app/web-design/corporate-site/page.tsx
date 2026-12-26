@@ -8,6 +8,7 @@ import FaqSection from "@/components/shared/FaqSection";
 import RelatedPages from "@/components/shared/RelatedPages";
 
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import { Phrase } from "@/components/ui/Phrase";
 export const metadata: Metadata = {
   title: "コーポレートサイト制作｜企業の信頼を伝える設計｜株式会社サイプレス",
   description:
@@ -51,7 +52,7 @@ const faqItems = [
   },
   {
     q: "CMSは何を使いますか？WordPressはできますか？",
-    a: "Next.js（ヘッドレスCMS連携）・WordPress・Webflowなど、運用体制・更新頻度・予算に合ったCMSを提案します。WordPressは多数の実績があります。ブログや採用情報を自社で更新したい場合は管理画面のトレーニングも含めてサポートします。",
+    a: "Next.js（ヘッドレスCMS連携）・WordPress・Webflowなど、運用体制・更新頻度・予算に合ったCMSを提案します。WordPressにも対応しています。ブログや採用情報を自社で更新したい場合は管理画面のトレーニングも含めてサポートします。",
   },
   {
     q: "スマートフォン対応（レスポンシブデザイン）は標準対応ですか？",
@@ -83,7 +84,7 @@ const faqItems = [
   },
   {
     q: "多言語対応（日英など）のコーポレートサイトも制作できますか？",
-    a: "はい、日英など多言語対応のコーポレートサイトも制作実績があります。Next.jsのi18n機能を活用し、各言語のSEO設定（hreflang）・URL設計まで対応します。翻訳コンテンツのご準備が必要ですが、翻訳パートナーのご紹介も可能です。",
+    a: "はい、日英など多言語対応のコーポレートサイトも制作できます。Next.jsのi18n機能を活用し、各言語のSEO設定（hreflang）・URL設計まで対応します。翻訳コンテンツのご準備が必要ですが、翻訳パートナーのご紹介も可能です。",
   },
   {
     q: "制作後の運用・保守サポートはありますか？",
@@ -95,7 +96,7 @@ const faqItems = [
   },
   {
     q: "IRページ（投資家向け情報）の制作も可能ですか？",
-    a: "はい、上場企業・上場準備中の企業向けにIRページの制作実績があります。株主・投資家向けの情報開示ページ・財務情報のビジュアル化・PDFダウンロード機能などの実装が可能です。コーポレートサイトと統合した設計を行います。",
+    a: "はい、IRページの制作にも対応できます。株主・投資家向けの情報開示ページ・財務情報のビジュアル化・PDFダウンロード機能などの実装が可能です。コーポレートサイトと統合した設計を行います。",
   },
   {
     q: "写真・動画の撮影からお願いできますか？",
@@ -117,7 +118,6 @@ const relatedLinks = [
   { href: "/web-design/wordpress", label: "WordPress制作", desc: "運用しやすいCMS制作" },
   { href: "/checklist/website-redesign", label: "サイトリニューアル", desc: "SEO評価を引き継いだ刷新" },
   { href: "/web-design/landing-page", label: "ワンページサイト制作", desc: "スクロール型のシンプルな企業サイト" },
-  { href: "/cases/service/web-design", label: "ポートフォリオサイト制作", desc: "実績・作品集のWebサイト" },
   { href: "/seo", label: "SEO対策", desc: "検索上位表示のための施策" },
   { href: "/seo/internal-seo", label: "内部SEO対策", desc: "技術SEO・構造化データ" },
   { href: "/seo/content-seo", label: "コンテンツSEO", desc: "記事・コラムによる集客" },
@@ -129,7 +129,7 @@ const relatedLinks = [
   { href: "/industries/construction", label: "建設・ゼネコンのWeb制作", desc: "工事実績・会社信頼性の表現" },
   { href: "/industries/clinic", label: "医療法人のWeb制作", desc: "クリニック・病院サイト" },
   { href: "/contact", label: "無料相談", desc: "コーポレートサイトのご相談" },
-  { href: "/cases", label: "制作実績", desc: "サイプレスの制作事例" },
+  { href: "/cases/interior-corporate-site", label: "コーポレートサイトの制作事例", desc: "内装・施工会社の新規制作" },
 ];
 
 export default function CorporateSitePage() {
@@ -150,7 +150,7 @@ export default function CorporateSitePage() {
             </nav>
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Corporate Site</p>
             <h1 className="font-black leading-tight mb-6" style={{ fontSize: "clamp(32px,4.5vw,56px)", color: "#333333", fontFamily: "var(--font-serif)" }}>
-              コーポレートサイト制作
+              <Phrase>コーポレートサイト制作</Phrase>
             </h1>
             <p className="text-[16px] leading-[1.9] max-w-2xl mb-5" style={{ color: "#374151" }}>
               コーポレートサイトは企業の顔となる最重要のWebサイトです。取引先・求職者・メディア・一般ユーザーなど、多様なステークホルダーに企業の信頼性・ブランド・実力を伝えるサイト設計が重要です。
@@ -175,7 +175,7 @@ export default function CorporateSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>What You Will Learn</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              このページでわかること
+              <Phrase>このページでわかること</Phrase>
             </h2>
             <div className="max-w-3xl space-y-4">
               {[
@@ -200,12 +200,12 @@ export default function CorporateSitePage() {
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <p style={{ letterSpacing: "0.25em", color: "var(--v2-accent)", fontSize: "11px", marginBottom: "12px", fontWeight: 600 }}>Common Problems</p>
             <h2 style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(20px,2.8vw,30px)", color: "#ffffff", fontWeight: 700, marginBottom: "40px" }}>
-              コーポレートサイトがない・古い企業が失っている4つの機会
+              <Phrase>コーポレートサイトがない・古い企業が失っている4つの機会</Phrase>
             </h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(260px,100%), 1fr))", gap: "24px", maxWidth: "900px" }}>
               {[
                 { t: "取引・入札機会の喪失", b: "企業間取引では担当者が必ずWebサイトを確認します。情報が古いサイト・存在しないサイトは「信頼できない会社」と判断され、商談に進む前に失注しています。" },
-                { t: "採用応募者数の減少", b: "求職者の約90%が応募前にWebサイトを確認します。会社の文化・事業内容・働き方が伝わらないサイトは、優秀な候補者が応募をやめる要因となります。" },
+                { t: "採用応募者数の減少", b: "応募の前に会社のWebサイトを確かめる求職者は多くいます。会社の文化・事業内容・働き方が伝わらないサイトは、優秀な候補者が応募をやめる要因となります。" },
                 { t: "SEO流入機会のゼロ", b: "会社名・サービス名・業種+地域など、潜在顧客が検索するキーワードに対してWebサイトが答えていないと、検索からの問い合わせがゼロのままです。" },
                 { t: "競合比較で選ばれない", b: "複数社を比較検討する顧客は必ずWebサイトの質で判断します。競合がわかりやすく充実したサイトを持っていれば、サイトの質だけで敗北します。" },
               ].map((item, i) => (
@@ -223,7 +223,7 @@ export default function CorporateSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Root Causes</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくある課題と原因
+              <Phrase>よくある課題と原因</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -256,7 +256,7 @@ export default function CorporateSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Design Elements</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              コーポレートサイト制作の重要要素
+              <Phrase>コーポレートサイト制作の重要要素</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-x-16 gap-y-8 max-w-5xl">
               {[
@@ -281,7 +281,7 @@ export default function CorporateSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>By Industry</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              業種別の活用ポイント
+              <Phrase>業種別の活用ポイント</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-x-16 gap-y-0 max-w-5xl">
               {[
@@ -312,7 +312,7 @@ export default function CorporateSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Production Flow</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              制作・実装フロー
+              <Phrase>制作・実装フロー</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -345,7 +345,7 @@ export default function CorporateSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>How to Choose</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              コーポレートサイト制作会社の選ぶポイント
+              <Phrase>コーポレートサイト制作会社の選ぶポイント</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -372,7 +372,7 @@ export default function CorporateSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>KPIs to Track</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              成果を見るための指標
+              <Phrase>成果を見るための指標</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -403,7 +403,7 @@ export default function CorporateSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Page Structure</p>
             <h2 className="font-black text-[26px] mb-4" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              コーポレートサイトの標準ページ構成例
+              <Phrase>コーポレートサイトの標準ページ構成例</Phrase>
             </h2>
             <p className="text-[14px] leading-[1.9] max-w-2xl mb-10" style={{ color: "#374151" }}>
               業種・事業規模によって異なりますが、以下がコーポレートサイトの標準的なページ構成です。各ページにSEOキーワードと構造化データを設定し、目的別の導線を設計します。
@@ -432,18 +432,18 @@ export default function CorporateSitePage() {
           </div>
         </section>
 
-        {/* サイプレスが選ばれる理由 */}
+        {/* サイプレスの強み */}
         <section className="py-20" style={{ background: "#FFFFFF" }}>
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Why Cypress</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              サイプレスのコーポレートサイト制作の強み
+              <Phrase>サイプレスのコーポレートサイト制作の強み</Phrase>
             </h2>
             <div className="grid md:grid-cols-2 gap-x-16 gap-y-8 max-w-5xl">
               {[
                 { title: "デザイン×SEO×CV改善を同時設計", body: "デザイン専門・SEO専門に分業せず、ブランドデザイン・内部SEO・コンバージョン改善を一つのチームで同時に設計します。「美しいだけのサイト」「集客できないサイト」を作りません。" },
                 { title: "Next.js製の高速・高品質なフロントエンド", body: "React・Next.js・TypeScriptによるモダンなフロントエンド実装で、Lighthouseスコア90+・LCP 2.5秒以内を標準で目指します。パフォーマンスが高いサイトはSEOと直帰率の両方に好影響を与えます。" },
-                { title: "中小企業・スタートアップの実績多数", body: "大手だけでなく、中小企業・個人事業主・スタートアップのコーポレートサイト制作を多数手がけています。予算・スケジュール・運用体制に合わせた現実的な提案が得意です。" },
+                { title: "中小企業・個人事業の規模に合わせた提案", body: "中小企業・個人事業主・スタートアップのコーポレートサイトを、予算・スケジュール・公開後の運用体制に合わせて設計します。最初は必要なページだけで始めて、あとから足していくこともできます。" },
                 { title: "構造化データ・AIO対策まで網羅", body: "Organization・BreadcrumbList・FAQPage・Articleなどの構造化データをJSON-LD形式で実装し、Google検索でのリッチリザルト対応とAI検索（ChatGPT・Gemini・Perplexity）からの引用を狙います。" },
                 { title: "リニューアル時のSEO引継ぎ対応", body: "既存サイトのURL設計・301リダイレクトマップ・内部リンク更新を丁寧に行い、リニューアル後のSEO評価の急落を防ぎます。リニューアルに伴うオーガニック流入減少は対策次第で最小化できます。" },
                 { title: "公開後の保守・運用サポート", body: "月次保守プランによるセキュリティ更新・バックアップ・コンテンツ追加・SEO改善を継続的に提供します。公開後も長期的なビジネスパートナーとして関わり続けます。" },
@@ -462,7 +462,7 @@ export default function CorporateSitePage() {
           <div className="max-w-6xl mx-auto px-6">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>Common Requests</p>
             <h2 className="font-black text-[26px] mb-10" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>
-              よくあるご要望と対応内容
+              <Phrase>よくあるご要望と対応内容</Phrase>
             </h2>
             <div className="max-w-4xl space-y-0">
               {[
@@ -491,7 +491,7 @@ export default function CorporateSitePage() {
           <div className="max-w-4xl mx-auto px-6 text-center">
             <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-4" style={{ color: "var(--v2-accent)" }}>Free Consultation</p>
             <h2 className="font-black mb-6" style={{ fontSize: "clamp(22px,3vw,34px)", color: "#FFFFFF", fontFamily: "var(--font-serif)" }}>
-              まずは無料相談から始めましょう
+              <Phrase>まずは無料相談から始めましょう</Phrase>
             </h2>
             <p className="text-[15px] leading-[1.9] mb-8 max-w-xl mx-auto" style={{ color: "rgba(255,255,255,0.75)" }}>
               コーポレートサイトのリニューアル・新規制作・SEO改善など、まずは現在の課題をお聞かせください。お見積もりは無料です。
