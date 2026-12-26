@@ -1,8 +1,9 @@
 ﻿import type { Metadata } from "next";
-import { Google_Sans_Flex } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import ChatWidget from "@/components/chatbot/ChatWidget";
 import LastPage from "@/components/shared/LastPage";
+import IdlePaint from "@/components/motion/IdlePaint";
 import SmoothScroll from "@/components/motion/SmoothScroll";
 import { BUSINESSES, COMPANY } from "@/lib/company";
 
@@ -14,12 +15,32 @@ import { BUSINESSES, COMPANY } from "@/lib/company";
  */
 const JP_FONT_CSS = "/fonts/noto-sans-jp/noto-sans-jp.css";
 
-// 英字の見出し・ナビに使う可変フォント。幅・光学サイズの軸まで読むと 315KB になるため、太さの軸だけ（約51KB）を使う。
-const googleSansFlex = Google_Sans_Flex({
+/**
+ * 英字の見出し・ナビに使う可変フォント（Google Sans Flex。太さの軸だけで約49KB。使用許諾は app/fonts/OFL.txt）。
+ * next/font/google で読むと、「。」「一」「→」などの数文字のために、別のファイル（2つで約48KB）まで最優先で取りに行き、
+ * 届くたびに全部の文字を並べ直す。英字のファイルだけを置き、使う文字の範囲も英字に限る（ほかの文字は日本語の書体で出る）。
+ */
+const googleSansFlex = localFont({
+  src: "./fonts/google-sans-flex-latin.woff2",
   variable: "--font-gsf",
-  subsets: ["latin"],
+  weight: "1 1000",
   display: "swap",
+  adjustFontFallback: false,
+  declarations: [
+    {
+      prop: "unicode-range",
+      value:
+        "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    },
+  ],
 });
+
+/**
+ * スマホなどでは、画面の外の区画の組み立てを後回しにしている（app/globals.css の「画面外の描画を省く」）。区画は仮の高さで並ぶので、
+ * そのままページの途中へ飛ぶと、行き先がずれる。#付きのリンクを押したとき・#付きの URL を開いたとき・再読み込み・戻る／進むで
+ * 開き直したときは、html に .cv-off を付けて後回しをやめる。最初の描画より前に付けたいので、React を待たずに head で行う。
+ */
+const CV_GUARD = `(function(){var d=document.documentElement,o=function(){d.classList.add("cv-off")};try{var n=performance.getEntriesByType("navigation")[0];if(location.hash||(n&&(n.type==="reload"||n.type==="back_forward"||n.name.indexOf(":~:")>=0)))o()}catch(e){}addEventListener("click",function(e){var t=e.target;if(t&&t.closest&&t.closest("a[href*='#']"))o()},true);addEventListener("hashchange",o)})();`;
 
 const SITE_URL = "https://www.cypress-all.co.jp";
 
@@ -252,6 +273,7 @@ export default function RootLayout({
       className={`${googleSansFlex.variable} h-full`}
     >
       <head>
+        <script dangerouslySetInnerHTML={{ __html: CV_GUARD }} />
         {/* PC だけに読ませるため、共通の CSS に入れない（上の JP_FONT_CSS の説明） */}
         <link rel="stylesheet" href={JP_FONT_CSS} media="(min-width: 768px)" />
         <script
@@ -265,6 +287,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-full flex flex-col antialiased">
         <SmoothScroll>{children}</SmoothScroll>
+        <IdlePaint />
         {/* AI相談チャット。APIキー未設定の環境で壊れたUIを出さないよう、明示的に有効化したときだけ表示する。 */}
         <LastPage />
         {process.env.CHATBOT_ENABLED === "true" && <ChatWidget />}
