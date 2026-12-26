@@ -133,7 +133,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/industries/osteopathic", label: "整体院・整骨院の集客", desc: "マップ・ホームページ・口コミ" },
-      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
+      { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
       { href: "/contact", label: "整骨院のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -177,7 +177,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/aio", label: "AIO対策サービスを見る", desc: "医療系のAI検索対策" },
-      { href: "/column/schema-localBusiness-implementation", label: "LocalBusiness構造化データを読む", desc: "医院の構造化データ実装" },
+      { href: "/seo/structured-data", label: "LocalBusiness構造化データを読む", desc: "医院の構造化データ実装" },
       { href: "/contact", label: "歯科医院のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -265,7 +265,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "不動産のコンテンツSEO" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/column/area-page-local-seo", label: "エリアページの地域SEOを読む", desc: "エリアページの設計" },
+      { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
       { href: "/contact", label: "不動産のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -309,7 +309,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "工務店のコンテンツSEO" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/column/homepage-renewal-checklist", label: "ホームページ刷新チェックリストを読む", desc: "サイトリニューアルの実践" },
+      { href: "/web-design/renewal", label: "ホームページのリニューアル", desc: "作り直すかの見分け方と、転送の表" },
       { href: "/contact", label: "工務店のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -485,7 +485,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
-      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
+      { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
       { href: "/contact", label: "小売店のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -528,7 +528,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "ECサイトのコンテンツSEO" },
-      { href: "/column/conversion-homepage-design", label: "CV改善のHP設計を読む", desc: "CVR改善の実践" },
+      { href: "/problems/no-inquiries", label: "問い合わせが来ないとき", desc: "止まっている所の見つけ方" },
       { href: "/column/web-marketing-measurement-kpi", label: "Web集客の効果測定を読む", desc: "ECのKPI設計" },
       { href: "/contact", label: "ECサイトのWeb集客を相談する", desc: "無料相談はこちら" },
     ],
@@ -572,7 +572,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/column/local-seo-seasonal-content", label: "地域SEO季節コンテンツを読む", desc: "季節別集客コンテンツの設計" },
+      { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
       { href: "/column/sns-homepage-integration-inquiry", label: "SNS×HP連携集客を読む", desc: "SNSと自社サイトの連携" },
       { href: "/contact", label: "ホテル・旅館のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
@@ -616,7 +616,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
+      { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
       { href: "/column/sns-strategy-for-sme", label: "中小企業SNS戦略を読む", desc: "SNS運用の実践" },
       { href: "/contact", label: "保育施設のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
@@ -661,7 +661,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
-      { href: "/column/conversion-homepage-design", label: "CV改善のHP設計を読む", desc: "無料体験申込CVRの改善" },
+      { href: "/problems/no-inquiries", label: "問い合わせが来ないとき", desc: "止まっている所の見つけ方" },
       { href: "/contact", label: "フィットネスジムのWeb集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -793,7 +793,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービスを見る", desc: "コンテンツSEO" },
-      { href: "/column/conversion-homepage-design", label: "CV改善ホームページを読む", desc: "問い合わせ率の向上" },
+      { href: "/problems/no-inquiries", label: "問い合わせが来ないとき", desc: "止まっている所の見つけ方" },
       { href: "/contact", label: "ハウスクリーニング集客を相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -837,7 +837,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービスを見る", desc: "コンテンツSEO" },
-      { href: "/column/conversion-homepage-design", label: "CV改善ホームページを読む", desc: "見積もり申込率の改善" },
+      { href: "/problems/no-inquiries", label: "問い合わせが来ないとき", desc: "止まっている所の見つけ方" },
       { href: "/contact", label: "引越し業の集客を相談する", desc: "無料相談はこちら" },
     ],
   },

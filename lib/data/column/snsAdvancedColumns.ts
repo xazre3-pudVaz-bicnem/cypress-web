@@ -49,7 +49,7 @@ export const SNS_ADVANCED_COLUMNS: ColumnTopicPage[] = [
       { q: "リールで来店につなげるにはどうすればよいですか？", a: "動画は入口にすぎないため、プロフィールに業種と地域、予約や問い合わせの方法を明示し、リンク欄に予約ページを置くなど導線を整えることが大切です。リールで見せた内容と来店体験にギャップがないことも、信頼と再来店につながります。" },
     ],
     related: [
-      { href: "/sns", label: "SNS運用サービスを見る", desc: "リール運用の設計支援" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/web-design", label: "Web制作サービスを見る", desc: "予約導線の受け皿づくり" },
       { href: "/training", label: "研修サービスを見る", desc: "自社で運用する力を育てる" },
@@ -104,9 +104,9 @@ export const SNS_ADVANCED_COLUMNS: ColumnTopicPage[] = [
       { q: "フォロワーを早く増やす方法はありますか？", a: "フォロワー購入や自動いいね、機械的な相互フォローは規約違反にあたるおそれがあり、アカウント停止のリスクを伴うため避けるべきです。地域の人に届く内容を継続し、来店導線を整えることが、遠回りに見えても着実な方法だと考えられます。" },
     ],
     related: [
-      { href: "/sns", label: "SNS運用サービスを見る", desc: "TikTok活用の判断と設計" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/services", label: "サービス一覧を見る", desc: "集客施策の全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/training", label: "研修サービスを見る", desc: "動画運用の内製化支援" },
       { href: "/contact", label: "SNS運用の無料相談をする", desc: "自店に合うか相談する" },
     ],
@@ -159,9 +159,9 @@ export const SNS_ADVANCED_COLUMNS: ColumnTopicPage[] = [
       { q: "Xだけで集客は完結しますか？", a: "Xは他の手段と役割を分担させる発想が有効です。地域の来店はMEO、ビジュアル訴求は画像や動画のSNS、検索からの流入はSEOといったように、目的ごとに適した手段があります。Xはその一角として位置づけ、相互に連動させると効率が高まります。" },
     ],
     related: [
-      { href: "/sns", label: "SNS運用サービスを見る", desc: "X運用の設計と体制づくり" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "検索からの流入との連動" },
-      { href: "/services", label: "サービス一覧を見る", desc: "集客手段の役割分担" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/training", label: "研修サービスを見る", desc: "運用ルールの内製化支援" },
       { href: "/contact", label: "SNS運用の無料相談をする", desc: "自社の使い方を相談する" },
     ],
@@ -214,7 +214,7 @@ export const SNS_ADVANCED_COLUMNS: ColumnTopicPage[] = [
       { q: "再生数を早く伸ばす方法はありますか？", a: "再生数やチャンネル登録を人為的に水増しする手法は規約違反にあたるおそれがあり、リスクを伴うため避けるべきです。無理のないペースで地域の人に届く動画を続け、来店導線を整えることが、遠回りに見えても着実な進め方だと考えられます。" },
     ],
     related: [
-      { href: "/sns", label: "SNS運用サービスを見る", desc: "ショート動画運用の設計" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/web-design", label: "Web制作サービスを見る", desc: "予約導線の受け皿づくり" },
       { href: "/training", label: "研修サービスを見る", desc: "動画運用の内製化支援" },
@@ -269,9 +269,9 @@ export const SNS_ADVANCED_COLUMNS: ColumnTopicPage[] = [
       { q: "成果が出ているか短期間で判断してよいですか？", a: "一回や短期間の結果で判断しないほうが安全です。SNSの反応には表示のタイミングや運の要素も影響するため、一定の期間や本数をまとめて傾向として捉え、改善を重ねる姿勢が土台になります。継続と検証の積み重ねが成果につながっていきます。焦って手法を頻繁に変えるより、一定期間は方針を保って検証するほうが、判断の精度は上がりやすくなります。" },
     ],
     related: [
-      { href: "/sns", label: "SNS運用サービスを見る", desc: "KPI設計と運用改善の支援" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "サイト流入の測定と連動" },
-      { href: "/services", label: "サービス一覧を見る", desc: "集客施策全体の効果測定" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/training", label: "研修サービスを見る", desc: "測定と改善の内製化支援" },
       { href: "/contact", label: "SNS運用の無料相談をする", desc: "指標設計から相談する" },
     ],

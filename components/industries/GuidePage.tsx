@@ -247,11 +247,13 @@ export default function GuidePage({
 
         <FaqSection structuredData items={guide.faq} heading={faqHeading(guide)} bgColor={gray(faqAt) ? "var(--v2-bg)" : "#FFFFFF"} />
 
-        <SourceList
-          sources={guide.sources}
-          checkedAt={guide.checkedAt}
-          note={guide.sourceNote ?? "法律や業界のきまりは変わることがあります。看板や広告に出す前に、最新の案内と、保健所などの窓口で確かめてください。"}
-        />
+        {guide.sources.length > 0 && (
+          <SourceList
+            sources={guide.sources}
+            checkedAt={guide.checkedAt}
+            note={guide.sourceNote ?? "法律や業界のきまりは変わることがあります。看板や広告に出す前に、最新の案内と、保健所などの窓口で確かめてください。"}
+          />
+        )}
 
         <PageContactCTA heading={guide.cta.heading} body={guide.cta.body} href={guide.cta.href} ctaLabel={guide.cta.label} note={guide.cta.note} />
 

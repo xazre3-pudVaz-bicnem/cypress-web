@@ -152,13 +152,16 @@ export const seoHub: BusinessGuide = {
         {
           kind: "links",
           links: [
+            { href: "/seo/seo-audit", title: "無料のSEO診断（20の質問）", body: "はい・いいえで答えると、先に直す所が順番に出ます" },
             { href: "/seo/keyword-research", title: "言葉の選び方", body: "お客様が調べる言葉を見つけて、ページに割り当てる" },
             { href: "/seo/content-seo", title: "役に立つページの作り方", body: "書く前の調べ方と、重なった記事のまとめ方" },
             { href: "/seo/internal-seo", title: "ページの中の整え方", body: "題名、見出し、ページどうしのつなぎ方" },
             { href: "/seo/search-console", title: "Search Consoleの見方", body: "始め方と、毎月見る所" },
-            { href: "/seo/technical-seo", title: "技術の点検", body: "登録、転送、サイトマップ、表示の速さ" },
+            { href: "/seo/page-speed", title: "表示の速さ", body: "無料で測る方法と、写真を軽くするやり方" },
+            { href: "/seo/external-seo", title: "ほかのサイトからのリンク", body: "紹介してもらう方法と、買ってはいけないわけ" },
             { href: "/seo/structured-data", title: "構造化データ", body: "会社や記事の情報を、機械にも伝わる形で書く" },
             { href: "/seo/local-seo", title: "地域の検索で見つけてもらう", body: "地図の登録と、地域のページの役割分担" },
+            { href: "/seo/ads-vs-seo", title: "広告とSEOの使い分け", body: "1件に払える広告費の、上限の計算" },
             { href: "/aio", title: "AIの検索への対策", body: "ChatGPTやGoogleのAIで、正しく紹介されるために" },
           ],
         },

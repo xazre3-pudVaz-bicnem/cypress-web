@@ -216,7 +216,7 @@ export const clinic: BusinessGuide = {
     { href: "/meo/clinic-meo", label: "クリニック・歯科医院のMEO対策", desc: "Googleマップと口コミの扱い" },
     { href: "/industries/osteopathic", label: "整骨院・鍼灸院・整体の集客", desc: "業態が違うと、きまりも変わります" },
     { href: "/services/web-design", label: "ホームページ制作", desc: "制作の内容と進め方" },
-    { href: "/web-design/service-site", label: "サービスを説明するページの作り方", desc: "選ばれるための、情報の並べ方" },
+    { href: "/web-design/landing-page", label: "ランディングページの作り方", desc: "1枚に書く順番と、文章のひな形" },
   ],
   cta: {
     heading: "いまのホームページを、医療広告のきまりと照らします",

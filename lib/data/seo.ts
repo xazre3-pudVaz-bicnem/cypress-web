@@ -58,7 +58,7 @@ export const SEO_PAGES: SeoSubPageData[] = [
     ],
     relatedPages: [
       { title: "MEO対策", description: "Googleマップでの上位表示戦略", href: "/services/meo" },
-      { title: "テクニカルSEO", description: "サイト技術面の最適化", href: "/seo/technical-seo" },
+      { title: "テクニカルSEO", description: "サイト技術面の最適化", href: "/seo/internal-seo" },
       { title: "コンテンツSEO", description: "コンテンツで集客する戦略", href: "/seo/content-seo" },
     ],
     seoMeta: {
@@ -163,7 +163,7 @@ export const SEO_PAGES: SeoSubPageData[] = [
       { q: "AIで書いたコンテンツはSEOに悪影響ですか？", a: "Googleは「品質の低いコンテンツ」を評価しないのであって、AIが書いたかどうかは問いません。AIを活用しつつも、専門性・独自性・経験を加えた高品質なコンテンツ制作をお勧めします。" },
     ],
     relatedPages: [
-      { title: "テクニカルSEO", description: "サイト技術面の最適化", href: "/seo/technical-seo" },
+      { title: "テクニカルSEO", description: "サイト技術面の最適化", href: "/seo/internal-seo" },
       { title: "AIO対策", description: "AI検索で引用される戦略", href: "/services/aio" },
       { title: "外部対策", description: "被リンク獲得戦略", href: "/seo/external-seo" },
     ],
@@ -211,7 +211,7 @@ export const SEO_PAGES: SeoSubPageData[] = [
       { q: "内部SEO対策の診断はどのように行いますか？", a: "全ページのタイトル・メタ説明・見出し構造・内部リンクをクロールツールで一括診断し、優先改善事項をまとめたレポートを提出します。" },
     ],
     relatedPages: [
-      { title: "テクニカルSEO", description: "サイト技術面の最適化", href: "/seo/technical-seo" },
+      { title: "テクニカルSEO", description: "サイト技術面の最適化", href: "/seo/internal-seo" },
       { title: "コンテンツSEO", description: "コンテンツで集客する戦略", href: "/seo/content-seo" },
       { title: "外部対策", description: "被リンク獲得戦略", href: "/seo/external-seo" },
     ],
@@ -260,7 +260,7 @@ export const SEO_PAGES: SeoSubPageData[] = [
     ],
     relatedPages: [
       { title: "コンテンツSEO", description: "被リンクを集めるコンテンツ制作", href: "/seo/content-seo" },
-      { title: "テクニカルSEO", description: "サイト技術面の最適化", href: "/seo/technical-seo" },
+      { title: "テクニカルSEO", description: "サイト技術面の最適化", href: "/seo/internal-seo" },
       { title: "SEO対策サービス", description: "SEO対策の全体戦略", href: "/services/seo" },
     ],
     seoMeta: {

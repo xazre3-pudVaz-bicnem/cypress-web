@@ -6,6 +6,7 @@ import remarkGfm from "remark-gfm";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { withSiteName } from "@/lib/pageTitle";
+import { closeBareUrls } from "@/lib/bareUrls";
 import {
   getAllSlugs,
   getPostBySlug,
@@ -34,34 +35,31 @@ const RELATED_PAGES: Record<
   seo: [
     { href: "/seo", label: "SEO対策とは", desc: "検索エンジン最適化の基礎" },
     { href: "/services/seo", label: "SEO対策サービス", desc: "サイプレスのSEO支援" },
-    { href: "/seo/content-seo", label: "コンテンツSEO", desc: "コンテンツで上位表示" },
-    { href: "/seo/local-seo", label: "ローカルSEO", desc: "地域ビジネスのSEO対策" },
+    { href: "/seo/content-seo", label: "検索されるページの書き方", desc: "役に立つ中身と、直す順番" },
+    { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
   ],
   aio: [
     { href: "/aio", label: "AIO対策とは", desc: "AI検索最適化の基礎" },
     { href: "/services/aio", label: "AIO対策サービス", desc: "サイプレスのAIO支援" },
     { href: "/aio/chatgpt", label: "ChatGPT対策", desc: "AIに引用される方法" },
     { href: "/aio/faq-optimization", label: "FAQ最適化", desc: "AI引用されやすい構成" },
-    { href: "/knowledge/eeat", label: "E-E-A-T強化", desc: "信頼性・専門性の向上" },
+    { href: "/seo/content-seo", label: "検索されるページの書き方", desc: "役に立つ中身と、直す順番" },
   ],
   "web-design": [
     { href: "/web-design", label: "ホームページ制作", desc: "Web制作サービス概要" },
     { href: "/services/web-design", label: "Web制作サービス", desc: "サイプレスの制作実績" },
-    { href: "/web-design/corporate-site", label: "コーポレートサイト", desc: "企業サイト制作" },
-    { href: "/web-design/seo-site", label: "SEO対応サイト", desc: "集客できるサイト設計" },
+    { href: "/web-design/corporate-site", label: "会社のホームページの作り方", desc: "載せる内容と、ページの構成" },
   ],
   sns: [
-    { href: "/sns", label: "SNS運用代行", desc: "SNS運用サービス概要" },
+    { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
     { href: "/services/sns", label: "SNS運用サービス", desc: "サイプレスのSNS支援" },
     { href: "/sns/instagram", label: "Instagram運用", desc: "Instagram活用法" },
-    { href: "/knowledge/instagram-tips", label: "Instagram運用のコツ", desc: "フォロワー獲得法" },
   ],
   ai: [
-    { href: "/ai", label: "AI活用支援", desc: "業務AI導入サポート" },
+    { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
     { href: "/services/ai", label: "AI活用サービス", desc: "業務効率化・自動化" },
     { href: "/ai/automation", label: "業務自動化", desc: "AI自動化の実践" },
     { href: "/aio", label: "AIO対策", desc: "AI検索への対応" },
-    { href: "/knowledge/ai-business", label: "AI活用ガイド", desc: "ビジネスでのAI活用" },
   ],
 };
 
@@ -127,7 +125,7 @@ export default async function BlogPostPage({
   if (!post) notFound();
 
   // 本文先頭の「# 記事タイトル」は見出し帯のタイトルと重複するため表示しない
-  const body = post.content.replace(/^\s*#[ \t][^\n]*\n+/, "");
+  const body = closeBareUrls(post.content.replace(/^\s*#[ \t][^\n]*\n+/, ""));
 
   const categories = await getCategories();
   const recentPosts = await getRecentPosts(5, slug);

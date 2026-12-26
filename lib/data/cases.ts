@@ -105,7 +105,7 @@ export const CASES: CaseStudy[] = [
     related: [
       { href: "/industries/plumbing", label: "水道・給湯器の集客", desc: "急いでいる人に選ばれる見せ方" },
       { href: "/area/chiba", label: "松戸市・柏市のホームページ補助金", desc: "3分の2・25万円までの松戸市" },
-      { href: "/web-design/headless-wordpress", label: "WordPressで更新できるサイト", desc: "事例やお知らせを自社で足す" },
+      { href: "/web-design/nextjs", label: "Next.jsで作るホームページ", desc: "WordPressとの違いと、頼む前の確認" },
       { href: "/cases/katsushika-kyuto", label: "自社の給湯器サイトの事例", desc: "89機種を型番で比べられる作り" },
     ],
     publishedAt: "2026-05-01",
@@ -171,8 +171,7 @@ export const CASES: CaseStudy[] = [
       },
     ],
     related: [
-      { href: "/goals/homepage-redesign", label: "ホームページをリニューアルしたい", desc: "進め方と準備すること" },
-      { href: "/checklist/website-redesign", label: "リニューアルのチェックリスト", desc: "公開の前に確かめること" },
+      { href: "/web-design/renewal", label: "ホームページのリニューアル", desc: "作り直すかの見分け方と、転送の表" },
       { href: "/industries/local-store", label: "地域のお店の集客", desc: "近くの人に知ってもらう方法" },
       { href: "/cases/katsushika-tatami", label: "自社の畳店サイトの事例", desc: "似たページを整理して書き直す" },
     ],
@@ -248,7 +247,7 @@ export const CASES: CaseStudy[] = [
     ],
     related: [
       { href: "/industries/osteopathic", label: "整骨院・鍼灸院・整体の集客", desc: "広告に使える言葉と、口コミのきまり" },
-      { href: "/problems/new-store-no-customers", label: "新しいお店で集客できない", desc: "開業の時期に整えること" },
+      { href: "/meo/store-marketing", label: "新しいお店で集客できない", desc: "開業の時期に整えること" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
       { href: "/area/chiba", label: "松戸市・柏市のホームページ補助金", desc: "3分の2・25万円までの松戸市" },
     ],
@@ -314,8 +313,7 @@ export const CASES: CaseStudy[] = [
       },
     ],
     related: [
-      { href: "/web-design/recruit-site", label: "採用サイトの制作", desc: "応募の前の疑問に答える構成" },
-      { href: "/column/recruitment-web-marketing", label: "採用サイトとWeb集客", desc: "媒体だけに頼らない採用" },
+      { href: "/web-design/recruit-site", label: "採用サイトの作り方", desc: "必ず書く6つの項目と、中身" },
       { href: "/seo/structured-data", label: "構造化データの種類と書き方", desc: "いま検索の表示に使われるもの" },
       { href: "/cases/cypress-transport", label: "自社の採用サイトの事例", desc: "求人のデータを1か所で管理する" },
     ],
@@ -382,9 +380,9 @@ export const CASES: CaseStudy[] = [
     ],
     related: [
       { href: "/industries/construction", label: "建設・工事業の集客", desc: "工事の会社のサイトの考え方" },
-      { href: "/web-design/corporate-site", label: "コーポレートサイトの制作", desc: "会社の信頼が伝わる構成" },
-      { href: "/web-design/recruit-site", label: "採用サイトの制作", desc: "応募の前の疑問に答える構成" },
-      { href: "/web-design/headless-wordpress", label: "WordPressで更新できるサイト", desc: "事例やお知らせを自社で足す" },
+      { href: "/web-design/corporate-site", label: "会社のホームページの作り方", desc: "載せる内容と、ページの構成" },
+      { href: "/web-design/recruit-site", label: "採用サイトの作り方", desc: "必ず書く6つの項目と、中身" },
+      { href: "/web-design/nextjs", label: "Next.jsで作るホームページ", desc: "WordPressとの違いと、頼む前の確認" },
     ],
     publishedAt: "2026-05-25",
     updatedAt: "2026-12-26",

@@ -76,7 +76,7 @@ export const PRIORITY_PAGES: PriorityPage[] = [
     targetUser: "問い合わせ前に疑問を解決したいユーザー",
     conversionGoal: "問い合わせページへの遷移",
     parentPage: "/",
-    childPages: ["/faq/seo-basics", "/faq/cost-payment", "/faq/results"],
+    childPages: [],
     relatedPages: ["/contact", "/process"],
     canonicalUrl: "https://www.cypress-all.co.jp/faq",
     searchConsoleQueries: ["サイプレス よくある質問", "MEO SEO FAQ", "Web制作 よくある質問"],

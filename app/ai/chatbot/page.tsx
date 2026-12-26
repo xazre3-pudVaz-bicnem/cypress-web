@@ -109,7 +109,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/ai", label: "AI活用とは", desc: "AIマーケティングの基礎" },
+  { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
   { href: "/ai/automation", label: "業務自動化", desc: "マーケティング業務のAI自動化" },
   { href: "/ai/content", label: "AIコンテンツ制作", desc: "コンテンツ制作の効率化" },
   { href: "/ai/workflow", label: "AIワークフロー設計", desc: "チャットボットを含む自動化設計" },
@@ -120,10 +120,9 @@ const relatedLinks = [
   { href: "/services/sns", label: "SNS運用サービス", desc: "LINE公式アカウントとの連携" },
   { href: "/services/web-design", label: "Web制作サービス", desc: "チャットボット組み込みサイト制作" },
   { href: "/services/ai", label: "CRM連携支援", desc: "チャットボットとCRMの統合" },
-  { href: "/knowledge/ai-business", label: "ChatGPTビジネス活用", desc: "チャットボットの活用事例" },
   { href: "/ai/prompt-design", label: "プロンプト設計ガイド", desc: "チャットボットのプロンプト設計" },
   { href: "/ai/internal-tools", label: "RAG導入ガイド", desc: "検索拡張生成の仕組みと設計" },
-  { href: "/knowledge/line-official", label: "LINEボット開発", desc: "LINE Messaging API活用" },
+  { href: "/sns/line-official", label: "LINE公式アカウントの始め方", desc: "料金の計算と、あいさつの例文" },
   { href: "/seo", label: "SEO対策とは", desc: "チャットボット×SEOの連携" },
   { href: "/aio", label: "AIO対策", desc: "AI検索でのチャットボット活用" },
   { href: "/industries/local-store", label: "EC・通販業界", desc: "ECサイトのチャットボット活用" },

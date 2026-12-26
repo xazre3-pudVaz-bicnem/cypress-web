@@ -211,7 +211,7 @@ export const KATSUSHIKA_INDUSTRY5_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/column/katsushika-clinic-shukyaku", label: "葛飾区のクリニックの集患", desc: "医療広告規制の基礎" },
-      { href: "/knowledge/eeat", label: "E-E-A-T強化ガイド", desc: "医療分野の信頼性の示し方" },
+      { href: "/seo/content-seo", label: "検索されるページの書き方", desc: "役に立つ中身と、直す順番" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],
@@ -423,7 +423,7 @@ export const KATSUSHIKA_INDUSTRY5_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/column/katsushika-shigyo-shukyaku", label: "葛飾区の士業のWeb集客", desc: "専門性の伝え方の基礎" },
-      { href: "/knowledge/eeat", label: "E-E-A-T強化ガイド", desc: "専門性・信頼性の示し方" },
+      { href: "/seo/content-seo", label: "検索されるページの書き方", desc: "役に立つ中身と、直す順番" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-fudosan-shukyaku", label: "不動産会社のWeb集客", desc: "不動産・金融サービスの集客" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },

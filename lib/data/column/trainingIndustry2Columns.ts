@@ -74,11 +74,11 @@ export const TRAINING_INDUSTRY2_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/training", label: "研修導入の相談窓口", desc: "提携研修会社の紹介と導入相談" },
       { href: "/training/ai-dx-reskilling", label: "AI・DXリスキリング研修の相談", desc: "助成金活用を検討する研修導入相談" },
-      { href: "/ai", label: "AI活用支援サービス", desc: "店舗業務へのAI導入支援" },
+      { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo", label: "SEO対策サービス", desc: "検索上位表示支援" },
       { href: "/web-design", label: "ホームページ制作サービス", desc: "店舗集客の基盤づくり" },
-      { href: "/services", label: "サービス一覧", desc: "サイプレスの支援メニュー" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
     ],
   },
 
@@ -155,11 +155,11 @@ export const TRAINING_INDUSTRY2_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/training", label: "研修導入の相談窓口", desc: "提携研修会社の紹介と導入相談" },
       { href: "/training/chatgpt-ai-training", label: "ChatGPT・生成AI研修", desc: "不動産業務向け生成AI研修の内容" },
-      { href: "/ai", label: "AI活用支援サービス", desc: "不動産業務へのAI導入支援" },
+      { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
       { href: "/seo", label: "SEO対策サービス", desc: "物件・自社サイトの検索対策" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/web-design", label: "ホームページ制作サービス", desc: "不動産集客の基盤づくり" },
-      { href: "/services", label: "サービス一覧", desc: "サイプレスの支援メニュー" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
     ],
   },
 
@@ -236,11 +236,11 @@ export const TRAINING_INDUSTRY2_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/training", label: "研修導入の相談窓口", desc: "提携研修会社の紹介と導入相談" },
       { href: "/training/ai-dx-reskilling", label: "AI・DXリスキリング研修の相談", desc: "助成金活用を検討する研修導入相談" },
-      { href: "/ai", label: "AI活用支援サービス", desc: "物流業務へのAI導入支援" },
+      { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
       { href: "/web-design", label: "ホームページ制作サービス", desc: "Web集客の基盤づくり" },
       { href: "/seo", label: "SEO対策サービス", desc: "検索上位表示支援" },
       { href: "/aio", label: "AIO対策サービス", desc: "AI検索時代のコンテンツ最適化" },
-      { href: "/services", label: "サービス一覧", desc: "サイプレスの支援メニュー" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
     ],
   },
 
@@ -317,11 +317,11 @@ export const TRAINING_INDUSTRY2_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/training", label: "研修導入の相談窓口", desc: "提携研修会社の紹介と導入相談" },
       { href: "/training/chatgpt-ai-training", label: "ChatGPT・生成AI研修", desc: "士業事務所向け生成AI研修の内容" },
-      { href: "/ai", label: "AI活用支援サービス", desc: "事務所業務へのAI導入支援" },
+      { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
       { href: "/seo", label: "SEO対策サービス", desc: "事務所サイトの検索対策" },
       { href: "/web-design", label: "ホームページ制作サービス", desc: "士業サイトの制作支援" },
       { href: "/aio", label: "AIO対策サービス", desc: "AI検索時代のコンテンツ最適化" },
-      { href: "/services", label: "サービス一覧", desc: "サイプレスの支援メニュー" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
     ],
   },
 
@@ -398,11 +398,11 @@ export const TRAINING_INDUSTRY2_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/training", label: "研修導入の相談窓口", desc: "提携研修会社の紹介と導入相談" },
       { href: "/training/ai-dx-reskilling", label: "AI・DXリスキリング研修の相談", desc: "助成金活用を検討する研修導入相談" },
-      { href: "/ai", label: "AI活用支援サービス", desc: "教室運営へのAI導入支援" },
+      { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
       { href: "/web-design", label: "ホームページ制作サービス", desc: "教室サイトの制作支援" },
       { href: "/seo", label: "SEO対策サービス", desc: "教室の検索集客支援" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/services", label: "サービス一覧", desc: "サイプレスの支援メニュー" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
     ],
   },
 ];

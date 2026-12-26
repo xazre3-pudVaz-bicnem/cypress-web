@@ -109,7 +109,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/ai", label: "AI活用支援とは", desc: "AI支援の概要" },
+  { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
   { href: "/services/ai", label: "AI活用支援サービス", desc: "サービス詳細" },
   { href: "/ai/content", label: "AIコンテンツ制作", desc: "プロンプトを使ったコンテンツ制作" },
   { href: "/ai/automation", label: "AI業務自動化", desc: "自動化フローへのプロンプト活用" },
@@ -121,14 +121,11 @@ const relatedLinks = [
   { href: "/ai/internal-tools", label: "RAG構築支援", desc: "社内データを活かすAI検索" },
   { href: "/ai/content", label: "AI×SEOコンテンツ", desc: "検索流入を狙うコンテンツ設計" },
   { href: "/ai/chatbot", label: "LINE AIボット", desc: "LINE連携AIのプロンプト設計" },
-  { href: "/industries", label: "マーケティングのAI活用", desc: "広告文・コピー生成プロンプト" },
+  { href: "/industries", label: "業種別の集客", desc: "広告のきまりと、書いてよいこと" },
   { href: "/industries/professional-service", label: "士業のAI活用", desc: "契約書チェック・法律Q&Aプロンプト" },
   { href: "/industries/clinic", label: "医療のAI活用", desc: "医療文書・問診票プロンプト" },
   { href: "/industries/school", label: "教育のAI活用", desc: "問題作成・解説生成プロンプト" },
-  { href: "/industries", label: "営業のAI活用", desc: "提案書・メール文案プロンプト" },
   { href: "/industries/professional-service", label: "採用・HRのAI活用", desc: "求人票・面接設計プロンプト" },
-  { href: "/industries", label: "エンジニアのAI活用", desc: "コードレビュー・ドキュメント生成" },
-  { href: "/industries", label: "デザインのAI活用", desc: "DALL-E・Midjourney向けプロンプト" },
   { href: "/seo", label: "SEO対策", desc: "検索流入を増やす対策" },
   { href: "/aio", label: "AIO対策", desc: "AI検索からの流入対策" },
   { href: "/services/ai", label: "DX推進支援", desc: "デジタル変革の全体戦略" },

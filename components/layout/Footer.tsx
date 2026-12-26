@@ -78,13 +78,13 @@ const COL_SEO_MEO: FooterSection[] = [
   {
     heading: "SEO対策",
     links: [
-      { href: "/seo", label: "SEO対策とは" },
-      { href: "/seo/internal-seo", label: "内部SEO" },
-      { href: "/seo/content-seo", label: "コンテンツSEO" },
-      { href: "/seo/technical-seo", label: "テクニカルSEO" },
-      { href: "/seo/local-seo", label: "地域SEO" },
-      { href: "/seo/keyword-research", label: "キーワード調査" },
-      { href: "/seo/blog-strategy", label: "ブログ戦略" },
+      { href: "/seo", label: "SEOの始め方" },
+      { href: "/seo/seo-audit", label: "無料のSEO診断" },
+      { href: "/seo/keyword-research", label: "キーワードの選び方" },
+      { href: "/seo/content-seo", label: "検索されるページの書き方" },
+      { href: "/seo/internal-seo", label: "題名・見出し・リンク" },
+      { href: "/seo/page-speed", label: "表示の速さ" },
+      { href: "/seo/search-console", label: "Search Consoleの使い方" },
     ],
   },
   {
@@ -115,14 +115,16 @@ const COL_AIO_AI: FooterSection[] = [
     ],
   },
   {
-    heading: "Web制作・AI",
+    heading: "ホームページ・AI",
     links: [
-      { href: "/web-design", label: "Web制作" },
-      { href: "/web-design/corporate-site", label: "コーポレートサイト" },
-      { href: "/web-design/seo-site", label: "SEO対応サイト" },
-      { href: "/services", label: "サービス一覧" },
-      { href: "/ai", label: "AI活用支援" },
-      { href: "/ai/automation", label: "業務自動化" },
+      { href: "/web-design", label: "ホームページの作り方" },
+      { href: "/web-design/renewal", label: "リニューアル" },
+      { href: "/web-design/corporate-site", label: "会社のホームページ" },
+      { href: "/web-design/recruit-site", label: "採用サイト" },
+      { href: "/web-design/maintenance", label: "保守と点検" },
+      { href: "/web-design/food-tax-2027", label: "食品の消費税1%と価格の直し方" },
+      { href: "/ai", label: "AI活用の始め方" },
+      { href: "/services", label: "サービスの一覧" },
     ],
   },
 ];
@@ -169,12 +171,12 @@ const COL_COLUMN_GUIDE: FooterSection[] = [
     ],
   },
   {
-    heading: "お悩み・目的別",
+    heading: "お悩みから探す",
     links: [
       { href: "/problems/no-inquiries", label: "問い合わせが来ない" },
+      { href: "/problems/google-not-showing", label: "検索に出てこない" },
+      { href: "/problems/ranking", label: "順位が上がらない・下がった" },
       { href: "/meo/not-showing", label: "地図に表示されない" },
-      { href: "/problems/losing-to-competitors", label: "競合に負けている" },
-      { href: "/goals/increase-inquiries", label: "問い合わせを増やしたい" },
       { href: "/meo/store-marketing", label: "お店の集客の始め方" },
     ],
   },
@@ -182,14 +184,14 @@ const COL_COLUMN_GUIDE: FooterSection[] = [
 
 const COL_KNOWLEDGE: FooterSection[] = [
   {
-    heading: "ナレッジ",
+    heading: "道具・調べもの",
     links: [
+      { href: "/checklist/website-launch", label: "公開前のチェックリスト" },
+      { href: "/sns/line-official", label: "LINE公式アカウントの始め方" },
+      { href: "/seo/ads-vs-seo", label: "広告とSEOの使い分け" },
       { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い" },
-      { href: "/knowledge/line-official", label: "LINE公式アカウントの使い方" },
-      { href: "/knowledge/google-ads-vs-seo", label: "Google広告とSEOの違い" },
-      { href: "/knowledge/eeat", label: "E-E-A-T強化ガイド" },
-      { href: "/checklist", label: "チェックリスト" },
       { href: "/glossary", label: "用語集" },
+      { href: "/process", label: "ご相談の流れ" },
     ],
   },
   {

@@ -45,7 +45,7 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/company/about-cypress", label: "株式会社サイプレスについて詳しく見る", desc: "会社の詳細情報" },
       { href: "/company/profile", label: "会社概要を見る", desc: "設立情報・所在地" },
-      { href: "/services", label: "全サービスを見る", desc: "サービス一覧" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
       { href: "/contact", label: "無料相談・問い合わせ", desc: "お気軽にご相談ください" },
     ],
@@ -182,7 +182,7 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
       { q: "東京のWeb集客で成果を出すまでの期間はどのくらいですか？", a: "MEO対策は1〜3ヶ月、SEO対策は3〜6ヶ月、AIO対策は3〜6ヶ月で効果が現れ始めます。ホームページのCV改善は施策後即座に効果が出ることもあります。継続的な取り組みが重要です。" },
     ],
     related: [
-      { href: "/services", label: "サービス一覧を見る", desc: "全6サービスの詳細" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
       { href: "/meo/store-marketing", label: "店舗集客の方法", desc: "地図・SNS・LINE・チラシの役割" },
       { href: "/contact", label: "東京のWeb集客を相談する", desc: "無料相談はこちら" },
@@ -350,9 +350,8 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
       { q: "東京23区全体に対応する場合、いくつのエリアページが必要ですか？", a: "23区全てにページを作ることが理想ですが、まず自社の主要対応エリア（5〜10区）から優先的にページを作成し、段階的に拡充することをお勧めします。" },
     ],
     related: [
-      { href: "/seo/local-seo", label: "ローカルSEOサービスを見る", desc: "東京の地域SEO対策" },
+      { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
       { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
-      { href: "/column/area-page-local-seo", label: "エリアページのローカルSEOを読む", desc: "エリアページ設計の実践" },
       { href: "/contact", label: "東京のローカルSEOを相談する", desc: "無料相談はこちら" },
     ],
   },
@@ -390,7 +389,7 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
       { q: "東京の個人事業主のWeb集客予算は、どのように考えればよいですか？", a: "GBP・SNSは無料で始められます。ホームページは制作費のほか、月額1,000〜3,000円程度のサーバー代がかかります。制作費やSEO改善・MEO対策の外部委託費は、依頼先や作業の範囲によって変わります。まず無料の施策から始め、必要な部分だけ見積りを取って検討するのがおすすめです。" },
     ],
     related: [
-      { href: "/services", label: "全サービスを見る", desc: "個人事業主向けプランも" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/meo/ranking", label: "MEOの順位が上がらないとき", desc: "順位の決まり方と、見直す順番" },
       { href: "/contact", label: "東京の個人事業主のWeb集客を相談する", desc: "無料相談はこちら" },
     ],
@@ -429,7 +428,7 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
       { q: "株式会社サイプレスにSNS運用を依頼できますか？", a: "はい。株式会社サイプレスはInstagram・LINE公式アカウントのSNS運用代行を東京23区・全国に提供しています。東京葛飾区拠点のため東京東部エリアへの訪問対応も可能です。" },
     ],
     related: [
-      { href: "/sns", label: "SNS運用サービスを見る", desc: "東京のSNS運用代行" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
       { href: "/column/sns-strategy-for-sme", label: "中小企業SNS戦略を読む", desc: "SNS全般の戦略" },
       { href: "/contact", label: "東京のSNS集客を相談する", desc: "無料相談はこちら" },
@@ -469,7 +468,7 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
       { q: "東京都葛飾区の企業・店舗は株式会社サイプレスに対面で相談できますか？", a: "はい。葛飾区内は特に訪問対応がスムーズです。お気軽にメールにてご連絡ください。" },
     ],
     related: [
-      { href: "/faq", label: "よくある質問ページを見る", desc: "さらに詳しいFAQ" },
+      { href: "/faq", label: "よくある質問", desc: "お金・契約・情報の扱い" },
       { href: "/company/about-cypress", label: "株式会社サイプレスについて", desc: "会社詳細" },
       { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
       { href: "/contact", label: "東京のWebマーケティングを相談する", desc: "無料相談はこちら" },

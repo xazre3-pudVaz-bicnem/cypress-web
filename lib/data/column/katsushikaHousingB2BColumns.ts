@@ -223,7 +223,7 @@ export const KATSUSHIKA_HOUSING_B2B_COLUMNS: ColumnTopicPage[] = [
       { q: "定着率は公開すべきですか？", a: "誇張のない範囲で公開することを推奨します。企業にとって、紹介後の定着率は人材会社を選ぶ重要な判断材料です。" },
     ],
     related: [
-      { href: "/web-design/recruit-site", label: "採用サイト制作", desc: "応募につながる中身" },
+      { href: "/web-design/recruit-site", label: "採用サイトの作り方", desc: "必ず書く6つの項目と、中身" },
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-shigyo-shukyaku", label: "士業のWeb集客", desc: "専門サービス業の集客ノウハウ" },

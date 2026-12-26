@@ -247,7 +247,7 @@ export const NEW_MEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "MEO連動を考慮した制作" },
-      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
+      { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
       { href: "/contact", label: "MEO・ホームページ連動の無料相談をする", desc: "集客設計のアドバイス" },
     ],
   },
@@ -485,7 +485,7 @@ export const NEW_MEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/meo/ranking", label: "MEOの順位が上がらないとき", desc: "順位の決まり方と、見直す順番" },
-      { href: "/services", label: "サービス一覧", desc: "支援メニューを一覧で見る" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/contact", label: "MEO対策の無料相談をする", desc: "外注検討前の診断" },
     ],
   },

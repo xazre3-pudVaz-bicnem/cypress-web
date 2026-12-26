@@ -143,7 +143,7 @@ export const NEW_STARTUP3_COLUMNS: ColumnTopicPage[] = [
       { href: "/partner/local-sales-agent", label: "Web集客サービスの販売代理店・取次店募集", desc: "全国向け代理店・取次店制度の詳細" },
       { href: "/partner/katsushika-startup", label: "葛飾区起業者向け販売パートナー制度", desc: "葛飾区に特化した制度ページ" },
       { href: "/web-design", label: "ホームページ制作サービス", desc: "紹介できる商材の詳細" },
-      { href: "/services", label: "サービス一覧", desc: "支援メニューを一覧で見る" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
     ],
   },
 

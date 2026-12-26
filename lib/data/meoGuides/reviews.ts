@@ -381,7 +381,7 @@ export const reviewRequestGuide: BusinessGuide = {
     { href: "/meo/review-management", label: "口コミの返信の例文", desc: "9つの場面と、消せる口コミの見分け方" },
     { href: "/meo/ranking", label: "口コミと順位の関係", desc: "知名度に使われるもの" },
     { href: "/meo/clinic-meo", label: "クリニックの口コミ", desc: "頼んではいけない理由" },
-    { href: "/knowledge/line-official", label: "LINE公式アカウント", desc: "来てくれた人への、お知らせの送り方" },
+    { href: "/sns/line-official", label: "LINE公式アカウント", desc: "来てくれた人への、お知らせの送り方" },
   ],
   cta: {
     heading: "お店に合う案内のしかたを、いっしょに決めます",

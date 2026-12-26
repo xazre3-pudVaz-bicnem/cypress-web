@@ -508,7 +508,7 @@ export default function AboutCypressPage() {
                 { href: "/company/profile", label: "会社概要" },
                 { href: "/company/message", label: "代表挨拶" },
                 { href: "/company/philosophy", label: "企業理念" },
-                { href: "/services", label: "サービス一覧" },
+                { href: "/services", label: "サービスの一覧" },
                 { href: "/cases", label: "支援事例" },
                 { href: "/contact", label: "お問い合わせ" },
               ].map((l) => (

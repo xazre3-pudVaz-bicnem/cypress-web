@@ -108,7 +108,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/ai", label: "AI活用支援とは", desc: "AI支援の概要" },
+  { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
   { href: "/ai/blog-automation", label: "AIブログ自動化", desc: "ブログ記事の自動化" },
   { href: "/ai/automation", label: "AI業務自動化", desc: "Make/Zapierで業務効率化" },
   { href: "/ai/content", label: "AIコンテンツ制作", desc: "コンテンツ制作の効率化" },
@@ -120,7 +120,7 @@ const relatedLinks = [
   { href: "/services/ai", label: "AI活用支援サービス", desc: "サイプレスのAI支援" },
   { href: "/meo/google-post", label: "Googleマップの投稿の書き方", desc: "そのまま直して使える例文" },
   { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-  { href: "/seo/content-seo", label: "コンテンツSEO", desc: "コンテンツ戦略全般" },
+  { href: "/seo/content-seo", label: "検索されるページの書き方", desc: "役に立つ中身と、直す順番" },
   { href: "/seo", label: "SEO対策", desc: "検索エンジン最適化" },
   { href: "/aio", label: "AIO対策", desc: "AI検索最適化" },
   { href: "/industries/restaurant", label: "飲食業のAI活用", desc: "飲食店向けSNS自動化" },
@@ -128,7 +128,6 @@ const relatedLinks = [
   { href: "/industries/clinic", label: "クリニックのAI活用", desc: "医療・歯科向けSNS" },
   { href: "/industries/local-store", label: "小売・ECのAI活用", desc: "EC・小売のSNS戦略" },
   { href: "/industries/real-estate", label: "不動産のAI活用", desc: "不動産業のSNS活用" },
-  { href: "/knowledge/ai-business", label: "ChatGPTビジネス活用", desc: "具体的な活用事例" },
   { href: "/ai/prompt-design", label: "プロンプト設計ガイド", desc: "効果的なプロンプトの書き方" },
   { href: "/contact", label: "無料相談", desc: "SNS自動化のご相談" },
 ];

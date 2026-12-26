@@ -109,7 +109,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/ai", label: "AI活用とは", desc: "AIマーケティングの基礎" },
+  { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
   { href: "/ai/automation", label: "業務自動化", desc: "AI自動化の全体像" },
   { href: "/ai/chatbot", label: "チャットボット構築", desc: "ワークフローとチャットの連携" },
   { href: "/ai/content", label: "AIコンテンツ制作", desc: "コンテンツ制作フローの自動化" },
@@ -119,12 +119,11 @@ const relatedLinks = [
   { href: "/services/ai", label: "AI活用支援サービス", desc: "ワークフロー設計・構築支援" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "AIを活用したSEO支援" },
   { href: "/services/web-design", label: "Web制作サービス", desc: "AI連携Webサイト構築" },
-  { href: "/services", label: "経営・IT相談", desc: "AI戦略の経営相談" },
+  { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
   { href: "/aio", label: "AIO対策", desc: "AI検索最適化" },
   { href: "/seo", label: "SEO対策とは", desc: "検索で見つけてもらう基本" },
-  { href: "/knowledge/ai-business", label: "ChatGPTビジネス活用", desc: "ワークフローでの活用事例" },
   { href: "/ai/prompt-design", label: "プロンプト設計ガイド", desc: "ワークフロー内のプロンプト設計" },
-  { href: "/industries", label: "製造業のAI活用", desc: "生産管理・品質管理のAI化" },
+  { href: "/industries", label: "業種別の集客", desc: "広告のきまりと、書いてよいこと" },
   { href: "/industries/clinic", label: "医療・クリニックのAI活用", desc: "問診・診断補助・業務効率化" },
   { href: "/contact", label: "無料相談", desc: "ワークフロー設計のご相談" },
   { href: "/company", label: "サイプレスについて", desc: "会社概要・代表者情報" },

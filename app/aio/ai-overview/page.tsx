@@ -55,7 +55,7 @@ export default function Page() {
         { href: "/aio/google-ai-optimization-guide", label: "AI最適化ガイドの要点", desc: "やること・やらなくてよいこと" },
         { href: "/aio/search-console-ai-report", label: "生成AIレポートの見方", desc: "表示とクリックを調べる" },
         { href: "/aio/chatgpt", label: "ChatGPTに表示させるには", desc: "Google以外のAIの条件" },
-        { href: "/seo/technical-seo", label: "テクニカルSEO", desc: "検索に登録されるための土台" },
+        { href: "/seo/internal-seo", label: "題名・見出し・リンクの整え方", desc: "検索に伝わるページの作り" },
       ]}
       cta={{
         heading: "AIの回答に出てこない理由を、一緒に調べます",

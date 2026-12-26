@@ -41,7 +41,7 @@ export const NEW_COST2_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/column/web-marketing-strategy-7-rules", label: "Webマーケティング7鉄則", desc: "全体戦略の解説" },
       { href: "/column/google-analytics-ga4-setup-guide", label: "GA4設定・使い方", desc: "効果測定ツールの設定" },
-      { href: "/services", label: "サービス一覧", desc: "サービス詳細" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/contact", label: "ROI分析・改善の相談", desc: "無料相談はこちら" },
     ],
   },
@@ -83,7 +83,7 @@ export const NEW_COST2_COLUMNS: ColumnTopicPage[] = [
       { q: "Google広告の運用代行を依頼できますか？", a: "はい、株式会社サイプレスではGoogle広告の設定・運用代行・月次レポートを提供しています。MEO対策・SEOと組み合わせた統合的なWeb集客も提案可能です。初回相談は無料です。" },
     ],
     related: [
-      { href: "/services", label: "サービス一覧・ご相談", desc: "広告運用の詳細" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/column/meo-vs-google-ads-comparison", label: "MEOとGoogle広告の比較", desc: "施策の使い分け" },
       { href: "/column/web-marketing-roi-calculation-guide", label: "Webマーケティング費用対効果", desc: "ROI計算方法" },
       { href: "/contact", label: "Google広告の無料相談", desc: "費用・効果の見積もり" },
@@ -129,7 +129,7 @@ export const NEW_COST2_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/column/web-marketing-roi-calculation-guide", label: "WebマーケティングROI計算", desc: "費用対効果の測定" },
       { href: "/column/web-marketing-strategy-7-rules", label: "Webマーケティング7鉄則", desc: "全体戦略ガイド" },
-      { href: "/services", label: "サービス一覧", desc: "包括的サービス詳細" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/contact", label: "予算計画の無料相談", desc: "最適な予算配分をご提案" },
     ],
   },
@@ -172,7 +172,7 @@ export const NEW_COST2_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策完全ガイド", desc: "SEO全体の正しい知識" },
-      { href: "/knowledge/google-ads-vs-seo", label: "Google広告とSEOの違い", desc: "使い分けと組み合わせ方" },
+      { href: "/seo/ads-vs-seo", label: "広告とSEOの使い分け", desc: "出してよい広告費を計算する" },
       { href: "/contact", label: "SEO業者の評価・相談", desc: "無料セカンドオピニオン" },
     ],
   },

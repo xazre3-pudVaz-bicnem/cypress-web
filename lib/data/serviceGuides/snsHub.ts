@@ -217,7 +217,7 @@ export const snsHub: BusinessGuide = {
             { href: "/sns/post-planning", title: "投稿の中身の決め方", body: "何を出すかで迷わないための、題材の作り方" },
             { href: "/sns/content-calendar", title: "投稿の計画表", body: "1か月分をまとめて決めて、続ける" },
             { href: "/sns/photo-direction", title: "写真の撮り方", body: "スマホで撮るときの、光・向き・背景" },
-            { href: "/knowledge/line-official", title: "LINE公式アカウントの使い方", body: "料金、送る回数、友だちの集め方" },
+            { href: "/sns/line-official", title: "LINE公式アカウントの始め方", body: "料金の計算、あいさつの例文、友だちの集め方" },
           ],
         },
       ],

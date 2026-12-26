@@ -83,7 +83,7 @@ export const TRAINING_WEB_COLUMNS: ColumnTopicPage[] = [
       { href: "/seo", label: "SEO対策サービス", desc: "研修と並行して検討できる集客支援" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/aio", label: "AIO対策サービス", desc: "AI検索時代の情報最適化支援" },
-      { href: "/services", label: "サービス一覧", desc: "Web集客支援サービスの全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
     ],
   },
 
@@ -163,9 +163,9 @@ export const TRAINING_WEB_COLUMNS: ColumnTopicPage[] = [
       { href: "/training/ai-dx-reskilling", label: "AI・DXリスキリング研修", desc: "デジタル人材育成のテーマ整理" },
       { href: "/training/reskilling-training-company-referral", label: "研修会社紹介の仕組み", desc: "提携研修会社をつなぐ紹介窓口" },
       { href: "/partner/training-company-referral", label: "研修会社紹介パートナー", desc: "紹介の座組みと役割分担" },
-      { href: "/ai", label: "AI活用支援サービス", desc: "研修と並行して検討できるAI活用支援" },
+      { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
       { href: "/seo", label: "SEO対策サービス", desc: "Web集客スキルを活かす施策支援" },
-      { href: "/services", label: "サービス一覧", desc: "Web集客支援サービスの全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
     ],
   },
 
@@ -244,9 +244,9 @@ export const TRAINING_WEB_COLUMNS: ColumnTopicPage[] = [
       { href: "/partner/training-company-referral", label: "研修会社紹介パートナー", desc: "紹介の座組みと役割分担" },
       { href: "/training/reskilling-training-company-referral", label: "研修会社紹介の仕組み", desc: "提携研修会社をつなぐ流れ" },
       { href: "/training/web-marketing-training", label: "Webマーケティング研修の導入相談", desc: "提携研修会社の紹介窓口" },
-      { href: "/ai", label: "AI活用支援サービス", desc: "研修と並行して検討できるAI活用支援" },
+      { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
       { href: "/web-design", label: "ホームページ制作サービス", desc: "研修と合わせて検討できるWeb施策" },
-      { href: "/services", label: "サービス一覧", desc: "Web集客支援サービスの全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
     ],
   },
 
@@ -331,7 +331,7 @@ export const TRAINING_WEB_COLUMNS: ColumnTopicPage[] = [
       { href: "/seo", label: "SEO対策サービス", desc: "ローカルSEOを含む検索集客支援" },
       { href: "/web-design", label: "ホームページ制作サービス", desc: "GBPと連携する店舗サイト制作" },
       { href: "/aio", label: "AIO対策サービス", desc: "AI検索時代の情報最適化支援" },
-      { href: "/services", label: "サービス一覧", desc: "Web集客支援サービスの全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
     ],
   },
 
@@ -411,8 +411,8 @@ export const TRAINING_WEB_COLUMNS: ColumnTopicPage[] = [
       { href: "/seo", label: "SEO対策サービス", desc: "検索上位表示を目指す施策支援" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/aio", label: "AIO対策サービス", desc: "AI検索時代の情報最適化支援" },
-      { href: "/ai", label: "AI活用支援サービス", desc: "研修と並行して検討できるAI活用支援" },
-      { href: "/services", label: "サービス一覧", desc: "Web集客支援サービスの全体像" },
+      { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
     ],
   },
 ];

@@ -152,7 +152,7 @@ const relatedLinks = [
   { href: "/partner", label: "パートナー制度", desc: "各種パートナー制度の一覧" },
   { href: "/partner/referral", label: "取次店・紹介パートナー", desc: "Web集客サービスの紹介制度" },
   { href: "/privacy-policy", label: "プライバシーポリシー", desc: "個人情報の取り扱い" },
-  { href: "/services", label: "サービス一覧", desc: "Web集客支援の全体像" },
+  { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
   { href: "/contact", label: "お問い合わせ", desc: "研修会社紹介のご相談" },
 ];
 

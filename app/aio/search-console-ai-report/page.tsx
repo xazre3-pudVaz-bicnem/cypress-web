@@ -52,7 +52,7 @@ export default function Page() {
       faq={FAQ}
       sources={[AI_SOURCES.scReport, AI_SOURCES.scBlog, AI_SOURCES.scSetting, AI_SOURCES.guide, AI_SOURCES.bingAi, AI_SOURCES.bingAiJune]}
       related={[
-        { href: "/seo/search-console", label: "Search Consoleの使い方", desc: "登録と、毎月見るところ" },
+        { href: "/seo/search-console", label: "Search Consoleの使い方", desc: "登録の手順と、毎月10分で見る所" },
         { href: "/aio/ai-overview", label: "AIによる概要に載る条件", desc: "表示が無いときに確かめること" },
         { href: "/column/google-analytics-ga4-setup-guide", label: "GA4の設定", desc: "どこから来た人かを数える" },
         { href: "/services/aio", label: "AIO対策サービス", desc: "計測と改善のお手伝い" },

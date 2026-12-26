@@ -135,10 +135,10 @@ const relatedLinks = [
   { href: "/training/hr-development-subsidy-guide", label: "助成金を検討する前に", desc: "制度の確認ポイント" },
   { href: "/partner/training-company-referral", label: "研修会社紹介パートナー制度", desc: "紹介窓口の仕組み" },
   { href: "/column/category/training", label: "研修・人材育成コラム", desc: "専門コラム一覧" },
-  { href: "/ai", label: "AI活用支援", desc: "業務自動化・AI導入支援" },
+  { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
   { href: "/seo", label: "SEO対策", desc: "検索流入を増やす施策" },
   { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-  { href: "/services", label: "サービス一覧", desc: "Web集客支援の全体像" },
+  { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
   { href: "/contact", label: "お問い合わせ", desc: "研修導入のご相談" },
 ];
 

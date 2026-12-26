@@ -54,9 +54,8 @@ export const NEW_SEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスの内容を見る", desc: "サイプレスのSEO支援サービス" },
-      { href: "/seo/keyword-research", label: "キーワード調査のやり方", desc: "選び方・道具・優先順位" },
-      { href: "/column/search-intent-basics", label: "検索意図の基礎を理解する", desc: "SEOコンテンツ設計の核心" },
-      { href: "/knowledge/internal-linking", label: "内部リンクの設計", desc: "評価が伝わるつなぎ方" },
+      { href: "/seo/keyword-research", label: "キーワードの選び方", desc: "お客様が打つ言葉の集め方と、決め方" },
+      { href: "/seo/internal-seo", label: "題名・見出し・リンクの整え方", desc: "検索に伝わるページの作り" },
       { href: "/web-design", label: "SEOに強いホームページ制作を見る", desc: "制作から集客まで" },
       { href: "/contact", label: "SEO対策の無料相談をする", desc: "内部設計の現状診断" },
     ],
@@ -110,7 +109,7 @@ export const NEW_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスの詳細を見る", desc: "ページ構成からSEO設計まで" },
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "SEOを考慮した制作プロセス" },
-      { href: "/column/sme-seo-internal-design", label: "中小企業のSEO内部設計コラムを読む", desc: "内部SEOの基礎" },
+      { href: "/seo/internal-seo", label: "題名・見出し・リンクの整え方", desc: "検索に伝わるページの作り" },
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "SEOに強いサイト制作の相談をする", desc: "ページ構成から設計まで" },
     ],
@@ -159,8 +158,8 @@ export const NEW_SEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "title改善からコンテンツSEOまで" },
-      { href: "/column/sme-seo-internal-design", label: "中小企業の内部SEO設計コラムを読む", desc: "SEO対策の土台" },
-      { href: "/seo/search-console", label: "サーチコンソールの使い方", desc: "見るところと改善の手順" },
+      { href: "/seo/internal-seo", label: "題名・見出し・リンクの整え方", desc: "検索に伝わるページの作り" },
+      { href: "/seo/search-console", label: "Search Consoleの使い方", desc: "登録の手順と、毎月10分で見る所" },
       { href: "/contact", label: "SEO対策の無料相談をする", desc: "title・description改善の診断" },
     ],
   },
@@ -212,7 +211,7 @@ export const NEW_SEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "ページ設計から改善まで" },
-      { href: "/column/seo-strong-homepage-structure", label: "SEOに強いホームページのページ構成を読む", desc: "サイト全体の設計" },
+      { href: "/seo/internal-seo", label: "題名・見出し・リンクの整え方", desc: "検索に伝わるページの作り" },
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "SEO設計の無料相談をする", desc: "下層ページ設計の診断" },
     ],
@@ -307,8 +306,8 @@ export const NEW_SEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "コンテンツSEO戦略の支援" },
-      { href: "/column/search-intent-basics", label: "検索意図の基礎を読む", desc: "コンテンツ設計の核心" },
-      { href: "/column/seo-no-result-common-issues", label: "SEOで成果が出ないサイトの共通点を読む", desc: "失敗パターンの総合解説" },
+      { href: "/seo/keyword-research", label: "キーワードの選び方", desc: "お客様が打つ言葉の集め方と、決め方" },
+      { href: "/seo/seo-audit", label: "無料のSEO診断", desc: "20問に答えると、直す順番が出ます" },
       { href: "/contact", label: "コンテンツSEOの無料相談をする", desc: "記事戦略の見直し" },
     ],
   },
@@ -355,8 +354,8 @@ export const NEW_SEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "内部リンク設計の支援" },
-      { href: "/column/seo-subpage-design-by-intent", label: "下層ページのSEO設計を読む", desc: "ページ構造との連動" },
-      { href: "/column/sme-seo-internal-design", label: "中小企業の内部SEO設計を読む", desc: "SEO設計の土台" },
+      { href: "/seo/keyword-research", label: "キーワードの選び方", desc: "お客様が打つ言葉の集め方と、決め方" },
+      { href: "/seo/internal-seo", label: "題名・見出し・リンクの整え方", desc: "検索に伝わるページの作り" },
       { href: "/contact", label: "内部リンク設計の無料相談をする", desc: "サイト診断から始める" },
     ],
   },
@@ -403,7 +402,7 @@ export const NEW_SEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "画像SEO含む総合サービス" },
-      { href: "/column/sme-seo-internal-design", label: "内部SEO設計の基礎を読む", desc: "SEO設計の全体像" },
+      { href: "/seo/internal-seo", label: "題名・見出し・リンクの整え方", desc: "検索に伝わるページの作り" },
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "画像最適化を含む制作" },
       { href: "/contact", label: "SEO対策の無料相談をする", desc: "画像SEO診断" },
     ],
@@ -455,8 +454,8 @@ export const NEW_SEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "課題診断から改善まで" },
-      { href: "/seo/search-console", label: "サーチコンソールの使い方", desc: "見るところと改善の手順" },
-      { href: "/column/content-seo-mass-production-pitfalls", label: "コンテンツSEO失敗パターンを読む", desc: "量産コンテンツの問題" },
+      { href: "/seo/search-console", label: "Search Consoleの使い方", desc: "登録の手順と、毎月10分で見る所" },
+      { href: "/seo/content-seo", label: "検索されるページの書き方", desc: "役に立つ中身と、直す順番" },
       { href: "/contact", label: "SEO診断の無料相談をする", desc: "成果が出ない原因を特定" },
     ],
   },
@@ -503,8 +502,8 @@ export const NEW_SEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "サーチコンソール活用支援" },
-      { href: "/column/seo-no-result-common-issues", label: "SEOで成果が出ないサイトの問題点を読む", desc: "改善の優先事項" },
-      { href: "/column/search-console-ctr-improvement", label: "CTR改善の方法を読む", desc: "表示回数はあるが叩かれない問題" },
+      { href: "/seo/seo-audit", label: "無料のSEO診断", desc: "20問に答えると、直す順番が出ます" },
+      { href: "/seo/internal-seo", label: "題名・見出し・リンクの整え方", desc: "検索に伝わるページの作り" },
       { href: "/contact", label: "SEO改善の無料相談をする", desc: "サーチコンソール分析から始める" },
     ],
   },

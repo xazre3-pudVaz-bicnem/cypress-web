@@ -1,25 +1,6 @@
-/**
- * MEOの自己点検（/meo/meo-audit）の20の質問。「はい」＝できている、になるように書く。
- * why は公式ヘルプに書かれていることだけ。weight が大きいものほど、先に直す（3：表示されるかどうかに関わる、2：まちがいが来店を逃す、1：あるとよい）。
- */
-export interface CheckQuestion {
-  id: string;
-  q: string;
-  why: string;
-  /** 「いいえ」のときに、することの見出し */
-  fix: string;
-  /** 「分からない」のときの、確かめ方 */
-  how: string;
-  link: { href: string; label: string };
-  weight: 1 | 2 | 3;
-}
+import { countChecks, type CheckGroup } from "@/lib/selfCheck";
 
-export interface CheckGroup {
-  title: string;
-  lead: string;
-  items: CheckQuestion[];
-}
-
+/** MEOの自己点検（/meo/meo-audit）の20の質問。why は公式ヘルプに書かれていることだけ。書き方のきまりは lib/selfCheck.ts */
 export const CHECK_GROUPS: CheckGroup[] = [
   {
     title: "表示される条件",
@@ -227,6 +208,4 @@ export const CHECK_GROUPS: CheckGroup[] = [
   },
 ];
 
-/** 質問の数（ページの文章と、題名の「20の質問」が合っているかを、ビルドのときに確かめる） */
-export const CHECK_COUNT = CHECK_GROUPS.reduce((n, g) => n + g.items.length, 0);
-if (CHECK_COUNT !== 20) throw new Error(`自己点検の質問は20のはずが、${CHECK_COUNT} あります（/meo/meo-audit の題名と文章も直す）`);
+export const CHECK_COUNT = countChecks(CHECK_GROUPS, 20, "/meo/meo-audit");

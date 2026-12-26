@@ -128,7 +128,7 @@ export const NEW_HIGH_VALUE_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/services/sns", label: "SNS運用サービスを見る", desc: "SNS運用代行の詳細" },
-      { href: "/sns", label: "SNS運用 完全ガイド", desc: "SNS戦略の全体像" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/column/meo-sales-partner-local-business", label: "MEO対策の販売パートナー", desc: "地域の事業者への提案" },
       { href: "/contact", label: "SNS運用の無料相談", desc: "現状診断・ご相談" },
     ],
@@ -171,7 +171,7 @@ export const NEW_HIGH_VALUE_COLUMNS: ColumnTopicPage[] = [
       { q: "株式会社サイプレスにWebマーケティング全体を相談できますか？", a: "はい、MEO・SEO・AIO・ホームページ・SNS・AIを一気通貫で提供しています。まず現状診断から始め、最優先の施策をご提案します。初回相談は無料です。" },
     ],
     related: [
-      { href: "/services", label: "全サービス一覧", desc: "サービス体系の全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/column/how-to-choose-web-marketing-company-tokyo", label: "東京のWebマーケティング会社の選び方", desc: "業者選定ガイド" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "無料相談・現状診断", desc: "Webマーケティング全体のご相談" },

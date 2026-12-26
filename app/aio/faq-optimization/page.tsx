@@ -49,8 +49,8 @@ export default function Page() {
       sources={[AI_SOURCES.updates, AI_SOURCES.faqHowto, AI_SOURCES.guide, AI_SOURCES.sdGallery, AI_SOURCES.sdIntro, AI_SOURCES.bingAi]}
       related={[
         { href: "/seo/structured-data", label: "構造化データ", desc: "いまも検索の表示に使われる種類" },
-        { href: "/seo/seo-writing", label: "SEOライティング", desc: "読まれる文章の書き方" },
-        { href: "/web-design/contact-form", label: "問い合わせフォーム", desc: "送りやすいフォームの作り方" },
+        { href: "/seo/content-seo", label: "検索されるページの書き方", desc: "役に立つ中身と、直す順番" },
+        { href: "/web-design/contact-form", label: "お問い合わせフォームの作り方", desc: "項目の選び方と、自動返信の例文" },
         { href: "/aio/google-ai-optimization-guide", label: "AI最適化ガイドの要点", desc: "AI向けの書き換えは要らない理由" },
       ]}
       cta={{

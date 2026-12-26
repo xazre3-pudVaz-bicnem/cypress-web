@@ -102,9 +102,9 @@ const relatedLinks = [
   { href: "/training/web-marketing-training", label: "Webマーケティング研修", desc: "SEO・MEO・SNSを学ぶ" },
   { href: "/training/hr-development-subsidy-guide", label: "助成金を検討する前に", desc: "制度の確認ポイント" },
   { href: "/training/reskilling-training-company-referral", label: "研修会社の紹介相談", desc: "研修会社選びの相談" },
-  { href: "/ai", label: "AI活用支援", desc: "業務自動化・AI導入支援" },
+  { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
   { href: "/aio", label: "AIO対策", desc: "AI検索に引用されるサイトへ" },
-  { href: "/services", label: "サービス一覧", desc: "Web集客支援の全体像" },
+  { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
   { href: "/contact", label: "お問い合わせ", desc: "AI・DX研修のご相談" },
 ];
 

@@ -56,7 +56,7 @@ export const TECHNICAL_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "技術的SEOの診断と改善支援" },
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "URL設計を含めた制作" },
-      { href: "/services", label: "サービス一覧を見る", desc: "Webマーケティング全体の支援" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/aio", label: "AIO対策サービスを見る", desc: "AI検索での引用を意識した設計" },
       { href: "/contact", label: "SEOの無料相談をする", desc: "重複URLの現状診断" },
     ],
@@ -116,7 +116,7 @@ export const TECHNICAL_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "技術的SEOの診断と改善支援" },
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "クロール設計を含めた制作" },
-      { href: "/services", label: "サービス一覧を見る", desc: "Webマーケティング全体の支援" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "SEOの無料相談をする", desc: "robots.txtの設定確認" },
     ],
@@ -176,7 +176,7 @@ export const TECHNICAL_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "インデックス改善の支援" },
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "サイトマップ生成を含めた制作" },
-      { href: "/services", label: "サービス一覧を見る", desc: "Webマーケティング全体の支援" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/aio", label: "AIO対策サービスを見る", desc: "AI検索での発見性を意識した設計" },
       { href: "/contact", label: "SEOの無料相談をする", desc: "インデックス状況の診断" },
     ],
@@ -236,7 +236,7 @@ export const TECHNICAL_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "サイト移行時のSEO支援" },
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "リニューアル時のリダイレクト設計" },
-      { href: "/services", label: "サービス一覧を見る", desc: "Webマーケティング全体の支援" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/contact", label: "SEOの無料相談をする", desc: "リニューアル前のリダイレクト設計" },
     ],
   },
@@ -295,7 +295,7 @@ export const TECHNICAL_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "インデックス整理の支援" },
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "一覧・絞り込みのURL設計" },
-      { href: "/services", label: "サービス一覧を見る", desc: "Webマーケティング全体の支援" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/aio", label: "AIO対策サービスを見る", desc: "AI検索での発見性を意識した設計" },
       { href: "/contact", label: "SEOの無料相談をする", desc: "URL構造の現状診断" },
     ],

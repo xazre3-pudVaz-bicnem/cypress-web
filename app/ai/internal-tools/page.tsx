@@ -109,7 +109,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/ai", label: "AI活用支援とは", desc: "AI支援の概要" },
+  { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
   { href: "/services/ai", label: "AI活用支援サービス", desc: "サービス詳細" },
   { href: "/ai/automation", label: "AI業務自動化", desc: "業務全体の自動化" },
   { href: "/ai/workflow", label: "AIワークフロー設計", desc: "n8n・Zapierとの連携設計" },
@@ -123,7 +123,7 @@ const relatedLinks = [
   { href: "/ai/chatbot", label: "LINE AIボット", desc: "LINE連携の社内・顧客AIツール" },
   { href: "/services/ai", label: "DX推進支援", desc: "デジタル変革の全体戦略" },
   { href: "/services/ai", label: "システム開発", desc: "既存システムとの連携開発" },
-  { href: "/industries", label: "製造業のAI活用", desc: "設計書チェック・品質管理AI" },
+  { href: "/industries", label: "業種別の集客", desc: "広告のきまりと、書いてよいこと" },
   { href: "/industries/construction", label: "建設業のAI活用", desc: "見積もり補助・工程管理AI" },
   { href: "/industries/professional-service", label: "士業のAI活用", desc: "契約書作成補助・判例検索AI" },
   { href: "/industries/clinic", label: "医療のAI活用", desc: "カルテ要約・診断補助AI" },

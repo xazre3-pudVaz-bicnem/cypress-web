@@ -51,7 +51,7 @@ export const ADS_COLUMNS: ColumnTopicPage[] = [
       { q: "自社で設定するのが不安な場合は相談できますか？", a: "広告設計やWeb集客全般の考え方については、株式会社サイプレスのお問い合わせ窓口からご相談いただけます。自社の状況に合わせた進め方の整理からお手伝いできます。" },
     ],
     related: [
-      { href: "/services", label: "サービス一覧", desc: "Web集客支援の全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/seo", label: "SEO対策", desc: "広告に頼らない検索集客" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/web-design", label: "ホームページ制作", desc: "着地ページの設計" },
@@ -108,9 +108,9 @@ export const ADS_COLUMNS: ColumnTopicPage[] = [
       { q: "配信設計について相談できますか？", a: "地域ビジネスのWeb集客全般の考え方については、株式会社サイプレスのお問い合わせ窓口からご相談いただけます。広告に限らず、MEOやサイト整備を含めた全体の組み立てから整理をお手伝いできます。" },
     ],
     related: [
-      { href: "/sns", label: "SNS運用・SNS集客", desc: "InstagramやFacebookの活用" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/services", label: "サービス一覧", desc: "Web集客支援の全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/web-design", label: "ホームページ制作", desc: "着地ページの整備" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "配信設計の相談はこちら" },
     ],
@@ -161,7 +161,7 @@ export const ADS_COLUMNS: ColumnTopicPage[] = [
       { q: "自社に合う進め方を相談できますか？", a: "リターゲティングを含むWeb集客全体の設計については、株式会社サイプレスのお問い合わせ窓口からご相談いただけます。まず訪問者を増やす段階からの整理もあわせてお手伝いできます。" },
     ],
     related: [
-      { href: "/services", label: "サービス一覧", desc: "Web集客支援の全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/web-design", label: "ホームページ制作", desc: "訪問者を増やす受け皿づくり" },
       { href: "/seo", label: "SEO対策", desc: "新規訪問者を増やす施策" },
       { href: "/aio", label: "AIO対策", desc: "AI検索からの流入対策" },
@@ -214,10 +214,10 @@ export const ADS_COLUMNS: ColumnTopicPage[] = [
       { q: "予算配分の考え方を相談できますか？", a: "目的の整理から媒体の役割分担まで、Web集客全体の設計については株式会社サイプレスのお問い合わせ窓口からご相談いただけます。自社の状況に合わせた枠組みづくりをお手伝いできます。" },
     ],
     related: [
-      { href: "/services", label: "サービス一覧", desc: "Web集客支援の全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/seo", label: "SEO対策", desc: "広告に頼らない集客資産" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/sns", label: "SNS運用・SNS集客", desc: "SNS媒体の役割" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "予算配分の相談はこちら" },
     ],
   },
@@ -268,7 +268,7 @@ export const ADS_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/web-design", label: "ホームページ制作", desc: "着地ページ・LPの設計" },
-      { href: "/services", label: "サービス一覧", desc: "Web集客支援の全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/seo", label: "SEO対策", desc: "検索意図に合わせた設計" },
       { href: "/aio", label: "AIO対策", desc: "信頼される情報設計" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "連携設計の相談はこちら" },

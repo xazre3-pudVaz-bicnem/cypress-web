@@ -165,7 +165,7 @@ export const MEO_COLUMNS: ColumnTopicPage[] = [
       { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
       { href: "/web-design", label: "Web制作", desc: "MEO連携を考慮したサイト設計" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
-      { href: "/seo/local-seo", label: "地域SEO", desc: "地域密着型SEO対策" },
+      { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
       { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "ホームページSEO支援" },
       { href: "/contact", label: "無料相談", desc: "MEO×SEO連携戦略のご相談" },

@@ -178,7 +178,7 @@ export const KATSUSHIKA_FOOD_RETAIL2_COLUMNS: ColumnTopicPage[] = [
       { q: "常連客を増やすコツはありますか？", a: "日替わりメニューの継続発信と、常連客への丁寧な対応の積み重ねです。派手な施策より、日々の安定した提供こそが最大の集客策です。" },
     ],
     related: [
-      { href: "/seo/blog-strategy", label: "ブログの続け方", desc: "題材の決め方と書く順番" },
+      { href: "/seo/content-seo", label: "検索されるページの書き方", desc: "役に立つ中身と、直す順番" },
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "葛飾区は訪問対応可" },
       { href: "/column/katsushika-restaurant-meo", label: "葛飾区の飲食店の集客", desc: "業態別に載せること" },

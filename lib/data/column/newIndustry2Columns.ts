@@ -215,7 +215,7 @@ export const NEW_INDUSTRY2_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/industries/real-estate", label: "不動産会社のWeb集客", desc: "業種別サービス詳細" },
-      { href: "/seo/local-seo", label: "ローカルSEO対策", desc: "地域SEOの詳細" },
+      { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "不動産会社のWeb相談", desc: "無料相談はこちら" },
     ],

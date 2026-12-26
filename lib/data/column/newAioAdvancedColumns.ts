@@ -41,7 +41,7 @@ export const NEW_AIO_ADVANCED_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/aio", label: "AIO対策完全ガイド", desc: "AI検索最適化の全体像" },
       { href: "/aio/llms-txt", label: "llms.txt設置サービス", desc: "AIクローラー対応" },
-      { href: "/knowledge/eeat", label: "E-E-A-Tを高める方法", desc: "著者・会社情報・実例の示し方" },
+      { href: "/seo/content-seo", label: "検索されるページの書き方", desc: "役に立つ中身と、直す順番" },
       { href: "/contact", label: "AIO対策の無料相談", desc: "AI検索対策のご相談" },
     ],
   },

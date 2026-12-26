@@ -48,7 +48,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/sns", label: "SNS集客とは", desc: "SNS集客の全体像" },
+  { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
   { href: "/sns/instagram", label: "Instagram運用", desc: "インスタ集客の基本" },
   { href: "/sns/post-planning", label: "投稿企画・運用設計", desc: "コンテンツ企画" },
   { href: "/sns/content-calendar", label: "コンテンツカレンダー", desc: "投稿スケジュール" },
@@ -56,7 +56,7 @@ const relatedLinks = [
   { href: "/sns/instagram", label: "リール・ショート動画", desc: "動画コンテンツ戦略" },
   { href: "/sns/local-sns", label: "地域密着SNS運用", desc: "地元向けSNS戦略" },
   { href: "/sns/post-planning", label: "UGC活用戦略", desc: "口コミ・投稿活用" },
-  { href: "/knowledge/line-official", label: "LINE公式アカウント", desc: "LINE集客・リピート" },
+  { href: "/sns/line-official", label: "LINE公式アカウントの始め方", desc: "料金の計算と、あいさつの例文" },
   { href: "/meo/google-post", label: "Googleマップの投稿の書き方", desc: "そのまま直して使える例文" },
   { href: "/services/sns", label: "SNSサービス詳細", desc: "SNS運用サービス" },
   { href: "/ai/sns-automation", label: "SNS自動化", desc: "AI活用コンテンツ制作" },
@@ -68,7 +68,7 @@ const relatedLinks = [
   { href: "/industries/clinic", label: "歯科のSNS集客", desc: "クリニック写真事例" },
   { href: "/industries/local-store", label: "小売店のSNS集客", desc: "商品写真スタイリング" },
   { href: "/industries/construction", label: "建設・リフォームのSNS", desc: "施工写真・ドローン" },
-  { href: "/industries", label: "フィットネスのSNS", desc: "トレーニング写真" },
+  { href: "/industries", label: "業種別の集客", desc: "広告のきまりと、書いてよいこと" },
   { href: "/services/web-design", label: "ブランディングとは", desc: "ビジュアルブランド設計" },
   { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
   { href: "/area", label: "対応エリア", desc: "訪問できる地域と、オンラインの進め方" },

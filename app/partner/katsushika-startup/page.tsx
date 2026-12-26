@@ -485,7 +485,7 @@ export default function Page() {
                 { href: "/area/katsushika/start-business", label: "葛飾区で起業・開業する人の手引き", desc: "創業塾・融資・届出の順番" },
                 { href: "/partner/katsushika-startup", label: "葛飾区の販売パートナー制度", desc: "開業したばかりの方の、もう1つの収入" },
                 { href: "/area/katsushika/startup-web-marketing", label: "葛飾区で開業するときの集客の準備", desc: "いつ・何を・どの順番で" },
-                { href: "/services", label: "サービス一覧", desc: "支援メニューを一覧で見る" },
+                { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
                 { href: "/web-design", label: "ホームページ制作", desc: "制作サービス詳細" },
                 { href: "/seo", label: "SEO対策", desc: "検索上位表示支援" },
                 { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },

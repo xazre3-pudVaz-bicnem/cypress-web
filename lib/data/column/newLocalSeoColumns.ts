@@ -91,7 +91,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "地域ページのSEO対策" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
+      { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
       { href: "/contact", label: "対応エリアページの相談をする", desc: "エリア別集客の設計" },
     ],
   },
@@ -137,7 +137,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
+      { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
       { href: "/meo/review-management", label: "口コミの返信の例文", desc: "場面ごとの文面と、消せる口コミの見分け方" },
       { href: "/contact", label: "口コミ対策の無料相談をする", desc: "口コミ増加の支援" },
     ],
@@ -185,7 +185,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "サイテーション戦略の支援" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
+      { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
       { href: "/contact", label: "地域SEO・NAP対策の相談をする", desc: "NAP整合性の診断" },
     ],
   },
@@ -232,7 +232,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "地域ランディングページの設計支援" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/column/area-page-local-seo", label: "対応エリアページのSEO効果を読む", desc: "エリアページの設計" },
+      { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
       { href: "/contact", label: "地域SEO戦略の無料相談をする", desc: "地域ページの設計支援" },
     ],
   },
@@ -279,7 +279,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "競合分析に基づくSEO戦略" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
+      { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
       { href: "/contact", label: "地域SEO競合分析を相談する", desc: "競合調査・改善提案" },
     ],
   },
@@ -326,7 +326,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "季節コンテンツSEO支援" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
+      { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
       { href: "/contact", label: "季節コンテンツSEOの相談をする", desc: "コンテンツ企画の支援" },
     ],
   },
@@ -373,7 +373,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "複数拠点サイトのSEO戦略" },
-      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
+      { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
       { href: "/contact", label: "複数拠点SEO・MEO対策を相談する", desc: "一括管理の提案" },
     ],
   },
@@ -467,7 +467,7 @@ export const NEW_LOCAL_SEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "地域ランディングページの設計" },
-      { href: "/seo/local-seo", label: "ローカルSEOとは", desc: "地域名の検索で見つけてもらう" },
+      { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
       { href: "/contact", label: "実店舗なしビジネスの地域SEOを相談する", desc: "対応エリア別集客の設計" },
     ],
   },

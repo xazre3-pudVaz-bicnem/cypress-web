@@ -121,8 +121,8 @@ export const AREA_COLUMNS: ColumnTopicPage[] = [
       { q: "「〇〇市」と「〇〇区」のどちらのキーワードが効果的ですか？", a: "東京23区内の場合は「区」、東京の市部・その他都市部は「市」が主に使われます。ユーザーが実際に検索する際の地名（行政単位ではなくユーザーが認識する地名）を優先します。Googleキーワードプランナーで両方のキーワードボリュームを比較して判断してください。" },
     ],
     related: [
-      { href: "/seo/local-seo", label: "ローカルSEO", desc: "地域SEOの専門解説" },
-      { href: "/seo/keyword-research", label: "キーワードリサーチ", desc: "効果的なキーワード選定" },
+      { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
+      { href: "/seo/keyword-research", label: "キーワードの選び方", desc: "お客様が打つ言葉の集め方と、決め方" },
       { href: "/seo", label: "東京都のSEO対策", desc: "地域ごとの検索の狙い方" },
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },

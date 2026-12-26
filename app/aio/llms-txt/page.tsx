@@ -50,8 +50,7 @@ export default function Page() {
       related={[
         { href: "/aio/google-ai-optimization-guide", label: "AI最適化ガイドの要点", desc: "やらなくてよい5つのこと" },
         { href: "/aio/chatgpt", label: "ChatGPTに表示させるには", desc: "先に確かめたいロボットの設定" },
-        { href: "/seo/technical-seo", label: "テクニカルSEO", desc: "robots.txtとサイトマップ" },
-        { href: "/glossary/llms-txt", label: "用語集：llms.txt", desc: "短い説明で確かめる" },
+        { href: "/seo/internal-seo", label: "題名・見出し・リンクの整え方", desc: "検索に伝わるページの作り" },
       ]}
       cta={{
         heading: "置く前に、先にやることがないかを見ます",

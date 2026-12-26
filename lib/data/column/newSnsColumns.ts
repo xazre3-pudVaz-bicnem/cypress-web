@@ -42,7 +42,7 @@ export const NEW_SNS_COLUMNS: ColumnTopicPage[] = [
       { q: "Instagramの運用を外注する場合のポイントは？", a: "写真・動画の撮影は業種の専門知識がある人が行う必要があります（料理写真・施術写真等）。キャプション・ハッシュタグ・返信対応のみ外注するか、全体を委託するかを検討します。費用は委託する範囲によって変わります。" },
     ],
     related: [
-      { href: "/sns", label: "SNS運用サービスを見る", desc: "Instagram運用支援" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/meo/beauty-salon-meo", label: "美容室のMEO対策", desc: "写真・口コミ・予約の整え方" },
       { href: "/contact", label: "Instagram運用の無料相談をする", desc: "SNS集客の始め方" },
@@ -89,7 +89,7 @@ export const NEW_SNS_COLUMNS: ColumnTopicPage[] = [
       { q: "LINE公式アカウントとInstagramは両方持つべきですか？", a: "目的が異なります。InstagramはSNS上での認知拡大・新規ユーザーへのリーチに向いており、LINEは既存顧客への情報発信・再来店促進に向いています。両方を持って連動させることで集客の幅が広がります。" },
     ],
     related: [
-      { href: "/sns", label: "SNS運用サービスを見る", desc: "LINE公式アカウント運用支援" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
       { href: "/contact", label: "LINE公式アカウント運用の相談をする", desc: "SNS集客の始め方" },
@@ -137,7 +137,7 @@ export const NEW_SNS_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/sns", label: "SNS運用サービスを見る", desc: "GBP運用含むSNS支援" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/meo/google-post", label: "Googleマップの投稿の書き方", desc: "そのまま直して使える例文" },
       { href: "/contact", label: "GBP運用の無料相談をする", desc: "MEO対策の始め方" },
     ],
@@ -183,9 +183,9 @@ export const NEW_SNS_COLUMNS: ColumnTopicPage[] = [
       { q: "競合がSNS運用していない業種でもSNSは効果がありますか？", a: "競合がいない領域はむしろチャンスです。業種内でいち早くSNS運用を確立することで先行者優位を得られます。ただし業種・ターゲット層がSNSを活用しているかどうかを先に確認することが重要です。" },
     ],
     related: [
-      { href: "/sns", label: "SNS運用サービスを見る", desc: "SNS戦略設計の支援" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/column/instagram-local-strategy", label: "地域のお店のInstagram集客", desc: "投稿から来店までのつなぎ方" },
-      { href: "/knowledge/line-official", label: "LINE公式アカウントの使い方", desc: "友だち登録と配信の工夫" },
+      { href: "/sns/line-official", label: "LINE公式アカウントの始め方", desc: "料金の計算と、あいさつの例文" },
       { href: "/contact", label: "SNS運用の無料相談をする", desc: "戦略設計から支援" },
     ],
   },
@@ -230,7 +230,7 @@ export const NEW_SNS_COLUMNS: ColumnTopicPage[] = [
       { q: "SNSで発信した情報がGoogleの検索結果に直接表示されることはありますか？", a: "Instagramの一部投稿・X（Twitter）の投稿がGoogle検索に表示されるケースがあります。特に会社名・ブランド名での検索では公式SNSのページが検索結果に表示されることが多く、ブランドページのSEO効果があります。" },
     ],
     related: [
-      { href: "/sns", label: "SNS運用サービスを見る", desc: "SNS×SEOの統合支援" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "SEO対策との連動" },
       { href: "/aio", label: "AIO対策サービスを見る", desc: "SNS×AIO対策の連動" },
       { href: "/contact", label: "統合的なWeb集客の相談をする", desc: "SEO・SNS・MEO統合戦略" },

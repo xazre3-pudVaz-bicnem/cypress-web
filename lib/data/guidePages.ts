@@ -188,7 +188,7 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
         desc: "サイプレスのSEO対策を見る",
       },
       {
-        href: "/checklist/seo-basics",
+        href: "/seo/seo-audit",
         label: "SEOチェックリスト",
         desc: "自社サイトのSEO現状確認",
       },
@@ -678,7 +678,7 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
         desc: "キーワードを活かしたコンテンツ作成",
       },
       {
-        href: "/guide/competitor-analysis-method",
+        href: "/seo/keyword-research",
         label: "競合分析の方法",
         desc: "競合のキーワード戦略を分析する",
       },
@@ -766,7 +766,7 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
     ],
     related: [
       {
-        href: "/checklist/local-seo",
+        href: "/seo/local-seo",
         label: "地域SEOチェックリスト",
         desc: "地域SEO施策の抜け漏れを確認",
       },
@@ -874,7 +874,7 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
         desc: "記事テーマ選定の方法",
       },
       {
-        href: "/checklist/content-seo",
+        href: "/seo/content-seo",
         label: "コンテンツSEOチェックリスト",
         desc: "記事公開前の確認事項",
       },
@@ -962,12 +962,12 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
     ],
     related: [
       {
-        href: "/checklist/analytics-confirmation",
+        href: "/column/google-analytics-ga4-setup-guide",
         label: "アクセス解析チェックリスト",
         desc: "GA4設定の漏れを確認する",
       },
       {
-        href: "/seo/blog-strategy",
+        href: "/seo/content-seo",
         label: "ブログSEOの始め方",
         desc: "GA4でブログ効果を計測する",
       },
@@ -1065,7 +1065,7 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
         desc: "サイプレスのSNS代行プラン",
       },
       {
-        href: "/checklist/sns-monthly",
+        href: "/sns",
         label: "SNS運用チェックリスト",
         desc: "SNS運用の基準を整理する",
       },
@@ -1168,12 +1168,12 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
         desc: "AIO時代の検索集客戦略",
       },
       {
-        href: "/checklist/aio-readiness",
+        href: "/aio",
         label: "AIO対策チェックリスト",
         desc: "AIO施策の抜け漏れを確認",
       },
       {
-        href: "/glossary/aio",
+        href: "/aio",
         label: "AIOとは？用語解説",
         desc: "AI検索最適化の基礎知識",
       },
@@ -1266,12 +1266,12 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
         desc: "AIO対策の基礎から学ぶ",
       },
       {
-        href: "/glossary/aio",
+        href: "/aio",
         label: "AIOとは",
         desc: "AI検索最適化の用語解説",
       },
       {
-        href: "/glossary/e-e-a-t",
+        href: "/seo/content-seo",
         label: "E-E-A-Tとは",
         desc: "AI・SEOに共通する信頼性の指標",
       },
@@ -1359,7 +1359,7 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
         desc: "実装の抜け漏れを確認する",
       },
       {
-        href: "/glossary/schema-org",
+        href: "/seo/structured-data",
         label: "構造化データとは",
         desc: "Schema.orgの基礎知識",
       },
@@ -1452,7 +1452,7 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
     ],
     related: [
       {
-        href: "/seo/mobile-seo",
+        href: "/seo/page-speed",
         label: "スマホ対応チェックリスト",
         desc: "モバイル対応の抜け漏れを確認",
       },
@@ -1462,7 +1462,7 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
         desc: "モバイルSEOの重要指標を改善",
       },
       {
-        href: "/glossary/responsive-design",
+        href: "/glossary",
         label: "モバイルファーストとは",
         desc: "モバイルファーストインデックスの解説",
       },
@@ -1550,17 +1550,17 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
     ],
     related: [
       {
-        href: "/checklist/website-speed",
+        href: "/seo/page-speed",
         label: "Core Web Vitalsチェックリスト",
         desc: "3指標の確認と改善ガイド",
       },
       {
-        href: "/seo/mobile-seo",
+        href: "/seo/page-speed",
         label: "モバイルSEOガイド",
         desc: "Core Web Vitalsを含むモバイル最適化",
       },
       {
-        href: "/glossary/core-web-vitals",
+        href: "/seo/page-speed",
         label: "Core Web Vitalsとは",
         desc: "3指標の詳細解説",
       },
@@ -1648,7 +1648,7 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
     ],
     related: [
       {
-        href: "/checklist/content-seo",
+        href: "/seo/content-seo",
         label: "コンテンツSEOチェックリスト",
         desc: "記事品質の確認リスト",
       },
@@ -1658,7 +1658,7 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
         desc: "コンテンツテーマの選定方法",
       },
       {
-        href: "/seo/blog-strategy",
+        href: "/seo/content-seo",
         label: "ブログSEOの始め方",
         desc: "ブログを使ったコンテンツSEO",
       },
@@ -1746,7 +1746,7 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
     ],
     related: [
       {
-        href: "/guide/competitor-analysis-method",
+        href: "/seo/keyword-research",
         label: "競合調査チェックリスト",
         desc: "競合分析の抜け漏れを防ぐ",
       },

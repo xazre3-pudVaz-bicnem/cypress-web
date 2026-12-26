@@ -171,7 +171,7 @@ export const arakawaGuide: BusinessGuide = {
   ],
   sourceNote: AREA_NOTE,
   checkedAt: AREA_CHECKED_AT,
-  related: [TOKYO_LINK, { href: "/seo/mobile-seo", label: "スマートフォンでの見やすさ", desc: "検索にも関わる、画面の直し方" }, WEB_LINK, MEO_LINK, CASES_LINK],
+  related: [TOKYO_LINK, { href: "/web-design/renewal", label: "ホームページのリニューアル", desc: "作り直すかの見分け方と、転送の表" }, WEB_LINK, MEO_LINK, CASES_LINK],
   cta: {
     heading: "荒川区の補助を使った、ホームページ制作の相談",
     body: "作りたい内容と、いまのホームページの有無を教えてください。メールの申請に付けられる見積書を、対象になる費用とならない費用に分けてお作りします。",

@@ -8,20 +8,12 @@ import { Phrase } from "@/components/ui/Phrase";
 import { INDUSTRY_GUIDES, MEO_GUIDES } from "@/lib/data/industryGuides";
 import { AREA_PAGES } from "@/lib/data/areaGuides";
 import { ALL_MEO_GUIDES } from "@/lib/data/meoGuides";
-import { problemPages } from "@/lib/data/problemPages";
-import { goalPages } from "@/lib/data/goalPages";
-import { solutionPages } from "@/lib/data/solutionPages";
-import { guidePages } from "@/lib/data/guidePages";
-import { knowledgePages } from "@/lib/data/knowledgePages";
-import { glossaryPages } from "@/lib/data/glossaryPages";
-import { checklistPages } from "@/lib/data/checklistPages";
-import { processPages } from "@/lib/data/processPages";
-import { supportPages } from "@/lib/data/supportPages";
-import { faqPages } from "@/lib/data/faqPages";
+import { COLUMN_CATEGORIES } from "@/lib/data/columnCategories";
+import { HELP_GUIDES, PROBLEM_GUIDES, SEO_GUIDES, SERVICE_GUIDES, SNS_GUIDES, WEB_GUIDES } from "@/lib/data/serviceGuides";
 export const metadata: Metadata = {
   title: "サイトマップ｜株式会社サイプレス",
   alternates: { canonical: "https://www.cypress-all.co.jp/sitemap" },
-  description: "株式会社サイプレスのサイトマップ。MEO対策・SEO対策・AIO対策・ホームページ制作・SNS運用・AI活用支援の全ページ一覧です。",
+  description: "株式会社サイプレスのサイトの、ページの一覧です。サービス、Googleマップ・検索・AI検索の手引き、業種や地域ごとの案内、よくある質問、会社の情報を、まとまりごとに探せます。",
 };
 
 interface SitemapSection {
@@ -30,8 +22,8 @@ interface SitemapSection {
   links: { href: string; label: string }[];
 }
 
-/** 1つの入口（/problems など）の中のページを、題名で並べる（まとめたページは、データの側で外れている） */
-const family = (hub: string, pages: { slug: string; title: string }[]) => pages.map((p) => ({ href: `${hub}/${p.slug}`, label: p.title }));
+/** 手引きのページを、短い名前で並べる */
+const guideLinks = (guides: { path: string; label: string }[]) => guides.map((g) => ({ href: g.path, label: g.label }));
 
 const sections: SitemapSection[] = [
   {
@@ -50,37 +42,19 @@ const sections: SitemapSection[] = [
     ],
   },
   {
-    heading: "事業内容",
+    heading: "サービス",
     headingEn: "Services",
     links: [
-      { href: "/services/meo", label: "MEO対策" },
-      { href: "/services/seo", label: "SEO対策" },
-      { href: "/services/aio", label: "AIO対策" },
-      { href: "/services/web-design", label: "ホームページ制作" },
-      { href: "/services/sns", label: "SNS運用" },
-      { href: "/services/ai", label: "AI活用支援" },
+      { href: "/services", label: "サービスの一覧" },
+      ...guideLinks(SERVICE_GUIDES),
+      { href: "/services/meo", label: "MEO対策の代行・相談" },
+      { href: "/services/aio", label: "AI検索対策（AIO）の依頼・相談" },
     ],
   },
   {
     heading: "SEO対策",
     headingEn: "SEO",
-    links: [
-      { href: "/seo", label: "SEO対策とは" },
-      { href: "/seo/internal-seo", label: "内部SEO" },
-      { href: "/seo/content-seo", label: "コンテンツSEO" },
-      { href: "/seo/technical-seo", label: "テクニカルSEO" },
-      { href: "/seo/local-seo", label: "地域SEO" },
-      { href: "/seo/keyword-research", label: "キーワード調査" },
-      { href: "/seo/blog-strategy", label: "ブログ戦略" },
-      { href: "/knowledge/eeat", label: "E-E-A-T対策" },
-      { href: "/seo/external-seo", label: "被リンク対策" },
-      { href: "/seo/structured-data", label: "構造化データ" },
-      { href: "/seo/page-speed", label: "ページ速度改善" },
-      { href: "/seo/mobile-seo", label: "モバイルSEO" },
-      { href: "/seo/seo-audit", label: "SEO分析・レポート" },
-      { href: "/guide/competitor-analysis-method", label: "競合分析" },
-      { href: "/aio", label: "AI時代のSEO" },
-    ],
+    links: [{ href: "/seo", label: "SEOの始め方" }, ...guideLinks(SEO_GUIDES), { href: "/seo/structured-data", label: "構造化データの種類と書き方" }],
   },
   {
     heading: "Googleマップ（MEO）",
@@ -88,59 +62,53 @@ const sections: SitemapSection[] = [
     links: ALL_MEO_GUIDES.map((g) => ({ href: g.path, label: g.label })),
   },
   {
-    heading: "AIO対策",
+    heading: "AIの検索（AIO）",
     headingEn: "AIO",
     links: [
-      { href: "/aio", label: "AIO対策とは" },
-      { href: "/aio/chatgpt", label: "ChatGPT対策" },
-      { href: "/aio/ai-overview", label: "AI Overview" },
-      { href: "/seo/structured-data", label: "構造化データの種類と書き方" },
-      { href: "/aio/llms-txt", label: "LLMS.txt" },
-      { href: "/aio/faq-optimization", label: "FAQ最適化" },
-      { href: "/knowledge/eeat", label: "E-E-A-T" },
-      { href: "/aio/entity-optimization", label: "会社情報のそろえ方" },
+      { href: "/aio", label: "AI検索対策（AIO）とは" },
+      { href: "/aio/google-ai-optimization-guide", label: "Googleの公式ガイドの要点" },
+      { href: "/aio/chatgpt", label: "ChatGPTの検索に載る条件" },
+      { href: "/aio/ai-overview", label: "AIによる概要とAIモード" },
+      { href: "/aio/search-console-ai-report", label: "AIの表示回数の調べ方" },
+      { href: "/aio/answer-engine-optimization", label: "AIOとAEO・GEO・LLMOの違い" },
+      { href: "/aio/faq-optimization", label: "よくある質問の作り方" },
+      { href: "/aio/entity-optimization", label: "会社の情報のそろえ方" },
+      { href: "/aio/llms-txt", label: "llms.txtは要るか" },
     ],
   },
   {
-    heading: "Web制作",
+    heading: "ホームページ制作",
     headingEn: "Web Design",
-    links: [
-      { href: "/web-design", label: "ホームページ制作" },
-      { href: "/web-design/corporate-site", label: "コーポレートサイト" },
-      { href: "/web-design/seo-site", label: "SEO対応サイト" },
-      { href: "/web-design/nextjs", label: "Next.js制作" },
-      { href: "/web-design/vercel", label: "Vercelホスティング" },
-      { href: "/web-design/headless-wordpress", label: "ヘッドレスWP" },
-      { href: "/web-design/landing-page", label: "LP制作" },
-      { href: "/web-design/mobile-friendly", label: "スマホ対応" },
-      { href: "/web-design/page-speed", label: "速度改善" },
-      { href: "/web-design/contact-form", label: "フォーム最適化" },
-      { href: "/web-design/maintenance", label: "保守管理" },
-    ],
+    links: [{ href: "/web-design", label: "ホームページの作り方" }, ...guideLinks(WEB_GUIDES)],
   },
   {
-    heading: "SNS運用",
+    heading: "SNS",
     headingEn: "SNS",
     links: [
-      { href: "/sns", label: "SNS運用代行" },
-      { href: "/sns/instagram", label: "Instagram運用" },
-      { href: "/sns/post-planning", label: "投稿企画" },
-      { href: "/sns/hashtag", label: "ハッシュタグ戦略" },
-      { href: "/sns/local-sns", label: "地域SNS活用" },
-      { href: "/sns/content-calendar", label: "コンテンツカレンダー" },
-      { href: "/sns/photo-direction", label: "写真ディレクション" },
+      { href: "/sns", label: "SNS集客の始め方" },
+      ...guideLinks(SNS_GUIDES),
+      { href: "/sns/instagram", label: "Instagram" },
+      { href: "/sns/post-planning", label: "投稿の企画" },
+      { href: "/sns/hashtag", label: "ハッシュタグ" },
+      { href: "/sns/local-sns", label: "地域での使い方" },
+      { href: "/sns/content-calendar", label: "投稿の予定表" },
+      { href: "/sns/photo-direction", label: "写真の撮り方" },
     ],
   },
   {
     heading: "AI活用",
     headingEn: "AI",
     links: [
-      { href: "/ai", label: "AI活用支援" },
-      { href: "/ai/automation", label: "業務自動化" },
-      { href: "/knowledge/ai-business", label: "ChatGPT活用" },
-      { href: "/ai/content", label: "AI記事生成" },
-      { href: "/ai/internal-tools", label: "AIツール活用" },
-      { href: "/ai/workflow", label: "AIワークフロー" },
+      { href: "/ai", label: "AI活用の始め方" },
+      { href: "/ai/automation", label: "業務の自動化" },
+      { href: "/ai/workflow", label: "仕事の流れの見直し" },
+      { href: "/ai/internal-tools", label: "社内の道具" },
+      { href: "/ai/chatbot", label: "チャットボット" },
+      { href: "/ai/customer-support", label: "お客様への対応" },
+      { href: "/ai/content", label: "文章の下書き" },
+      { href: "/ai/blog-automation", label: "ブログの下書き" },
+      { href: "/ai/sns-automation", label: "SNSの下書き" },
+      { href: "/ai/prompt-design", label: "AIへの頼み方" },
     ],
   },
   {
@@ -160,63 +128,21 @@ const sections: SitemapSection[] = [
     ],
   },
   {
-    heading: "お悩み別",
+    heading: "お悩みから探す",
     headingEn: "Problems",
-    links: [{ href: "/problems", label: "お悩み一覧" }, ...family("/problems", problemPages)],
+    links: guideLinks(PROBLEM_GUIDES),
   },
   {
-    heading: "目的別",
-    headingEn: "Goals",
-    links: [{ href: "/goals", label: "目的別一覧" }, ...family("/goals", goalPages)],
-  },
-  {
-    heading: "組み合わせプラン",
-    headingEn: "Solutions",
-    links: [{ href: "/solutions", label: "組み合わせの一覧" }, ...family("/solutions", solutionPages)],
-  },
-  {
-    heading: "ガイド・ナレッジ",
-    headingEn: "Guide",
-    links: [
-      { href: "/guide", label: "ガイド一覧" },
-      ...family("/guide", guidePages),
-      { href: "/knowledge", label: "ナレッジ一覧" },
-      ...family("/knowledge", knowledgePages),
-    ],
-  },
-  {
-    heading: "用語集",
-    headingEn: "Glossary",
-    links: [{ href: "/glossary", label: "用語集一覧" }, ...glossaryPages.map((p) => ({ href: `/glossary/${p.slug}`, label: p.term }))],
-  },
-  {
-    heading: "チェックリスト",
-    headingEn: "Checklist",
-    links: [{ href: "/checklist", label: "チェックリスト一覧" }, ...family("/checklist", checklistPages)],
-  },
-  {
-    heading: "ご利用の流れ",
-    headingEn: "Process",
-    links: [{ href: "/process", label: "ご利用の流れ" }, ...family("/process", processPages)],
-  },
-  {
-    heading: "サポート",
-    headingEn: "Support",
-    links: [{ href: "/support", label: "サポート一覧" }, ...family("/support", supportPages)],
-  },
-  {
-    heading: "よくある質問",
-    headingEn: "FAQ",
-    links: [{ href: "/faq", label: "よくある質問の一覧" }, ...family("/faq", faqPages)],
+    heading: "相談の前後に見るページ",
+    headingEn: "Help",
+    links: [...guideLinks(HELP_GUIDES), { href: "/faq", label: "よくある質問" }],
   },
   {
     heading: "コラム",
     headingEn: "Column",
     links: [
       { href: "/column", label: "専門コラム一覧" },
-      { href: "/meo", label: "MEO対策とは" },
-      { href: "/aio/chatgpt", label: "ChatGPTに引用されるサイト" },
-      { href: "/seo/seo-writing", label: "SEOライティング" },
+      ...COLUMN_CATEGORIES.map((c) => ({ href: `/column/category/${c.slug}`, label: c.name })),
     ],
   },
   {

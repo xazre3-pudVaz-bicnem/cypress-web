@@ -1,13 +1,39 @@
 import type { BusinessGuide } from "@/lib/data/industryGuides/types";
 import { aiServiceGuide } from "./ai";
 import { aiHub } from "./aiHub";
+import { glossaryGuide } from "./glossaryGuide";
+import { problemGoogleGuide } from "./problemGoogle";
+import { problemInquiriesGuide } from "./problemInquiries";
+import { problemRankingGuide } from "./problemRanking";
+import { problemsHub } from "./problemsHub";
+import { processGuide } from "./process";
 import { seoServiceGuide } from "./seo";
+import { seoAdsGuide } from "./seoAds";
+import { seoAuditGuide } from "./seoAudit";
+import { seoContentGuide } from "./seoContent";
+import { seoExternalGuide } from "./seoExternal";
 import { seoHub } from "./seoHub";
+import { seoInternalGuide } from "./seoInternal";
+import { seoKeywordGuide } from "./seoKeyword";
+import { seoLocalGuide } from "./seoLocal";
+import { seoPageSpeedGuide } from "./seoPageSpeed";
+import { seoSearchConsoleGuide } from "./seoSearchConsole";
 import { servicesHub } from "./servicesHub";
 import { snsServiceGuide } from "./sns";
 import { snsHub } from "./snsHub";
+import { snsLineGuide } from "./snsLine";
+import { webContactFormGuide } from "./webContactForm";
+import { webCorporateGuide } from "./webCorporate";
 import { webDesignServiceGuide } from "./webDesign";
 import { webDesignHub } from "./webDesignHub";
+import { webFoodTaxGuide } from "./webFoodTax";
+import { webLandingGuide } from "./webLanding";
+import { webLaunchGuide } from "./webLaunch";
+import { webMaintenanceGuide } from "./webMaintenance";
+import { webNextjsGuide } from "./webNextjs";
+import { webRecruitGuide } from "./webRecruit";
+import { webRenewalGuide } from "./webRenewal";
+import { webWordpressGuide } from "./webWordpress";
 
 /**
  * 頼む話のページ（/services/…）と、自分で進める人のための案内のページ（/web-design・/seo・/sns・/ai）。
@@ -16,4 +42,32 @@ import { webDesignHub } from "./webDesignHub";
  */
 export const SERVICE_GUIDES: BusinessGuide[] = [webDesignServiceGuide, seoServiceGuide, snsServiceGuide, aiServiceGuide];
 export const SERVICE_HUBS: BusinessGuide[] = [servicesHub, webDesignHub, seoHub, snsHub, aiHub];
-export const ALL_SERVICE_GUIDES: BusinessGuide[] = [...SERVICE_GUIDES, ...SERVICE_HUBS];
+/** 案内のページ（SERVICE_HUBS）の下の、くわしい手順のページ */
+export const SEO_GUIDES: BusinessGuide[] = [
+  seoKeywordGuide,
+  seoContentGuide,
+  seoInternalGuide,
+  seoSearchConsoleGuide,
+  seoPageSpeedGuide,
+  seoLocalGuide,
+  seoExternalGuide,
+  seoAdsGuide,
+  seoAuditGuide,
+];
+export const WEB_GUIDES: BusinessGuide[] = [
+  webRenewalGuide,
+  webCorporateGuide,
+  webRecruitGuide,
+  webLandingGuide,
+  webContactFormGuide,
+  webWordpressGuide,
+  webNextjsGuide,
+  webMaintenanceGuide,
+  webFoodTaxGuide,
+];
+export const SNS_GUIDES: BusinessGuide[] = [snsLineGuide];
+/** お悩みから探す（/problems）と、その下のページ */
+export const PROBLEM_GUIDES: BusinessGuide[] = [problemsHub, problemInquiriesGuide, problemGoogleGuide, problemRankingGuide];
+/** 相談の前後に見るページ（流れ・公開前の点検・用語集） */
+export const HELP_GUIDES: BusinessGuide[] = [processGuide, webLaunchGuide, glossaryGuide];
+export const ALL_SERVICE_GUIDES: BusinessGuide[] = [...SERVICE_GUIDES, ...SERVICE_HUBS, ...SEO_GUIDES, ...WEB_GUIDES, ...SNS_GUIDES, ...PROBLEM_GUIDES, ...HELP_GUIDES];

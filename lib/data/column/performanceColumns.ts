@@ -51,7 +51,7 @@ export const PERFORMANCE_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "表示速度に配慮した制作" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "表示速度とSEOの連携" },
-      { href: "/services", label: "サービス一覧を見る", desc: "対応領域の全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/contact", label: "表示速度の相談をする", desc: "現状診断・改善提案" },
     ],
   },
@@ -105,7 +105,7 @@ export const PERFORMANCE_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "安定した表示設計" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "体験改善とSEO" },
-      { href: "/services", label: "サービス一覧を見る", desc: "対応領域の全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "レイアウト改善の相談をする", desc: "現状診断・改善提案" },
     ],
@@ -160,8 +160,8 @@ export const PERFORMANCE_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "応答性に配慮した制作" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "体験改善とSEO" },
-      { href: "/services", label: "サービス一覧を見る", desc: "対応領域の全体像" },
-      { href: "/ai", label: "AI活用の支援を見る", desc: "業務効率化の相談" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
+      { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
       { href: "/contact", label: "操作性改善の相談をする", desc: "現状診断・改善提案" },
     ],
   },
@@ -215,7 +215,7 @@ export const PERFORMANCE_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "画像最適化を含む制作" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "表示速度とSEO" },
-      { href: "/services", label: "サービス一覧を見る", desc: "対応領域の全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/contact", label: "画像最適化の相談をする", desc: "現状診断・改善提案" },
     ],
   },
@@ -269,7 +269,7 @@ export const PERFORMANCE_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "フォント最適化を含む制作" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "体験改善とSEO" },
-      { href: "/services", label: "サービス一覧を見る", desc: "対応領域の全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/aio", label: "AIO対策サービスを見る", desc: "AI検索への対応" },
       { href: "/contact", label: "フォント最適化の相談をする", desc: "現状診断・改善提案" },
     ],

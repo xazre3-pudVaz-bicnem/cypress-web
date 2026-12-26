@@ -469,7 +469,7 @@ export const professional: BusinessGuide = {
   ],
   checkedAt: INDUSTRY_CHECKED_AT,
   related: [
-    { href: "/seo/content-seo", label: "記事の作り方", desc: "困りごとの言葉から決める" },
+    { href: "/seo/content-seo", label: "検索されるページの書き方", desc: "役に立つ中身と、直す順番" },
     { href: "/aio", label: "AI検索への対応", desc: "AIの回答に出る仕組み" },
     { href: "/services/web-design", label: "ホームページ制作", desc: "制作の内容と進め方" },
     { href: "/services/seo", label: "SEO対策サービス", desc: "お手伝いできること" },
@@ -558,6 +558,7 @@ export const localStore: BusinessGuide = {
           head: ["書くこと", "きまり"],
           rows: [
             ["値札・チラシ・ホームページの値段", "お客様向けは、消費税を入れた総額で示す"],
+            ["食べ物・飲み物（お酒を除く）の値段", "2027年4月から2年間、消費税が8%から1%になる。[直し方と、価格の計算](/web-design/food-tax-2027)"],
             ["「通常1,000円 → 800円」", "割引を始める日からさかのぼって8週間のうち、半分より長い期間、1,000円で売っていたことが目安。売った期間が2週間に満たないときや、最後に売った日から2週間以上たったときは使えない"],
             ["「メーカー希望小売価格から」", "メーカーが、だれでも見られる形で示している値段だけを使う"],
             ["「閉店セール」「本日限り」", "事実のときだけ使う。いつまでも続けない"],

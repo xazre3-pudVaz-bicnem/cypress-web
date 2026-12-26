@@ -169,7 +169,7 @@ export const NEW_COMPARISON_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/web-design", label: "ホームページ制作サービス", desc: "制作の詳細" },
-      { href: "/column/website-cvr-improvement-guide", label: "CVR改善ガイド", desc: "集客・問い合わせ改善" },
+      { href: "/problems/no-inquiries", label: "問い合わせが来ないとき", desc: "止まっている所の見つけ方" },
       { href: "/contact", label: "ホームページ制作の相談", desc: "無料相談はこちら" },
     ],
   },

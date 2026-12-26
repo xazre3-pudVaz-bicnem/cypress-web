@@ -121,8 +121,7 @@ const ALL_SOLUTION_PAGES: SolutionPage[] = [
     ],
     related: [
       { href: "/services/seo", label: "SEO対策サービス", desc: "検索順位改善" },
-      { href: "/seo/content-seo", label: "コンテンツSEO", desc: "記事SEO戦略" },
-      { href: "/seo/seo-writing", label: "SEOライティング", desc: "検索意図に沿った書き方" },
+      { href: "/seo/content-seo", label: "検索されるページの書き方", desc: "役に立つ中身と、直す順番" },
     ],
   },
   {
@@ -158,8 +157,7 @@ const ALL_SOLUTION_PAGES: SolutionPage[] = [
     related: [
       { href: "/services/web-design", label: "ホームページ制作", desc: "サービス詳細" },
       { href: "/services/seo", label: "SEO対策", desc: "検索順位改善" },
-      { href: "/web-design/seo-site", label: "SEO対応サイト制作", desc: "専門ページ" },
-      { href: "/web-design/nextjs", label: "Next.js制作", desc: "高速・SEO最適化" },
+      { href: "/web-design/nextjs", label: "Next.jsで作るホームページ", desc: "WordPressとの違いと、頼む前の確認" },
     ],
   },
   {
@@ -418,8 +416,8 @@ const ALL_SOLUTION_PAGES: SolutionPage[] = [
     ],
     related: [
       { href: "/services/seo", label: "SEO対策サービス", desc: "検索順位改善" },
-      { href: "/web-design/corporate-site", label: "コーポレートサイト制作", desc: "BtoB向けサイト" },
-      { href: "/solutions/web-design-seo", label: "Web制作×SEO", desc: "最初からSEO設計" },
+      { href: "/web-design/corporate-site", label: "会社のホームページの作り方", desc: "載せる内容と、ページの構成" },
+      { href: "/services/web-design", label: "Web制作×SEO", desc: "最初からSEO設計" },
       { href: "/services/aio", label: "AIO対策サービス", desc: "AI検索での引用獲得" },
       { href: "/seo", label: "SEO対策", desc: "検索からの集客の支援内容" },
       { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
@@ -457,9 +455,9 @@ const ALL_SOLUTION_PAGES: SolutionPage[] = [
       { q: "採用ページもSEOで強化できますか？", a: "はい。「[職種] 求人 [地域/業種]」キーワードでのオーガニック流入は採用コスト削減に大きく貢献します。企業文化・働き方・社員インタビューのコンテンツがSEOと採用ブランディング両方に効果的です。" },
     ],
     related: [
-      { href: "/solutions/web-design-seo", label: "Web制作×SEO", desc: "最初からSEO設計" },
+      { href: "/services/web-design", label: "Web制作×SEO", desc: "最初からSEO設計" },
       { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
-      { href: "/services", label: "サービス一覧", desc: "支援メニューを一覧で見る" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示" },
       { href: "/services/web-design", label: "ホームページ制作", desc: "SEO対応サイト" },
       { href: "/seo", label: "SEO対策", desc: "検索からの集客の支援内容" },
@@ -539,7 +537,7 @@ const ALL_SOLUTION_PAGES: SolutionPage[] = [
     related: [
       { href: "/industries/construction", label: "建設業向けサービス", desc: "業種別対応" },
       { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
-      { href: "/web-design/corporate-site", label: "コーポレートサイト制作", desc: "信頼性の高いサイト" },
+      { href: "/web-design/corporate-site", label: "会社のホームページの作り方", desc: "載せる内容と、ページの構成" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "施工事例でSEO" },
       { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
@@ -578,11 +576,11 @@ const ALL_SOLUTION_PAGES: SolutionPage[] = [
     ],
     related: [
       { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示" },
-      { href: "/solutions/seo-content", label: "SEO×コンテンツ", desc: "コンテンツで集客" },
-      { href: "/web-design/page-speed", label: "表示速度改善", desc: "CVR向上" },
+      { href: "/seo/content-seo", label: "検索されるページの書き方", desc: "役に立つ中身と、直す順番" },
+      { href: "/seo/page-speed", label: "ホームページの表示の速さ", desc: "測り方と、直す順番" },
       { href: "/services/web-design", label: "ECサイト制作", desc: "SEO対応ECサイト" },
       { href: "/seo", label: "SEO対策", desc: "検索からの集客の支援内容" },
-      { href: "/solutions/aio-seo", label: "AIO×SEO", desc: "AI検索への対応" },
+      { href: "/services/aio", label: "AIO×SEO", desc: "AI検索への対応" },
       { href: "/contact", label: "無料相談", desc: "お気軽にご相談ください" },
     ],
   },
@@ -618,7 +616,7 @@ const ALL_SOLUTION_PAGES: SolutionPage[] = [
     ],
     related: [
       { href: "/services/ai", label: "AI活用支援", desc: "AI業務活用" },
-      { href: "/solutions/seo-content", label: "SEO×コンテンツ", desc: "コンテンツで集客" },
+      { href: "/seo/content-seo", label: "検索されるページの書き方", desc: "役に立つ中身と、直す順番" },
       { href: "/column/ai-blog-content-strategy", label: "AIコンテンツコラム", desc: "品質を保つ活用法" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示" },
       { href: "/services/aio", label: "AIO対策サービス", desc: "AI検索最適化" },
@@ -698,7 +696,7 @@ const ALL_SOLUTION_PAGES: SolutionPage[] = [
     ],
     related: [
       { href: "/meo/store-marketing", label: "店舗集客の方法", desc: "地図・SNS・LINE・チラシの役割" },
-      { href: "/process/consultation", label: "無料相談の流れ", desc: "ご相談から開始まで" },
+      { href: "/process", label: "ご相談の流れ", desc: "期間の目安と、用意するもの" },
       { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
@@ -737,12 +735,12 @@ const ALL_SOLUTION_PAGES: SolutionPage[] = [
     ],
     related: [
       { href: "/meo/store-marketing", label: "店舗集客の方法", desc: "地図・SNS・LINE・チラシの役割" },
-      { href: "/support/operation", label: "運用サポート", desc: "継続支援の内容" },
-      { href: "/process/consultation", label: "無料相談の流れ", desc: "まずはご相談から" },
+      { href: "/web-design/maintenance", label: "ホームページの保守", desc: "自分でできる点検と、費用の中身" },
+      { href: "/process", label: "ご相談の流れ", desc: "期間の目安と、用意するもの" },
       { href: "/contact", label: "お問い合わせ", desc: "ご相談はこちら" },
       { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "検索集客を任せる" },
-      { href: "/services", label: "サービス一覧", desc: "支援メニューを一覧で見る" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
     ],
   },
 ];

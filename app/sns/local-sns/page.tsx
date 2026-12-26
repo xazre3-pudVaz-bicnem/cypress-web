@@ -49,7 +49,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/sns", label: "SNS集客とは", desc: "SNS集客の全体像" },
+  { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
   { href: "/sns/instagram", label: "Instagram運用", desc: "インスタ集客の基本" },
   { href: "/sns/hashtag", label: "ハッシュタグ戦略", desc: "地域ハッシュタグ設計" },
   { href: "/sns/photo-direction", label: "写真ディレクション", desc: "SNS写真の撮り方" },
@@ -57,13 +57,13 @@ const relatedLinks = [
   { href: "/sns/post-planning", label: "投稿企画・運用設計", desc: "コンテンツ制作" },
   { href: "/meo/google-post", label: "Googleマップの投稿の書き方", desc: "そのまま直して使える例文" },
   { href: "/sns/instagram", label: "リール・ショート動画", desc: "動画コンテンツ戦略" },
-  { href: "/knowledge/line-official", label: "LINE公式アカウント", desc: "LINE集客・リピート" },
+  { href: "/sns/line-official", label: "LINE公式アカウントの始め方", desc: "料金の計算と、あいさつの例文" },
   { href: "/sns/post-planning", label: "UGC活用戦略", desc: "口コミ・投稿活用" },
   { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
   { href: "/meo/ranking", label: "MEOの順位が上がらないとき", desc: "順位の決まり方と、見直す順番" },
   { href: "/meo/review-management", label: "口コミの返信の例文", desc: "場面ごとの文面と、消せる口コミの見分け方" },
   { href: "/seo", label: "SEO対策とは", desc: "検索集客の基本" },
-  { href: "/seo/local-seo", label: "ローカルSEO", desc: "地域検索対策" },
+  { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
   { href: "/aio", label: "AIO対策とは", desc: "AI検索への対応" },
   { href: "/services/sns", label: "SNSサービス詳細", desc: "SNS運用サービス" },
   { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },

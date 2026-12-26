@@ -23,14 +23,13 @@ const GUIDES = [
   { href: "/seo", label: "検索（SEO）" },
   { href: "/aio", label: "AI検索（AIO）" },
   { href: "/web-design", label: "ホームページ制作" },
-  { href: "/sns", label: "SNSの運用" },
-  { href: "/industries", label: "業種ごとの進め方" },
+  { href: "/sns", label: "SNS集客の始め方" },
+  { href: "/industries", label: "業種別の集客" },
 ];
 
 const OTHER_WAYS = [
   { href: "/problems", label: "お悩みから探す" },
-  { href: "/goals", label: "目的から探す" },
-  { href: "/checklist", label: "チェックリスト" },
+  { href: "/checklist/website-launch", label: "公開前のチェックリスト" },
   { href: "/glossary", label: "用語集" },
   { href: "/blog", label: "ブログ（毎日更新）" },
 ];

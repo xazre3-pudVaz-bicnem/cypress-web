@@ -109,7 +109,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/ai", label: "AI活用とは", desc: "AIマーケティングの基礎" },
+  { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
   { href: "/ai/chatbot", label: "チャットボット構築", desc: "問い合わせ対応の自動化" },
   { href: "/ai/content", label: "AIコンテンツ制作", desc: "コンテンツ制作の効率化" },
   { href: "/ai/workflow", label: "AIワークフロー設計", desc: "n8n・Zapierとの連携設計" },
@@ -127,7 +127,6 @@ const relatedLinks = [
   { href: "/industries/clinic", label: "医療・クリニックのAI活用", desc: "医療現場の業務自動化" },
   { href: "/industries/construction", label: "建設業のAI活用", desc: "建設・リフォームの自動化" },
   { href: "/industries/professional-service", label: "BtoBのAI活用", desc: "法人向け業務自動化" },
-  { href: "/knowledge/ai-business", label: "ChatGPTビジネス活用", desc: "具体的な活用事例" },
   { href: "/ai/prompt-design", label: "プロンプト設計ガイド", desc: "効果的なプロンプトの書き方" },
   { href: "/ai/automation", label: "Make活用ガイド", desc: "Makeの使い方と設計のコツ" },
   { href: "/contact", label: "無料相談", desc: "業務自動化のご相談" },

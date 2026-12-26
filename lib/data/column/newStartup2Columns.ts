@@ -271,7 +271,7 @@ export const NEW_STARTUP2_COLUMNS: ColumnTopicPage[] = [
       { href: "/area/katsushika/web-design-subsidy", label: "葛飾区のホームページ作成費補助", desc: "金額・対象・申請の順番" },
       { href: "/area/katsushika/start-business", label: "葛飾区で起業・開業する人の手引き", desc: "創業塾・融資・届出の順番" },
       { href: "/area/katsushika/startup-web-marketing", label: "葛飾区で開業するときの集客の準備", desc: "いつ・何を・どの順番で" },
-      { href: "/services", label: "サービス一覧", desc: "支援メニューを一覧で見る" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/partner/katsushika-startup", label: "葛飾区の販売パートナー制度", desc: "開業したばかりの方の、もう1つの収入" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     ],

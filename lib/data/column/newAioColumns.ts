@@ -280,7 +280,7 @@ export const NEW_AIO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/aio", label: "AIO対策サービスを見る", desc: "AI時代のWeb集客支援" },
       { href: "/aio/answer-engine-optimization", label: "AIO・AEO・GEO・LLMOの違い", desc: "言葉の意味と、見積もりの見方" },
-      { href: "/services", label: "サービス一覧を見る", desc: "SEO・MEO・AIO統合支援" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/contact", label: "AI時代のWeb集客相談をする", desc: "現状診断から始める" },
     ],
   },
@@ -375,7 +375,7 @@ export const NEW_AIO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/aio", label: "AIO対策サービスを見る", desc: "FAQ設計の専門支援" },
       { href: "/aio/faq-optimization", label: "AIに引用されるFAQ", desc: "質問の選び方と答えの書き方" },
-      { href: "/column/content-seo-mass-production-pitfalls", label: "コンテンツ量産の問題点を読む", desc: "SEOとAIOの共通課題" },
+      { href: "/seo/content-seo", label: "検索されるページの書き方", desc: "役に立つ中身と、直す順番" },
       { href: "/contact", label: "AIO対策の無料相談をする", desc: "FAQ品質の診断" },
     ],
   },

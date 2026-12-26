@@ -14,18 +14,8 @@ import { AREA_PAGES } from "@/lib/data/areaGuides";
 import { WEBSITE_PROGRAMS_CHECKED_AT } from "@/lib/data/websitePrograms";
 import { ALL_MEO_GUIDES } from "@/lib/data/meoGuides";
 import { MEO_CHECKED_AT } from "@/lib/data/meoGuides/common";
-import { SERVICE_GUIDES, SERVICE_HUBS } from "@/lib/data/serviceGuides";
-import { SERVICE_CHECKED_AT } from "@/lib/data/serviceGuides/common";
-import { problemPages } from "@/lib/data/problemPages";
-import { goalPages } from "@/lib/data/goalPages";
-import { solutionPages } from "@/lib/data/solutionPages";
-import { guidePages } from "@/lib/data/guidePages";
-import { knowledgePages } from "@/lib/data/knowledgePages";
-import { glossaryPages } from "@/lib/data/glossaryPages";
-import { checklistPages } from "@/lib/data/checklistPages";
-import { processPages } from "@/lib/data/processPages";
-import { supportPages } from "@/lib/data/supportPages";
-import { faqPages } from "@/lib/data/faqPages";
+import { ALL_SERVICE_GUIDES } from "@/lib/data/serviceGuides";
+import { FAQ_CHECKED_AT } from "@/lib/data/faqGroups";
 
 const BASE = "https://www.cypress-all.co.jp";
 
@@ -34,9 +24,6 @@ const BASE = "https://www.cypress-all.co.jp";
 // サイト全体の基準日（このファイルを最後に手動更新した日）のみ固定値で使う。
 // 2026-12-26: 重なっていたページをまとめ、全ページの内部リンク・見出し・本文の見やすさを直したため基準日を更新。
 const SITE_BASE_DATE = new Date("2026-12-26");
-
-/** 1つの入口（/problems など）と、その中のページ。まとめたページは、データの側で外れている */
-const family = (hub: string, pages: { slug: string }[]) => [hub, ...pages.map((p) => `${hub}/${p.slug}`)];
 
 function urls(paths: string[], opts: Partial<MetadataRoute.Sitemap[0]> = {}): MetadataRoute.Sitemap {
   return paths.map((p) => ({ url: `${BASE}${p}`, lastModified: SITE_BASE_DATE, ...opts }));
@@ -85,18 +72,10 @@ async function allEntries(): Promise<MetadataRoute.Sitemap> {
       "/company/history", "/company/value", "/company/support-policy",
     ], { changeFrequency: "monthly", priority: 0.7 }),
 
-    // サービス（頼む話のページと、自分で進める人のための案内）。更新日は、公的な資料と公式のヘルプで確かめ直した日
-    ...urls([...SERVICE_GUIDES, ...SERVICE_HUBS].map((g) => g.path), { changeFrequency: "monthly", priority: 0.9, lastModified: new Date(SERVICE_CHECKED_AT) }),
+    // サービスと、自分で進める人のための手引き（SEO・ホームページ・LINE・お悩み・用語集など）。更新日は、公式の案内で確かめ直した日
+    ...ALL_SERVICE_GUIDES.map((g) => ({ url: `${BASE}${g.path}`, lastModified: new Date(g.checkedAt), changeFrequency: "monthly" as const, priority: 0.9 })),
     ...urls(["/services/aio", "/aio"], { changeFrequency: "monthly", priority: 0.9 }),
-
-    // SEO専門
-    ...urls([
-      "/seo/internal-seo", "/seo/content-seo", "/seo/technical-seo",
-      "/seo/local-seo", "/seo/keyword-research", "/seo/blog-strategy",
-      "/seo/page-speed", "/seo/mobile-seo", "/seo/search-console",
-      "/seo/seo-audit", "/seo/seo-writing", "/seo/structured-data",
-      "/seo/site-structure", "/seo/external-seo",
-    ], { changeFrequency: "monthly", priority: 0.8 }),
+    ...urls(["/seo/structured-data"], { changeFrequency: "monthly", priority: 0.8 }),
 
     // Googleマップ（MEO）。更新日は、公式のヘルプで確かめ直した日
     ...urls(ALL_MEO_GUIDES.map((g) => g.path), { changeFrequency: "monthly", priority: 0.9, lastModified: new Date(MEO_CHECKED_AT) }),
@@ -115,15 +94,6 @@ async function allEntries(): Promise<MetadataRoute.Sitemap> {
       "/ai/prompt-design", "/ai/sns-automation",
     ], { changeFrequency: "monthly", priority: 0.7 }),
 
-    // Web制作
-    ...urls([
-      "/web-design/corporate-site", "/web-design/seo-site",
-      "/web-design/nextjs", "/web-design/vercel", "/web-design/headless-wordpress",
-      "/web-design/landing-page", "/web-design/mobile-friendly",
-      "/web-design/page-speed", "/web-design/contact-form", "/web-design/maintenance",
-      "/web-design/recruit-site", "/web-design/service-site", "/web-design/wordpress",
-    ], { changeFrequency: "monthly", priority: 0.8 }),
-
     // SNS
     ...urls([
       "/sns/instagram", "/sns/post-planning", "/sns/hashtag",
@@ -139,23 +109,8 @@ async function allEntries(): Promise<MetadataRoute.Sitemap> {
     // 対応エリアと、区や市の補助
     ...urls(AREA_PAGES.map((p) => p.path), { changeFrequency: "weekly", priority: 0.8, lastModified: new Date(WEBSITE_PROGRAMS_CHECKED_AT) }),
 
-    // ナレッジ
-    ...urls(family("/knowledge", knowledgePages), { changeFrequency: "monthly", priority: 0.8 }),
-
-    // お悩み別・目的別・組み合わせ・ガイド
-    ...urls(
-      [...family("/problems", problemPages), ...family("/goals", goalPages), ...family("/solutions", solutionPages), ...family("/guide", guidePages)],
-      { changeFrequency: "monthly", priority: 0.7 },
-    ),
-
-    // 用語集・チェックリスト・ご利用の流れ・サポート
-    ...urls(
-      [...family("/glossary", glossaryPages), ...family("/checklist", checklistPages), ...family("/process", processPages), ...family("/support", supportPages)],
-      { changeFrequency: "monthly", priority: 0.6 },
-    ),
-
-    // FAQ
-    ...urls(family("/faq", faqPages), { changeFrequency: "monthly", priority: 0.7 }),
+    // よくある質問
+    ...urls(["/faq"], { changeFrequency: "monthly", priority: 0.7, lastModified: new Date(FAQ_CHECKED_AT) }),
 
     // 支援事例（自社で運営しているサイト・お客様のサイト）
     ...urls(["/cases"], { changeFrequency: "monthly", priority: 0.9 }),
@@ -224,7 +179,7 @@ async function allEntries(): Promise<MetadataRoute.Sitemap> {
       priority: 0.4,
     })),
 
-    // その他（お問い合わせは noindex のため載せない）
+    // その他
     ...urls([
       "/business", "/news", "/sitemap", "/privacy-policy",
     ], { changeFrequency: "monthly", priority: 0.5 }),

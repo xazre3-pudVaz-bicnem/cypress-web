@@ -89,7 +89,7 @@ export const NEW_WEB_DESIGN_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "CV率を意識した制作" },
-      { href: "/column/sme-homepage-seo-strategy", label: "中小企業ホームページのSEO設計を読む", desc: "集客と問い合わせの連動" },
+      { href: "/seo", label: "中小企業ホームページのSEO設計を読む", desc: "集客と問い合わせの連動" },
       { href: "/contact", label: "問い合わせが増えるHP制作を相談する", desc: "無料相談・診断" },
     ],
   },
@@ -135,7 +135,7 @@ export const NEW_WEB_DESIGN_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "技術選定から支援" },
-      { href: "/column/conversion-homepage-design", label: "問い合わせが増えるHP設計を読む", desc: "CVRを高める設計" },
+      { href: "/problems/no-inquiries", label: "問い合わせが来ないとき", desc: "止まっている所の見つけ方" },
       { href: "/contact", label: "ホームページ制作の技術選定を相談する", desc: "要件からの選択支援" },
     ],
   },
@@ -181,8 +181,8 @@ export const NEW_WEB_DESIGN_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "モバイル最適化制作" },
-      { href: "/column/sme-homepage-seo-strategy", label: "中小企業ホームページのSEO設計を読む", desc: "モバイルファーストとSEO" },
-      { href: "/column/conversion-homepage-design", label: "問い合わせが増えるHP設計を読む", desc: "スマートフォンからの問い合わせ改善" },
+      { href: "/seo", label: "中小企業ホームページのSEO設計を読む", desc: "モバイルファーストとSEO" },
+      { href: "/problems/no-inquiries", label: "問い合わせが来ないとき", desc: "止まっている所の見つけ方" },
       { href: "/contact", label: "スマートフォン対応サイトの相談をする", desc: "現状診断・改善提案" },
     ],
   },
@@ -228,7 +228,7 @@ export const NEW_WEB_DESIGN_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/web-design", label: "ホームページ・LP制作サービスを見る", desc: "LP制作の専門支援" },
-      { href: "/column/conversion-homepage-design", label: "問い合わせが増えるHP設計を読む", desc: "CVR改善の設計" },
+      { href: "/problems/no-inquiries", label: "問い合わせが来ないとき", desc: "止まっている所の見つけ方" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "LP+SEOの集客強化" },
       { href: "/contact", label: "LP制作の無料相談をする", desc: "目的に合ったLP設計" },
     ],
@@ -276,7 +276,6 @@ export const NEW_WEB_DESIGN_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/web-design", label: "ホームページ制作・リニューアルサービスを見る", desc: "リニューアルの専門支援" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "リニューアル後のSEO維持" },
-      { href: "/column/sme-homepage-seo-strategy", label: "中小企業ホームページのSEO設計を読む", desc: "SEOを維持した設計" },
       { href: "/contact", label: "リニューアルの相談をする", desc: "現状診断・改善提案" },
     ],
   },

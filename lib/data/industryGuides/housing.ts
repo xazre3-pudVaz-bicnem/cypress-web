@@ -162,7 +162,7 @@ export const realEstate: BusinessGuide = {
   ],
   checkedAt: INDUSTRY_CHECKED_AT,
   related: [
-    { href: "/seo/local-seo", label: "地域名での検索の対策", desc: "町のページの作り方" },
+    { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
     { href: "/industries/renovation", label: "リフォーム会社の集客", desc: "空き家の直しも扱う会社に" },
     { href: "/services/web-design", label: "ホームページ制作", desc: "制作の内容と進め方" },
     { href: "/services/seo", label: "SEO対策サービス", desc: "お手伝いできること" },
@@ -315,7 +315,7 @@ export const construction: BusinessGuide = {
   related: [
     { href: "/industries/renovation", label: "リフォーム会社の集客", desc: "施主からの直接の依頼を増やす" },
     { href: "/cases/interior-corporate-site", label: "内装会社の事例", desc: "会社案内のホームページ" },
-    { href: "/web-design/recruit-site", label: "採用ページの作り方", desc: "応募する人が見るところ" },
+    { href: "/web-design/recruit-site", label: "採用サイトの作り方", desc: "必ず書く6つの項目と、中身" },
     { href: "/services/web-design", label: "ホームページ制作", desc: "制作の内容と進め方" },
   ],
   cta: {

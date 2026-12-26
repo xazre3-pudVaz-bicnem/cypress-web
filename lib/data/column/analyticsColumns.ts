@@ -51,8 +51,8 @@ export const ANALYTICS_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "検索流入の計測と改善を支援" },
-      { href: "/services", label: "サービス一覧を見る", desc: "Web集客支援の全体像" },
-      { href: "/ai", label: "AI活用支援を見る", desc: "データ分析・業務効率化の相談" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
+      { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
       { href: "/web-design", label: "ホームページ制作を見る", desc: "計測を前提としたサイト設計" },
       { href: "/contact", label: "アクセス解析・計測設計を相談する", desc: "現状診断・改善提案" },
     ],
@@ -104,8 +104,8 @@ export const ANALYTICS_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "検索データを活かした改善支援" },
       { href: "/aio", label: "AIO対策を見る", desc: "AI検索時代のコンテンツ設計" },
-      { href: "/services", label: "サービス一覧を見る", desc: "Web集客支援の全体像" },
-      { href: "/ai", label: "AI活用支援を見る", desc: "データ分析の効率化を相談" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
+      { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
       { href: "/contact", label: "GA4・サーチコンソール活用を相談する", desc: "計測環境の見直し提案" },
     ],
   },
@@ -156,7 +156,7 @@ export const ANALYTICS_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "検索流入の分析と改善を支援" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/services", label: "サービス一覧を見る", desc: "Web集客支援の全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/training", label: "研修サービスを見る", desc: "データ活用の社内スキル育成" },
       { href: "/contact", label: "GA4レポートの読み方を相談する", desc: "現状診断・改善提案" },
     ],
@@ -207,9 +207,9 @@ export const ANALYTICS_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "検索流入をKPIから改善" },
-      { href: "/services", label: "サービス一覧を見る", desc: "Web集客支援の全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/sns", label: "SNS運用支援を見る", desc: "SNS集客のKPI設計" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/contact", label: "KPI設計・集客戦略を相談する", desc: "現状診断・改善提案" },
     ],
   },
@@ -260,7 +260,7 @@ export const ANALYTICS_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "解析にもとづく検索改善" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/services", label: "サービス一覧を見る", desc: "Web集客支援の全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/contact", label: "アクセス解析・改善運用を相談する", desc: "現状診断・改善提案" },
     ],
   },

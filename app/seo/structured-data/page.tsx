@@ -55,8 +55,7 @@ export default function Page() {
       related={[
         { href: "/aio/entity-optimization", label: "会社情報のそろえ方", desc: "会社概要と一緒に整える" },
         { href: "/aio/faq-optimization", label: "よくある質問ページの作り方", desc: "FAQ表示が終わったあとの考え方" },
-        { href: "/seo/technical-seo", label: "テクニカルSEO", desc: "検索に登録されるための土台" },
-        { href: "/column/schema-localBusiness-implementation", label: "お店の構造化データの実装", desc: "LocalBusinessをくわしく" },
+        { href: "/seo/internal-seo", label: "題名・見出し・リンクの整え方", desc: "検索に伝わるページの作り" },
       ]}
       cta={{
         heading: "いま入っている構造化データを確かめます",

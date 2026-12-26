@@ -54,7 +54,7 @@ export const WEB_OPERATION_COLUMNS: ColumnTopicPage[] = [
       { q: "外注先はどのように選べば失敗しにくいですか？", a: "自社と近い業種の実績があるか、月次で数字と施策を透明に共有してくれるか、ノウハウを社内に残す姿勢があるかを確認することが目安になります。特定の成果を保証する会社ではなく、現状と根拠を丁寧に説明してくれる会社を選ぶと安心です。" },
     ],
     related: [
-      { href: "/services", label: "サービス一覧を見る", desc: "Web集客支援の全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "専門技術が必要な領域の支援" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/training", label: "研修・人材育成を見る", desc: "社内担当者を育てて内製化を進める" },
@@ -111,7 +111,7 @@ export const WEB_OPERATION_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "根拠のある提案と施策" },
-      { href: "/services", label: "サービス一覧を見る", desc: "Web集客支援の全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "SEOの無料相談をする", desc: "現状分析から丁寧にご説明" },
     ],
@@ -169,7 +169,7 @@ export const WEB_OPERATION_COLUMNS: ColumnTopicPage[] = [
       { q: "社内にWeb知識のある人がまったくいません。どうすればよいですか？", a: "まずは外注で立ち上げつつ、担当者が外注先の報告を通じて基礎を学ぶ形が現実的です。並行して研修などで基礎知識を補うと、外注先との連携がスムーズになり、少しずつ社内で判断できる範囲が広がっていきます。" },
     ],
     related: [
-      { href: "/services", label: "サービス一覧を見る", desc: "担当者を支える支援メニュー" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/training", label: "研修・人材育成を見る", desc: "Web担当者の育成を支援" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "専門作業の外注先として" },
@@ -229,7 +229,7 @@ export const WEB_OPERATION_COLUMNS: ColumnTopicPage[] = [
       { q: "数字の見方に自信がありません。どうすればよいですか？", a: "まずは入口・途中・成果の三段階で数字を捉える考え方から始めると整理しやすくなります。それでも不安がある場合は、レポートの読み方そのものを相談できる相手を持っておくと、月次の振り返りが改善につながりやすくなります。読み方のご相談も承っています。" },
     ],
     related: [
-      { href: "/services", label: "サービス一覧を見る", desc: "レポート設計を含む支援" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "検索指標の改善支援" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/aio", label: "AIO対策サービスを見る", desc: "AI検索時代の露出を高める" },
@@ -289,10 +289,10 @@ export const WEB_OPERATION_COLUMNS: ColumnTopicPage[] = [
       { q: "計画を立てても実行が続きません。何が原因ですか？", a: "理想を詰め込みすぎて、社内のリソースで回せない計画になっていることが多い原因です。担当者が無理なく続けられる作業量に抑え、専門的な部分は外注に切り出すなど、続けられることを優先して計画を設計し直すことをおすすめします。" },
     ],
     related: [
-      { href: "/services", label: "サービス一覧を見る", desc: "年間を通じた集客支援" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "土台づくりと継続発信" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/sns", label: "SNS運用サービスを見る", desc: "継続発信で認知を積み上げる" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/contact", label: "年間計画づくりを相談する", desc: "現状に合った計画を一緒に設計" },
     ],
   },

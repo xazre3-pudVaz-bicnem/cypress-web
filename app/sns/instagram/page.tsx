@@ -48,7 +48,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/sns", label: "SNS集客とは", desc: "SNS集客の全体概要" },
+  { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
   { href: "/sns/hashtag", label: "ハッシュタグ戦略", desc: "効果的なタグ設計" },
   { href: "/sns/photo-direction", label: "写真ディレクション", desc: "SNS写真の撮り方" },
   { href: "/sns/content-calendar", label: "コンテンツカレンダー", desc: "投稿スケジュール管理" },
@@ -59,11 +59,11 @@ const relatedLinks = [
   { href: "/services/sns", label: "SNSサービス詳細", desc: "SNS運用サービス一覧" },
   { href: "/ai/sns-automation", label: "SNS自動化", desc: "AIによる効率化" },
   { href: "/seo", label: "SEO対策", desc: "検索上位表示の戦略" },
-  { href: "/seo/local-seo", label: "ローカルSEO", desc: "地域検索の最適化" },
+  { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
   { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
   { href: "/meo/review-management", label: "口コミの返信の例文", desc: "場面ごとの文面と、消せる口コミの見分け方" },
   { href: "/aio", label: "AIO対策", desc: "AI検索への最適化" },
-  { href: "/services", label: "サービス一覧", desc: "全サービスを見る" },
+  { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
   { href: "/industries/restaurant", label: "飲食業界向け", desc: "飲食店のInstagram活用" },
   { href: "/industries/beauty", label: "美容業界向け", desc: "美容室のSNS戦略" },
   { href: "/industries/clinic", label: "歯科医院向け", desc: "歯科のSNS運用" },

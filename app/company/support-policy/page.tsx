@@ -104,11 +104,9 @@ const relatedLinks = [
   { href: "/company/philosophy", label: "経営方針", desc: "事業への姿勢と方針" },
   { href: "/company/value", label: "企業理念・バリュー", desc: "大切にしていること" },
   { href: "/company/history", label: "沿革・会社の歩み", desc: "設立の経緯と展望" },
-  { href: "/process", label: "ご利用の流れ", desc: "相談から開始までのステップ" },
-  { href: "/process/consultation", label: "無料相談の流れ", desc: "初回相談のステップ" },
-  { href: "/support/operation", label: "継続運用サポート", desc: "運用支援の詳細" },
-  { href: "/support/reporting", label: "月次レポーティング", desc: "レポート内容の詳細" },
-  { href: "/services", label: "サービス一覧", desc: "提供サービス全体" },
+  { href: "/process", label: "ご相談の流れ", desc: "期間の目安と、用意するもの" },
+  { href: "/web-design/maintenance", label: "ホームページの保守", desc: "自分でできる点検と、費用の中身" },
+  { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
   { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
   { href: "/services/seo", label: "SEO対策サービス", desc: "検索エンジン最適化" },
   { href: "/services/aio", label: "AIO対策サービス", desc: "AI検索への対応" },
@@ -116,7 +114,7 @@ const relatedLinks = [
   { href: "/services/sns", label: "SNS運用代行", desc: "SNSの継続運用支援" },
   { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
   { href: "/seo", label: "SEO対策", desc: "検索からの集客の支援内容" },
-  { href: "/faq", label: "よくある質問", desc: "サービス全般のQ&A" },
+  { href: "/faq", label: "よくある質問", desc: "お金・契約・情報の扱い" },
   { href: "/contact", label: "お問い合わせ", desc: "ご相談はこちら" },
 ];
 

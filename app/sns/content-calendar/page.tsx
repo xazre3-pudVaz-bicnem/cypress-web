@@ -48,7 +48,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/sns", label: "SNS集客とは", desc: "SNS集客の概要と効果" },
+  { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
   { href: "/sns/post-planning", label: "投稿企画・運用設計", desc: "コンテンツ制作の基礎" },
   { href: "/sns/instagram", label: "Instagram運用", desc: "インスタ集客の実践" },
   { href: "/sns/hashtag", label: "ハッシュタグ戦略", desc: "効果的なタグ選定" },
@@ -58,12 +58,12 @@ const relatedLinks = [
   { href: "/ai/blog-automation", label: "AIブログ自動化", desc: "AI活用コンテンツ制作" },
   { href: "/services/sns", label: "SNSサービス詳細", desc: "SNS運用サービス一覧" },
   { href: "/seo", label: "SEO対策", desc: "検索上位表示の戦略" },
-  { href: "/seo/local-seo", label: "ローカルSEO", desc: "地域検索への対応" },
+  { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
   { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
   { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
   { href: "/aio", label: "AIO対策", desc: "AI検索への最適化" },
   { href: "/services/web-design", label: "Webデザイン", desc: "集客サイト制作" },
-  { href: "/web-design/landing-page", label: "LP制作", desc: "コンバージョン特化LP" },
+  { href: "/web-design/landing-page", label: "ランディングページの作り方", desc: "1枚に書く順番と、文章のひな形" },
   { href: "/industries/restaurant", label: "飲食店向け集客", desc: "飲食業のSNS活用" },
   { href: "/industries/beauty", label: "美容室向け集客", desc: "サロンのSNS戦略" },
   { href: "/industries/clinic", label: "クリニック向け集客", desc: "医療機関のWeb戦略" },

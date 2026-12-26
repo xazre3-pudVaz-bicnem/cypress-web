@@ -109,7 +109,7 @@ const faqItems = [
 ];
 
 const relatedLinks = [
-  { href: "/ai", label: "AI活用支援とは", desc: "AI支援の概要" },
+  { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
   { href: "/services/ai", label: "AI活用支援サービス", desc: "サービス詳細" },
   { href: "/ai/content", label: "AIコンテンツ制作", desc: "コンテンツ全般のAI活用" },
   { href: "/ai/automation", label: "AI業務自動化", desc: "ワークフロー全体の自動化" },
@@ -120,13 +120,10 @@ const relatedLinks = [
   { href: "/ai/workflow", label: "AIワークフロー設計", desc: "n8n・Zapierとの連携" },
   { href: "/ai/content", label: "AI×SEO最適化", desc: "AIを使ったSEO改善" },
   { href: "/ai/content", label: "AIライティング支援", desc: "ライティングの効率化" },
-  { href: "/ai", label: "AIデータ分析", desc: "データ分析の自動化" },
-  { href: "/seo/content-seo", label: "コンテンツSEO", desc: "SEOコンテンツ戦略" },
-  { href: "/seo/seo-writing", label: "SEOライティング", desc: "検索上位に書くコツ" },
-  { href: "/seo/keyword-research", label: "キーワード調査", desc: "検索意図の分析" },
-  { href: "/seo/internal-seo", label: "内部リンク設計", desc: "サイト内構造の最適化" },
+  { href: "/seo/content-seo", label: "検索されるページの書き方", desc: "役に立つ中身と、直す順番" },
+  { href: "/seo/keyword-research", label: "キーワードの選び方", desc: "お客様が打つ言葉の集め方と、決め方" },
+  { href: "/seo/internal-seo", label: "題名・見出し・リンクの整え方", desc: "検索に伝わるページの作り" },
   { href: "/aio", label: "AIO対策とは", desc: "AI検索最適化の概要" },
-  { href: "/knowledge/eeat", label: "E-E-A-T対策", desc: "専門性・信頼性の強化" },
   { href: "/industries/clinic", label: "医療業界のAI活用", desc: "クリニック向けAI導入" },
   { href: "/industries/real-estate", label: "不動産業界のAI活用", desc: "不動産向けAI導入" },
   { href: "/industries/professional-service", label: "士業のAI活用", desc: "法律・税務向けAI導入" },

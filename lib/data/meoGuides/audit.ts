@@ -1,7 +1,7 @@
 import type { BusinessGuide } from "@/lib/data/industryGuides/types";
 import { H, MEO_CHECKED_AT, MEO_NOTE } from "./common";
 
-/** MEO診断（/meo/meo-audit）。20の質問の自己点検（lib/data/meoGuides/selfCheck.ts・components/meo/MeoSelfCheck.tsx）と、続け方 */
+/** MEO診断（/meo/meo-audit）。20の質問の自己点検（lib/data/meoGuides/selfCheck.ts・components/shared/SelfCheck.tsx）と、続け方 */
 export const auditGuide: BusinessGuide = {
   path: "/meo/meo-audit",
   label: "MEO診断",

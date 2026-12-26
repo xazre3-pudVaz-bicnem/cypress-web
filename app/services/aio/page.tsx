@@ -72,7 +72,6 @@ export default function ServicesAioPage() {
         { href: "/aio", label: "AI検索対策（AIO）とは", desc: "しくみと、やること・やらなくてよいこと" },
         { href: "/services/seo", label: "SEO対策サービス", desc: "土台になる、検索の整え方" },
         { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
-        { href: "/checklist/aio-readiness", label: "AI検索のチェックリスト", desc: "頼む前に、自分で確かめる" },
       ]}
       cta={{
         heading: "いま、AIにどう紹介されているかを一緒に見ませんか",
@@ -151,7 +150,7 @@ export default function ServicesAioPage() {
         intro={
           <p>
             はじめの相談の前に、
-            <Link href="/checklist/aio-readiness" className={link}>
+            <Link href="/aio" className={link}>
               AI検索のチェックリスト
             </Link>
             で、いまの状態を見ておくと話が早く進みます。

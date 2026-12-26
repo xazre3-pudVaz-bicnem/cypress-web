@@ -26,7 +26,7 @@ export const SNS_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/sns/instagram", label: "Instagram運用サービス", desc: "地域ビジネス向けSNS支援" },
-      { href: "/sns", label: "SNS運用とは", desc: "SNSマーケティングの全体像" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/sns/local-sns", label: "地域SNS戦略", desc: "地域特化SNS活用法" },
       { href: "/sns/hashtag", label: "ハッシュタグ戦略", desc: "効果的なハッシュタグの選び方" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
@@ -98,7 +98,7 @@ export const SNS_COLUMNS: ColumnTopicPage[] = [
       { href: "/column/instagram-local-strategy", label: "地域Instagram戦略", desc: "地域集客のInstagram活用" },
       { href: "/column/instagram-content-ideas-guide", label: "Instagram投稿ネタ", desc: "コンテンツアイデア" },
       { href: "/sns/hashtag", label: "ハッシュタグ戦略", desc: "効果的なハッシュタグ" },
-      { href: "/sns", label: "SNS運用サービス", desc: "SNSマーケティング全体" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/contact", label: "無料相談", desc: "Instagram最適化のご相談" },
     ],
   },
@@ -126,7 +126,7 @@ export const SNS_COLUMNS: ColumnTopicPage[] = [
       { q: "SNSの成果はどのくらいで出ますか？", a: "一般的に継続的な運用で3〜6ヶ月から来店・問い合わせへの影響が出始めます。フォロワー1,000人・エンゲージメント率5%を一つの目安とします。ただし地域に密着した投稿は少ないフォロワー数でも来店効果が出るケースがあります。" },
     ],
     related: [
-      { href: "/sns", label: "SNS運用サービス", desc: "SNSマーケティング全体" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/sns/instagram", label: "Instagram運用", desc: "Instagram専門支援" },
       { href: "/column/instagram-local-strategy", label: "地域Instagram戦略", desc: "地域集客のInstagram活用" },
       { href: "/column/instagram-content-ideas-guide", label: "Instagram投稿ネタ", desc: "コンテンツアイデア" },

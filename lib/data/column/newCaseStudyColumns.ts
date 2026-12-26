@@ -90,8 +90,8 @@ export const NEW_CASE_STUDY_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "コンテンツSEO支援" },
-      { href: "/column/content-seo-mass-production-pitfalls", label: "コンテンツ量産の問題点を読む", desc: "正しいコンテンツSEO" },
-      { href: "/knowledge/internal-linking", label: "内部リンクの設計", desc: "評価が伝わるつなぎ方" },
+      { href: "/seo/content-seo", label: "検索されるページの書き方", desc: "役に立つ中身と、直す順番" },
+      { href: "/seo/internal-seo", label: "題名・見出し・リンクの整え方", desc: "検索に伝わるページの作り" },
       { href: "/contact", label: "コンテンツSEOの無料相談をする", desc: "戦略設計から支援" },
     ],
   },
@@ -137,8 +137,8 @@ export const NEW_CASE_STUDY_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/web-design", label: "ホームページ制作・リニューアルサービスを見る", desc: "CVR改善を意識した制作" },
-      { href: "/column/homepage-renewal-checklist", label: "ホームページリニューアルの判断基準を読む", desc: "リニューアルの進め方" },
-      { href: "/column/conversion-homepage-design", label: "問い合わせが増えるHP設計を読む", desc: "CVR設計の詳細" },
+      { href: "/web-design/renewal", label: "ホームページのリニューアル", desc: "作り直すかの見分け方と、転送の表" },
+      { href: "/problems/no-inquiries", label: "問い合わせが来ないとき", desc: "止まっている所の見つけ方" },
       { href: "/contact", label: "ホームページ改善の無料相談をする", desc: "CVR・SEO診断" },
     ],
   },
@@ -278,7 +278,7 @@ export const NEW_CASE_STUDY_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "エリアページSEO戦略の支援" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/column/area-page-local-seo", label: "対応エリアページのSEO効果を読む", desc: "エリアページ設計の詳細" },
+      { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
       { href: "/contact", label: "対応エリア拡大のSEO戦略を相談する", desc: "地域SEOスケールアップ" },
     ],
   },
@@ -370,7 +370,7 @@ export const NEW_CASE_STUDY_COLUMNS: ColumnTopicPage[] = [
       { q: "複数のSNSとホームページをすべて連動させる必要がありますか？", a: "すべてを同時に連動させる必要はありません。まず最も集客効果が出ているSNS（または注力するSNS）とホームページの連動を完成させてから、他のSNSに展開することが現実的なアプローチです。" },
     ],
     related: [
-      { href: "/sns", label: "SNS運用サービスを見る", desc: "SNS×ホームページ連動支援" },
+      { href: "/sns", label: "SNS集客の始め方", desc: "どのSNSを選ぶか、何を守るか" },
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "SNS対応HP制作" },
       { href: "/column/sns-content-seo-linkage", label: "SNSとSEOの連動を読む", desc: "SNS×SEO統合戦略" },
       { href: "/contact", label: "SNS・ホームページ連動の相談をする", desc: "統合集客設計の支援" },

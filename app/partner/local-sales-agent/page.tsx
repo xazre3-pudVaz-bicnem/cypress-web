@@ -320,7 +320,7 @@ export default function Page() {
                 { href: "/partner/katsushika-startup", label: "葛飾区で起業する方向けパートナー制度", desc: "創業初期の収益柱として検討できる葛飾区特化ページ" },
                 { href: "/area/katsushika/start-business", label: "葛飾区で起業・開業する人の手引き", desc: "創業塾・融資・届出の順番" },
                 { href: "/partner", label: "販売パートナー制度一覧", desc: "すべてのパートナー制度を確認する" },
-                { href: "/services", label: "サービス一覧", desc: "支援メニューを一覧で見る" },
+                { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
                 { href: "/web-design", label: "ホームページ制作", desc: "制作サービス詳細・実績" },
                 { href: "/seo", label: "SEO対策", desc: "地域名キーワードの上位表示支援" },
                 { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },

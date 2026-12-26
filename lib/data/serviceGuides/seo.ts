@@ -178,10 +178,11 @@ export const seoServiceGuide: BusinessGuide = {
         {
           kind: "links",
           links: [
-            { href: "/seo", title: "SEO対策とは", body: "検索に出るまでの流れと、自分で直す順番" },
+            { href: "/seo/seo-audit", title: "無料のSEO診断", body: "20問に答えると、先に直す所が順番に出ます" },
+            { href: "/seo", title: "SEOの始め方", body: "検索に出るまでの流れと、自分で直す順番" },
             { href: "/seo/keyword-research", title: "言葉の選び方", body: "お客様が調べる言葉を見つけて、ページに割り当てる" },
             { href: "/seo/search-console", title: "Search Consoleの見方", body: "どの言葉で出て、どれだけ押されたかを調べる" },
-            { href: "/seo/technical-seo", title: "技術の点検", body: "登録・転送・表示の速さなど、裏側で確かめること" },
+            { href: "/seo/page-speed", title: "表示の速さ", body: "無料で測る方法と、直す順番" },
             { href: "/aio", title: "AIの検索への対策", body: "ChatGPTやGoogleのAIで、正しく紹介されるために" },
           ],
         },

@@ -248,7 +248,7 @@ export const AIO_PAGES: AioSubPageData[] = [
     relatedPages: [
       { title: "AIO対策", description: "AI検索最適化の全体戦略", href: "/aio" },
       { title: "ChatGPT対策", description: "ChatGPTへの引用戦略", href: "/aio/chatgpt" },
-      { title: "テクニカルSEO", description: "技術的なSEO改善施策", href: "/seo/technical-seo" },
+      { title: "テクニカルSEO", description: "技術的なSEO改善施策", href: "/seo/internal-seo" },
       { title: "AIO対策サービス", description: "AIO対策の全体戦略", href: "/services/aio" },
     ],
     seoMeta: {

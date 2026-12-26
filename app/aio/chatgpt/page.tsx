@@ -54,7 +54,6 @@ export default function Page() {
       related={[
         { href: "/aio/ai-overview", label: "GoogleのAIに載る条件", desc: "AIによる概要・AIモード" },
         { href: "/aio/entity-optimization", label: "会社情報のそろえ方", desc: "AIに正しく説明してもらう" },
-        { href: "/problems/chatgpt-not-mentioned", label: "ChatGPTに紹介されない", desc: "よくある原因と、見る順番" },
         { href: "/aio/llms-txt", label: "llms.txtは必要か", desc: "置く意味がある場合" },
       ]}
       cta={{

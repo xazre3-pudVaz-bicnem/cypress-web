@@ -244,9 +244,9 @@ const relatedLinks = [
   { href: "/area", label: "対応エリア", desc: "訪問できる地域と、オンラインの進め方" },
   { href: "/area/saitama", label: "三郷・越谷・川口・草加の補助金", desc: "ホームページに使える制度と条件" },
   { href: "/area/chiba", label: "松戸市・柏市のホームページ補助金", desc: "3分の2・25万円までの松戸市" },
-  { href: "/process/consultation", label: "ご利用の流れ", desc: "相談〜契約の流れ" },
+  { href: "/process", label: "ご相談の流れ", desc: "期間の目安と、用意するもの" },
   { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-  { href: "/faq/seo-basics", label: "SEO基本FAQ", desc: "よくある質問" },
+  { href: "/seo", label: "SEO基本FAQ", desc: "よくある質問" },
   { href: "/recruit", label: "採用情報", desc: "仲間を募集しています" },
 ];
 

@@ -42,7 +42,7 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
       { q: "社内にWeb担当者がいなくても外注で対応できますか？", a: "はい。SEO・MEO・SNS運用はすべて外注可能です。ただし自社の専門知識・一次情報を提供する部分（写真・実績・専門コンテンツの素材）は社内の協力が必要です。" },
     ],
     related: [
-      { href: "/services", label: "サービス一覧を見る", desc: "Web集客サービスの全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "SEO対策の詳細" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "Web集客の無料相談をする", desc: "現状診断から始める" },
@@ -91,7 +91,7 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "SEO対策の専門支援" },
       { href: "/column/web-marketing-basics-for-sme", label: "Web集客基礎を読む", desc: "Web集客全体の戦略" },
-      { href: "/column/seo-no-result-common-issues", label: "SEOで成果が出ない問題を読む", desc: "SEO対策の改善" },
+      { href: "/seo/seo-audit", label: "無料のSEO診断", desc: "20問に答えると、直す順番が出ます" },
       { href: "/contact", label: "Web集客戦略の無料相談をする", desc: "広告×SEOの最適な組み合わせ" },
     ],
   },
@@ -231,9 +231,9 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
       { q: "KPIの目標値はどう設定すれば良いですか？", a: "まず現状値（現在の問い合わせ数・流入数等）を基準に、3〜6ヶ月後の改善目標を設定します。業界ベンチマークは参考にできますが、自社の過去実績との比較が最も現実的です。" },
     ],
     related: [
-      { href: "/services", label: "サービス一覧を見る", desc: "Web集客サービスの詳細" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/column/web-marketing-basics-for-sme", label: "Web集客基礎を読む", desc: "Web集客戦略の全体像" },
-      { href: "/column/search-console-monthly-review", label: "サーチコンソール月次レビューを読む", desc: "月次レビューの実践" },
+      { href: "/seo/search-console", label: "Search Consoleの使い方", desc: "登録の手順と、毎月10分で見る所" },
       { href: "/contact", label: "Web集客の効果測定設計を相談する", desc: "KPI設計の支援" },
     ],
   },
@@ -324,7 +324,7 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
       { q: "2026年のWeb集客で特に注意すべきリスクは何ですか？", a: "①AIが誤った情報で自社を紹介するリスク（公式情報の整備で対応）、②Google AI Overviewの普及でのオーガニッククリック率の変化（AIO対策で対応）、③SNSアルゴリズムの変化での急激な流入減少（複数チャネルでの分散化で対応）です。" },
     ],
     related: [
-      { href: "/services", label: "サービス一覧を見る", desc: "2026年のWeb集客サービス" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/aio", label: "AIO対策サービスを見る", desc: "AI検索対策の専門支援" },
       { href: "/contact", label: "2026年のWeb集客戦略を相談する", desc: "最新トレンドへの対応支援" },
     ],
@@ -370,7 +370,7 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
       { q: "少ない予算でWeb集客を始める場合、何年後に効果が出ますか？", a: "施策の種類・継続度によりますが、GBPの最適化は3〜6ヶ月・コンテンツSEOは1〜2年で本格的な効果が出ることが一般的です。早く始めるほど早く効果が出ます。" },
     ],
     related: [
-      { href: "/services", label: "サービス一覧を見る", desc: "Web集客サービスの全体像" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/column/web-marketing-basics-for-sme", label: "Web集客基礎を読む", desc: "施策の優先順位の考え方" },
       { href: "/contact", label: "低予算でのWeb集客を相談する", desc: "現状に合った施策の提案" },
@@ -417,7 +417,7 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
       { q: "SEO・MEOを別々の会社に依頼するべきか、一社にまとめるべきか？", a: "共通施策（コンテンツ・構造化データ・NAP統一）がある点で一社にまとめる方が連携が取りやすく・費用対効果が高いケースが多いです。ただし一社あたりの得意分野（SEO専門・MEO専門）も確認してから判断してください。" },
     ],
     related: [
-      { href: "/services", label: "サービス一覧を見る", desc: "株式会社サイプレスのWeb集客サービス" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/column/web-marketing-basics-for-sme", label: "Web集客基礎を読む", desc: "施策の全体像を理解する" },
       { href: "/column/web-marketing-measurement-kpi", label: "Web集客の効果測定を読む", desc: "外注後の成果確認" },
       { href: "/contact", label: "Web集客外注の無料相談をする", desc: "貴社の状況に合った外注先選定" },
@@ -464,9 +464,9 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
       { q: "カスタマージャーニーが複数ある（複数のターゲット層がいる）場合はどうすれば？", a: "主要なターゲット（最も依頼が多い顧客層）のカスタマージャーニーを最初に設計し、そのターゲット向けの施策を最優先にします。複数のカスタマージャーニーを同時に設計するのはリソースが分散するリスクがあります。" },
     ],
     related: [
-      { href: "/services", label: "サービス一覧を見る", desc: "カスタマージャーニーを考慮した集客支援" },
+      { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/column/web-marketing-basics-for-sme", label: "Web集客基礎を読む", desc: "Web集客戦略の全体像" },
-      { href: "/column/conversion-homepage-design", label: "問い合わせが増えるHP設計を読む", desc: "購入・依頼ステージの最適化" },
+      { href: "/problems/no-inquiries", label: "問い合わせが来ないとき", desc: "止まっている所の見つけ方" },
       { href: "/contact", label: "カスタマージャーニー設計の相談をする", desc: "集客フロー全体の最適化" },
     ],
   },

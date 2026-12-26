@@ -186,7 +186,7 @@ export default function IndustriesPage() {
           links={[
             ...MEO_GUIDES.map((g) => ({ href: g.path, label: g.label, desc: "Googleマップの登録と口コミのきまり" })),
             { href: "/cases", label: "事例", desc: "行ったことと、いまのサイト" },
-            { href: "/services", label: "サービス一覧", desc: "お手伝いできること" },
+            { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
           ]}
         />
       </main>
