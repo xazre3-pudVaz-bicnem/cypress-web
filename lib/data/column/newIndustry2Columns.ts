@@ -84,7 +84,7 @@ export const NEW_INDUSTRY2_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/industries/osteopathic", label: "整体・整骨院向けWeb集客", desc: "業種別サービス詳細" },
-      { href: "/column/sns-management-outsource-guide", label: "SNS運用外注ガイド", desc: "Instagram運用の外注" },
+      { href: "/services/choosing-company", label: "集客の会社の選び方", desc: "SNSの運用を頼む前に聞くこと" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "整骨院MEO対策の無料相談", desc: "現状診断・ご相談" },
     ],

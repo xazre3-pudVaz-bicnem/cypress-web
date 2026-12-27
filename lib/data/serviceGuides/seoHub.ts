@@ -187,7 +187,7 @@ export const seoHub: BusinessGuide = {
         {
           kind: "text",
           paras: [
-            "地域の小さなお店なら、多くの作業は自分でできると、Googleも書いています。頼むときは、[SEO会社の選び方](/column/how-to-choose-seo-company-guide)と、[当社の進め方](/services/seo)を見比べてください。",
+            "地域の小さなお店なら、多くの作業は自分でできると、Googleも書いています。頼むときは、[集客の会社の選び方](/services/choosing-company)と、[当社の進め方](/services/seo)を見比べてください。",
           ],
         },
       ],

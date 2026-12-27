@@ -42,7 +42,7 @@ export const seoServiceGuide: BusinessGuide = {
             ["作り直す予定がある", "設計の前に、いま検索から見られているページを書き出す", "[ホームページ制作の依頼](/services/web-design)"],
             ["近くのお客様に来てほしい", "ホームページより先に、地図の登録を整える", "[MEO対策とは](/meo)"],
             ["記事を増やしているのに、読まれない", "書くのを止めて、内容の重なる記事をまとめる", "[コンテンツSEO](/seo/content-seo)"],
-            ["前の会社が何をしたのか分からない", "作業の記録と、Search Consoleの持ち主の権限を受け取る", "[SEO会社の契約で確かめること](/column/seo-contract-checkpoints)"],
+            ["前の会社が何をしたのか分からない", "作業の記録と、Search Consoleの持ち主の権限を受け取る", "[会社を替えるときの順番](/services/choosing-company#switch)"],
           ],
         },
       ],
@@ -232,7 +232,7 @@ export const seoServiceGuide: BusinessGuide = {
     { href: "/services/web-design", label: "ホームページ制作", desc: "作り直しと、検索の引き継ぎをまとめて" },
     { href: "/services/meo", label: "MEO対策の代行・相談", desc: "Googleマップで見つけてもらう" },
     { href: "/services/aio", label: "AI検索対策（AIO）", desc: "AIの答えに、正しく出るように整える" },
-    { href: "/column/how-to-choose-seo-company-guide", label: "SEO会社の選び方", desc: "見積もりを比べるときに見る所" },
+    { href: "/services/choosing-company", label: "集客の会社の選び方", desc: "見積書と契約書で確かめる16の質問" },
   ],
   cta: {
     heading: "いまのホームページを見て、直す所をお返しします",

@@ -125,6 +125,7 @@ export const servicesHub: BusinessGuide = {
             { href: "/services/web-design#price", title: "ホームページ制作の費用が変わる理由", body: "ページの数、文章、写真、機能、作り直し" },
             { href: "/services/seo#price", title: "SEO対策の費用が変わる理由", body: "点検だけ、記事だけ、毎月の見直しまで" },
             { href: "/services/sns#price", title: "SNS運用の費用が変わる理由", body: "SNSの数、回数、撮影、返信、広告" },
+            { href: "/services/choosing-company", title: "ほかの会社の見積書と比べるとき", body: "作業の一覧の見方、契約の前の16の質問、リースの注意" },
           ],
         },
       ],

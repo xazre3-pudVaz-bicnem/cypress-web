@@ -93,7 +93,7 @@ export const NEW_TOKYO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "東京のSEO対策支援" },
-      { href: "/column/how-to-choose-seo-company-guide", label: "SEO会社の選び方", desc: "比べ方と契約前の確認" },
+      { href: "/services/choosing-company", label: "集客の会社の選び方", desc: "契約の前に確かめる16の質問" },
       { href: "/contact", label: "東京のSEO対策を相談する", desc: "無料相談はこちら" },
     ],
   },

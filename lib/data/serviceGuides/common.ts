@@ -156,6 +156,13 @@ export const S = {
   lineFriends: { label: "友だち追加ガイド｜LINE公式アカウント マニュアル", href: "https://www.lycbiz.com/jp/manual/OfficialAccountManager/gain-friends/" },
   lineResponse: { label: "応答設定｜LINE公式アカウント マニュアル", href: "https://www.lycbiz.com/jp/manual/OfficialAccountManager/account-settings_response/" },
 
+  leaseGuide: { label: "小口リースを安心してご活用いただくために（パンフレット・PDF）｜リース事業協会", href: "https://www.leasing.or.jp/leases/docs/keihatupam.pdf" },
+  leaseWebsite: { label: "小口リース取引に係る問題事例の解消を目指して（ホームページのリース・PDF）｜リース事業協会", href: "https://www.leasing.or.jp/leases/docs/081126taiousaku.pdf" },
+  leaseReport: { label: "小口リース取引に係る自主規制規則の実施状況（2026年7月〜9月・PDF）｜リース事業協会", href: "https://www.leasing.or.jp/leases/docs/trk_261216.pdf" },
+  leaseDesk: { label: "小口リース対応（リース相談窓口）｜リース事業協会", href: "https://www.leasing.or.jp/leases/" },
+  kakekomi: { label: "中小受託取引に関する相談窓口「取引かけこみ寺」｜千葉県", href: "https://www.pref.chiba.lg.jp/sanshin/torihiki-kakekomi.html" },
+  yorozu: { label: "よろず支援拠点全国本部｜中小企業基盤整備機構", href: "https://yorozu.smrj.go.jp/" },
+
   taxCut: {
     label: "飲食料品に係る消費税率引下げ特設サイト｜国税庁",
     href: "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/zeiritsuhikisage.htm",

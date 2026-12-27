@@ -83,7 +83,7 @@ export const NEW_COST_LOCAL_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/company/about-cypress", label: "株式会社サイプレスについて", desc: "会社情報・サービス体系" },
-      { href: "/column/how-to-choose-seo-company-guide", label: "SEO会社の選び方", desc: "比べるときに見るところ" },
+      { href: "/services/choosing-company", label: "集客の会社の選び方", desc: "契約の前に確かめる16の質問" },
       { href: "/column/cypress-web-marketing-company-tokyo", label: "株式会社サイプレスとは", desc: "サイプレスの詳細紹介" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "まずはご相談から" },
     ],

@@ -51,7 +51,7 @@ export default function Page() {
         { href: "/aio/ai-overview", label: "AIによる概要に載る条件", desc: "4つの条件と、間違いの直し方" },
         { href: "/aio/llms-txt", label: "llms.txtは必要か", desc: "置く意味がある場合・ない場合" },
         { href: "/aio/search-console-ai-report", label: "生成AIレポートの見方", desc: "AIに表示された回数を調べる" },
-        { href: "/column/how-to-choose-seo-company-guide", label: "SEO会社の選び方", desc: "提案の根拠の確かめ方" },
+        { href: "/services/choosing-company", label: "集客の会社の選び方", desc: "見積書と契約書で確かめる16の質問" },
       ]}
       cta={{
         heading: "公式の指針に沿って、できることから進めます",

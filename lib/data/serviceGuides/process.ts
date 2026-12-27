@@ -139,6 +139,10 @@ export const processGuide: BusinessGuide = {
             ["やめるときに渡す物", "文章と写真の元のデータ、管理画面の入り方、数字の記録"],
           ],
         },
+        {
+          kind: "text",
+          paras: ["契約書にそのまま書き足せる文の例と、ほかの会社と比べるときの16の質問は、[集客の会社の選び方](/services/choosing-company)にまとめています。"],
+        },
       ],
     },
     {

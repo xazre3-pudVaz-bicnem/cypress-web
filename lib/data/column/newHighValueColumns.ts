@@ -172,7 +172,7 @@ export const NEW_HIGH_VALUE_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
-      { href: "/column/how-to-choose-web-marketing-company-tokyo", label: "東京のWebマーケティング会社の選び方", desc: "業者選定ガイド" },
+      { href: "/services/choosing-company", label: "集客の会社の選び方", desc: "契約の前に確かめる16の質問" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "無料相談・現状診断", desc: "Webマーケティング全体のご相談" },
     ],

@@ -58,7 +58,7 @@ export const COMPARISON_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/column/how-to-choose-seo-company-guide", label: "SEO会社の選び方", desc: "SEO専門の選び方" },
+      { href: "/services/choosing-company", label: "集客の会社の選び方", desc: "契約の前に確かめる16の質問" },
       { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
       { href: "/contact", label: "無料相談", desc: "MEO会社選びのご相談" },
     ],
@@ -91,7 +91,7 @@ export const COMPARISON_COLUMNS: ColumnTopicPage[] = [
       { href: "/services/seo", label: "SEO対策サービス", desc: "サイプレスのSEO支援" },
       { href: "/seo", label: "SEO対策とは", desc: "SEOの全体像" },
       { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
-      { href: "/column/how-to-choose-seo-company-guide", label: "SEO会社の選び方", desc: "SEO会社比較" },
+      { href: "/services/choosing-company", label: "集客の会社の選び方", desc: "契約の前に確かめる16の質問" },
       { href: "/contact", label: "無料相談", desc: "SEO・広告戦略のご相談" },
     ],
   },

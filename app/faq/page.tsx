@@ -45,6 +45,7 @@ const SERVICE_FAQ = [
   { href: "/services/aio", title: "AIの検索（AIO）の質問", body: "ChatGPTやGoogleのAIで、正しく紹介されるために" },
   { href: "/services/sns", title: "SNS運用の質問", body: "どのSNSを選ぶか、投稿の回数、曲の使い方" },
   { href: "/services/ai", title: "AI活用の質問", body: "入れた情報の扱い、小さな会社での使い道、補助" },
+  { href: "/services/choosing-company", title: "会社を選ぶときの質問", body: "契約の期間、営業の電話、リース、もめたときの無料の相談先" },
 ];
 
 export default function FaqPage() {

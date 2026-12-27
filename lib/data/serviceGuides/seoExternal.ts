@@ -193,7 +193,7 @@ export const seoExternalGuide: BusinessGuide = {
     { href: "/seo", label: "SEO対策とは", desc: "検索に出る仕組みと、直す順番" },
     { href: "/seo/content-seo", label: "SEO記事の書き方", desc: "紹介したくなるページを作る" },
     { href: "/meo/nap", label: "店名・住所・電話のそろえ方", desc: "載っている情報を、同じ内容にする" },
-    { href: "/column/how-to-choose-seo-company-guide", label: "SEO会社の選び方", desc: "契約の前に聞くこと" },
+    { href: "/services/choosing-company", label: "集客の会社の選び方", desc: "契約の前に確かめる16の質問" },
   ],
   cta: {
     heading: "載せてもらえる所の、洗い出しをお手伝いします",

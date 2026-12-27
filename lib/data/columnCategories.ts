@@ -115,7 +115,7 @@ export const COLUMN_CATEGORIES: readonly ColumnCategoryDef[] = [
     start: [
       { slug: "web-marketing-basics-for-sme", why: "はじめに整えるものと、その順番" },
       { slug: "why-inquiries-not-coming", why: "問い合わせが来ない原因の調べ方" },
-      { slug: "web-marketing-outsource-guide", why: "会社に頼む前に決めておくこと" },
+      { href: "/services/choosing-company", title: "集客の会社の選び方", why: "会社に頼む前に確かめる16の質問" },
     ],
     service: { href: "/services", label: "サービスの一覧" },
     contact: "general",

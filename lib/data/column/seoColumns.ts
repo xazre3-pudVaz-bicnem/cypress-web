@@ -31,7 +31,7 @@ export const SEO_COLUMNS: ColumnTopicPage[] = [
       { href: "/seo/internal-seo", label: "題名・見出し・リンクの整え方", desc: "検索に伝わるページの作り" },
       { href: "/seo/seo-audit", label: "無料のSEO診断", desc: "20問に答えると、直す順番が出ます" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "サイプレスのSEO支援サービス" },
-      { href: "/column/how-to-choose-seo-company-guide", label: "SEO会社の選び方", desc: "比べ方と契約前の確認" },
+      { href: "/services/choosing-company", label: "集客の会社の選び方", desc: "契約の前に確かめる16の質問" },
       { href: "/contact", label: "無料相談", desc: "キーワード調査についてご相談ください" },
     ],
   },

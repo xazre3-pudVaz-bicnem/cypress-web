@@ -379,9 +379,9 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
         desc: "長期的な検索集客を実現する",
       },
       {
-        href: "/column/how-to-choose-seo-company-guide",
-        label: "SEO会社の選び方",
-        desc: "信頼できる会社の見極め方",
+        href: "/services/choosing-company",
+        label: "集客の会社の選び方",
+        desc: "契約の前に確かめる16の質問",
       },
       {
         href: "/seo/keyword-research",

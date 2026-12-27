@@ -51,7 +51,7 @@ export default function Page() {
         { href: "/aio/google-ai-optimization-guide", label: "AI最適化ガイドの要点", desc: "Googleが不要と書いた5つのこと" },
         { href: "/seo", label: "SEO対策", desc: "どの呼び名でも、土台になるもの" },
         { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-        { href: "/column/how-to-choose-seo-company-guide", label: "SEO会社の選び方", desc: "契約の前に聞いておくこと" },
+        { href: "/services/choosing-company", label: "集客の会社の選び方", desc: "契約の前に確かめる16の質問" },
       ]}
       cta={{
         heading: "見積もりの中身が分からないときも、ご相談ください",
