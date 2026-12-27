@@ -45,6 +45,7 @@ export const meoHub: BusinessGuide = {
           paras: [
             "MEOは「Map Engine Optimization」の頭文字で、日本でよく使われる呼び方です。Googleのヘルプでは「ローカル検索結果」という言葉が使われています。",
             "地図の枠を見た人の多くは、そのまま電話をかけるか、道順を調べるか、ホームページを開きます。営業時間や電話番号がまちがっていると、見つけてもらえても、来てもらえません。",
+            "ホームページと地図の、どちらを先に直すかは、[MEOとSEOの違い](/meo/meo-vs-seo)に、仕事の種類ごとの早見表があります。",
           ],
         },
       ],
@@ -191,7 +192,7 @@ export const meoHub: BusinessGuide = {
   related: [
     { href: "/services/meo", label: "MEO対策の相談・代行", desc: "お手伝いの内容と、進め方" },
     { href: "/industries", label: "業種別の集客", desc: "飲食店・クリニック・工事など、業種ごとのきまり" },
-    { href: "/seo", label: "SEO対策", desc: "ふつうの検索結果で見つけてもらう" },
+    { href: "/meo/meo-vs-seo", label: "MEOとSEOの違い", desc: "検索の画面のどこに出るかと、先にする方" },
     { href: "/cases/relaxation-salon-meo", label: "リラクゼーションサロンの事例", desc: "地図・検索・SNSの整え方" },
   ],
   cta: {

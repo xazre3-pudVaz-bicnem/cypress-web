@@ -1079,7 +1079,7 @@ const ALL_CHECKLIST_PAGES: ChecklistPage[] = [
       { q: "ローカルSEO対策に取り組む前にまず確認すべきことは何ですか？", a: "まずGBPのオーナー確認完了・NAP情報のGBPとウェブサイトでの一致を確認することが前提条件です。ウェブサイトがない場合は先にサイトを作成し、LocalBusinessスキーマを実装した上でローカルSEOのコンテンツ整備を進める順序が効率的です。" },
     ],
     related: [
-      { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
+      { href: "/meo/meo-vs-seo", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/meo/store-marketing", label: "店舗集客の方法", desc: "地図・SNS・LINE・チラシの役割" },
       { href: "/meo/meo-audit", label: "MEO診断（無料）", desc: "20の質問で、直す所を見つける" },

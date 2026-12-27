@@ -162,6 +162,7 @@ export const seoHub: BusinessGuide = {
             { href: "/seo/external-seo", title: "ほかのサイトからのリンク", body: "紹介してもらう方法と、買ってはいけないわけ" },
             { href: "/seo/structured-data", title: "構造化データ", body: "会社や記事の情報を、機械にも伝わる形で書く" },
             { href: "/seo/local-seo", title: "地域の検索で見つけてもらう", body: "地図の登録と、地域のページの役割分担" },
+            { href: "/meo/meo-vs-seo", title: "MEOとSEOの違い", body: "検索の画面のどこに出るかと、先にする方の早見表" },
             { href: "/seo/ads-vs-seo", title: "広告とSEOの使い分け", body: "1件に払える広告費の、上限の計算" },
             { href: "/aio", title: "AIの検索への対策", body: "ChatGPTやGoogleのAIで、正しく紹介されるために" },
           ],

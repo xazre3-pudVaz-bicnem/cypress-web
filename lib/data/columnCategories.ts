@@ -113,7 +113,7 @@ export const COLUMN_CATEGORIES: readonly ColumnCategoryDef[] = [
     description: "ホームページ・地図・SNS・広告をどの順番で進めるかを決めるためのコラムです。問い合わせが来ない原因の調べ方、予算の立て方、GA4での効果の測り方、会社に頼むときの確認をまとめています。",
     lead: "何から始めるか、いくらかけるか、だれに頼むかを決めるためのコラムです。新しい施策を足す前に、いま問い合わせがどこから来ているかを数えるところから始めます。",
     start: [
-      { slug: "web-marketing-basics-for-sme", why: "はじめに整えるものと、その順番" },
+      { href: "/services/getting-started", title: "Web集客は何から始めるか", why: "はじめの12週間にすることを、1週ずつ並べる" },
       { slug: "why-inquiries-not-coming", why: "問い合わせが来ない原因の調べ方" },
       { href: "/services/choosing-company", title: "集客の会社の選び方", why: "会社に頼む前に確かめる16の質問" },
     ],

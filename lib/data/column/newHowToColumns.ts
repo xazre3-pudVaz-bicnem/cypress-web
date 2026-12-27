@@ -39,7 +39,7 @@ export const NEW_HOWTO_COLUMNS: ColumnTopicPage[] = [
       { q: "GA4の設定と分析を代行してもらえますか？", a: "はい、株式会社サイプレスではGA4の初期設定・コンバージョン設定・月次レポート作成・データに基づく改善提案を行っています。初回相談は無料です。" },
     ],
     related: [
-      { href: "/column/web-marketing-strategy-7-rules", label: "Webマーケティング成功の7鉄則", desc: "全体戦略の解説" },
+      { href: "/services/getting-started", label: "Web集客は何から始めるか", desc: "12週間の計画を作る道具つき" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEO改善の支援" },
       { href: "/seo", label: "SEO対策", desc: "検索からの集客の支援内容" },
       { href: "/contact", label: "GA4設定・分析の相談", desc: "無料相談はこちら" },
@@ -214,7 +214,7 @@ export const NEW_HOWTO_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/web-design", label: "ホームページ制作サービス", desc: "CVRを意識した制作" },
-      { href: "/column/web-marketing-strategy-7-rules", label: "Webマーケティング7鉄則", desc: "総合的な戦略" },
+      { href: "/services/getting-started", label: "Web集客は何から始めるか", desc: "12週間の計画を作る道具つき" },
       { href: "/contact", label: "CVR改善の無料相談", desc: "現状診断・改善提案" },
     ],
   },

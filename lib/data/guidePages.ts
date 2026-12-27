@@ -193,7 +193,7 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
         desc: "自社サイトのSEO現状確認",
       },
       {
-        href: "/column/meo-vs-seo-which-better",
+        href: "/meo/meo-vs-seo",
         label: "MEOとSEOの違い",
         desc: "どちらが自社に合うか判断する",
       },
@@ -771,7 +771,7 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
         desc: "地域SEO施策の抜け漏れを確認",
       },
       {
-        href: "/column/meo-vs-seo-which-better",
+        href: "/meo/meo-vs-seo",
         label: "MEOとSEOの違い",
         desc: "使い分けの基準を理解する",
       },

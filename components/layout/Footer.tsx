@@ -173,11 +173,14 @@ const COL_COLUMN_GUIDE: FooterSection[] = [
   {
     heading: "お悩みから探す",
     links: [
+      { href: "/services/getting-started", label: "何から始めるか（12週間の計画）" },
       { href: "/problems/no-inquiries", label: "問い合わせが来ない" },
       { href: "/problems/google-not-showing", label: "検索に出てこない" },
       { href: "/problems/ranking", label: "順位が上がらない・下がった" },
       { href: "/meo/not-showing", label: "地図に表示されない" },
       { href: "/meo/store-marketing", label: "お店の集客の始め方" },
+      { href: "/services/budget", label: "予算の決め方" },
+      { href: "/services/choosing-company", label: "集客の会社の選び方" },
     ],
   },
 ];
@@ -191,7 +194,7 @@ const COL_KNOWLEDGE: FooterSection[] = [
       { href: "/sns/line-official", label: "LINE公式アカウントの始め方" },
       { href: "/ai/prompt-design", label: "AIへの指示の文の見本" },
       { href: "/seo/ads-vs-seo", label: "広告とSEOの使い分け" },
-      { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い" },
+      { href: "/meo/meo-vs-seo", label: "MEOとSEOの違い" },
       { href: "/glossary", label: "用語集" },
       { href: "/process", label: "ご相談の流れ" },
     ],

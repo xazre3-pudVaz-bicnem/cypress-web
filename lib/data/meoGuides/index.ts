@@ -6,6 +6,7 @@ import { localKeywordGuide, photoGuide, postGuide } from "./content";
 import { reviewReplyGuide, reviewRequestGuide } from "./reviews";
 import { chooseAgencyGuide, storeGuide } from "./store";
 import { auditGuide } from "./audit";
+import { meoVsSeoGuide } from "./vsSeo";
 import { meoServiceGuide } from "./service";
 
 /**
@@ -25,6 +26,7 @@ export const MEO_TOPIC_GUIDES: BusinessGuide[] = [
   reviewRequestGuide,
   reviewReplyGuide,
   auditGuide,
+  meoVsSeoGuide,
   storeGuide,
   chooseAgencyGuide,
 ];

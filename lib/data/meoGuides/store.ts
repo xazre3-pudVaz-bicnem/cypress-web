@@ -92,6 +92,10 @@ export const storeGuide: BusinessGuide = {
             { title: "広告やチラシを、小さく試す", when: "受け皿ができてから", body: "地図とホームページが整う前に広告を出すと、見に来た人を逃がします。期間と地域をしぼって、1回試してから広げます。" },
           ],
         },
+        {
+          kind: "text",
+          paras: ["週に使える時間が決まっているときは、[最初の12週間の計画](/services/getting-started#plan)で、その時間に合わせた表を作れます。"],
+        },
       ],
     },
     {
@@ -194,7 +198,7 @@ export const storeGuide: BusinessGuide = {
     { href: "/industries", label: "業種別の集客", desc: "飲食店・美容室・工事など、業種ごとの進め方" },
     { href: "/web-design", label: "ホームページ制作", desc: "お店のホームページに載せること" },
     { href: "/sns", label: "SNSの運用", desc: "続けられる投稿の決め方" },
-    { href: "/column/meo-vs-seo-which-better", label: "MEOとSEO、どちらが先か", desc: "業種ごとの選び方" },
+    { href: "/meo/meo-vs-seo", label: "MEOとSEO、どちらが先か", desc: "業種ごとの選び方" },
   ],
   cta: {
     heading: "どこで止まっているかを、いっしょに確かめます",

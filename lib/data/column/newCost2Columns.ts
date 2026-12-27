@@ -39,7 +39,7 @@ export const NEW_COST2_COLUMNS: ColumnTopicPage[] = [
       { q: "Webマーケティングの費用対効果分析を依頼できますか？", a: "はい、株式会社サイプレスではWebマーケティングの現状分析・KPI設定・ROI計算・改善提案を提供しています。初回相談は無料です。" },
     ],
     related: [
-      { href: "/column/web-marketing-strategy-7-rules", label: "Webマーケティング7鉄則", desc: "全体戦略の解説" },
+      { href: "/services/getting-started", label: "Web集客は何から始めるか", desc: "12週間の計画を作る道具つき" },
       { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "毎月見る5つの数字と、問い合わせの数え方" },
       { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/contact", label: "ROI分析・改善の相談", desc: "無料相談はこちら" },
@@ -84,7 +84,7 @@ export const NEW_COST2_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
-      { href: "/column/meo-vs-google-ads-comparison", label: "MEOとGoogle広告の比較", desc: "施策の使い分け" },
+      { href: "/meo/meo-vs-seo#ads", label: "MEOとGoogle広告のちがい", desc: "止めたあとに残るものと、使い分け" },
       { href: "/services/budget", label: "Web集客の予算の決め方", desc: "1件の利益から逆算する計算" },
       { href: "/contact", label: "Google広告の無料相談", desc: "費用・効果の見積もり" },
     ],
@@ -128,7 +128,7 @@ export const NEW_COST2_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/services/budget", label: "Web集客の予算の決め方", desc: "1件の利益から逆算する計算" },
-      { href: "/column/web-marketing-strategy-7-rules", label: "Webマーケティング7鉄則", desc: "全体戦略ガイド" },
+      { href: "/services/getting-started", label: "Web集客は何から始めるか", desc: "12週間の計画を作る道具つき" },
       { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/contact", label: "予算計画の無料相談", desc: "最適な予算配分をご提案" },
     ],

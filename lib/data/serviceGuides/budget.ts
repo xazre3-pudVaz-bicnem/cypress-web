@@ -56,7 +56,7 @@ export const budgetGuide: BusinessGuide = {
       en: "In order",
       title: "お金をかける順番",
       wide: true,
-      intro: ["上の段が終わっていないのに下の段へ進むと、せっかく来た人が、分からないまま帰ってしまいます。"],
+      intro: ["上の段が終わっていないのに下の段へ進むと、せっかく来た人が、分からないまま帰ってしまいます。1段目の作業は、[最初の12週間の計画](/services/getting-started)で、1週ずつに分けられます。"],
       blocks: [
         {
           kind: "table",

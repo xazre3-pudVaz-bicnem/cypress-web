@@ -35,7 +35,7 @@ const ALL_FAQ_PAGES: FaqPage[] = [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/contact", label: "無料相談", desc: "お気軽にご相談ください" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEOとMEOの違い" },
-      { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
+      { href: "/meo/meo-vs-seo", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/area/tokyo", label: "東京23区のホームページ補助金", desc: "区を選ぶと、使える補助が出ます" },
     ],

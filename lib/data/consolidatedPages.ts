@@ -731,6 +731,15 @@ const MERGED: Record<string, string> = {
   "/knowledge/ai-business": "/ai",
   "/knowledge/instagram-tips": "/sns/instagram",
   "/knowledge/chatgpt-seo": "/ai/content",
+  // MEOとSEOの違い・何から始めるか（手引きのページへ）
+  "/column/meo-vs-seo-which-better": "/meo/meo-vs-seo",
+  "/column/meo-vs-google-ads-comparison": "/meo/meo-vs-seo",
+  "/column/aio-gbp-content-triple-strategy": "/meo/meo-vs-seo",
+  "/column/web-marketing-basics-for-sme": "/services/getting-started",
+  "/column/local-business-web-strategy-2026": "/services/getting-started",
+  "/column/customer-journey-web-marketing": "/services/getting-started",
+  "/column/web-marketing-strategy-7-rules": "/services/getting-started",
+  "/column/web-team-structure-sme": "/services/getting-started",
 };
 
 /**

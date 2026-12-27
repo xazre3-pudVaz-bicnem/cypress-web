@@ -83,7 +83,7 @@ export const NEW_COMPARISON_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策完全ガイド", desc: "SEO全体像" },
-      { href: "/column/meo-vs-google-ads-comparison", label: "MEOとGoogle広告の比較", desc: "地域集客の比較" },
+      { href: "/meo/meo-vs-seo#ads", label: "MEOとGoogle広告のちがい", desc: "止めたあとに残るものと、使い分け" },
       { href: "/contact", label: "SEO・広告の無料相談", desc: "最適な施策をご提案" },
     ],
   },
@@ -126,7 +126,7 @@ export const NEW_COMPARISON_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/column/meo-vs-google-ads-comparison", label: "MEOとGoogle広告の比較", desc: "施策の使い分け" },
+      { href: "/meo/meo-vs-seo#ads", label: "MEOとGoogle広告のちがい", desc: "止めたあとに残るものと、使い分け" },
       { href: "/contact", label: "MEO対策の無料相談", desc: "信頼できる業者を探す" },
     ],
   },

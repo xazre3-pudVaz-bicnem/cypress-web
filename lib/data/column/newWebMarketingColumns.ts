@@ -90,7 +90,7 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "SEO対策の専門支援" },
-      { href: "/column/web-marketing-basics-for-sme", label: "Web集客基礎を読む", desc: "Web集客全体の戦略" },
+      { href: "/services/getting-started", label: "Web集客は何から始めるか", desc: "12週間の計画を作る道具つき" },
       { href: "/seo/seo-audit", label: "無料のSEO診断", desc: "20問に答えると、直す順番が出ます" },
       { href: "/contact", label: "Web集客戦略の無料相談をする", desc: "広告×SEOの最適な組み合わせ" },
     ],
@@ -139,7 +139,7 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "BtoB向けSEO支援" },
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "BtoB向けHP設計" },
-      { href: "/column/web-marketing-basics-for-sme", label: "Web集客基礎を読む", desc: "Web集客全体戦略" },
+      { href: "/services/getting-started", label: "Web集客は何から始めるか", desc: "12週間の計画を作る道具つき" },
       { href: "/contact", label: "BtoBのWeb集客を相談する", desc: "戦略設計の支援" },
     ],
   },
@@ -186,7 +186,7 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/web-design", label: "ホームページ制作サービスを見る", desc: "採用サイトの制作支援" },
       { href: "/seo", label: "SEO対策サービスを見る", desc: "採用SEOの支援" },
-      { href: "/column/web-marketing-basics-for-sme", label: "Web集客基礎を読む", desc: "Web集客全体戦略" },
+      { href: "/services/getting-started", label: "Web集客は何から始めるか", desc: "12週間の計画を作る道具つき" },
       { href: "/contact", label: "採用Webマーケティングを相談する", desc: "採用強化のWeb戦略" },
     ],
   },
@@ -232,7 +232,7 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
-      { href: "/column/web-marketing-basics-for-sme", label: "Web集客基礎を読む", desc: "Web集客戦略の全体像" },
+      { href: "/services/getting-started", label: "Web集客は何から始めるか", desc: "12週間の計画を作る道具つき" },
       { href: "/seo/search-console", label: "Search Consoleの使い方", desc: "登録の手順と、毎月10分で見る所" },
       { href: "/contact", label: "Web集客の効果測定設計を相談する", desc: "KPI設計の支援" },
     ],
@@ -372,7 +372,7 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/column/web-marketing-basics-for-sme", label: "Web集客基礎を読む", desc: "施策の優先順位の考え方" },
+      { href: "/services/getting-started", label: "Web集客は何から始めるか", desc: "12週間の計画を作る道具つき" },
       { href: "/contact", label: "低予算でのWeb集客を相談する", desc: "現状に合った施策の提案" },
     ],
   },
@@ -418,7 +418,7 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
-      { href: "/column/web-marketing-basics-for-sme", label: "Web集客基礎を読む", desc: "施策の全体像を理解する" },
+      { href: "/services/getting-started", label: "Web集客は何から始めるか", desc: "12週間の計画を作る道具つき" },
       { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "毎月の報告で、見る所と聞くこと" },
       { href: "/contact", label: "Web集客外注の無料相談をする", desc: "貴社の状況に合った外注先選定" },
     ],
@@ -465,7 +465,7 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
-      { href: "/column/web-marketing-basics-for-sme", label: "Web集客基礎を読む", desc: "Web集客戦略の全体像" },
+      { href: "/services/getting-started", label: "Web集客は何から始めるか", desc: "12週間の計画を作る道具つき" },
       { href: "/problems/no-inquiries", label: "問い合わせが来ないとき", desc: "止まっている所の見つけ方" },
       { href: "/contact", label: "カスタマージャーニー設計の相談をする", desc: "集客フロー全体の最適化" },
     ],

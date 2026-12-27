@@ -7,6 +7,7 @@ import { aiHub } from "./aiHub";
 import { aiPromptGuide } from "./aiPrompt";
 import { budgetGuide } from "./budget";
 import { choosingCompanyGuide } from "./choosingCompany";
+import { gettingStartedGuide } from "./gettingStarted";
 import { glossaryGuide } from "./glossaryGuide";
 import { problemGoogleGuide } from "./problemGoogle";
 import { problemInquiriesGuide } from "./problemInquiries";
@@ -79,6 +80,6 @@ export const SNS_GUIDES: BusinessGuide[] = [snsInstagramGuide, snsPostPlanningGu
 export const AI_GUIDES: BusinessGuide[] = [aiPromptGuide, aiContentGuide, aiChatbotGuide, aiAutomationGuide];
 /** お悩みから探す（/problems）と、その下のページ */
 export const PROBLEM_GUIDES: BusinessGuide[] = [problemsHub, problemInquiriesGuide, problemGoogleGuide, problemRankingGuide];
-/** 相談の前後に見るページ（予算・会社の選び方・流れ・公開前の点検・用語集） */
-export const HELP_GUIDES: BusinessGuide[] = [budgetGuide, choosingCompanyGuide, processGuide, webLaunchGuide, glossaryGuide];
+/** 相談の前後に見るページ（はじめの計画・予算・会社の選び方・流れ・公開前の点検・用語集） */
+export const HELP_GUIDES: BusinessGuide[] = [gettingStartedGuide, budgetGuide, choosingCompanyGuide, processGuide, webLaunchGuide, glossaryGuide];
 export const ALL_SERVICE_GUIDES: BusinessGuide[] = [...SERVICE_GUIDES, ...SERVICE_HUBS, ...SEO_GUIDES, ...WEB_GUIDES, ...SNS_GUIDES, ...AI_GUIDES, ...PROBLEM_GUIDES, ...HELP_GUIDES];

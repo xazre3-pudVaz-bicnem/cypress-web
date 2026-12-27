@@ -30,7 +30,7 @@ const RELATED_PAGES: Record<
     { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
     { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
     { href: "/meo/review-management", label: "口コミの返信の例文", desc: "場面ごとの文面と、消せる口コミの見分け方" },
-    { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
+    { href: "/meo/meo-vs-seo", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
   ],
   seo: [
     { href: "/seo", label: "SEO対策とは", desc: "検索エンジン最適化の基礎" },

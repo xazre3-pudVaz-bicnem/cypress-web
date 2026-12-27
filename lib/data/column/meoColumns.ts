@@ -162,7 +162,7 @@ export const MEO_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
       { href: "/seo", label: "SEO対策とは", desc: "ホームページSEO" },
-      { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
+      { href: "/meo/meo-vs-seo", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
       { href: "/web-design", label: "Web制作", desc: "MEO連携を考慮したサイト設計" },
       { href: "/meo/google-business-profile", label: "Googleビジネスプロフィールの登録", desc: "オーナー確認の進め方と、項目の入れ方" },
       { href: "/seo/local-seo", label: "町の名前と仕事で見つけてもらう", desc: "地図と検索の、受け持ちの分け方" },
@@ -198,7 +198,7 @@ export const MEO_COLUMNS: ColumnTopicPage[] = [
       { href: "/meo/choose-agency", label: "MEO対策の会社の選び方", desc: "契約の前に聞くこと" },
       { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-      { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
+      { href: "/meo/meo-vs-seo", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
       { href: "/contact", label: "無料相談・見積もり", desc: "MEO対策会社選びのご相談" },
     ],
   },

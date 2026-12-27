@@ -49,7 +49,7 @@ const ALL_SOLUTION_PAGES: SolutionPage[] = [
       { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示" },
       { href: "/meo/store-marketing", label: "店舗集客の方法", desc: "地図・SNS・LINE・チラシの役割" },
-      { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
+      { href: "/meo/meo-vs-seo", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
     ],
   },
   {
@@ -265,7 +265,7 @@ const ALL_SOLUTION_PAGES: SolutionPage[] = [
       { q: "自社でWeb担当者がいない場合でも依頼できますか？", a: "はい。Web担当者不在の企業を多くサポートしています。戦略立案から実施・月次報告まで一括対応するため、専門知識がなくても安心してお任せいただけます。" },
     ],
     related: [
-      { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
+      { href: "/meo/meo-vs-seo", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
       { href: "/meo/store-marketing", label: "店舗集客の方法", desc: "地図・SNS・LINE・チラシの役割" },
       { href: "/area/katsushika", label: "葛飾区の集客の相談先", desc: "駅ごとの店の数と、先にすること" },
       { href: "/contact", label: "無料相談", desc: "お気軽にご相談ください" },
@@ -456,7 +456,7 @@ const ALL_SOLUTION_PAGES: SolutionPage[] = [
     ],
     related: [
       { href: "/services/web-design", label: "Web制作×SEO", desc: "最初からSEO設計" },
-      { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
+      { href: "/meo/meo-vs-seo", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
       { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "検索上位表示" },
       { href: "/services/web-design", label: "ホームページ制作", desc: "SEO対応サイト" },
@@ -496,7 +496,7 @@ const ALL_SOLUTION_PAGES: SolutionPage[] = [
     ],
     related: [
       { href: "/industries/real-estate", label: "不動産向けサービス", desc: "業種別対応" },
-      { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
+      { href: "/meo/meo-vs-seo", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
       { href: "/meo/review-management", label: "口コミの返信の例文", desc: "場面ごとの文面と、消せる口コミの見分け方" },
       { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
@@ -536,7 +536,7 @@ const ALL_SOLUTION_PAGES: SolutionPage[] = [
     ],
     related: [
       { href: "/industries/construction", label: "建設業向けサービス", desc: "業種別対応" },
-      { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
+      { href: "/meo/meo-vs-seo", label: "MEOとSEOの違い", desc: "どちらを先にするか" },
       { href: "/web-design/corporate-site", label: "会社のホームページの作り方", desc: "載せる内容と、ページの構成" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "施工事例でSEO" },
       { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },

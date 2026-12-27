@@ -56,6 +56,8 @@ export const S = {
   adsTerms: ads("2472708", "検索語句レポートについて"),
   adsNegative: ads("2453972", "除外キーワードについて"),
   adsInvalid: ads("42995", "無効なクリック: 定義"),
+  adsMaps: ads("16388390", "Googleマップでの広告配信について"),
+  adsMapsLocal: ads("7040605", "Googleマップでローカル検索広告を表示する"),
   trends: { label: "Googleトレンドのデータに関するよくある質問｜Googleトレンド ヘルプ", href: "https://support.google.com/trends/answer/4365533?hl=ja" },
   psi: { label: "PageSpeed Insightsについて｜Google for Developers", href: "https://developers.google.com/speed/docs/insights/v5/about?hl=ja" },
   optimizeLcp: { label: "Largest Contentful Paint を最適化する｜web.dev", href: "https://web.dev/articles/optimize-lcp?hl=ja" },

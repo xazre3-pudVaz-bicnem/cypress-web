@@ -167,7 +167,7 @@ export const rankingGuide: BusinessGuide = {
     { href: "/meo/not-showing", label: "店が表示されないとき", desc: "確認待ち・停止・重複の見分け方" },
     { href: "/meo/category-setting", label: "業種の選び方", desc: "1つ目に置く業種と、外す業種" },
     { href: "/meo/review-request", label: "口コミの頼み方", desc: "例文とQRコードの作り方" },
-    { href: "/column/meo-vs-seo-which-better", label: "MEOとSEOのちがい", desc: "どちらを先にするかの決め方" },
+    { href: "/meo/meo-vs-seo", label: "MEOとSEOのちがい", desc: "どちらを先にするかの決め方" },
   ],
   cta: {
     heading: "どこから直せばよいか、順番をつけてお伝えします",
