@@ -181,7 +181,7 @@ export default function PrivacyPolicyPage() {
         {/* Hero */}
         <section data-page-hero className="pt-32 pb-14" style={{ background: "#FFFFFF" }}>
           <div className="max-w-6xl mx-auto px-6">
-            <nav className="flex items-center gap-2 text-[12px] text-[#6B7280] mb-8">
+            <nav className="flex items-center gap-2 text-[12px] text-[#5B6371] mb-8">
               <Link href="/" className="hover:text-[#333333] transition-colors">ホーム</Link>
               <span style={{ color: "#9CA3AF" }}>/</span>
               <span style={{ color: "#333333" }}>プライバシーポリシー</span>

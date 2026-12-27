@@ -16,7 +16,7 @@ export default function SubsidyDisclaimer({ bgColor = "#f0f1f2" }: Props) {
         <div className="max-w-3xl">
           <p
             className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5"
-            style={{ color: "#6B7280" }}
+            style={{ color: "#5B6371" }}
           >
             Important Notice
           </p>

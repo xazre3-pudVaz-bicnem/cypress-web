@@ -107,7 +107,7 @@ export default function CasesPage() {
                     <dl className="mt-6 grid grid-cols-3 gap-3 border-t pt-5" style={{ borderColor: "var(--v2-line)" }}>
                       {c.figures.map((f) => (
                         <div key={f.label} className="flex flex-col-reverse justify-end">
-                          <dt className="mt-1 text-[11px] font-medium leading-[1.6] text-[var(--v2-ink-sub)]">{f.label}</dt>
+                          <dt className="mt-1 text-[11px] font-medium leading-[1.6] text-[var(--v2-ink-sub)]"><Phrase>{f.label}</Phrase></dt>
                           <dd className="text-[clamp(15px,1.5vw,20px)] font-bold leading-[1.4] text-[var(--v2-blue)]">
                             <Phrase>{f.value}</Phrase>
                           </dd>

@@ -167,7 +167,7 @@ export default function MessagePage() {
               <span>/</span>
               <span style={{ color: "#374151" }}>代表メッセージ</span>
             </nav>
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Message from the CEO
             </p>
             <h1
@@ -185,7 +185,7 @@ export default function MessagePage() {
         {/* Section A: このページでわかること */}
         <section className="py-20 md:py-24" style={{ background: "#f0f1f2" }}>
           <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               What you&apos;ll learn
             </p>
             <h2
@@ -223,7 +223,7 @@ export default function MessagePage() {
             <div className="grid md:grid-cols-[1fr_300px] gap-16 items-start">
               {/* Message text */}
               <div>
-                <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+                <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
                   From the CEO
                 </p>
                 <h2
@@ -236,7 +236,7 @@ export default function MessagePage() {
                 <div className="space-y-0 text-[15px] leading-[1.9]" style={{ color: "#374151" }}>
                   {/* 創業への想い */}
                   <div style={{ borderTop: "1px solid #dde0e4", paddingTop: "28px", paddingBottom: "28px" }}>
-                    <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-4" style={{ color: "#6B7280" }}>
+                    <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-4" style={{ color: "#5B6371" }}>
                       なぜサイプレスを立ち上げたのか
                     </p>
                     <p className="mb-4">
@@ -255,7 +255,7 @@ export default function MessagePage() {
 
                   {/* Web・SEO・MEO・AIOを組み合わせた支援 */}
                   <div style={{ borderTop: "1px solid #dde0e4", paddingTop: "28px", paddingBottom: "28px" }}>
-                    <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-4" style={{ color: "#6B7280" }}>
+                    <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-4" style={{ color: "#5B6371" }}>
                       MEO・SEO・AIOを一体で設計する理由
                     </p>
                     <p className="mb-4">
@@ -274,7 +274,7 @@ export default function MessagePage() {
 
                   {/* お客様の成長こそが会社の成長 */}
                   <div style={{ borderTop: "1px solid #dde0e4", paddingTop: "28px", paddingBottom: "28px" }}>
-                    <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-4" style={{ color: "#6B7280" }}>
+                    <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-4" style={{ color: "#5B6371" }}>
                       お客様の成長こそが、会社の成長
                     </p>
                     <p className="mb-4">
@@ -290,7 +290,7 @@ export default function MessagePage() {
 
                   {/* 葛飾区への想いと全国対応 */}
                   <div style={{ borderTop: "1px solid #dde0e4", paddingTop: "28px", paddingBottom: "28px" }}>
-                    <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-4" style={{ color: "#6B7280" }}>
+                    <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-4" style={{ color: "#5B6371" }}>
                       葛飾区という地域への想い
                     </p>
                     <p className="mb-4">
@@ -306,7 +306,7 @@ export default function MessagePage() {
 
                   {/* 今後のビジョン */}
                   <div style={{ borderTop: "1px solid #dde0e4", paddingTop: "28px", paddingBottom: "28px" }}>
-                    <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-4" style={{ color: "#6B7280" }}>
+                    <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-4" style={{ color: "#5B6371" }}>
                       AI時代と、私たちが描く未来
                     </p>
                     <p className="mb-4">
@@ -325,7 +325,7 @@ export default function MessagePage() {
 
                   <div style={{ borderTop: "1px solid #dde0e4", paddingTop: "28px" }}>
                     <p className="font-black text-[17px] mb-1" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>織田 春樹</p>
-                    <p className="text-[13px]" style={{ color: "#6B7280" }}>代表取締役　株式会社サイプレス</p>
+                    <p className="text-[13px]" style={{ color: "#5B6371" }}>代表取締役　株式会社サイプレス</p>
                   </div>
                 </div>
               </div>
@@ -347,7 +347,7 @@ export default function MessagePage() {
                   </p>
                   <div style={{ borderTop: "1px solid #dde0e4", paddingTop: "20px" }}>
                     <p className="font-black text-[20px] mb-1" style={{ color: "#333333", fontFamily: "var(--font-serif)" }}>織田 春樹</p>
-                    <p className="text-[13px] mb-6" style={{ color: "#6B7280" }}>代表取締役</p>
+                    <p className="text-[13px] mb-6" style={{ color: "#5B6371" }}>代表取締役</p>
                     <div className="space-y-4">
                       {[
                         { label: "会社名", value: "株式会社サイプレス" },
@@ -373,7 +373,7 @@ export default function MessagePage() {
                         <span
                           key={tag}
                           className="text-[11px] px-2.5 py-1"
-                          style={{ background: "#FFFFFF", border: "1px solid #dde0e4", color: "#6B7280" }}
+                          style={{ background: "#FFFFFF", border: "1px solid #dde0e4", color: "#5B6371" }}
                         >
                           {tag}
                         </span>
@@ -391,7 +391,7 @@ export default function MessagePage() {
                     <Link
                       href="/company"
                       className="block text-center text-[12px] mt-4 transition-colors hover:text-[#333333]"
-                      style={{ color: "#6B7280" }}
+                      style={{ color: "#5B6371" }}
                     >
                       ← 会社情報へ戻る
                     </Link>
@@ -430,7 +430,7 @@ export default function MessagePage() {
         {/* Section C: 代表プロフィールと姿勢 */}
         <section className="py-20 md:py-24" style={{ background: "#f0f1f2" }}>
           <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               About the CEO
             </p>
             <h2
@@ -492,7 +492,7 @@ export default function MessagePage() {
         {/* Section D: 5つのお約束 */}
         <section className="py-20 md:py-24" style={{ background: "#FFFFFF" }}>
           <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Our Promises
             </p>
             <h2
@@ -524,7 +524,7 @@ export default function MessagePage() {
         <section className="py-20 md:py-24" style={{ background: "#f0f1f2" }}>
           <div className="max-w-6xl mx-auto px-6">
             <div className="max-w-3xl">
-              <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+              <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
                 To Our Clients
               </p>
               <h2

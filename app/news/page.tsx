@@ -38,7 +38,7 @@ export default function NewsPage() {
         <section data-page-hero className="pt-32 pb-12" style={{ background: "#FFFFFF" }}>
           <div className="max-w-5xl mx-auto px-6">
             <BreadcrumbJsonLd items={[{ name: "ホーム", href: "/" }, { name: "お知らせ" }]} />
-            <nav className="flex items-center gap-2 text-[12px] text-[#6B7280] mb-8">
+            <nav className="flex items-center gap-2 text-[12px] text-[#5B6371] mb-8">
               <Link href="/" className="hover:text-[#333333] transition-colors">ホーム</Link>
               <span style={{ color: "#9CA3AF" }}>/</span>
               <span style={{ color: "#333333" }}>お知らせ</span>

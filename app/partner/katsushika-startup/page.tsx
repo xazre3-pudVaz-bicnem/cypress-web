@@ -152,9 +152,9 @@ export default function Page() {
         <section data-page-hero style={{ background: "#f0f1f2", paddingTop: "128px", paddingBottom: "72px" }}>
           <div style={S.container}>
             <nav style={{ fontSize: "12px", color: "#9CA3AF", marginBottom: "24px" }}>
-              <Link href="/" style={{ color: "#6B7280" }}>ホーム</Link>
+              <Link href="/" style={{ color: "#5B6371" }}>ホーム</Link>
               <span style={{ margin: "0 8px" }}>/</span>
-              <Link href="/partner" style={{ color: "#6B7280" }}>パートナー制度</Link>
+              <Link href="/partner" style={{ color: "#5B6371" }}>パートナー制度</Link>
               <span style={{ margin: "0 8px" }}>/</span>
               <span style={{ color: "#333333" }}>葛飾区起業者向け販売パートナー制度</span>
             </nav>
@@ -165,7 +165,7 @@ export default function Page() {
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "12px" }}>
               創業初期の収益柱の一つとして、地域事業者にホームページ制作・SEO・MEO・AIOなどのWeb集客サービスを紹介できる制度です。
             </p>
-            <p style={{ fontSize: "14px", lineHeight: "1.85", color: "#6B7280", maxWidth: "640px", marginBottom: "36px" }}>
+            <p style={{ fontSize: "14px", lineHeight: "1.85", color: "#5B6371", maxWidth: "640px", marginBottom: "36px" }}>
               成約には商談内容や提案先の状況が影響します。成果・収入を保証するものではありません。無理な営業ではなく、必要としている事業者への紹介を前提にしています。
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "14px" }}>
@@ -360,7 +360,7 @@ export default function Page() {
                 </div>
               ))}
             </div>
-            <p style={{ fontSize: "13px", color: "#6B7280", maxWidth: "680px" }}>
+            <p style={{ fontSize: "13px", color: "#5B6371", maxWidth: "680px" }}>
               どのモデルが合うかは、ご経験・活動スタイル・目的によって異なります。まずはご相談ください。成果は提案先や商談内容によって変わります。
             </p>
           </div>
@@ -493,7 +493,7 @@ export default function Page() {
               ].map((item) => (
                 <Link key={item.href} href={item.href} style={{ background: "#f0f1f2", border: "1px solid #dde0e4", borderRadius: "8px", padding: "16px 14px", textDecoration: "none", display: "block" }}>
                   <p style={{ fontFamily: "var(--font-serif)", fontWeight: 700, fontSize: "13px", color: "#333333", marginBottom: "4px" }}>{item.label}</p>
-                  <p style={{ fontSize: "11px", color: "#6B7280" }}>{item.desc}</p>
+                  <p style={{ fontSize: "11px", color: "#5B6371" }}>{item.desc}</p>
                 </Link>
               ))}
             </div>

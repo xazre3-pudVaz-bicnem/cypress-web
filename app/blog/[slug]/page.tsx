@@ -320,6 +320,9 @@ export default async function BlogPostPage({
                   components={{
                     // ページの h1 は見出し帯の記事タイトルだけにする
                     h1: ({ children }) => <h2><Phrase>{children}</Phrase></h2>,
+                    // 見出しは、スマホで語の途中で折れないように、文節で区切る
+                    h2: ({ children }) => <h2><Phrase>{children}</Phrase></h2>,
+                    h3: ({ children }) => <h3><Phrase>{children}</Phrase></h3>,
                     // 記事を書いたあとに、ほかのページへまとめたページへのリンクも、転送を通さずにつなぐ
                     a: ({ href, children }) => <a href={href ? currentPath(href) : undefined}>{children}</a>,
                   }}
@@ -361,7 +364,7 @@ export default async function BlogPostPage({
                       株式会社サイプレス 編集部
                     </Link>
                   </p>
-                  <p style={{ fontSize: "12px", color: "#6B7280", marginTop: "4px", lineHeight: 1.7 }}>
+                  <p style={{ fontSize: "12px", color: "#5B6371", marginTop: "4px", lineHeight: 1.7 }}>
                     東京都葛飾区で、中小企業とお店の集客を手伝っている会社です。自社でも、給湯器の交換・畳・太陽光発電のサイトを作って運用しています。
                   </p>
                 </div>

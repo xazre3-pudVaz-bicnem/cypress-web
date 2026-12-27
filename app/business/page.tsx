@@ -129,7 +129,7 @@ export default function BusinessPage() {
         <section data-page-hero className="pt-32 pb-16" style={{ background: "#FFFFFF" }}>
           <div className="max-w-6xl mx-auto px-6">
             <BreadcrumbJsonLd items={[{ name: "ホーム", href: "/" }, { name: "事業内容" }]} />
-            <nav className="flex items-center gap-2 text-[12px] text-[#6B7280] mb-8">
+            <nav className="flex items-center gap-2 text-[12px] text-[#5B6371] mb-8">
               <Link href="/" className="hover:text-[#333333] transition-colors">
                 ホーム
               </Link>
@@ -201,7 +201,7 @@ export default function BusinessPage() {
                       <p className="text-[#374151] text-sm leading-relaxed mb-5">
                         {s.description}
                       </p>
-                      <p className="text-[#6B7280] text-xs leading-relaxed mb-6">
+                      <p className="text-[#5B6371] text-xs leading-relaxed mb-6">
                         対象：{s.target}
                       </p>
                       <Link
@@ -262,7 +262,7 @@ export default function BusinessPage() {
           <ScrollReveal>
             <p
               className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-4"
-              style={{ color: "#6B7280" }}
+              style={{ color: "#5B6371" }}
             >
               Other Business
             </p>

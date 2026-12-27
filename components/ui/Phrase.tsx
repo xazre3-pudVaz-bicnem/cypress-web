@@ -111,6 +111,7 @@ function insideCompoundVerb(prev: string, next: string): boolean {
 
 /** BudouX が途中で区切ってしまう語。ここに挙げた語の途中では折り返さない（見つけたら足す） */
 const KEEP = [
+  "という",
   "お問い合わせ",
   "お見積もり",
   "見積もり",

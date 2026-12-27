@@ -150,17 +150,17 @@ export default function SupportPolicyPage() {
                 alignItems: "center",
               }}
             >
-              <Link href="/" style={{ color: "#6B7280", textDecoration: "none" }}>
+              <Link href="/" style={{ color: "#5B6371", textDecoration: "none" }}>
                 ホーム
               </Link>
               <span style={{ color: "#9CA3AF" }}>/</span>
-              <Link href="/company" style={{ color: "#6B7280", textDecoration: "none" }}>
+              <Link href="/company" style={{ color: "#5B6371", textDecoration: "none" }}>
                 会社情報
               </Link>
               <span style={{ color: "#9CA3AF" }}>/</span>
               <span style={{ color: "#333333" }}>サポートポリシー</span>
             </nav>
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Support Policy
             </p>
             <h1
@@ -203,7 +203,7 @@ export default function SupportPolicyPage() {
         {/* このページでわかること */}
         <section style={{ background: "#FFFFFF", padding: "80px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               What You&apos;ll Learn
             </p>
             <h2
@@ -286,7 +286,7 @@ export default function SupportPolicyPage() {
         {/* 私たちのサポート方針 */}
         <section style={{ background: "#f0f1f2", padding: "80px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Our Policy
             </p>
             <h2
@@ -377,7 +377,7 @@ export default function SupportPolicyPage() {
         {/* 連絡・対応体制 */}
         <section style={{ background: "#FFFFFF", padding: "80px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Contact & Response
             </p>
             <h2
@@ -477,7 +477,7 @@ export default function SupportPolicyPage() {
         {/* ご支援の流れ（契約後） */}
         <section style={{ background: "#f0f1f2", padding: "80px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Post-Contract Flow
             </p>
             <h2
@@ -666,7 +666,7 @@ export default function SupportPolicyPage() {
         {/* 私たちがしないこと */}
         <section style={{ background: "#FFFFFF", padding: "80px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               What We Don&apos;t Do
             </p>
             <h2
@@ -766,7 +766,7 @@ export default function SupportPolicyPage() {
         {/* サポートに関するQ&A — intro */}
         <section style={{ background: "#f0f1f2", padding: "60px 0 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               FAQ
             </p>
             <h2

@@ -226,7 +226,7 @@ export default function PhilosophyPage() {
               <span>/</span>
               <span style={{ color: "#374151" }}>経営理念</span>
             </nav>
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Philosophy
             </p>
             <h1
@@ -244,7 +244,7 @@ export default function PhilosophyPage() {
         {/* Section A: このページでわかること */}
         <section className="py-20 md:py-24" style={{ background: "#f0f1f2" }}>
           <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               What you&apos;ll learn
             </p>
             <h2
@@ -309,7 +309,7 @@ export default function PhilosophyPage() {
         <section className="py-20 md:py-24" style={{ background: "#FFFFFF" }}>
           <div className="max-w-6xl mx-auto px-6">
             <div className="max-w-3xl">
-              <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-4" style={{ color: "#6B7280" }}>
+              <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-4" style={{ color: "#5B6371" }}>
                 Mission — 使命
               </p>
               <h2
@@ -337,7 +337,7 @@ export default function PhilosophyPage() {
         <section className="py-20 md:py-24" style={{ background: "#f0f1f2" }}>
           <div className="max-w-6xl mx-auto px-6">
             <div className="max-w-3xl">
-              <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-4" style={{ color: "#6B7280" }}>
+              <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-4" style={{ color: "#5B6371" }}>
                 Vision — ビジョン
               </p>
               <h2
@@ -364,7 +364,7 @@ export default function PhilosophyPage() {
         {/* Value */}
         <section className="py-20 md:py-24" style={{ background: "#FFFFFF" }}>
           <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Values — 大切にすること
             </p>
             <h2
@@ -398,7 +398,7 @@ export default function PhilosophyPage() {
         {/* Section C: 行動指針10条 */}
         <section className="py-20 md:py-24" style={{ background: "#f0f1f2" }}>
           <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Principles — 行動指針
             </p>
             <h2
@@ -458,7 +458,7 @@ export default function PhilosophyPage() {
         <section className="py-20 md:py-24" style={{ background: "#FFFFFF" }}>
           <div className="max-w-6xl mx-auto px-6">
             <div className="max-w-3xl">
-              <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+              <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
                 Why This Philosophy
               </p>
               <h2
@@ -491,7 +491,7 @@ export default function PhilosophyPage() {
         {/* Section E: 理念を体現するサービス設計 */}
         <section className="py-20 md:py-24" style={{ background: "#f0f1f2" }}>
           <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Philosophy in Action
             </p>
             <h2

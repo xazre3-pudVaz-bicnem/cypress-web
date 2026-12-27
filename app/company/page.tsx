@@ -66,7 +66,7 @@ export default function CompanyPage() {
               <span>/</span>
               <span style={{ color: "#374151" }}>会社情報</span>
             </nav>
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Company
             </p>
             <h1
@@ -84,7 +84,7 @@ export default function CompanyPage() {
         {/* Sub-pages navigation */}
         <section className="py-20 md:py-24" style={{ background: "#f0f1f2" }}>
           <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Contents
             </p>
             <h2
@@ -110,7 +110,7 @@ export default function CompanyPage() {
                         {page.label}
                       </span>
                     </div>
-                    <p className="text-[14px] leading-[1.8] ml-8" style={{ color: "#6B7280" }}>
+                    <p className="text-[14px] leading-[1.8] ml-8" style={{ color: "#5B6371" }}>
                       {page.desc}
                     </p>
                   </div>
@@ -134,7 +134,7 @@ export default function CompanyPage() {
         {/* Quick company profile */}
         <section className="py-20 md:py-24" style={{ background: "#FFFFFF" }}>
           <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Profile
             </p>
             <h2
@@ -144,6 +144,7 @@ export default function CompanyPage() {
               <Phrase>会社基本情報</Phrase>
             </h2>
             <div className="max-w-3xl">
+              <dl>
               {PROFILE_ROWS.map((row, i) => (
                 <div
                   key={row.label}
@@ -152,7 +153,7 @@ export default function CompanyPage() {
                 >
                   <dt
                     className="py-4 pr-6 text-[14px] font-medium"
-                    style={{ color: "#6B7280", background: "#f0f1f2", paddingLeft: "0" }}
+                    style={{ color: "#5B6371", background: "#f0f1f2", paddingLeft: "0" }}
                   >
                     {row.label}
                   </dt>
@@ -161,6 +162,7 @@ export default function CompanyPage() {
                   </dd>
                 </div>
               ))}
+              </dl>
               <div style={{ borderTop: "1px solid #dde0e4" }} />
               <div className="mt-6">
                 <Link

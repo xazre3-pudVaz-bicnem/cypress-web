@@ -75,7 +75,7 @@ export default function Page() {
         <section data-page-hero style={{ background: "#f0f1f2", paddingTop: "128px", paddingBottom: "72px" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <nav style={{ fontSize: "12px", color: "#9CA3AF", marginBottom: "24px" }}>
-              <Link href="/" style={{ color: "#6B7280" }}>ホーム</Link>
+              <Link href="/" style={{ color: "#5B6371" }}>ホーム</Link>
               <span style={{ margin: "0 8px" }}>/</span>
               <span style={{ color: "#333333" }}>パートナー制度</span>
             </nav>
@@ -86,7 +86,7 @@ export default function Page() {
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#374151", maxWidth: "640px", marginBottom: "16px" }}>
               株式会社サイプレスでは、ホームページ制作・SEO対策・MEO対策・AIO対策などのWeb集客サービスを地域事業者へ紹介できる複数のパートナー制度を用意しています。
             </p>
-            <p style={{ fontSize: "14px", lineHeight: "1.85", color: "#6B7280", maxWidth: "640px" }}>
+            <p style={{ fontSize: "14px", lineHeight: "1.85", color: "#5B6371", maxWidth: "640px" }}>
               成約には商談内容や提案先の状況が影響します。成果・収入を保証するものではありません。無理な営業ではなく、必要としている事業者への紹介を前提にしています。
             </p>
           </div>

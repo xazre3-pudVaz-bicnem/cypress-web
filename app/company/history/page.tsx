@@ -153,17 +153,17 @@ export default function HistoryPage() {
                 alignItems: "center",
               }}
             >
-              <Link href="/" style={{ color: "#6B7280", textDecoration: "none" }}>
+              <Link href="/" style={{ color: "#5B6371", textDecoration: "none" }}>
                 ホーム
               </Link>
               <span style={{ color: "#9CA3AF" }}>/</span>
-              <Link href="/company" style={{ color: "#6B7280", textDecoration: "none" }}>
+              <Link href="/company" style={{ color: "#5B6371", textDecoration: "none" }}>
                 会社情報
               </Link>
               <span style={{ color: "#9CA3AF" }}>/</span>
               <span style={{ color: "#333333" }}>会社の歩み</span>
             </nav>
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               History &amp; Vision
             </p>
             <h1
@@ -207,7 +207,7 @@ export default function HistoryPage() {
         {/* このページでわかること */}
         <section style={{ background: "#FFFFFF", padding: "80px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               What You&apos;ll Learn
             </p>
             <h2
@@ -290,7 +290,7 @@ export default function HistoryPage() {
         {/* 設立の沿革 */}
         <section style={{ background: "#f0f1f2", padding: "80px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Timeline
             </p>
             <h2
@@ -340,7 +340,7 @@ export default function HistoryPage() {
                   }}
                 >
                   <div>
-                    <p style={{ fontSize: "13px", fontWeight: 500, color: "#6B7280" }}>{item.date}</p>
+                    <p style={{ fontSize: "13px", fontWeight: 500, color: "#5B6371" }}>{item.date}</p>
                   </div>
                   <div>
                     <p
@@ -384,7 +384,7 @@ export default function HistoryPage() {
                 />
               </div>
               <div>
-                <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+                <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
                   Our Founding Story
                 </p>
                 <h2
@@ -420,7 +420,7 @@ export default function HistoryPage() {
         {/* 解決したかった課題 */}
         <section style={{ background: "#f0f1f2", padding: "80px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Problem We&apos;re Solving
             </p>
             <h2
@@ -598,7 +598,7 @@ export default function HistoryPage() {
         {/* 現在進行中の取り組み */}
         <section style={{ background: "#FFFFFF", padding: "80px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Current Initiatives
             </p>
             <h2
@@ -689,7 +689,7 @@ export default function HistoryPage() {
         <section style={{ background: "#f0f1f2", padding: "80px 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
             <div style={{ maxWidth: "800px" }}>
-              <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+              <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
                 Overview
               </p>
               <h2
@@ -762,7 +762,7 @@ export default function HistoryPage() {
         {/* FAQ intro */}
         <section style={{ background: "#FFFFFF", padding: "60px 0 0" }}>
           <div style={{ maxWidth: "72rem", margin: "0 auto", padding: "0 24px" }}>
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               FAQ
             </p>
             <h2

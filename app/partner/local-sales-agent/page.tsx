@@ -141,10 +141,10 @@ export default function Page() {
         {/* HERO */}
         <section data-page-hero data-tone="dark" style={{ background: "#293540", paddingTop: "128px", paddingBottom: "80px" }}>
           <div style={S.container}>
-            <nav style={{ fontSize: "12px", color: "#6B7280", marginBottom: "24px" }}>
-              <Link href="/" style={{ color: "#6B7280" }}>ホーム</Link>
+            <nav style={{ fontSize: "12px", color: "#5B6371", marginBottom: "24px" }}>
+              <Link href="/" style={{ color: "#5B6371" }}>ホーム</Link>
               <span style={{ margin: "0 8px" }}>/</span>
-              <Link href="/partner" style={{ color: "#6B7280" }}>パートナー制度</Link>
+              <Link href="/partner" style={{ color: "#5B6371" }}>パートナー制度</Link>
               <span style={{ margin: "0 8px" }}>/</span>
               <span style={{ color: "#9CA3AF" }}>販売代理店・取次店募集</span>
             </nav>
@@ -155,7 +155,7 @@ export default function Page() {
             <p style={{ fontSize: "16px", lineHeight: "1.9", color: "#9CA3AF", maxWidth: "640px", marginBottom: "16px" }}>
               株式会社サイプレスでは、ホームページ制作、SEO対策、MEO対策、AIO対策などのWeb集客サービスを地域の事業者へ紹介できる販売代理店・取次店を募集しています。
             </p>
-            <p style={{ fontSize: "14px", lineHeight: "1.85", color: "#6B7280", maxWidth: "640px", marginBottom: "40px" }}>
+            <p style={{ fontSize: "14px", lineHeight: "1.85", color: "#5B6371", maxWidth: "640px", marginBottom: "40px" }}>
               成約には商談内容や提案先の状況が影響します。成果・収入を保証するものではありません。誇大表現・虚偽表現による営業は禁止しています。
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "14px" }}>
@@ -331,7 +331,7 @@ export default function Page() {
               ].map((item) => (
                 <Link key={item.href} href={item.href} style={{ background: "#f0f1f2", border: "1px solid #dde0e4", borderRadius: "8px", padding: "16px 14px", textDecoration: "none", display: "block" }}>
                   <p style={{ fontFamily: "var(--font-serif)", fontWeight: 700, fontSize: "13px", color: "#333333", marginBottom: "4px", lineHeight: 1.5 }}>{item.label}</p>
-                  <p style={{ fontSize: "11px", color: "#6B7280" }}>{item.desc}</p>
+                  <p style={{ fontSize: "11px", color: "#5B6371" }}>{item.desc}</p>
                 </Link>
               ))}
             </div>

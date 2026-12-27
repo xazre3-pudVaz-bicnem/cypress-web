@@ -79,7 +79,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
         <section data-page-hero="article" className="pt-32 pb-12" style={{ background: "#FFFFFF" }}>
           <div className="max-w-3xl mx-auto px-6">
             <BreadcrumbJsonLd items={[{ name: "ホーム", href: "/" }, { name: "お知らせ", href: "/news" }, { name: article.title }]} />
-            <nav className="flex items-center gap-2 text-[12px] text-[#6B7280] mb-8 flex-wrap">
+            <nav className="flex items-center gap-2 text-[12px] text-[#5B6371] mb-8 flex-wrap">
               <Link href="/" className="hover:text-[#333333] transition-colors">ホーム</Link>
               <span style={{ color: "#9CA3AF" }}>/</span>
               <Link href="/news" className="hover:text-[#333333] transition-colors">お知らせ</Link>
@@ -124,7 +124,7 @@ export default async function NewsArticlePage({ params }: { params: Promise<{ sl
           <div className="flex items-center justify-between flex-wrap gap-4">
             <Link
               href="/news"
-              className="flex items-center gap-2 text-sm text-[#6B7280] hover:text-[#333333] transition-colors"
+              className="flex items-center gap-2 text-sm text-[#5B6371] hover:text-[#333333] transition-colors"
             >
               <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18" />

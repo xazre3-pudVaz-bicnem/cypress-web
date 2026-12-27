@@ -299,7 +299,7 @@ export default function ValuePage() {
               <span>/</span>
               <span style={{ color: "#374151" }}>私たちが大切にしていること</span>
             </nav>
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Value &amp; Philosophy
             </p>
             <h1
@@ -317,7 +317,7 @@ export default function ValuePage() {
         {/* Section A: このページでわかること */}
         <section className="py-20 md:py-24" style={{ background: "#f0f1f2" }}>
           <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               On This Page
             </p>
             <h2
@@ -352,7 +352,7 @@ export default function ValuePage() {
         {/* Section B: 選ばれる理由 — 5つの価値 */}
         <section className="py-20 md:py-24" style={{ background: "#FFFFFF" }}>
           <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Why Choose Us
             </p>
             <h2
@@ -406,7 +406,7 @@ export default function ValuePage() {
         {/* Section C: お客様へのコミットメント */}
         <section className="py-20 md:py-24" style={{ background: "#f0f1f2" }}>
           <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Our Commitment
             </p>
             <h2
@@ -445,7 +445,7 @@ export default function ValuePage() {
         {/* Section D: 私たちが支援したい方 */}
         <section className="py-20 md:py-24" style={{ background: "#FFFFFF" }}>
           <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Ideal Clients
             </p>
             <h2

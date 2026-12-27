@@ -235,7 +235,7 @@ export default function AboutCypressPage() {
               <span>/</span>
               <span style={{ color: "#374151" }}>株式会社サイプレスとは</span>
             </nav>
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               About Cypress
             </p>
             <h1
@@ -254,7 +254,7 @@ export default function AboutCypressPage() {
         {/* Company Info */}
         <section className="py-20" style={{ background: "#f0f1f2", borderTop: "1px solid #dde0e4" }}>
           <div className="max-w-4xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Company Overview
             </p>
             <h2
@@ -297,7 +297,7 @@ export default function AboutCypressPage() {
                   alignItems: "center",
                   gap: "6px",
                   fontSize: "13px",
-                  color: "#6B7280",
+                  color: "#5B6371",
                   textDecoration: "none",
                   borderBottom: "1px solid #c6cbd1",
                   paddingBottom: "2px",
@@ -312,7 +312,7 @@ export default function AboutCypressPage() {
         {/* Name Origin */}
         <section className="py-20" style={{ background: "#FFFFFF", borderTop: "1px solid #dde0e4" }}>
           <div className="max-w-4xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Company Name
             </p>
             <h2
@@ -333,7 +333,7 @@ export default function AboutCypressPage() {
               <p className="text-[14px] leading-[1.8]" style={{ color: "#9CA3AF" }}>
                 ※「サイプレス」という名称は他業種にも存在する一般名詞ですが、
                 株式会社サイプレス（Cypress Inc.、所在地：東京都葛飾区）はWebマーケティング会社として2026年5月に設立された会社です。
-                ウェブサイトURLは <strong style={{ color: "#6B7280" }}>www.cypress-all.co.jp</strong> です。
+                ウェブサイトURLは <strong style={{ color: "#5B6371" }}>www.cypress-all.co.jp</strong> です。
               </p>
             </div>
           </div>
@@ -342,7 +342,7 @@ export default function AboutCypressPage() {
         {/* Services */}
         <section className="py-20" style={{ background: "#f0f1f2", borderTop: "1px solid #dde0e4" }}>
           <div className="max-w-4xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Services
             </p>
             <h2
@@ -390,7 +390,7 @@ export default function AboutCypressPage() {
                   >
                     <Phrase>{svc.label}</Phrase>
                   </h3>
-                  <p style={{ fontSize: "13px", color: "#6B7280", lineHeight: "1.85", marginBottom: "16px" }}>
+                  <p style={{ fontSize: "13px", color: "#5B6371", lineHeight: "1.85", marginBottom: "16px" }}>
                     {svc.body}
                   </p>
                   <Link
@@ -431,7 +431,7 @@ export default function AboutCypressPage() {
         {/* Why Cypress */}
         <section className="py-20" style={{ background: "#FFFFFF", borderTop: "1px solid #dde0e4" }}>
           <div className="max-w-4xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Why Cypress
             </p>
             <h2
@@ -454,10 +454,11 @@ export default function AboutCypressPage() {
                   }}
                 >
                   <span
+                    aria-hidden
                     style={{
                       fontFamily: "var(--font-display)",
                       fontSize: "24px",
-                      color: "#dde0e4",
+                      color: "#8a929d",
                       letterSpacing: "0.05em",
                       lineHeight: 1,
                       paddingTop: "4px",
@@ -477,7 +478,7 @@ export default function AboutCypressPage() {
                     >
                       <Phrase>{d.title}</Phrase>
                     </h3>
-                    <p style={{ fontSize: "14px", color: "#6B7280", lineHeight: "1.85" }}>
+                    <p style={{ fontSize: "14px", color: "#5B6371", lineHeight: "1.85" }}>
                       {d.body}
                     </p>
                   </div>

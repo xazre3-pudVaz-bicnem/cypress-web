@@ -274,7 +274,7 @@ export default function ProfilePage() {
               <span>/</span>
               <span style={{ color: "#374151" }}>会社概要</span>
             </nav>
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Company Profile
             </p>
             <h1
@@ -303,7 +303,7 @@ export default function ProfilePage() {
         {/* Section A: このページでわかること */}
         <section className="py-20 md:py-24" style={{ background: "#f0f1f2" }}>
           <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               On This Page
             </p>
             <h2
@@ -338,7 +338,7 @@ export default function ProfilePage() {
         {/* Section B: 会社概要テーブル */}
         <section className="py-20 md:py-24" style={{ background: "#FFFFFF" }}>
           <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Corporate Information
             </p>
             <h2
@@ -360,7 +360,7 @@ export default function ProfilePage() {
                   >
                     <dt
                       className="py-5 pr-6 text-[14px] font-medium"
-                      style={{ color: "#6B7280", background: "#f0f1f2", borderRight: "1px solid #dde0e4" }}
+                      style={{ color: "#5B6371", background: "#f0f1f2", borderRight: "1px solid #dde0e4" }}
                     >
                       {row.label}
                     </dt>
@@ -414,7 +414,7 @@ export default function ProfilePage() {
         {/* Section C: 事業内容の詳細 */}
         <section className="py-20 md:py-24" style={{ background: "#f0f1f2" }}>
           <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Business Areas
             </p>
             <h2
@@ -471,7 +471,7 @@ export default function ProfilePage() {
         {/* Section D: 対応エリア */}
         <section className="py-20 md:py-24" style={{ background: "#FFFFFF" }}>
           <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Service Area
             </p>
             <h2
@@ -536,7 +536,7 @@ export default function ProfilePage() {
         {/* Section E: アクセス情報 */}
         <section className="py-20 md:py-24" style={{ background: "#f0f1f2" }}>
           <div className="max-w-6xl mx-auto px-6">
-            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#6B7280" }}>
+            <p className="text-[11px] font-semibold tracking-[0.22em] uppercase mb-5" style={{ color: "#5B6371" }}>
               Access
             </p>
             <h2
