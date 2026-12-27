@@ -188,7 +188,7 @@ export const processGuide: BusinessGuide = {
     { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
     { href: "/faq", label: "よくある質問", desc: "お金・契約・情報の扱い" },
     { href: "/cases", label: "制作事例", desc: "自社のサイトと、お手伝いした仕事" },
-    { href: "/contact", label: "お問い合わせ", desc: "一言だけでも送れます" },
+    { href: "/services/budget", label: "予算の決め方", desc: "1件の利益から、使ってよい金額を計算する" },
   ],
   cta: {
     heading: "まず、困っていることを一言だけ",

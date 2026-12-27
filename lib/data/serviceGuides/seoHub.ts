@@ -157,6 +157,7 @@ export const seoHub: BusinessGuide = {
             { href: "/seo/content-seo", title: "役に立つページの作り方", body: "書く前の調べ方と、重なった記事のまとめ方" },
             { href: "/seo/internal-seo", title: "ページの中の整え方", body: "題名、見出し、ページどうしのつなぎ方" },
             { href: "/seo/search-console", title: "Search Consoleの見方", body: "始め方と、毎月見る所" },
+            { href: "/seo/analytics", title: "アクセス解析（GA4）の見方", body: "毎月見る5つの数字と、電話・フォーム・LINEの数え方" },
             { href: "/seo/page-speed", title: "表示の速さ", body: "無料で測る方法と、写真を軽くするやり方" },
             { href: "/seo/external-seo", title: "ほかのサイトからのリンク", body: "紹介してもらう方法と、買ってはいけないわけ" },
             { href: "/seo/structured-data", title: "構造化データ", body: "会社や記事の情報を、機械にも伝わる形で書く" },

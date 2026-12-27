@@ -206,6 +206,10 @@ export const webDesignServiceGuide: BusinessGuide = {
           ],
         },
         {
+          kind: "text",
+          paras: ["使ってよい金額が決まっていないときは、[予算の決め方](/services/budget)で、1件の利益から、元が取れるまでの月数を計算できます。"],
+        },
+        {
           kind: "box",
           title: "補助を使えるかを、先に確かめられます",
           body: "東京23区と、松戸・柏・埼玉県南部の市が出している、ホームページの補助を調べました。区を選んで制作費を入れると、いまの受付と、補助の目安が出ます。[使える補助を調べる](/area/tokyo)",

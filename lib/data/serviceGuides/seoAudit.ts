@@ -38,7 +38,7 @@ export const seoAuditGuide: BusinessGuide = {
             ["[Search Console](/seo/search-console)", "表示された言葉、押された数、登録されていない理由", "月に1回"],
             ["PageSpeed Insights", "表示の速さと、重くしているもの", "写真や機能を足したとき"],
             ["リッチリザルト テスト", "[構造化データ](/seo/structured-data)に、まちがいが無いか", "書き加えたとき"],
-            ["Googleアナリティクス", "来た人が、どのページを見て、何を押したか", "月に1回"],
+            ["[Googleアナリティクス](/seo/analytics)", "来た人が、どのページを見て、何を押したか", "月に1回"],
           ],
         },
       ],

@@ -205,7 +205,7 @@ export const seoSearchConsoleGuide: BusinessGuide = {
   related: [
     { href: "/problems/google-not-showing", label: "Googleに出てこないとき", desc: "会社名で調べても出ないときの、確かめる順番" },
     { href: "/seo/keyword-research", label: "キーワードの選び方", desc: "表示されている言葉から、次のページを決める" },
-    { href: "/seo/internal-seo", label: "ページの中の整え方", desc: "題名、リンク、転送の直し方" },
+    { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "来たあとの数字と、問い合わせの数え方" },
     { href: "/services/seo", label: "SEO対策の代行・相談", desc: "毎月の数字を、いっしょに読みます" },
   ],
   cta: {

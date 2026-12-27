@@ -749,7 +749,7 @@ const ALL_PROCESS_PAGES: ProcessPage[] = [
     ],
     related: [
       { href: "/process", label: "ご相談の流れ", desc: "期間の目安と、用意するもの" },
-      { href: "/column/google-analytics-ga4-setup-guide", label: "データ分析・改善提案", desc: "分析サービス" },
+      { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "毎月見る5つの数字と、問い合わせの数え方" },
       { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEOサービス詳細" },
       { href: "/contact", label: "お問い合わせ", desc: "まず相談する" },
@@ -835,7 +835,7 @@ const ALL_PROCESS_PAGES: ProcessPage[] = [
     ],
     related: [
       { href: "/process", label: "ご相談の流れ", desc: "期間の目安と、用意するもの" },
-      { href: "/column/google-analytics-ga4-setup-guide", label: "データ分析・改善提案", desc: "分析サービス" },
+      { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "毎月見る5つの数字と、問い合わせの数え方" },
       { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEOの改善サイクル" },
       { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
@@ -922,7 +922,7 @@ const ALL_PROCESS_PAGES: ProcessPage[] = [
     ],
     related: [
       { href: "/process", label: "ご相談の流れ", desc: "期間の目安と、用意するもの" },
-      { href: "/column/google-analytics-ga4-setup-guide", label: "データ分析・改善提案", desc: "分析サービス" },
+      { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "毎月見る5つの数字と、問い合わせの数え方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEO改善の詳細" },
       { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/seo", label: "SEO戦略ガイド", desc: "改善戦略を学ぶ" },

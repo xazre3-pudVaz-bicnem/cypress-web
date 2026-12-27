@@ -40,7 +40,7 @@ export const NEW_COST2_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/column/web-marketing-strategy-7-rules", label: "Webマーケティング7鉄則", desc: "全体戦略の解説" },
-      { href: "/column/google-analytics-ga4-setup-guide", label: "GA4設定・使い方", desc: "効果測定ツールの設定" },
+      { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "毎月見る5つの数字と、問い合わせの数え方" },
       { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/contact", label: "ROI分析・改善の相談", desc: "無料相談はこちら" },
     ],
@@ -85,7 +85,7 @@ export const NEW_COST2_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/column/meo-vs-google-ads-comparison", label: "MEOとGoogle広告の比較", desc: "施策の使い分け" },
-      { href: "/column/web-marketing-roi-calculation-guide", label: "Webマーケティング費用対効果", desc: "ROI計算方法" },
+      { href: "/services/budget", label: "Web集客の予算の決め方", desc: "1件の利益から逆算する計算" },
       { href: "/contact", label: "Google広告の無料相談", desc: "費用・効果の見積もり" },
     ],
   },
@@ -127,7 +127,7 @@ export const NEW_COST2_COLUMNS: ColumnTopicPage[] = [
       { q: "Webマーケティング予算の計画立案を相談できますか？", a: "はい、株式会社サイプレスではWebマーケティング予算計画の策定・施策の優先順位設計・KPI設定・ROI試算を無料相談で対応しています。" },
     ],
     related: [
-      { href: "/column/web-marketing-roi-calculation-guide", label: "WebマーケティングROI計算", desc: "費用対効果の測定" },
+      { href: "/services/budget", label: "Web集客の予算の決め方", desc: "1件の利益から逆算する計算" },
       { href: "/column/web-marketing-strategy-7-rules", label: "Webマーケティング7鉄則", desc: "全体戦略ガイド" },
       { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/contact", label: "予算計画の無料相談", desc: "最適な予算配分をご提案" },

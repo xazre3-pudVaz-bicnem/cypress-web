@@ -96,7 +96,7 @@ export const GLOSSARY_GROUPS: GlossaryGroup[] = [
       { id: "impression", term: "表示回数（インプレッション）", meaning: "検索の結果や広告に、自分のページが出た回数です。見られた回数ではありません。", link: { href: "/seo/search-console#numbers", label: "4つの数字の意味" } },
       { id: "ctr", term: "クリック率（CTR）", meaning: "出た回数のうち、押された割合です。100回出て3回押されたら、3%です。" },
       { id: "cv-rate", term: "CV・CV率（コンバージョン率）", meaning: "CVは、問い合わせや予約など、増やしたい行動の数です。CV率は、見に来た人のうち、そうした人の割合です。", ask: "何を1件と数えていますか。電話も入っていますか。", link: { href: "/problems/no-inquiries#calc", label: "あと何人必要かの計算" } },
-      { id: "ga4", term: "Googleアナリティクス（GA4）", meaning: "見に来た人の数や、来た道すじが分かる、Googleの無料の道具です。", ask: "うちの会社のアカウントで、見られますか。", link: { href: "/column/google-analytics-ga4-setup-guide", label: "入れ方と、見る所" } },
+      { id: "ga4", term: "Googleアナリティクス（GA4）", meaning: "見に来た人の数や、来た道すじが分かる、Googleの無料の道具です。", ask: "うちの会社のアカウントで、見られますか。", link: { href: "/seo/analytics", label: "入れ方と、毎月見る5つの数字" } },
       { id: "bounce-rate", term: "直帰率（ちょっきりつ）", meaning: "いまのGoogleアナリティクスでは、10秒より短く、1ページだけで、問い合わせなどもせずに帰った訪問の割合です。古い版とは、数え方が違います。", ask: "数え方は、新しいほうですか。" },
       { id: "kpi", term: "KPI（ケーピーアイ）", meaning: "目標に近づいているかを見るための、途中の数字です。目標が「月10件の問い合わせ」なら、見に来た人の数などです。", ask: "この数字が増えると、問い合わせは増えますか。" },
       { id: "pdca", term: "PDCA（ピーディーシーエー）", meaning: "決める・やる・確かめる・直す、をくり返すことです。", ask: "先月やってみて、やめたことは何ですか。" },

@@ -373,7 +373,7 @@ const ALL_CHECKLIST_PAGES: ChecklistPage[] = [
     related: [
       { href: "/services/web-design", label: "ホームページ制作", desc: "公開までサポート" },
       { href: "/seo/seo-audit", label: "無料のSEO診断", desc: "20問に答えると、直す順番が出ます" },
-      { href: "/column/google-analytics-ga4-setup-guide", label: "アナリティクス設定", desc: "計測環境の構築" },
+      { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "毎月見る5つの数字と、問い合わせの数え方" },
       { href: "/seo/page-speed", label: "ホームページの表示の速さ", desc: "測り方と、直す順番" },
       { href: "/web-design/renewal", label: "ホームページのリニューアル", desc: "作り直すかの見分け方と、転送の表" },
       { href: "/web-design", label: "ホームページ制作", desc: "成果につながるサイト制作" },
@@ -1018,7 +1018,7 @@ const ALL_CHECKLIST_PAGES: ChecklistPage[] = [
     related: [
       { href: "/problems/no-inquiries", label: "CV率", desc: "コンバージョン率の改善" },
       { href: "/services/web-design", label: "ホームページ制作", desc: "CV最適化サイト制作" },
-      { href: "/column/google-analytics-ga4-setup-guide", label: "アナリティクス設定", desc: "CV計測の設定" },
+      { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "毎月見る5つの数字と、問い合わせの数え方" },
       { href: "/checklist/website-launch", label: "公開前のチェックリスト", desc: "24の質問に答えると、直す順番が出ます" },
       { href: "/seo/seo-audit", label: "無料のSEO診断", desc: "20問に答えると、直す順番が出ます" },
       { href: "/web-design", label: "ホームページ制作", desc: "成果につながるサイト制作" },
@@ -1303,7 +1303,7 @@ const ALL_CHECKLIST_PAGES: ChecklistPage[] = [
       { q: "GA4のデータをレポートとして活用するにはどうすればいいですか？", a: "GA4のLooker Studio（旧Googleデータポータル）連携を使うと、視覚的なダッシュボードを無料で作成できます。セッション数・CV数・流入チャネル・主要ページの閲覧数などをひとつの画面で確認できるため、月次レポートの効率化に役立ちます。" },
     ],
     related: [
-      { href: "/column/google-analytics-ga4-setup-guide", label: "アナリティクス設定代行", desc: "GA4・CV計測の設定" },
+      { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "毎月見る5つの数字と、問い合わせの数え方" },
       { href: "/process", label: "ご相談の流れ", desc: "期間の目安と、用意するもの" },
       { href: "/seo/seo-audit", label: "無料のSEO診断", desc: "20問に答えると、直す順番が出ます" },
       { href: "/checklist/website-launch", label: "公開前のチェックリスト", desc: "24の質問に答えると、直す順番が出ます" },

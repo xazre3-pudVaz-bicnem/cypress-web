@@ -367,7 +367,7 @@ const ALL_GLOSSARY_PAGES: GlossaryPage[] = [
     ],
     related: [
       { href: "/glossary", label: "用語集", desc: "見積書・打ち合わせで出る言葉" },
-      { href: "/column/google-analytics-ga4-setup-guide", label: "アナリティクス設定", desc: "CV率計測の環境構築" },
+      { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "毎月見る5つの数字と、問い合わせの数え方" },
       { href: "/services/web-design", label: "Web制作×SEO", desc: "CV設計を組み込んだサイト" },
       { href: "/services/web-design", label: "ホームページ制作サービス", desc: "CVR最適化設計" },
       { href: "/web-design/landing-page", label: "LP（ランディングページ）", desc: "CV率向上のためのLP" },
@@ -474,7 +474,7 @@ const ALL_GLOSSARY_PAGES: GlossaryPage[] = [
     ],
     related: [
       { href: "/process", label: "ご相談の流れ", desc: "期間の目安と、用意するもの" },
-      { href: "/column/google-analytics-ga4-setup-guide", label: "アナリティクス設定", desc: "KPI計測環境の構築" },
+      { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "毎月見る5つの数字と、問い合わせの数え方" },
       { href: "/problems/no-inquiries", label: "CV率", desc: "重要なKPI指標" },
       { href: "/glossary", label: "用語集", desc: "見積書・打ち合わせで出る言葉" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "KPI設計を相談する" },
@@ -891,7 +891,7 @@ const ALL_GLOSSARY_PAGES: GlossaryPage[] = [
       { q: "直帰率を計測・分析するためのツールは何がありますか？", a: "Google Analytics 4（無料）が基本ツールです。どこでユーザーが離脱しているかを詳しく分析するにはMicrosoft Clarity（無料・ヒートマップ機能付き）やHotjarが有効です。セッション録画機能で実際のユーザー行動を確認することで離脱の原因を直接観察できます。" },
     ],
     related: [
-      { href: "/column/google-analytics-ga4-setup-guide", label: "アナリティクス設定", desc: "GA4での計測" },
+      { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "毎月見る5つの数字と、問い合わせの数え方" },
       { href: "/problems/no-inquiries", label: "CV率", desc: "コンバージョン率" },
       { href: "/seo/page-speed", label: "Core Web Vitals", desc: "表示速度改善で直帰率を下げる" },
       { href: "/glossary", label: "用語集", desc: "見積書・打ち合わせで出る言葉" },

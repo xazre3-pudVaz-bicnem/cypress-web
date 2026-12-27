@@ -185,7 +185,7 @@ export const seoAdsGuide: BusinessGuide = {
   checkedAt: SERVICE_CHECKED_AT,
   faqHeading: "広告とSEOの、よくある質問",
   related: [
-    { href: "/seo", label: "SEO対策とは", desc: "検索に出る仕組みと、直す順番" },
+    { href: "/services/budget", label: "Web集客の予算の決め方", desc: "元が取れるまでの月数の計算" },
     { href: "/web-design/landing-page", label: "広告の行き先のページ", desc: "1枚のページに、何をどの順番で書くか" },
     { href: "/meo", label: "MEO対策とは", desc: "近くの人に、地図で見つけてもらう" },
     { href: "/services/seo", label: "SEO対策の代行・相談", desc: "広告に頼りすぎない集め方を、いっしょに考えます" },

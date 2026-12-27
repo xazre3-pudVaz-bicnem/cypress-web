@@ -373,7 +373,7 @@ export const KATSUSHIKA_AREA_DEEPDIVE_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/meo/review-request", label: "口コミの頼み方", desc: "例文とQRコードの作り方" },
-      { href: "/column/access-analysis-improvement-cycle", label: "アクセス解析から直す手順", desc: "月に1回の見直し方" },
+      { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "毎月見る5つの数字と、問い合わせの数え方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "リスク管理のご相談も可" },
       { href: "/seo/keyword-research", label: "キーワードの選び方", desc: "お客様が打つ言葉の集め方と、決め方" },
       { href: "/sns/instagram", label: "Instagramの使い方", desc: "プロフィール・写真・リールの整え方" },

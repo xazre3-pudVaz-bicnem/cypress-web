@@ -303,7 +303,7 @@ export const choosingCompanyGuide: BusinessGuide = {
   faqHeading: "会社選びの、よくある質問",
   related: [
     { href: "/meo/choose-agency", label: "MEOの代行の選び方", desc: "Googleマップを頼む前に確かめること" },
-    { href: "/services/seo", label: "SEOを頼む", desc: "当社がすること・しないこと" },
+    { href: "/services/budget", label: "予算の決め方", desc: "1件の利益から、使ってよい金額を計算する" },
     { href: "/services/web-design", label: "ホームページ制作を頼む", desc: "費用が変わる理由と、期間の目安" },
     { href: "/glossary", label: "Web集客の用語集", desc: "見積書に出てくる言葉の意味" },
   ],

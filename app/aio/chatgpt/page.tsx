@@ -34,7 +34,7 @@ const FAQ = [
   },
   {
     q: "ChatGPTから来た人は、どうすれば分かりますか？",
-    a: "Googleアナリティクスの「トラフィック獲得」などで、参照元に chatgpt.com と出ている数を見ます。アプリから開かれた場合などは参照元が残らないこともあるので、問い合わせのときに「何で知りましたか」と聞くのも確実です。",
+    a: "Googleアナリティクスの「トラフィック獲得」に、ChatGPTやGeminiなどのAIから来た人をまとめた「AI Assistant」という入口があります。ChatGPTだけを見たいときは、参照元の chatgpt.com の数を見ます。アプリから開かれた場合などは参照元が残らないこともあるので、問い合わせのときに「何で知りましたか」と聞くのも確実です。",
   },
 ];
 
@@ -50,7 +50,7 @@ export default function Page() {
       description={DESCRIPTION}
       crumb="ChatGPT"
       faq={FAQ}
-      sources={[AI_SOURCES.openaiSearch, AI_SOURCES.openaiRanking, AI_SOURCES.openaiBots, AI_SOURCES.perplexityBots, AI_SOURCES.anthropicBots, AI_SOURCES.controls]}
+      sources={[AI_SOURCES.openaiSearch, AI_SOURCES.openaiRanking, AI_SOURCES.openaiBots, AI_SOURCES.perplexityBots, AI_SOURCES.anthropicBots, AI_SOURCES.controls, AI_SOURCES.gaChannels]}
       related={[
         { href: "/aio/ai-overview", label: "GoogleのAIに載る条件", desc: "AIによる概要・AIモード" },
         { href: "/aio/entity-optimization", label: "会社情報のそろえ方", desc: "AIに正しく説明してもらう" },

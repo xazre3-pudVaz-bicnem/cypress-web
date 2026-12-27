@@ -62,6 +62,18 @@ export const S = {
   optimizeCls: { label: "Cumulative Layout Shift の最適化｜web.dev", href: "https://web.dev/articles/optimize-cls?hl=ja" },
   gaKeyEvents: { label: "キーイベントについて｜Googleアナリティクス ヘルプ", href: "https://support.google.com/analytics/answer/9267568?hl=ja" },
   gaEngagement: { label: "エンゲージメント率と直帰率｜Googleアナリティクス ヘルプ", href: "https://support.google.com/analytics/answer/12195621?hl=ja" },
+  gaWithSearchConsole: google("monitor-debug/google-analytics-search-console", "Search ConsoleとGoogleアナリティクスのデータをSEOに使用する"),
+  gaChannels: AI_SOURCES.gaChannels,
+  gaInternal: { label: "内部トラフィックの除外｜Googleアナリティクス ヘルプ", href: "https://support.google.com/analytics/answer/10104470?hl=ja" },
+  gaRetention: { label: "データの保持｜Googleアナリティクス ヘルプ", href: "https://support.google.com/analytics/answer/7667196?hl=ja" },
+  gaEvents: { label: "イベントをセットアップする｜Google Analytics", href: "https://developers.google.com/analytics/devguides/collection/ga4/events?hl=ja" },
+  gaTag: { label: "Googleタグとタグ マネージャー｜Google Analytics", href: "https://developers.google.com/analytics/devguides/collection/ga4/tag-options?hl=ja" },
+  gaTerms: { label: "Googleアナリティクス利用規約｜Google", href: "https://marketingplatform.google.com/about/analytics/terms/jp/" },
+  gaPartnerSites: {
+    label: "Googleのサービスを使用するサイトやアプリから収集した情報のGoogleによる使用｜Google",
+    href: "https://policies.google.com/technologies/partner-sites?hl=ja",
+  },
+  scStart: google("monitor-debug/search-console-start", "Search Consoleの使い方"),
   mailSender: { label: "メール送信者のガイドライン｜Gmailヘルプ", href: "https://support.google.com/mail/answer/81126?hl=ja" },
   vercelTerms: { label: "Terms of Service｜Vercel", href: "https://vercel.com/legal/terms" },
   wpRequirements: { label: "必須要件｜WordPress.org 日本語", href: "https://ja.wordpress.org/about/requirements/" },
@@ -163,6 +175,9 @@ export const S = {
   kakekomi: { label: "中小受託取引に関する相談窓口「取引かけこみ寺」｜千葉県", href: "https://www.pref.chiba.lg.jp/sanshin/torihiki-kakekomi.html" },
   yorozu: { label: "よろず支援拠点全国本部｜中小企業基盤整備機構", href: "https://yorozu.smrj.go.jp/" },
 
+  softwareTax: { label: "No.5461 ソフトウエアの取得価額と耐用年数｜国税庁", href: "https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5461.htm" },
+  smallAssets: { label: "No.5408 中小企業者等の少額減価償却資産の取得価額の損金算入の特例｜国税庁", href: "https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5408.htm" },
+  depreciation: { label: "No.2100 減価償却のあらまし｜国税庁", href: "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2100.htm" },
   taxCut: {
     label: "飲食料品に係る消費税率引下げ特設サイト｜国税庁",
     href: "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/zeiritsuhikisage.htm",

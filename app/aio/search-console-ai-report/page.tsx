@@ -50,11 +50,11 @@ export default function Page() {
       description={DESCRIPTION}
       crumb="生成AIレポートの見方"
       faq={FAQ}
-      sources={[AI_SOURCES.scReport, AI_SOURCES.scBlog, AI_SOURCES.scSetting, AI_SOURCES.guide, AI_SOURCES.bingAi, AI_SOURCES.bingAiJune]}
+      sources={[AI_SOURCES.scReport, AI_SOURCES.scBlog, AI_SOURCES.scSetting, AI_SOURCES.guide, AI_SOURCES.bingAi, AI_SOURCES.bingAiJune, AI_SOURCES.gaChannels]}
       related={[
         { href: "/seo/search-console", label: "Search Consoleの使い方", desc: "登録の手順と、毎月10分で見る所" },
         { href: "/aio/ai-overview", label: "AIによる概要に載る条件", desc: "表示が無いときに確かめること" },
-        { href: "/column/google-analytics-ga4-setup-guide", label: "GA4の設定", desc: "どこから来た人かを数える" },
+        { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "毎月見る5つの数字と、問い合わせの数え方" },
         { href: "/services/aio", label: "AIO対策サービス", desc: "計測と改善のお手伝い" },
       ]}
       cta={{
@@ -125,7 +125,12 @@ export default function Page() {
               "Bing Webmaster Toolsの「AI Performance」",
               "引用された回数、引用されたページ、AIがページを探すときに使った言葉。2026年6月からは、話題ごとのまとめや、引用に占める割合も（試験版）",
             ],
-            ["ChatGPT", "アクセス解析の参照元（chatgpt.com）", "ChatGPTのリンクから来た人の数。表示された回数は分かりません"],
+            [
+              "ChatGPT・Gemini・Copilotなど",
+              "Googleアナリティクスの「トラフィック獲得」の「AI Assistant」",
+              "AIの答えのリンクから来た人の、合計の数。Googleの「AIによる概要」と「AIモード」は入りません",
+            ],
+            ["ChatGPTだけ", "アクセス解析の参照元（chatgpt.com）", "ChatGPTのリンクから来た人の数。表示された回数は分かりません"],
             ["Perplexity・Claude", "アクセス解析の参照元（perplexity.ai・claude.ai）", "リンクから来た人の数"],
             ["どのAIでも", "問い合わせのときの「何で知りましたか」", "数字に出ない、実際のきっかけ"],
           ]}

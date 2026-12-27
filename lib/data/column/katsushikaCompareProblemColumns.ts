@@ -259,7 +259,7 @@ export const KATSUSHIKA_COMPARE_PROBLEM_COLUMNS: ColumnTopicPage[] = [
     ],
     related: [
       { href: "/checklist/website-launch", label: "公開前のチェックリスト", desc: "24の質問に答えると、直す順番が出ます" },
-      { href: "/column/access-analysis-improvement-cycle", label: "アクセス解析から直す手順", desc: "月に1回の見直し方" },
+      { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "毎月見る5つの数字と、問い合わせの数え方" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "無料診断を実施します" },
       { href: "/problems/no-inquiries", label: "問い合わせが来ないとき", desc: "止まっている所の見つけ方" },
       { href: "/area/katsushika/startup-web-marketing", label: "葛飾区で開業するときの集客の準備", desc: "いつ・何を・どの順番で" },

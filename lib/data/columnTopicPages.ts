@@ -360,7 +360,7 @@ export const COLUMN_TOPICS: ColumnTopicPage[] = [
       { href: "/web-design/landing-page", label: "ランディングページの作り方", desc: "1枚に書く順番と、文章のひな形" },
       { href: "/web-design", label: "ホームページ制作", desc: "成果につながるサイト制作" },
       { href: "/seo", label: "SEO対策とは", desc: "検索で見つけてもらう基本" },
-      { href: "/column/google-analytics-ga4-setup-guide", label: "Googleアナリティクスコラム", desc: "GA4設定・活用方法" },
+      { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "毎月見る5つの数字と、問い合わせの数え方" },
       { href: "/web-design/nextjs", label: "Next.jsで作るホームページ", desc: "WordPressとの違いと、頼む前の確認" },
       { href: "/contact", label: "無料相談・お問い合わせ", desc: "ホームページ制作についてご相談ください" },
     ],

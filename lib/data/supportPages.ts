@@ -73,7 +73,7 @@ const ALL_SUPPORT_PAGES: SupportPage[] = [
     related: [
       { href: "/web-design/maintenance", label: "ホームページの保守", desc: "自分でできる点検と、費用の中身" },
       { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
-      { href: "/column/google-analytics-ga4-setup-guide", label: "アナリティクス設定", desc: "計測環境の整備" },
+      { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "毎月見る5つの数字と、問い合わせの数え方" },
       { href: "/process", label: "ご相談の流れ", desc: "期間の目安と、用意するもの" },
       { href: "/services/meo", label: "MEO対策の代行・相談", desc: "お手伝いの内容と、費用の決まり方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEOの詳細" },
@@ -245,7 +245,7 @@ const ALL_SUPPORT_PAGES: SupportPage[] = [
     related: [
       { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/web-design/maintenance", label: "ホームページの保守", desc: "自分でできる点検と、費用の中身" },
-      { href: "/column/google-analytics-ga4-setup-guide", label: "アナリティクス設定", desc: "計測環境の整備" },
+      { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "毎月見る5つの数字と、問い合わせの数え方" },
       { href: "/services/seo", label: "SEO対策サービス", desc: "SEO改善の実施" },
       { href: "/services/web-design", label: "ホームページ制作", desc: "リニューアルの検討" },
       { href: "/seo", label: "SEO戦略ガイド", desc: "改善の参考資料" },

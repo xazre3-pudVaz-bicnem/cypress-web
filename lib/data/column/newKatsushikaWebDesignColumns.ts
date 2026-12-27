@@ -145,7 +145,7 @@ export const NEW_KATSUSHIKA_WEB_DESIGN_COLUMNS: ColumnTopicPage[] = [
       { href: "/column/katsushika-web-design-company-guide", label: "葛飾区の制作会社の選び方", desc: "失敗しない選定基準" },
       { href: "/contact", label: "無料診断・お問い合わせ", desc: "現サイトの課題を診断" },
       { href: "/column/katsushika-domain-server", label: "ドメイン・サーバー選び", desc: "実践ノウハウの詳細" },
-      { href: "/column/access-analysis-improvement-cycle", label: "アクセス解析から直す手順", desc: "月に1回の見直し方" },
+      { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "毎月見る5つの数字と、問い合わせの数え方" },
       { href: "/column/katsushika-yoyaku-system", label: "予約システム導入ガイド", desc: "実践ノウハウの詳細" },
     ],
   },

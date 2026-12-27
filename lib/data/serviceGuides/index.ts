@@ -5,6 +5,7 @@ import { aiChatbotGuide } from "./aiChatbot";
 import { aiContentGuide } from "./aiContent";
 import { aiHub } from "./aiHub";
 import { aiPromptGuide } from "./aiPrompt";
+import { budgetGuide } from "./budget";
 import { choosingCompanyGuide } from "./choosingCompany";
 import { glossaryGuide } from "./glossaryGuide";
 import { problemGoogleGuide } from "./problemGoogle";
@@ -14,6 +15,7 @@ import { problemsHub } from "./problemsHub";
 import { processGuide } from "./process";
 import { seoServiceGuide } from "./seo";
 import { seoAdsGuide } from "./seoAds";
+import { seoAnalyticsGuide } from "./seoAnalytics";
 import { seoAuditGuide } from "./seoAudit";
 import { seoContentGuide } from "./seoContent";
 import { seoExternalGuide } from "./seoExternal";
@@ -55,6 +57,7 @@ export const SEO_GUIDES: BusinessGuide[] = [
   seoContentGuide,
   seoInternalGuide,
   seoSearchConsoleGuide,
+  seoAnalyticsGuide,
   seoPageSpeedGuide,
   seoLocalGuide,
   seoExternalGuide,
@@ -76,6 +79,6 @@ export const SNS_GUIDES: BusinessGuide[] = [snsInstagramGuide, snsPostPlanningGu
 export const AI_GUIDES: BusinessGuide[] = [aiPromptGuide, aiContentGuide, aiChatbotGuide, aiAutomationGuide];
 /** お悩みから探す（/problems）と、その下のページ */
 export const PROBLEM_GUIDES: BusinessGuide[] = [problemsHub, problemInquiriesGuide, problemGoogleGuide, problemRankingGuide];
-/** 相談の前後に見るページ（流れ・会社の選び方・公開前の点検・用語集） */
-export const HELP_GUIDES: BusinessGuide[] = [processGuide, choosingCompanyGuide, webLaunchGuide, glossaryGuide];
+/** 相談の前後に見るページ（予算・会社の選び方・流れ・公開前の点検・用語集） */
+export const HELP_GUIDES: BusinessGuide[] = [budgetGuide, choosingCompanyGuide, processGuide, webLaunchGuide, glossaryGuide];
 export const ALL_SERVICE_GUIDES: BusinessGuide[] = [...SERVICE_GUIDES, ...SERVICE_HUBS, ...SEO_GUIDES, ...WEB_GUIDES, ...SNS_GUIDES, ...AI_GUIDES, ...PROBLEM_GUIDES, ...HELP_GUIDES];

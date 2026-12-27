@@ -419,7 +419,7 @@ export const NEW_WEB_MARKETING_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
       { href: "/column/web-marketing-basics-for-sme", label: "Web集客基礎を読む", desc: "施策の全体像を理解する" },
-      { href: "/column/web-marketing-measurement-kpi", label: "Web集客の効果測定を読む", desc: "外注後の成果確認" },
+      { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "毎月の報告で、見る所と聞くこと" },
       { href: "/contact", label: "Web集客外注の無料相談をする", desc: "貴社の状況に合った外注先選定" },
     ],
   },

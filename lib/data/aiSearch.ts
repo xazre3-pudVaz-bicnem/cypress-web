@@ -26,6 +26,7 @@ export const AI_SOURCES = {
   scBlog: { label: "Search Consoleの生成AIレポートの更新（2026年12月1日）｜Google検索セントラル ブログ", href: `${G}/blog/2026/12/search-generative-ai-insights?hl=ja` },
   scReport: { label: "生成AIパフォーマンスレポート（検索）｜Search Consoleヘルプ", href: `${GH}/webmasters/answer/16984139?hl=ja` },
   scSetting: { label: "検索の生成AI設定｜Search Consoleヘルプ", href: `${GH}/webmasters/answer/16908024?hl=ja` },
+  gaChannels: { label: "デフォルト チャネル グループ｜Googleアナリティクス ヘルプ", href: `${GH}/analytics/answer/9756891?hl=ja` },
   aiOverview: { label: "AIによる概要で、情報をすばやく簡単に見つける｜Google検索ヘルプ", href: `${GH}/websearch/answer/14901683?hl=ja` },
   aiMode: { label: "AIモードでAIによる回答を取得する｜Google検索ヘルプ", href: `${GH}/websearch/answer/16011537?hl=ja` },
   knowledgePanel: { label: "ナレッジパネルについて｜Googleヘルプ", href: `${GH}/knowledgepanel/answer/9163198?hl=ja` },

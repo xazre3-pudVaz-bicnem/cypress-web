@@ -1,7 +1,7 @@
 "use client";
 
 import { useId, useState } from "react";
-import NumberField, { ExampleButtons, parseNumber as parse } from "@/components/shared/NumberField";
+import NumberField, { ExampleButtons, parseNumber as parse, percent } from "@/components/shared/NumberField";
 
 type Key = "visits" | "asks" | "goal";
 type Values = Record<Key, string>;
@@ -17,8 +17,6 @@ const FIELDS: { key: Key; label: string; note?: string; unit: string }[] = [
 ];
 
 const count = (n: number) => Math.ceil(n).toLocaleString("ja-JP");
-/** 割合は、小さい数でも違いが分かるように、1%より小さいときは小数2けたまで出す */
-const percent = (r: number) => `${(r * 100).toFixed(r < 0.01 ? 2 : 1)}%`;
 
 /** いまの割合と、ほしい件数に届くための「人数」と「割合」（入れた数字の割り算だけ。送信はしない） */
 export default function InquiryCalculator() {

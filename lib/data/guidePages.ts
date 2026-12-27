@@ -962,7 +962,7 @@ const ALL_GUIDE_PAGES: GuidePage[] = [
     ],
     related: [
       {
-        href: "/column/google-analytics-ga4-setup-guide",
+        href: "/seo/analytics",
         label: "アクセス解析チェックリスト",
         desc: "GA4設定の漏れを確認する",
       },

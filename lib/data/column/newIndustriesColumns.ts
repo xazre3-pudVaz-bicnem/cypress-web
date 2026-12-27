@@ -529,7 +529,7 @@ export const NEW_INDUSTRIES_COLUMNS: ColumnTopicPage[] = [
     related: [
       { href: "/seo", label: "SEO対策サービスを見る", desc: "ECサイトのコンテンツSEO" },
       { href: "/problems/no-inquiries", label: "問い合わせが来ないとき", desc: "止まっている所の見つけ方" },
-      { href: "/column/web-marketing-measurement-kpi", label: "Web集客の効果測定を読む", desc: "ECのKPI設計" },
+      { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "毎月10分で見る所と、数え方" },
       { href: "/contact", label: "ECサイトのWeb集客を相談する", desc: "無料相談はこちら" },
     ],
   },

@@ -63,7 +63,7 @@ export const problemInquiriesGuide: BusinessGuide = {
         },
         {
           kind: "text",
-          paras: ["送った数を数えるには、アナリティクスで、フォームの送信や電話のボタンを「キーイベント」に決めておきます。まだ決めていなければ、この設定が、いちばん先の仕事です。"],
+          paras: ["送った数を数えるには、アナリティクスで、フォームの送信や電話のボタンを「キーイベント」に決めておきます。まだ決めていなければ、この設定が、いちばん先の仕事です。[電話・フォーム・LINEの数え方](/seo/analytics#inquiries)を見て、決めてください。"],
         },
       ],
     },
@@ -190,7 +190,7 @@ export const problemInquiriesGuide: BusinessGuide = {
   faqHeading: "問い合わせが来ないときの、よくある質問",
   related: [
     { href: "/web-design/contact-form", label: "お問い合わせフォーム", desc: "項目の選び方と、自動返信の例文" },
-    { href: "/problems/google-not-showing", label: "検索に出てこないとき", desc: "載っているかを、1分で確かめる" },
+    { href: "/seo/analytics", label: "アクセス解析（GA4）の見方", desc: "電話・フォーム・LINEの数え方" },
     { href: "/seo/seo-audit", label: "無料のSEO診断", desc: "20問に答えると、直す順番が出ます" },
     { href: "/cases", label: "支援事例", desc: "直した所と、わけの記録" },
   ],

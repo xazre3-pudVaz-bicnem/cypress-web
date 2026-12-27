@@ -3,8 +3,10 @@
 /** 全角の数字・カンマ・「円」が入っていても読む。小数もそのまま読む */
 export const parseNumber = (s: string) => Number(s.normalize("NFKC").replace(/[^\d.]/g, "")) || 0;
 export const clamp = (n: number, max: number) => Math.min(Math.max(n, 0), max);
+/** 割合は、小さい数でも違いが分かるように、1%より小さいときは小数2けたまで出す */
+export const percent = (r: number) => `${(r * 100).toFixed(r < 0.01 ? 2 : 1)}%`;
 
-const inputClass =
+export const inputClass =
   "w-full rounded-[10px] border border-[#c6cbd1] bg-white px-4 py-3 text-right text-[16px] leading-[1.5] outline-none transition-[border-color,box-shadow] duration-200 focus:border-[var(--v2-blue)] focus:shadow-[0_0_0_3px_rgba(9,111,200,0.16)]";
 
 /** 計算の道具の、数字を1つ入れる欄（名前・補足・単位つき） */
