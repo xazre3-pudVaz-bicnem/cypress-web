@@ -82,6 +82,20 @@ const PAGES = [
     en: "Company Referral",
     desc: "「どの研修会社を選べばよいか分からない」という段階からのご相談。研修会社選びで確認すべきことと紹介の流れを説明します。",
   },
+  {
+    href: "/training/planning",
+    num: "07",
+    label: "研修の計画の立て方",
+    en: "Training Plan",
+    desc: "目的を確かめられる言葉に直す表、受け方のくらべ方、見積書で聞くこと、受けたあとの30日。そのまま使える計画書のひな形があります。",
+  },
+  {
+    href: "/training/by-job",
+    num: "08",
+    label: "仕事ごとのAI研修の題材",
+    en: "By Job",
+    desc: "飲食店・建設・医院・士業などの業種と、営業・事務・管理職などの役割ごとに、はじめに練習する作業と、入れてはいけない情報をまとめました。",
+  },
 ];
 
 const faqItems = [
@@ -134,7 +148,8 @@ const relatedLinks = [
   { href: "/training/web-marketing-training", label: "Webマーケティング研修", desc: "SEO・MEO・SNSを学ぶ" },
   { href: "/training/hr-development-subsidy-guide", label: "助成金を検討する前に", desc: "制度の確認ポイント" },
   { href: "/partner/training-company-referral", label: "研修会社紹介パートナー制度", desc: "紹介窓口の仕組み" },
-  { href: "/column/category/training", label: "研修・人材育成コラム", desc: "専門コラム一覧" },
+  { href: "/training/planning", label: "研修の計画の立て方", desc: "目的の書き方と、見積書で聞くこと" },
+  { href: "/training/by-job", label: "仕事ごとのAI研修の題材", desc: "業種・役割ごとの、練習する作業" },
   { href: "/ai", label: "AI活用の始め方", desc: "まかせる仕事の選び方と、きまりの作り方" },
   { href: "/seo", label: "SEO対策", desc: "検索流入を増やす施策" },
   { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },

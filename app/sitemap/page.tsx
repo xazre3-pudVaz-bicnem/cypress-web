@@ -9,7 +9,7 @@ import { INDUSTRY_GUIDES, MEO_GUIDES } from "@/lib/data/industryGuides";
 import { AREA_PAGES } from "@/lib/data/areaGuides";
 import { ALL_MEO_GUIDES } from "@/lib/data/meoGuides";
 import { COLUMN_CATEGORIES } from "@/lib/data/columnCategories";
-import { AI_GUIDES, HELP_GUIDES, PROBLEM_GUIDES, SEO_GUIDES, SERVICE_GUIDES, SNS_GUIDES, WEB_GUIDES } from "@/lib/data/serviceGuides";
+import { AI_GUIDES, HELP_GUIDES, PROBLEM_GUIDES, SEO_GUIDES, SERVICE_GUIDES, SNS_GUIDES, TRAINING_GUIDES, WEB_GUIDES } from "@/lib/data/serviceGuides";
 export const metadata: Metadata = {
   title: "サイトマップ｜株式会社サイプレス",
   alternates: { canonical: "https://www.cypress-all.co.jp/sitemap" },
@@ -116,6 +116,20 @@ const sections: SitemapSection[] = [
     heading: "相談の前後に見るページ",
     headingEn: "Help",
     links: [...guideLinks(HELP_GUIDES), { href: "/faq", label: "よくある質問" }],
+  },
+  {
+    heading: "研修のご紹介",
+    headingEn: "Training",
+    links: [
+      { href: "/training", label: "法人研修の導入相談" },
+      { href: "/training/ai-dx-reskilling", label: "AI・DXリスキリング研修" },
+      { href: "/training/chatgpt-ai-training", label: "ChatGPT・生成AI研修" },
+      { href: "/training/web-marketing-training", label: "Webマーケティング研修" },
+      { href: "/training/reskilling-subsidy", label: "リスキリング研修の相談" },
+      { href: "/training/reskilling-training-company-referral", label: "研修会社の紹介相談" },
+      { href: "/training/hr-development-subsidy-guide", label: "助成金を検討する前に" },
+      ...guideLinks(TRAINING_GUIDES),
+    ],
   },
   {
     heading: "コラム",

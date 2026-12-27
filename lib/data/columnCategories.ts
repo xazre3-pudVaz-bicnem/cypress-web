@@ -120,22 +120,6 @@ export const COLUMN_CATEGORIES: readonly ColumnCategoryDef[] = [
     service: { href: "/services", label: "サービスの一覧" },
     contact: "general",
   },
-  {
-    slug: "training",
-    en: "AI & Training",
-    name: "AIの活用と研修",
-    match: ["AI", "AI活用", "研修・人材育成"],
-    title: "AIの活用と研修のコラム｜使い方・研修の選び方・助成金",
-    description: "仕事での生成AIの使い方と、社員向けのAI・DX・Web集客の研修を選ぶときのコラムです。サイプレスは研修会社をご紹介する窓口で、研修の実施と助成金の申請の代行は行っていません。",
-    lead: "仕事での生成AIの使い方と、社員向けの研修を選ぶときのコラムです。サイプレスは研修会社をご紹介する窓口です。研修の実施と、助成金の申請の代行は行っていません。",
-    start: [
-      { href: "/ai", title: "AI活用の始め方", why: "どの仕事から任せて、何を入れないかを決める" },
-      { slug: "ai-training-cost-guide", why: "研修の見積もりを比べるときに" },
-      { slug: "chatgpt-training-company", why: "研修会社を比べるときに聞くこと" },
-    ],
-    service: { href: "/training", label: "研修のご紹介のくわしい説明" },
-    contact: "training-referral",
-  },
 ];
 
 const OTHER = COLUMN_CATEGORIES.find((c) => c.slug === "web-marketing")!;

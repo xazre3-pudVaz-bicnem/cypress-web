@@ -129,11 +129,12 @@ const relatedLinks = [
   { href: "/training/reskilling-subsidy", label: "リスキリング研修相談", desc: "研修導入相談の中心ページ" },
   { href: "/training/ai-dx-reskilling", label: "AI・DXリスキリング研修", desc: "AI・DX研修の導入相談" },
   { href: "/training/chatgpt-ai-training", label: "ChatGPT・生成AI研修", desc: "社員向けAI活用研修" },
+  { href: "/training/planning", label: "研修の計画の立て方", desc: "目的の書き方と、見積書で聞くこと" },
+  { href: "/training/by-job", label: "仕事ごとのAI研修の題材", desc: "業種・役割ごとの、練習する作業" },
   { href: "/training/hr-development-subsidy-guide", label: "助成金を検討する前に", desc: "制度の確認ポイント" },
   { href: "/training/reskilling-training-company-referral", label: "研修会社の紹介相談", desc: "研修会社選びの相談" },
   { href: "/seo", label: "SEO対策", desc: "検索流入を増やす施策" },
   { href: "/meo", label: "MEO対策とは", desc: "順位の決まり方と、自分でできる始め方" },
-  { href: "/aio", label: "AIO対策", desc: "AI検索に引用されるサイトへ" },
   { href: "/web-design", label: "ホームページ制作", desc: "集客できるサイト設計" },
   { href: "/contact", label: "お問い合わせ", desc: "Web研修のご相談" },
 ];

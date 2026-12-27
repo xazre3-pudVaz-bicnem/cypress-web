@@ -32,6 +32,8 @@ import { snsHub } from "./snsHub";
 import { snsInstagramGuide } from "./snsInstagram";
 import { snsLineGuide } from "./snsLine";
 import { snsPostPlanningGuide } from "./snsPostPlanning";
+import { trainingByJobGuide } from "./trainingByJob";
+import { trainingPlanningGuide } from "./trainingPlanning";
 import { webContactFormGuide } from "./webContactForm";
 import { webCorporateGuide } from "./webCorporate";
 import { webDesignServiceGuide } from "./webDesign";
@@ -82,4 +84,6 @@ export const AI_GUIDES: BusinessGuide[] = [aiPromptGuide, aiContentGuide, aiChat
 export const PROBLEM_GUIDES: BusinessGuide[] = [problemsHub, problemInquiriesGuide, problemGoogleGuide, problemRankingGuide];
 /** 相談の前後に見るページ（はじめの計画・予算・会社の選び方・流れ・公開前の点検・用語集） */
 export const HELP_GUIDES: BusinessGuide[] = [gettingStartedGuide, budgetGuide, choosingCompanyGuide, processGuide, webLaunchGuide, glossaryGuide];
-export const ALL_SERVICE_GUIDES: BusinessGuide[] = [...SERVICE_GUIDES, ...SERVICE_HUBS, ...SEO_GUIDES, ...WEB_GUIDES, ...SNS_GUIDES, ...AI_GUIDES, ...PROBLEM_GUIDES, ...HELP_GUIDES];
+/** 研修（/training）の下の、案内のページ。研修をするのは提携の研修会社で、当社は紹介の窓口 */
+export const TRAINING_GUIDES: BusinessGuide[] = [trainingPlanningGuide, trainingByJobGuide];
+export const ALL_SERVICE_GUIDES: BusinessGuide[] = [...SERVICE_GUIDES, ...SERVICE_HUBS, ...SEO_GUIDES, ...WEB_GUIDES, ...SNS_GUIDES, ...AI_GUIDES, ...PROBLEM_GUIDES, ...HELP_GUIDES, ...TRAINING_GUIDES];

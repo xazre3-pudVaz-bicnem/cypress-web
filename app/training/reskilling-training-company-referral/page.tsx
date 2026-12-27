@@ -107,11 +107,12 @@ const relatedLinks = [
   { href: "/training/ai-dx-reskilling", label: "AI・DXリスキリング研修", desc: "AI・DX研修の導入相談" },
   { href: "/training/chatgpt-ai-training", label: "ChatGPT・生成AI研修", desc: "社員向けAI活用研修" },
   { href: "/training/web-marketing-training", label: "Webマーケティング研修", desc: "SEO・MEO・SNSを学ぶ" },
+  { href: "/training/planning", label: "研修の計画の立て方", desc: "目的の書き方と、見積書で聞くこと" },
+  { href: "/training/by-job", label: "仕事ごとのAI研修の題材", desc: "業種・役割ごとの、練習する作業" },
   { href: "/training/hr-development-subsidy-guide", label: "助成金を検討する前に", desc: "制度の確認ポイント" },
   { href: "/partner/training-company-referral", label: "研修会社紹介パートナー制度", desc: "紹介窓口の仕組み" },
   { href: "/privacy-policy", label: "プライバシーポリシー", desc: "個人情報の取り扱い" },
   { href: "/services", label: "サービスの一覧", desc: "困りごとから、頼む内容を選ぶ" },
-  { href: "/contact", label: "お問い合わせ", desc: "研修会社紹介のご相談" },
 ];
 
 const breadcrumbSchema = {
