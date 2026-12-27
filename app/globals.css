@@ -716,6 +716,11 @@ main:not(.v2) [data-page-hero] + section:has(img[data-nimg="fill"]):not(:has(h2)
   overflow: hidden;
 }
 
+/* 行の頭に「ー」と小さい仮名（ャ・ッ など）を置かない（本文が「ペ／ージ」「終わ／った」と折れないように） */
+body {
+  line-break: strict;
+}
+
 /* 長い URL や英数字の連なりでスマホの横幅を押し広げないよう、本文は必要なら途中で折り返す */
 main :where(p, li, dd, td, th, h1, h2, h3, h4, a) {
   overflow-wrap: anywhere;

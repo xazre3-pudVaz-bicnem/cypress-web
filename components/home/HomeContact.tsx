@@ -35,7 +35,7 @@ export default function HomeContact() {
           </div>
         </motion.div>
 
-        <h2 id="home-contact-title" className="v2-display relative z-10 mt-[22vw] text-[clamp(56px,13.4vw,232px)] leading-[0.9] md:mt-[16vh]">
+        <h2 id="home-contact-title" className="v2-display relative z-10 mt-[22vw] text-[clamp(min(56px,15.6vw),13.4vw,232px)] leading-[0.9] md:mt-[16vh]">
           <motion.span
             className="block whitespace-nowrap"
             style={{ WebkitTextStroke: "1.5px rgba(255,255,255,0.55)" }}

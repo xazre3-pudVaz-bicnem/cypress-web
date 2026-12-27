@@ -55,7 +55,7 @@ function splitPhrases(text: string): string[] {
       const insideWord = (/[0-9A-Za-z.,]$/.test(prev) && /^[0-9A-Za-z.,%]/.test(c)) || (/[0-9A-Za-z]\/$/.test(prev) && /^[0-9A-Za-z]/.test(c));
       const range = /[0-9][〜～]$/.test(prev) && /^[0-9]/.test(c);
       const numbering = /^[0-9]{1,2}\.\s$/.test(prev);
-      const badStart = /^(?:[、。，．・）」』】〕？！ー〜～％／｜/─]|など)/.test(c);
+      const badStart = /^(?:[、。，．・：；）」』】〕？！ー〜～％／｜/─]|など)/.test(c);
       const badEnd = /[（「『【〔]$/.test(prev);
       const insideKeep = keep.some(([from, to]) => from < pos && pos < to);
       if (insideWord || range || numbering || badStart || badEnd || insideKeep || insideCompoundVerb(prev, c)) {

@@ -339,7 +339,7 @@ export default function Footer() {
               <Phrase>Googleマップの管理を会社に頼む前に（Googleの案内）</Phrase>
               <span className="sr-only">（別サイトが開きます）</span>
             </a>
-            <p>© 2026 {COMPANY.nameEn}</p>
+            <p>© {COMPANY.nameEn}</p>
           </div>
         </div>
       </div>
